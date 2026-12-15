@@ -152,14 +152,14 @@ Sidang 11 (e-Court). **Sumber tambahan: tangkapan layar riwayat e-Court agenda k
 
 > Assalamualaikum...... Kami dari TERLAWAN/PENGGUGAT kaitan sidang agenda Kesimpulan, kami tidak bisa menguplod berkas karena ada kendala di ecort trims..
 
-**Keterangan Pelawan:** Samsul tidak mengunggah Kesimpulan. Tangkapan layar menunjukkan satu unggahan Pelawan dan pemberitahuan dari kuasa Terlawan bahwa pihaknya tidak bisa mengunggah berkas karena kendala e-Court. Penyebab teknis kendala, kelengkapan riwayat sistem, serta kemungkinan penyampaian melalui jalur lain belum diperiksa.
+**Keterangan Pelawan:** Samsul tidak mengunggah Kesimpulan. Pelawan juga menegaskan tidak ada unggahan susulan maupun penyampaian melalui jalur lain. Tangkapan layar mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, disertai pesan Samsul sendiri tentang kegagalan unggah.
 
 **Pencatatan dalam Putusan Verzet:**
 
 - [Hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan): "Bahwa begitu pula Terlawan telah menyampaikan kesimpulan tertulis bertanggal 23 November 2026 yang diunggah (diupload) ke Sistim Informasi Pengadilan pada sidang elitigasi tanggal 23 November 2026;"
 - [Hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2): majelis merujuk bantahan Terlawan dalam "kesimpulan halaman 6" mengenai frasa "bukan penduduk desa kami (Dawuan)" pada PL/T-2 dan menyatakan bukti tidak dapat dipertimbangkan lebih lanjut.
 
-**Status sumber:** terdapat ketidaksesuaian yang terdokumentasi antara tampilan e-Court beserta pesan Samsul dan pernyataan unggahan dalam putusan. Putusan juga menggunakan isi Kesimpulan Terlawan dalam penilaian PL/T-2. Belum diketahui apakah ada unggahan susulan, salinan dalam berkas, atau penyampaian melalui jalur lain. Periksa riwayat lengkap SIP/e-Court, BAS dan dokumen Kesimpulan yang dirujuk pada tahap audit; lihat [KF-004](Klarifikasi-Fakta.md#kf-004). Belum ditetapkan kesimpulan hukum.
+**Status sumber:** ketidaksesuaian antara catatan e-Court beserta pesan Samsul dan pernyataan unggahan tanggal 23 November 2026 dalam putusan telah terdokumentasi. Klarifikasi Pelawan mengenai unggahan susulan dan jalur lain telah dijawab; tidak ada bukti yang tersedia tentang keduanya. Pada tahap audit, fokus pemeriksaan adalah dasar pencatatan unggahan pada hal. 41, sumber Kesimpulan halaman 6 yang digunakan dalam penilaian PL/T-2 pada hal. 48, dan konsekuensi hukumnya. Lihat [KF-004](Klarifikasi-Fakta.md#kf-004).
 
 <a id="is-08"></a>
 
