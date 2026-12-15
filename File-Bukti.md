@@ -7,6 +7,7 @@ Dokumentasi bukti pihak lawan dan bukti pendukung lain yang tidak termasuk bunde
 | [P-1 — Domisili Tuk Beti](#p-1-transkripsi) | Transkripsi yang tersedia; [IS-03](Info-Sidang.md#is-03) |
 | [e-Court — Kesimpulan 23 November 2026](#ecourt-kesimpulan-2026-11-23) | Tangkapan layar dari Pelawan; [IS-07](Info-Sidang.md#is-07), [KF-004](Klarifikasi-Fakta.md#kf-004) |
 | [e-Court — Agenda 7 dan 14 Desember 2026](#ecourt-agenda-2026-12) | Tangkapan layar dari Pelawan; [IS-08](Info-Sidang.md#is-08) |
+| [SKD Dawuan — administrasi Verzet 30 Juli 2026](#skd-dawuan-verzet-2026-07-30) | Transkripsi dan keterangan Pelawan 16 Desember 2026; [KF-006](Klarifikasi-Fakta.md#kf-006), [AUD-003](Audit-Putusan-Verzet.md#aud-003) |
 
 <a id="p-1-transkripsi"></a>
 
@@ -83,6 +84,22 @@ DELIA NURUL F
 Batas unggah berkas ditampilkan pada tanggal dan jam masing-masing agenda.
 
 **Rujukan:** [IS-08](Info-Sidang.md#is-08) dan [Putusan Verzet hal. 64](08-Putusan-Verzet.md#penutup-putusan).
+
+<a id="skd-dawuan-verzet-2026-07-30"></a>
+
+## SKD Dawuan — administrasi pendaftaran Verzet (30 Juli 2026)
+
+**Sumber:** transkripsi yang disampaikan langsung oleh Pelawan pada 16 Desember 2026. Nama file lokal yang disebut: `2026-07-30_Domisili_Dawuan_Desa.jpg`. Gambar asli dan bukti penerimaan berkas oleh pengadilan belum diperiksa langsung. Menurut Pelawan, surat ini diserahkan bersama fotokopi KTP saat pendaftaran Verzet 3 Agustus 2026. Surat ini berbeda dari PV-2 dan tidak ditambahkan sebagai kode PV baru.
+
+- Penerbit: Kantor Kuwu Dawuan, Kecamatan Tengah Tani, Kabupaten Cirebon.
+- Nomor: 474.5/ 0238 /SKD/Des/ VII /2026.
+- Nama: MACHMUD; alamat kependudukan Blok Curug Rt 002 / Rw 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon.
+- Tanggal: Dawuan, 30 Juli 2026; An/ Kuwu Dawuan, LUCKY ANDIYANTO.
+- Kutipan inti sesuai transkripsi Pelawan:
+
+> Bahwa nama tersebut di atas adalah bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal di alamat Blok Masjid RT.003/Rw.002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon.
+
+**Hubungan dengan PV-2:** surat nomor 474.5/0239/SKD/Des/X/2026 tanggal 14 Oktober 2026 mencantumkan alamat yang sama dan menambahkan keterangan tinggal dan menetap selama 11 tahun terhitung dari 2015. Menurut Pelawan, SKD Juli dibuat untuk administrasi pendaftaran dan ketika itu belum terpikir mencantumkan tahun awal domisili; versi Oktober diperbarui untuk pembuktian. Lihat [PV-2](06-Pembuktian.md#pv-2), [KF-006](Klarifikasi-Fakta.md#kf-006), dan [AUD-003](Audit-Putusan-Verzet.md#aud-003). Tidak disimpulkan bahwa surat Juli telah diberi tanda bukti atau telah dibaca Majelis hanya karena menurut Pelawan diserahkan saat pendaftaran.
 
 <a id="pv-2-transkripsi"></a>
 
