@@ -258,4 +258,7 @@ Domisili faktual; keabsahan relaas; pemeriksaan saksi; penilaian bukti; nafkah; 
 
 ## Catatan proses
 
+**Arahan penyajian Memori Banding (16 Desember 2026):** Pembukaan DAB [hal. 6](06-Pembuktian.md#halaman-6) sejak awal secara eksplisit menghubungkan alamat rekening PLN Kedawung, lokasi Dawuan pada PV-5 dan pembayaran ID PLN yang sama pada PV-15/16. Hubungan tersebut bukan dalil baru pascaputusan. Pada tahap 09-Kerangka, gunakan peta hubungan bukti dalam penyusunan argumentasi per isu: inti keberatan lebih dahulu, kutip pertimbangan yang diuji beserta halaman, tunjukkan pertentangan atau kekurangan penilaian, jelaskan persesuaian lintas bukti dan dasar hukum terverifikasi, kemudian akibat hukum serta permohonan yang relevan. Utamakan narasi yang ringkas dan mandiri dengan rujukan halaman/kode PL/T (PV), bukan pengulangan seluruh DAB atau ketergantungan pada pembaca untuk merangkai bukti. Pertimbangkan ringkasan pokok keberatan pada awal naskah dan tabel hanya bila memperjelas substansi. Terapkan pula pada nafkah, kronologi kepindahan, relaas dan iktikad baik. Ini catatan teknik penyajian bagi kerangka, bukan ARG terpilih, penetapan hasil audit, atau tugas baru. Hindari tuduhan mengenai motif atau ketelitian hakim yang tidak dapat ditetapkan dari pertimbangan tertulis; fokus pada isi putusan.
+
+
 Audit Formil dan Materiil dapat berjalan berdasarkan domain. Pemeriksaan lampiran yang masih berlangsung tidak menghalangi audit isu lain. Periksa versi terbaru sebelum menulis register bersama.
