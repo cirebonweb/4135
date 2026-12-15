@@ -41,3 +41,8 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) — JDIH BPK, Advokat, Pasal 30.
 - [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) — MK, 19 Januari 2026, konklusi dan amar hlm. 26–27.
 - [PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) — Direktori Putusan MA, 15 Mei 2024, teks terindeks bagian pertimbangan HIR 171–172 dan amar. Lihat [batas pemeriksaan](../Validasi.md#hk-026).
+
+### Kompilasi Hukum Islam
+
+- [Inpres 1/1991](https://peraturan.bpk.go.id/Download/352679/Inpres%20Nomor%201%20Tahun%201991.pdf) — Presiden RI, 10 Juni 1991, konsiderans b dan diktum Pertama–Kedua, JDIH BPK.
+- [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) — edisi Kementerian Agama RI 2018 pada peladen Wikimedia. Hlm. 4, 41–44, 56–57, 63–64, 127 dan lampiran KMA 154/1991. Bandingkan [salinan pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf). Lihat [pemeriksaan sumber](../Validasi.md#sumber-khi).

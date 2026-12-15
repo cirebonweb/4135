@@ -72,13 +72,15 @@ Pasal 171 mensyaratkan keterangan “bagaimana saksi mengetahui” dan mengecual
 
 ### HK-004 — Keluarga, perselisihan dan syiqaq
 
-**Siap pakai · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.12 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-004) · [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+**Siap pakai · r3 · 16 Desember 2026, 06.38 WIB · GPT Hukum** (r2, 06.20 WIB, r1 pukul 06.12 WIB) · [Kaidah](../Bank-Hukum.md#hk-004) · [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
 
 [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=12) Pasal 22(2) beserta penjelasan, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 76 dan penjelasan, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=8) Pasal 145–147, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 7 (SEMA 3/2015) dan Kamar Perdata 2014 angka 4 (SEMA 5/2014).
 
 PP memakai “serta”, UU memakai “atau”. Jangan menukar rumusan atau mengabaikan pihak yang keterangannya perlu digali. Pasal 76(2) memakai “dapat”. SEMA 3/2015 angka 7 mensyaratkan dasar syiqaq sejak pengajuan. Sebagai pembanding, rumusan Perdata 2014 angka 4 menyempurnakan rumusan lama dan memungkinkan keluarga bersumpah. HIR 145–146 membedakan garis lurus dan saudara yang dapat mengundurkan diri dengan pengecualian untuk perkara status. Dua saudara dalam 02 hlm. 6–7 tercatat bersumpah. Sumpah tidak menetapkan kategori perkara atau mutu pengetahuan. Pada 01 posita 5–8 dan 08 hlm. 56–57, uji kualifikasi dari isi gugatan. Tidak menetapkan kewajiban memanggil ulang, maupun kecukupan saksi dari satu sisi.
 
 **Pembaruan r2 · 06.20 WIB, GPT Hukum.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=221) berlaku 19 Agustus 2026. Hlm. 819–820, Cerai Gugat (l)–(m), melarang perubahan timbal balik antara perselisihan terus-menerus dan syiqaq. Periksa apakah Pasal 76 hanya dikutip sebagai pelengkap atau mengubah kategori. [SEMA 3/2015 C.7](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_03_2015.pdf) sejalan.
+
+**Pembaruan r3 · 06.38 WIB · GPT Hukum.** Lihat [edisi dan kedudukan KHI](#sumber-khi), hlm. 64. Pasal 134 khusus merujuk Pasal 116 f dan mendukung PP 22(2). Tidak mengubah perkara menjadi syiqaq atau menetapkan kuota saksi dari masing-masing pihak.
 
 <a id="hk-005"></a>
 
@@ -102,23 +104,33 @@ SEMA 3/2015 Kamar Agama angka 3 memuat “tetap harus melalui proses pembuktian�
 
 ### Pemeriksaan tambahan perkawinan
 
-[Status UU 1/1974](https://peraturan.bpk.go.id/Details/47406/uu-no-1-tahun-1974) berlaku. [UU 16/2019](https://jatim.kemenag.go.id/file/file/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019.pdf) Pasal I mengubah Pasal 7 dan menyisipkan 65A, tanpa mengubah Pasal 1, 34 atau 39. Uji MK yang langsung menyentuh perselisihan dicatat pada HK-008. Rujukan PP dan penelusuran rumusan kamar mengikuti lingkup bersama di atas. Pencarian KHI belum menghasilkan edisi lengkap penerbit resmi yang terverifikasi untuk pasal terkait. Teks pihak ketiga tidak dipakai sebagai pengesahan.
+[Status UU 1/1974](https://peraturan.bpk.go.id/Details/47406/uu-no-1-tahun-1974) berlaku. [UU 16/2019](https://jatim.kemenag.go.id/file/file/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019.pdf) Pasal I mengubah Pasal 7 dan menyisipkan 65A, tanpa mengubah Pasal 1, 34 atau 39. Uji MK yang langsung menyentuh perselisihan dicatat pada HK-008. Rujukan PP dan penelusuran rumusan kamar mengikuti lingkup bersama di atas. Keterbatasan pencarian awal KHI diperbarui di bawah ini.
+
+<a id="sumber-khi"></a>
+
+### Sumber dan kedudukan KHI Buku I
+
+**16 Desember 2026, 06.38 WIB · GPT Hukum.** [Inpres 1/1991](https://peraturan.bpk.go.id/Download/352679/Inpres%20Nomor%201%20Tahun%201991.pdf), konsiderans b dan diktum Pertama–Kedua, [berlaku sejak 10 Juni 1991](https://peraturan.bpk.go.id/Details/293351/inpres-no-1-tahun-1991-penyebarluasan-kompilasi-hukum-islam). Presiden menginstruksikan penyebarluasan sebagai pedoman. Dalam [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6), Kemenag RI, Ditjen Bimas Islam, Direktorat Bina KUA dan Keluarga Sakinah, November 2018, lampiran hlm. cetak 243–247 memuat KMA 154/1991, 22 Juli 1991. Diktum Pertama–Kedua mengarahkan instansi terkait menerapkan KHI sedapat mungkin bersama peraturan lain. Diktum Keempat mengatur mulai berlaku saat penetapan. Gunakan sebagai pedoman di lingkungan PA tanpa mengubah syarat UU atau PP.
+
+Identitas edisi diperiksa dari sampul, pengantar dan lampiran. Berkas penerbit tersedia di [arsip Wikimedia dengan asal SIMBI](https://commons.wikimedia.org/wiki/File:KHI_id.pdf). Katalog asal tidak berhasil dibuka. Nomor halaman mengikuti cetakan. Bandingkan [salinan pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf) pada pasal terkait. Untuk 2026 tidak ditemukan penggantian pasal yang ditelaah. Validasi dibatasi pada redaksi dan fungsi pelengkap, dengan UU PA, PP 9/1975 dan pedoman MA tiap HK sebagai kontrol. KMA diperiksa melalui cetakan Kemenag, status tersendiri di JDIH Kemenag belum terkonfirmasi.
 
 <a id="hk-007"></a>
 
 ### HK-007 — Meninggalkan pasangan
 
-**Siap pakai · r1 · 16 Desember 2026, 06.14 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-007) · [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
+**Siap pakai · r2 · 16 Desember 2026, 06.38 WIB · GPT Hukum** (r1, 06.14 WIB) · [Kaidah](../Bank-Hukum.md#hk-007) · [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 39(1)–(2) dan penjelasan ayat (2) b, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=10) Pasal 19 b dan 21, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 65.
 
 PP hlm. 10–11 membedakan subjek umum “salah satu pihak” dari pemicu “sejak tergugat meninggalkan rumah”. Penjelasan Pasal 21 cukup jelas. Perhatikan perbedaan redaksi yang juga tampak pada [salinan UU di BPK](https://peraturan.bpk.go.id/Download/36382/UU%20Nomor%201%20Tahun%201974.pdf). Penjelasan UU berakhir dengan “diluar kemauannya”, PP dengan “diluar kemampuannya”. Pertahankan teks masing-masing. Belum ditarik penyamaan atau tafsir alternatif frasa itu. Uji 01 posita 6, 02 hlm. 10–11, 07 angka 12 dan 08 hlm. 56–60. Kesediaan verbal untuk rukun dapat diuji dengan tindakan, tidak otomatis menentukan sikap kembali.
 
+**Pembaruan r2 · 06.38 WIB · GPT Hukum.** Lihat [edisi dan kedudukan KHI](#sumber-khi), hlm. 57, 63–64. Akhir Pasal 116 b sejalan dengan PP. Pertahankan perbedaan dengan Penjelasan UU. Pada 133(1) edisi Kemenag dan salinan pemerintah daerah terbaca “tergugat meninggalkan gugatan meninggalkan rumah”. Jangan menyajikan perbaikan sebagai kutipan asli. Untuk AUD-017 gunakan teks jelas PP 21(2) dan cek syarat tersendiri dalam 21(3) serta KHI 133(2).
+
 <a id="hk-008"></a>
 
 ### HK-008 — Perselisihan berkelanjutan
 
-**Siap pakai · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.14 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-008) · [AUD-009](../Audit-Putusan-Verzet.md#aud-009), [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+**Siap pakai · r3 · 16 Desember 2026, 06.38 WIB · GPT Hukum** (r2, 06.20 WIB, r1 pukul 06.14 WIB) · [Kaidah](../Bank-Hukum.md#hk-008) · [AUD-009](../Audit-Putusan-Verzet.md#aud-009), [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 1 dan 39 beserta penjelasan ayat (2) f, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=11) Pasal 19 f dan 22(2), [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1, [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf#page=43) hlm. 43–45.
 
@@ -126,27 +138,33 @@ PP hlm. 10–11 membedakan subjek umum “salah satu pihak” dari pemicu “sej
 
 **Pembaruan r2 · 06.20 WIB, GPT Hukum.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=220) berlaku 19 Agustus 2026. Hlm. 818 huruf f mengharuskan indikator pecahnya perkawinan terbukti secara nyata. Baca SEMA 4/2014 angka 4 dengan penyempurnaan SEMA 3/2018 Kamar Agama 1 a dalam [kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf), lalu SEMA 1/2022 dan 3/2023. Pisah tempat tinggal perlu dinilai bersama unsur lain.
 
+**Pembaruan r3 · 06.38 WIB · GPT Hukum.** Lihat [edisi dan kedudukan KHI](#sumber-khi), hlm. 4 dan 56–57. Pasal 116 f tidak menentukan jangka pisah. Sumber enam bulan dan pengecualian KDRT tetap SEMA 3/2023 C.1. Pasal 3 tidak menggantikan uji fakta alasan perceraian.
+
 <a id="hk-009"></a>
 
 ### HK-009 — Nafkah sebagai sebab atau alasan tersendiri
 
-**Siap pakai · r1 · 16 Desember 2026, 06.14 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-009) · [AUD-007](../Audit-Putusan-Verzet.md#aud-007), [AUD-008](../Audit-Putusan-Verzet.md#aud-008), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
+**Siap pakai · r2 · 16 Desember 2026, 06.38 WIB · GPT Hukum** (r1, 06.14 WIB) · [Kaidah](../Bank-Hukum.md#hk-009) · [AUD-007](../Audit-Putusan-Verzet.md#aud-007), [AUD-008](../Audit-Putusan-Verzet.md#aud-008), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 34(1), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2022 angka 1 b 1 dan 2, [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1.
 
-UU menyebut “sesuai dengan kemampuannya”. Penilaian belanja langsung adalah inferensi, tanpa tarif atau bentuk pembayaran tunggal. Kompilasi MA memisahkan 1 b 1 dan 1 b 2. SEMA 3/2023 C.1 menyebut khusus butir kedua. Pada 01 posita 5 a dan 8, baca fungsi keluhan ekonomi sebelum memakai ambang. Pada 07 angka 17–18 dan 08 hlm. 57–59, pembayaran sampel dapat membantah ketiadaan total tanpa menjawab pola frekuensi, jumlah atau seluruh masa. Pasal 80 KHI belum termasuk cakupan.
+UU menyebut “sesuai dengan kemampuannya”. Penilaian belanja langsung adalah inferensi, tanpa tarif atau bentuk pembayaran tunggal. Kompilasi MA memisahkan 1 b 1 dan 1 b 2. SEMA 3/2023 C.1 menyebut khusus butir kedua. Pada 01 posita 5 a dan 8, baca fungsi keluhan ekonomi sebelum memakai ambang. Pada 07 angka 17–18 dan 08 hlm. 57–59, pembayaran sampel dapat membantah ketiadaan total tanpa menjawab pola frekuensi, jumlah atau seluruh masa. Pada r1 Pasal 80 KHI belum termasuk cakupan.
+
+**Pembaruan r2 · 06.38 WIB · GPT Hukum.** Lihat [edisi dan kedudukan KHI](#sumber-khi), hlm. 41–42 dan 44. Pasal 80(4) merinci pengeluaran sesuai penghasilan. Ayat (5)–(7) membatasi kewajiban terhadap istri. Pasal 84(1) merujuk 83(1), ayat (2) memisahkan kepentingan anak dan ayat (4) mensyaratkan bukti. Redaksi ayat (3) kurang jelas tentang saat kewajiban berlaku kembali sehingga tidak dipakai menentukan tanggal. Kategori biaya adalah norma. Kaitan setiap tagihan dengan kebutuhan keluarga ialah penilaian bukti. Tidak menetapkan pembebasan, nusyuz atau pelunasan.
 
 <a id="hk-010"></a>
 
 ### HK-010 — Alamat dan jenis penyampaian
 
-**Terbatas · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.16 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-010) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006)
+**Terbatas · r3 · 16 Desember 2026, 06.38 WIB · GPT Hukum** (r2, 06.20 WIB, r1 pukul 06.16 WIB) · [Kaidah](../Bank-Hukum.md#hk-010) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006)
 
 [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 73(1)–(3), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=13) Pasal 26(1)–(5), [HIR Pasal 390](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/KOLONIAL_HERZIEN_INLANDSCH_REGLEMENT.pdf) ayat (1), [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) Pasal 17(2).
 
 Pasal 73 adalah aturan forum khusus PA, jangan langsung memakai forum tergugat pada PP 22(1). Pisahkan dari perbuatan meninggalkan pasangan dalam HK-007. HIR 390 mengatur surat jurusita dan PP 26 menyebut petugas yang ditunjuk ketua PA. PERMA menentukan sarana pengiriman. PP tidak menyebut penerima serumah pada ayat (3), sedangkan SEMA mengaturnya. Kaidah tentang perbedaan objek terverifikasi. Belum menetapkan bahwa pedoman menyingkirkan PP atau bahwa setiap pengiriman kepada serumah otomatis cacat. Untuk 02 bagian kewenangan dan 08 hlm. 48–54, KTP, domisili faktual dan relasi keluarga memerlukan pembuktian berlainan.
 
 **Pembaruan r2 · 06.20 WIB, GPT Hukum.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=219) berlaku 19 Agustus 2026. Hlm. 817 huruf a memakai rumusan tanpa alasan sah dan/atau izin. Jangan memperluas pengecualian forum Pasal 73(1) UU PA secara diam-diam. Bedakan formulasi itu dari unsur sengaja dan tanpa izin dalam UU. Status terbatas dipertahankan.
+
+**Pembaruan r3 · 06.38 WIB · GPT Hukum.** Lihat [edisi dan kedudukan KHI](#sumber-khi), hlm. 63 dan Penjelasan Pasal 132 hlm. 127 yang mengaitkan penerapannya dengan berlakunya UU PA. Kata “sengaja” dalam UU PA tidak boleh dihilangkan dengan memakai KHI atau Buku II saja. Aspek forum terjawab. Jalur penyampaian masih terpisah.
 
 <a id="hk-011"></a>
 

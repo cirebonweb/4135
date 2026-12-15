@@ -29,13 +29,13 @@ Perhatikan label **Terbatas** untuk bagian yang belum boleh dipakai sebagai kesi
 | [HK-001](#hk-001) | Beban pembuktian dalam Verzet | HIR 129(3), 163–164. Uji peristiwa yang didalilkan setiap pihak. | Tidak membalik beban hanya karena kedudukan Pelawan. | **Siap pakai** r1 | [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
 | [HK-002](#hk-002) | Satu saksi dan ketiadaan saksi | HIR 169–170, 173. Bedakan saksi tunggal tanpa dukungan dari tidak membawa saksi. | Syarat khusus perceraian tetap berlaku. Pasal 173 mengatur persangkaan. | **Siap pakai** r1 | [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013) |
 | [HK-003](#hk-003) | Pengetahuan dan bobot saksi | HIR 171–172. Cocokkan sumber pengetahuan tiap saksi dengan sumber lain. | Ringkasan putusan belum menggantikan BAS. MA 547 belum tervalidasi. | **Siap pakai** r1 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
-| [HK-004](#hk-004) | Keluarga, perselisihan dan syiqaq | PP 22(2) dan UU PA 76 mempunyai prasyarat berbeda. | Tidak ada kuota per pihak dalam ketentuan ini. | **Siap pakai** r2 | [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-004](#hk-004) | Keluarga, perselisihan dan syiqaq | PP 22(2), KHI 134 dan UU PA 76 mempunyai prasyarat berbeda. | Tidak ada kuota per pihak dalam ketentuan ini. | **Siap pakai** r3 | [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
 | [HK-005](#hk-005) | Alasan putusan dan pelengkapan hukum | UU PA 60A, 62 dan HIR 178, 184. Bedakan tuntutan dengan dalil. | Tidak menentukan sanksi batal atau mewajibkan jawaban per kalimat. | **Siap pakai** r1 | [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
 | [HK-006](#hk-006) | Verstek dalam perkara cerai | HIR 125(1) dan SEMA 3/2015 angka 3. Alasan cerai tetap dibuktikan. | Tidak menyimpulkan harus selalu mendengar ulang saksi. | **Siap pakai** r1 | [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
-| [HK-007](#hk-007) | Meninggalkan pasangan | PP 19 b dan 21(2)–(3). Identifikasi pihak, waktu dan sikap kembali. | Tidak menyamakan alamat berbeda dengan terpenuhinya huruf b. | **Siap pakai** r1 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-017](Audit-Putusan-Verzet.md#aud-017) |
-| [HK-008](#hk-008) | Perselisihan berkelanjutan | PP 19 f, 22(2), SEMA 3/2023 C.1. Uji konflik, prospek rukun dan pisah tempat tinggal. | Jangan memakai alternatif “atau” SEMA 1/2022 angka 1 b 2. | **Siap pakai** r2 | [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
-| [HK-009](#hk-009) | Nafkah sebagai sebab atau alasan tersendiri | UU 34(1), SEMA 1/2022 angka 1 b 1. Uji bentuk, kemampuan, cakupan dan periode. | Jangan memindahkan syarat 12 bulan ke setiap dalil ekonomi. | **Siap pakai** r1 | [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-008](Audit-Putusan-Verzet.md#aud-008), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-017](Audit-Putusan-Verzet.md#aud-017) |
-| [HK-010](#hk-010) | Alamat dan jenis penyampaian | UU PA 73(1), PP 26, HIR 390(1). Pisahkan forum dan alamat penerima. | Perlu bukti alamat saat pengantaran. Hubungan norma pada kasus konkret masih terbuka. | **Terbatas** r2 | [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006) |
+| [HK-007](#hk-007) | Meninggalkan pasangan | PP 19 b dan 21(2)–(3), KHI 116 b dan 133. Identifikasi pihak, waktu dan sikap kembali. | Tidak menyamakan alamat berbeda dengan terpenuhinya huruf b. | **Siap pakai** r2 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-017](Audit-Putusan-Verzet.md#aud-017) |
+| [HK-008](#hk-008) | Perselisihan berkelanjutan | PP 19 f, 22(2), KHI 116 f, SEMA 3/2023 C.1. Uji konflik, prospek rukun dan pisah tempat tinggal. | Jangan memakai alternatif “atau” SEMA 1/2022 angka 1 b 2. | **Siap pakai** r3 | [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-009](#hk-009) | Nafkah sebagai sebab atau alasan tersendiri | UU 34(1), KHI 80 dan 83–84, SEMA 1/2022 angka 1 b 1. Uji bentuk, kemampuan, cakupan dan periode. | Jangan memindahkan syarat 12 bulan ke setiap dalil ekonomi. | **Siap pakai** r2 | [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-008](Audit-Putusan-Verzet.md#aud-008), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-017](Audit-Putusan-Verzet.md#aud-017) |
+| [HK-010](#hk-010) | Alamat dan jenis penyampaian | UU PA 73(1), PP 26, HIR 390(1). Pisahkan forum dan alamat penerima. | Perlu bukti alamat saat pengantaran. Hubungan norma pada kasus konkret masih terbuka. | **Terbatas** r3 | [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006) |
 | [HK-011](#hk-011) | Penerima surat tercatat | SEMA 1/2023 angka 3–8, 12–13. Periksa syarat penerima pengganti. | Pedoman teknis. Tidak menetapkan sah, batal atau akibat Verzet. | **Siap pakai** r1 | [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006) |
 | [HK-012](#hk-012) | Acara elektronik dan rujukan SK | PERMA 20(6),(8). Kelanjutan elektronik tetap mensyaratkan panggilan sah dan patut. | Sarana sidang tidak membuktikan kepatutan panggilan. | **Siap pakai** r1 | [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006) |
 | [HK-013](#hk-013) | Pelaksanaan dan tenggang Verzet | HIR 128 mengatur pelaksanaan. HIR 129 mengatur perlawanan. | Tidak menghitung tenggat perkara status atau banding dari resi Pos. | **Terbatas** r2 | [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-013](Audit-Putusan-Verzet.md#aud-013) |
@@ -91,13 +91,15 @@ Periksa peristiwa demi peristiwa. Saksi yang mendengar pernyataan dapat mengetah
 
 ### HK-004 — Keluarga, perselisihan dan syiqaq
 
-**Siap pakai · r2 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-004) · [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+**Siap pakai · r3 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-004) · [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
 
 [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=12) Pasal 22(2) beserta penjelasan, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 76 dan penjelasan, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=8) Pasal 145–147, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 7 (SEMA 3/2015) dan Kamar Perdata 2014 angka 4 (SEMA 5/2014).
 
 Untuk huruf f, sebab pertengkaran harus cukup jelas. Pengadilan mendengar keluarga serta orang dekat dan menilai pengaruh mendasar sebab itu pada keutuhan rumah tangga. Untuk syiqaq (perselisihan tajam dan terus-menerus), periksa dasar gugatan sejak awal. UU menyebut saksi keluarga atau orang dekat, pedoman Kamar Agama menekankan keluarga sebagai saksi di bawah sumpah. Pengangkatan hakam bersifat fakultatif.
 
 **Pembaruan r2.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=221) berlaku 19 Agustus 2026. Hlm. 819–820, Cerai Gugat (l)–(m), melarang perubahan timbal balik antara perselisihan terus-menerus dan syiqaq. Periksa apakah Pasal 76 hanya dikutip sebagai pelengkap atau mengubah kategori. [SEMA 3/2015 C.7](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_03_2015.pdf) sejalan.
+
+**Pembaruan r3.** [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) Pasal 134 juga memakai “serta” untuk keluarga dan orang dekat dan mensyaratkan sebab perselisihan cukup jelas bagi PA. Uji sumber pengetahuan sesuai [HK-003](#hk-003).
 
 <a id="hk-005"></a>
 
@@ -123,17 +125,19 @@ Periksa panggilan sah, ketidakhadiran dan tidak adanya wakil. Gugatan yang nyata
 
 ### HK-007 — Meninggalkan pasangan
 
-**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-007) · [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-017](Audit-Putusan-Verzet.md#aud-017)
+**Siap pakai · r2 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-007) · [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-017](Audit-Putusan-Verzet.md#aud-017)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 39(1)–(2) dan penjelasan ayat (2) b, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=10) Pasal 19 b dan 21, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 65.
 
 Pisahkan perpisahan fisik dari tindakan meninggalkan pihak lain dua tahun berturut-turut. Periksa izin dan alasan sah serta cabang keadaan di luar kemampuan menurut teks PP. Pasal 21(2) menghitung waktu pengajuan sejak Tergugat meninggalkan rumah. Ayat (3) menguji pernyataan atau sikap Tergugat tidak mau kembali. Kepulangan Penggugat dan tidak adanya kunjungan Tergugat perlu dijelaskan kaitannya dengan kedua syarat, termasuk bila ada versi berbeda mengenai siapa yang meninggalkan.
 
+**Pembaruan r2.** [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) Pasal 116 b menggunakan ukuran di luar kemampuan. Pasal 133(2) menegaskan perlunya pernyataan atau sikap Tergugat yang menunjukkan keengganan kembali. Gunakan PP 21(2) untuk awal hitung dua tahun karena redaksi cetak KHI 133(1) bermasalah.
+
 <a id="hk-008"></a>
 
 ### HK-008 — Perselisihan berkelanjutan
 
-**Siap pakai · r2 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-008) · [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+**Siap pakai · r3 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-008) · [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 1 dan 39 beserta penjelasan ayat (2) f, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=11) Pasal 19 f dan 22(2), [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1, [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf#page=43) hlm. 43–45.
 
@@ -141,27 +145,35 @@ Uji apakah perselisihan dan pertengkaran terus berlangsung dan tidak ada harapan
 
 **Pembaruan r2.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=220) berlaku 19 Agustus 2026. Hlm. 818 huruf f mengharuskan indikator pecahnya perkawinan terbukti secara nyata. Baca SEMA 4/2014 angka 4 dengan penyempurnaan SEMA 3/2018 Kamar Agama 1 a dalam [kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf), lalu SEMA 1/2022 dan 3/2023. Pisah tempat tinggal perlu dinilai bersama unsur lain.
 
+**Pembaruan r3.** [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) Pasal 3 memuat tujuan membangun keluarga sakinah, mawaddah dan rahmah. Tujuan tersebut tidak berdiri sendiri sebagai alasan perceraian. Pasal 116 f mensyaratkan perselisihan dan pertengkaran terus-menerus serta tiadanya harapan hidup rukun. Untuk pemeriksaannya lihat [HK-004](#hk-004).
+
 <a id="hk-009"></a>
 
 ### HK-009 — Nafkah sebagai sebab atau alasan tersendiri
 
-**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-009) · [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-008](Audit-Putusan-Verzet.md#aud-008), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-017](Audit-Putusan-Verzet.md#aud-017)
+**Siap pakai · r2 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-009) · [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-008](Audit-Putusan-Verzet.md#aud-008), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-017](Audit-Putusan-Verzet.md#aud-017)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 34(1), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2022 angka 1 b 1 dan 2, [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1.
 
 Suami wajib melindungi istri serta menyediakan kebutuhan hidup rumah tangga menurut kemampuan. Pengeluaran langsung dapat relevan bila penerima manfaat dan periodenya jelas. Untuk perceraian yang didasarkan pada tidak dilaksanakannya kewajiban nafkah lahir dan/atau batin, pedoman 2022 mensyaratkan pembuktian kelalaian minimal 12 bulan. Bedakan dari keluhan jarang menafkahi sebagai penyebab pertengkaran pada huruf f.
 
+**Pembaruan r2.** [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) Pasal 80(2), (4)–(7) membedakan nafkah, pakaian dan tempat tinggal istri (a), biaya rumah tangga, perawatan dan pengobatan istri dan anak (b), serta pendidikan anak (c). Uji pembayaran fasilitas menurut penerima manfaat, masa penggunaan, kebutuhan dan penghasilan. Biaya rumah tangga yang terbukti dapat relevan meski dibayar ke penyedia jasa. Itu belum membuktikan kecukupan seluruh nafkah.
+
+Untuk kewajiban terhadap istri pada huruf a–b perhatikan tamkin sempurna, pembebasan oleh istri dan kemungkinan nusyuz. Pasal 83(1) dan 84(1)–(4) mengharuskan pemeriksaan alasan sah dan bukti sah. Pisah tempat tinggal saja tidak menetapkan nusyuz. Kepentingan anak dikecualikan dari akibat pada Pasal 84(2).
+
 <a id="hk-010"></a>
 
 ### HK-010 — Alamat dan jenis penyampaian
 
-**Terbatas · r2 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-010) · [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006)
+**Terbatas · r3 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-010) · [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006)
 
 [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 73(1)–(3), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=13) Pasal 26(1)–(5), [HIR Pasal 390](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/KOLONIAL_HERZIEN_INLANDSCH_REGLEMENT.pdf) ayat (1), [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) Pasal 17(2).
 
 Untuk cerai gugat di dalam negeri, titik awal forum ialah tempat kediaman istri penggugat, dengan pengecualian bila ia sengaja meninggalkan kediaman bersama tanpa izin tergugat. Forum tidak menetapkan alamat penerimaan tergugat. HIR mengacu pada tempat diam/tinggal. PP mengutamakan penyampaian pribadi dan jalur lurah bila tidak dijumpai, serta salinan gugatan bagi tergugat. Periksa rezim surat tercatat untuk proses elektronik.
 
 **Pembaruan r2.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=219) berlaku 19 Agustus 2026. Hlm. 817 huruf a memakai rumusan tanpa alasan sah dan/atau izin. Jangan memperluas pengecualian forum Pasal 73(1) UU PA secara diam-diam. Bedakan formulasi itu dari unsur sengaja dan tanpa izin dalam UU. Status terbatas dipertahankan.
+
+**Pembaruan r3.** [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) Pasal 132(1) menyebut pengecualian tanpa izin suami dan tidak memuat kata “sengaja”. Tetap periksa unsur kesengajaan menurut UU PA Pasal 73(1). Pengecualian forum tidak membuktikan alamat penerima surat.
 
 <a id="hk-011"></a>
 
@@ -353,11 +365,11 @@ Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb
 ### Titik lanjut setelah HK-025
 
 1. **Salinan putusan.** Prioritaskan naskah asli 547 K/Sip/1971. Untuk HK-026 cari hanya salinan bernomor halaman atau putusan lanjutan jika diperlukan. Nomor 935 dan 938 masih perlu sumber asli bila hendak diatribusikan. Untuk substansi tersedia [HK-014](#hk-014) dan [HK-015](#hk-015). Untuk tiga nomor MA, penelusuran nomor baru menemukan rujukan turunan.
-2. **KHI dan yurisdiksi.** Cari edisi resmi Buku I beserta dasar pemberlakuannya. Cocokkan 116 b/f, 133–134, 80 termasuk syarat ayat lanjutannya, 132 dan 3. Periksa perbedaan frasa [HK-007](#hk-007) dan [HK-010](#hk-010). Doktrin Al-Muhadzab belum dicocokkan dengan edisi asli.
+2. **KHI.** Edisi Kemenag dan kedudukan pedoman sudah diperiksa untuk HK-004, 007–010. Jangan mengulang kecuali ditemukan perbedaan edisi yang material. Doktrin Al-Muhadzab belum dicocokkan dengan edisi asli.
 3. **Pertanyaan terbatas.** Uji hubungan PP 26 dengan jalur penerima serumah dan akibatnya sesudah Verzet. Lanjutkan HK-018–020 hanya untuk titik yang belum terjawab, terutama kewenangan penerbit surat dan perolehan rekaman. Untuk HK-022 dan HK-024 lihat [AUD-019](Audit-Putusan-Verzet.md#aud-019) dan [AUD-020](Audit-Putusan-Verzet.md#aud-020). HK-025 tidak memerlukan audit individual tanpa indikasi material.
 4. **Waktu.** Periksa [HK-017](#hk-017) dan [IS-08](Info-Sidang.md#is-08) terhadap akta pernyataan serta SIP. Tenggat memori dihitung dari pernyataan banding. Sebelum finalisasi periksa hanya perubahan material atas rujukan yang digunakan, termasuk pemberlakuan rumusan pleno 2026 bila tersedia.
 
-**Jejak pekerjaan 16 Desember 2026.** Inventaris awal → HK-001–006 pembuktian → HK-007–009 alasan cerai → HK-010–014 acara → HK-015–017 Buku II dan banding, termasuk revisi HK-004/008/010/013 → HK-018–020 bukti dan pencabutan → HK-021–025 mediasi, pengasuhan, biaya dan kuasa → HK-026 pembanding PTA Bandung. Lihat [riwayat berkas](https://github.com/cirebonweb/4135/commits/main/Bank-Hukum.md).
+**Jejak pekerjaan 16 Desember 2026.** Inventaris awal → HK-001–006 pembuktian → HK-007–009 alasan cerai → HK-010–014 acara → HK-015–017 Buku II dan banding, termasuk revisi HK-004/008/010/013 → HK-018–020 bukti dan pencabutan → HK-021–025 mediasi, pengasuhan, biaya dan kuasa → HK-026 pembanding PTA Bandung → KHI Buku I pada HK-004 dan HK-007–010. Lihat [riwayat berkas](https://github.com/cirebonweb/4135/commits/main/Bank-Hukum.md).
 
 ## Status dan format entri
 
