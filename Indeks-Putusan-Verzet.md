@@ -55,7 +55,7 @@ Rentang struktur dan isu dapat bertumpang tindih; bagian yang berakhir atau berl
 
 ## Indeks alat bukti: PV ↔ PL/T
 
-Kode PV berasal dari dokumen pembuktian Pelawan, kode PL/T dari putusan. Pemetaan berdasarkan nomor dan uraian dokumen; ini bukan pernyataan bahwa setiap redaksi atau tanggal identik. Tautan PV menuju anchor semantik `#pv-N` pada bagian pertama bukti; nomor halaman dan rentang baris inklusif di `06-Pembuktian.md` dicantumkan. Kode PV-N dan PL/T-N adalah dua label untuk objek yang bersesuaian; jangan menghitungnya sebagai dua bukti. Uraian pengajuan bukan transkripsi lampiran; hanya PV-2 memiliki inti dari transkripsi yang tersedia, belum diverifikasi terhadap asli.
+Kode PV berasal dari dokumen pembuktian Pelawan, kode PL/T dari putusan. Pemetaan berdasarkan nomor dan uraian dokumen; ini bukan pernyataan bahwa setiap redaksi atau tanggal identik. Tautan PV menuju anchor semantik `#pv-N` pada bagian pertama bukti; nomor halaman dan rentang baris inklusif di `06-Pembuktian.md` dicantumkan. Kode PV-N dan PL/T-N adalah dua label untuk objek yang bersesuaian; jangan menghitungnya sebagai dua bukti. Uraian pengajuan bukan transkripsi lampiran. Status pemeriksaan isi lampiran digital, waktu, tautan sumber dan hasil ringkas dicatat pada anchor PV terkait di `06-Pembuktian.md`; jangan menyamakan pemeriksaan digital dengan autentikasi fisik atau penilaian hukum.
 
 | Bukti asal / halaman | Daftar bukti dalam putusan / halaman | Rentang baris daftar | Pertimbangan / halaman |
 |---|---|---:|---|
