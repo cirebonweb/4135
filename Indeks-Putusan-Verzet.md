@@ -20,7 +20,7 @@ Git blob transkripsi yang menjadi dasar rentang baris: `bc36dc250d86ace5116faa37
 | [Kutipan Replik](08-Putusan-Verzet.md#kutipan-replik) | 10–18 | 217–283 | [04-Replik.md](04-Replik.md#halaman-1) |
 | [Kutipan Duplik](08-Putusan-Verzet.md#kutipan-duplik) | 19–35 | 297–427 | [05-Duplik.md](05-Duplik.md#halaman-1) |
 | [Daftar bukti PL/T-1–37](08-Putusan-Verzet.md#daftar-bukti) | 35–41 | 435–754 | [06-Pembuktian.md](06-Pembuktian.md#halaman-1); [IS-04](Info-Sidang.md#is-04); [IS-06](Info-Sidang.md#is-06) |
-| [Penyampaian kesimpulan](08-Putusan-Verzet.md#penyampaian-kesimpulan) | 41 | 761–770 | [07-Kesimpulan.md](07-Kesimpulan.md#halaman-1); [IS-07](Info-Sidang.md#is-07) |
+| [Penyampaian kesimpulan](08-Putusan-Verzet.md#penyampaian-kesimpulan) | 41 | 761–770 | [07-Kesimpulan.md](07-Kesimpulan.md#halaman-1); [IS-07](Info-Sidang.md#is-07); [bukti e-Court](File-Bukti.md#ecourt-kesimpulan-2026-11-23) |
 | [Tentang Hukumnya](08-Putusan-Verzet.md#tentang-hukumnya) | 41–63 | 777–1755 | — |
 | [Dalam Eksepsi](08-Putusan-Verzet.md#dalam-eksepsi) | 42–54 | 812–1353 | [IS-03](Info-Sidang.md#is-03) |
 | [Uraian eksepsi dari Verzet](08-Putusan-Verzet.md#uraian-eksepsi-verzet) | 42–43 | 825–880 | [03-Verzet.md](03-Verzet.md) |
