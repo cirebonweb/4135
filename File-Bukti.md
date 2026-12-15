@@ -1,6 +1,6 @@
 # Transkripsi Bukti Pendukung
 
-Catatan dokumentasi: teks berikut merupakan transkripsi yang telah tersedia dalam repository, bukan hasil pemeriksaan langsung terhadap dokumen asli pada tahap ini. Gunakan [inti PV-2](06-Pembuktian.md#pv-2) untuk navigasi rutin; buka transkripsi lengkap hanya bila diperlukan.
+Catatan dokumentasi: teks berikut merupakan transkripsi yang tersedia dalam repository. Isi pokok PV-2 telah dicocokkan dengan lampiran digital; status dan sumber pemeriksaan dicatat pada anchor PV-2. Pemeriksaan tersebut bukan autentikasi dokumen fisik. Gunakan [inti PV-2](06-Pembuktian.md#pv-2) untuk navigasi rutin; buka transkripsi lengkap hanya bila diperlukan.
 
 <a id="p-1-transkripsi"></a>
 
@@ -71,12 +71,12 @@ Status perkawinan : Kawin
 Pekerjaan : Karyawan Swasta
 Alamat : Blok Curug Rt 002 / Rw 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon
 
-Bahwa nama tersebut di atas Bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap di alamat Blok Masjid Rt 003 / Rw 002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon selama 11 tahun terhitung dari tahun 2015.
+Bahwa nama tersebut di atas adalah Bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap di alamat Blok Masjid Rt 003 / Rw 002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon selama 11 tahun terhitung dari tahun 2015.
 
 Demikian surat keterangan ini dibuat dan diberikan kepada yang bersangkutan untuk dipergunakan sebagaimana mestinya dan seperlunya.
 
 Dawuan, 14 Oktober 2026
 An/ Kuwu Dawuan
 
-LUCKY ANDIYANTO
+LUCKY ANDIYANTO (KEPALA DUSUN)
 ```
