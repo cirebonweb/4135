@@ -2,7 +2,7 @@
 
 **Fungsi:** sumber pembanding mengenai kejadian persidangan yang dialami atau dicatat Pelawan, khususnya yang disebut, diringkas, atau berkaitan langsung dengan [08-Putusan-Verzet.md](08-Putusan-Verzet.md). Bukan berita acara persidangan (BAS), bukan teks putusan, dan bukan hasil audit hukum.
 
-**Status sumber:** kecuali diberi label lain, keterangan kejadian di bawah berasal dari catatan lama Pelawan. Belum diverifikasi secara independen terhadap BAS, riwayat SIP/e-Court, rekaman, atau dokumen asli. Keterangan tambahan 15 Desember 2026 berasal dari pengguna dalam percakapan proyek. Rujukan putusan menunjukkan bagian yang perlu diperbandingkan, bukan pembenaran otomatis atas keterangan mana pun. [Arsip catatan sebelum perapihan](https://github.com/cirebonweb/4135/blob/9a28acb41dcdf0bb3248457cad870bc36f2a54bf/Info-Sidang.md).
+**Status sumber:** kecuali diberi label lain, keterangan kejadian di bawah berasal dari catatan lama Pelawan. Belum diverifikasi secara independen terhadap BAS, riwayat SIP/e-Court, rekaman, atau dokumen asli. Keterangan tambahan 15 Desember 2026 berasal dari pengguna dalam percakapan proyek. Catatan berlabel tangkapan layar e-Court bersumber dari dua gambar yang diberikan pengguna dalam percakapan proyek, bukan dari akses langsung ke sistem atau BAS. Gambar asli tidak disalin ke repository; transkripsi pokoknya tersedia pada IS-07 dan IS-08. Rujukan putusan menunjukkan bagian yang perlu diperbandingkan, bukan pembenaran otomatis atas keterangan mana pun. [Arsip catatan sebelum perapihan](https://github.com/cirebonweb/4135/blob/9a28acb41dcdf0bb3248457cad870bc36f2a54bf/Info-Sidang.md).
 
 ## Navigasi berdasarkan kejadian
 
@@ -15,13 +15,34 @@
 | IS-05 | 16 November 2026 | Rujuk dan tidak menghadirkan saksi | [Saksi dan rujuk](#is-05) |
 | IS-06 | 16 November 2026 | Pemeriksaan PV-1–37 dan dialog | [Pemeriksaan alat bukti](#is-06) |
 | IS-07 | 23 November 2026 | Kesimpulan Pelawan dan Terlawan | [Kesimpulan](#is-07) |
-| IS-08 | 14 Desember 2026 | Pengucapan putusan dan catatan tenggat | [Putusan](#is-08) |
+| IS-08 | 07 dan 14 Desember 2026 | Agenda hasil musyawarah, unggah putusan dan tenggat | [Putusan](#is-08) |
 
 <a id="kronologi-awal"></a>
 
 ## Kronologi awal dan para pihak
 
-Pelawan/Tergugat asal: Machmud bin Mamnun, prinsipal mandiri tanpa advokat. Terlawan/Penggugat asal: Batrotin binti Muhyidin (Beti), dengan kuasa Samsul Komar, S.H. Rujuk [identitas putusan](08-Putusan-Verzet.md#identitas-para-pihak).
+Pelawan/Tergugat asal: Machmud bin Mamnun, prinsipal mandiri tanpa advokat dalam perkara 4135. Terlawan/Penggugat asal: Batrotin binti Muhyidin (Beti), dengan kuasa Samsul Komar, S.H. Rujuk [identitas putusan](08-Putusan-Verzet.md#identitas-para-pihak).
+
+### Identitas dan panggilan dalam percakapan
+
+Referensi berdasarkan keterangan pengguna; gunakan nama resmi dan kedudukan sesuai perkara dalam dokumen hukum. Variasi ejaan pada sumber resmi tetap dipertahankan.
+
+| Panggilan | Identitas | Kedudukan/keterangan |
+|---|---|---|
+| Saya | Machmud bin Mamnun | Tergugat asal/Pelawan |
+| Beti | Batrotin binti Muhyidin | Penggugat asal/Terlawan |
+| Samsul | Samsul Komar, S.H. | Kuasa hukum Beti dalam perkara 4135 |
+| Nuryanti / Mba Nur | Nuryanti binti Muhyidin | Kakak Beti, Saksi-1 |
+| Akla | Tabahul Akla bin Muhyidin | Adik ke-2 Beti, Saksi-2 |
+| Putri | Yulia Putri Ramadhani | Anak, kelahiran 2011 |
+| Apis | Muhammad Hafidzul Furqon | Anak, kelahiran 2015 |
+| Alip | Muhammad Alif | Anak, kelahiran 2018 |
+| Mbok | Ibu kandung Beti | — |
+| Royo | Suami Nuryanti | — |
+| Dibyo | Dibyo Risgiarto, S.H.I. | Kuasa Beti, 623/Pdt.G/2026/PA.Btg |
+| Abdul | Abdul Wahab, S.H.I. | Kuasa Beti, 623/Pdt.G/2026/PA.Btg |
+| Pak Nunu | Nunu Sobari, S.H., M.H. | Kuasa Machmud, 3436/Pdt.G/2026/PA.Sbr |
+| Mas Bagus | Bagus Moh Islah, S.H. | Kuasa Machmud, 3436/Pdt.G/2026/PA.Sbr |
 
 Catatan lama: 23 April 2026 Beti mendaftarkan cerai gugat No. 623/Pdt.G/2026/PA.Btg di PA Batang, kemudian dicabut; 22 Mei 2026 Machmud mendaftarkan cerai talak No. 3436/Pdt.G/2026/PA.Sbr, dicabut 09 Juni 2026; 21/22 Juni 2026 pendaftaran perkara 4135. Perbedaan tanggal surat/pendaftaran tetap dirujuk ke [KF-001 dalam register klarifikasi](Klarifikasi-Fakta.md). Catatan lama mencatat pemberitahuan isi putusan Verstek diterima keluarga 22 Juli 2026 dan pendaftaran Verzet/aktivasi e-Court Pelawan 03 Agustus 2026. Lihat [PV-12–14](06-Pembuktian.md#pv-12) dan [Putusan Verzet hal. 9](08-Putusan-Verzet.md#halaman-9).
 
@@ -119,26 +140,41 @@ Jangan memperluas jawaban "Iya" menjadi pengakuan mengenai tanggal awal pisah ru
 
 ## IS-07 — 23 November 2026: penyampaian Kesimpulan
 
-Sidang 11 (e-Court).
+Sidang 11 (e-Court). **Sumber tambahan: tangkapan layar riwayat e-Court agenda kesimpulan tanggal 23 November 2026, diberikan pengguna pada 15 Desember 2026.**
 
-**Catatan Pelawan:** Pelawan menyampaikan Kesimpulan sebagaimana [07-Kesimpulan.md](07-Kesimpulan.md).
+**Catatan sistem yang terlihat:**
 
-**Keterangan tambahan pengguna, 15 Desember 2026:** Samsul tidak mengunggah Kesimpulan. Ini memperbarui catatan lama yang hanya menyatakan "Penyampaian Kesimpulan para pihak" dan tidak merinci unggahan masing-masing. Belum ada riwayat unggahan SIP/e-Court, BAS, atau salinan Kesimpulan Terlawan yang diperiksa untuk memverifikasi keterangan ini.
+- Agenda: kesimpulan, Senin, 23 November 2026 pukul 13.00 WIB; batas unggah yang ditampilkan: pukul 13.00 WIB pada hari tersebut.
+- Alasan ditunda: untuk Musyawarah Majelis.
+- Bagian Dokumen Persidangan menampilkan satu entri, diunggah oleh Pelawan pada pukul 11.27 WIB. Jenis: Kesimpulan; judul: "4135 Kesimpulan Pelawan"; status: "Tidak memerlukan Verifikasi Majelis/Hakim". Tersedia tautan PDF dan Word. Lihat [07-Kesimpulan.md](07-Kesimpulan.md).
+- Tidak terlihat entri unggahan Kesimpulan Terlawan pada tampilan tersebut.
+- Pada Catatan Persidangan terdapat pesan Samsul Komar bertanggal 23 November 2026 pukul 17.31 WIB (setelah batas unggah yang ditampilkan). Kutipan sesuai tampilan:
+
+> Assalamualaikum...... Kami dari TERLAWAN/PENGGUGAT kaitan sidang agenda Kesimpulan, kami tidak bisa menguplod berkas karena ada kendala di ecort trims..
+
+**Keterangan Pelawan:** Samsul tidak mengunggah Kesimpulan. Tangkapan layar menunjukkan satu unggahan Pelawan dan pemberitahuan dari kuasa Terlawan bahwa pihaknya tidak bisa mengunggah berkas karena kendala e-Court. Penyebab teknis kendala, kelengkapan riwayat sistem, serta kemungkinan penyampaian melalui jalur lain belum diperiksa.
 
 **Pencatatan dalam Putusan Verzet:**
 
-- [Hal. 41, baris 768–770](08-Putusan-Verzet.md#penyampaian-kesimpulan): putusan menyatakan Terlawan menyampaikan Kesimpulan tertulis bertanggal 23 November 2026 yang diunggah ke SIP pada sidang e-Litigasi tanggal 23 November 2026.
-- [Hal. 48, baris 1083–1093](08-Putusan-Verzet.md#pertimbangan-plt-2): dalam penilaian PL/T-2, putusan secara khusus merujuk bantahan Terlawan dalam "kesimpulan halaman 6" tentang frasa "bukan penduduk desa kami (Dawuan)".
+- [Hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan): "Bahwa begitu pula Terlawan telah menyampaikan kesimpulan tertulis bertanggal 23 November 2026 yang diunggah (diupload) ke Sistim Informasi Pengadilan pada sidang elitigasi tanggal 23 November 2026;"
+- [Hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2): majelis merujuk bantahan Terlawan dalam "kesimpulan halaman 6" mengenai frasa "bukan penduduk desa kami (Dawuan)" pada PL/T-2 dan menyatakan bukti tidak dapat dipertimbangkan lebih lanjut.
 
-**Status:** perbedaan keterangan material untuk pemeriksaan berikutnya, belum terverifikasi; [KF-004](Klarifikasi-Fakta.md#kf-004). Perlu membedakan tidak mengunggah, tidak terlihat oleh Pelawan, penyampaian melalui jalur lain, dan ada/tidaknya dokumen dalam berkas. Jangan menyatakan dokumen tersebut tidak pernah ada atau menarik kesimpulan pelanggaran hukum sebelum pemeriksaan.
+**Status sumber:** terdapat ketidaksesuaian yang terdokumentasi antara tampilan e-Court beserta pesan Samsul dan pernyataan unggahan dalam putusan. Putusan juga menggunakan isi Kesimpulan Terlawan dalam penilaian PL/T-2. Belum diketahui apakah ada unggahan susulan, salinan dalam berkas, atau penyampaian melalui jalur lain. Periksa riwayat lengkap SIP/e-Court, BAS dan dokumen Kesimpulan yang dirujuk pada tahap audit; lihat [KF-004](Klarifikasi-Fakta.md#kf-004). Belum ditetapkan kesimpulan hukum.
 
 <a id="is-08"></a>
 
-## IS-08 — 14 Desember 2026: pengucapan Putusan Verzet dan tenggat
+## IS-08 — 07 dan 14 Desember 2026: agenda hasil musyawarah dan putusan
 
-Sidang 13 (e-Court) dalam catatan lama. Putusan mencatat permusyawaratan, pengucapan, dan penyampaian melalui SIP tanggal 14 Desember 2026. Untuk isi amar gunakan [Putusan Verzet hal. 63–64](08-Putusan-Verzet.md#mengadili), bukan ringkasan ulang. [Penutup putusan](08-Putusan-Verzet.md#penutup-putusan).
+**Sumber tambahan: tangkapan layar lanjutan riwayat e-Court, diberikan pengguna pada 15 Desember 2026.**
 
-Catatan lama menyebut sidang 12 pada akhir November/awal Desember sebagai musyawarah. Tanggal pasti dan dasar penamaan agenda tersebut belum tersedia; jangan menganggapnya sebagai tanggal musyawarah resmi yang berbeda dari tanggal dalam putusan.
+| Tanggal dan jam yang ditampilkan | Agenda Sidang | Alasan ditunda |
+|---|---|---|
+| 07 Desember 2026, 09.00 WIB | pembacaan Hasil Musyawarah Majelis | persiapan Putusan |
+| 14 Desember 2026, 14.00 WIB | Upload Putusan | Tidak terlihat keterangan alasan ditunda |
+
+Tampilan tersebut juga mencantumkan batas unggah berkas pada tanggal dan jam masing-masing agenda. Ini memperinci catatan lama tentang sidang 12 (akhir November/awal Desember) dan sidang 13 (14 Desember). Nama agenda tidak otomatis membuktikan waktu pelaksanaan musyawarah internal majelis atau jam pengucapan putusan yang sebenarnya.
+
+**Rujukan putusan:** [penutup putusan hal. 64](08-Putusan-Verzet.md#penutup-putusan) mencatat permusyawaratan, pengucapan dalam sidang terbuka dan penyampaian melalui SIP pada 14 Desember 2026. Untuk isi amar gunakan [Putusan Verzet hal. 63–64](08-Putusan-Verzet.md#mengadili). Pertahankan perbedaan antara agenda yang tampil dalam sistem dan tanggal permusyawaratan yang disebut dalam putusan; BAS belum diperiksa.
 
 **Catatan administratif tenggat:** catatan lama menetapkan 28 Desember 2026 sebagai batas banding (14 hari kalender sejak 14 Desember 2026; menyebut PERMA No. 7 Tahun 2022). Pertahankan sebagai tenggat kerja yang perlu dikonfirmasi berdasarkan pemberitahuan resmi dan aturan yang berlaku; belum diverifikasi secara hukum pada tahap perapihan ini. Jangan menunda pengajuan berdasarkan catatan yang belum diverifikasi.
 
