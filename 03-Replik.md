@@ -1,3 +1,5 @@
+<a id="halaman-1"></a>
+
 Sumber 05 oktober 2026
 
 **Kepada**
@@ -20,9 +22,11 @@ SAMSUL KOMAR, S.H., adalah Advokat Pada Kantor Advokat “ B.N.S. & PARTNER’S�
 
 1. Bahwa Terlawan/Penggugat Menolak seluruh dalil-dalil Verzet dari Pelawan, kecuali atas hal-hal yang secara tegas dan bulat diakui kebenarannya oleh Terlawan/Penggugat dan tetap berpegang teguh pada gugatan yang telah diajukan Terlawan/Penggugat tertanggal 12 Juni 2026, serta Putusan Verstek
 
-`Halaman 1`
+`Halaman 1 dari 9 hal.`
 
 ---
+
+<a id="halaman-2"></a>
 
 Pengadilan Agama Sumber, dalam Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr tertanggal 20 Juli 2026;
 
@@ -30,9 +34,11 @@ Pengadilan Agama Sumber, dalam Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr tertanggal 
 
 **3.** Bahwa pada angka romawi II, **poin 5** Pelawan/Tergugat mendalilkan Bahwa pada tahun 2015 sampai dengan saat ini, Pelawan bertempat tinggal di Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon, dan Pelawan mendalilkan alamat di Blok Curug RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru, Kabupaten Cirebon merupakan tempat tinggal orang tua Pelawan sekaligus alamat administrasi sebagaimana tercantum dalam Kartu Tanda Penduduk Pelawan, dan dalam **poin 6** Pelawan/Tergugat juga mendalilkan bahwa sebelum perkara a quo didaftarkan, Terlawan/Penggugat mengetahui tempat tinggal faktual Pelawan/Tergugat di Desa Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon, dan **poin 7** Pelawan/Tergugat juga mendalilkan Bahwa dalam Gugatan, Terlawan/Penggugat mencantumkan alamat di Blok Curug RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru, Kabupaten Cirebon sebagai alamat Pelawan, sehingga Surat Panggilan (Relaas) persidangan dikirimkan ke alamat tersebut dan bukan ke tempat tinggal faktual Pelawan, **dan tanggapan dalam poin nomor 5,6,7, dari Pelawan/Tergugat, menurut Terlawan/Penggugat** itu hanyalah alasan Pelawan/Tergugat sangat mengada-ada dan patut untuk dikesampingkan, karena Terlawan/Penggugat dalam Gugatannya sudah benar mencantumkan alamat Pelawan/Tergugat yaitu berkediaman di Blok Curug, RT. 002, RW. 001, Desa Setu Kulon, Kecamatan Weru, Kabupaten Cirebon dan buktinya relaas telah sampai kepada Pelawan/Tergugat, yang artinya relaas sudah sampai kepada orang yang tepat yaitu Pelawan/Tergugat, dan Pelawan/Tergugat pun sebelum Terlawan/Penggugat mengajukan gugatan, Pelawan/Tergugat pada tanggal **22 Mei tahun 2026 pernah mengajukan Permohonan Cerai Talak pada Pengadilan Agama Sumber dengan nomor**
 
-`Halaman 2`
+`Halaman 2 dari 9 hal.`
 
 ---
+
+<a id="halaman-3"></a>
 
 **Perkara 3436/Pdt.G/2026/PA.Sbr**, dan di dalam permohonannya Pelawan/Tergugat identitas Pelawan/Tergugat berkediaman di Blok Curug, RT. 002, RW. 001, Desa Setu Kulon, Kecamatan Weru, Kabupaten Cirebon, bukan alamat Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon, jadi menurut hemat Terlawan/Penggugat, Pelawan/Tergugat pada **poin 5** yang mengatakan sejak tahun 2015 sampai dengan saat ini, Pelawan/Tergugat bertempat tinggal di Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon adalah merupakan suatu kebohongan belaka, dan hanya untuk mempersulit Terlawan/Penggugat untuk mendapatkan hak dan keadilan, maka oleh karenanya poin angka romawi II nomor 5,6,7 yang diajukan oleh Pelawan/Tergugat haruslah ditolak;
 
@@ -40,9 +46,11 @@ Pengadilan Agama Sumber, dalam Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr tertanggal 
 
 **5.** Bahwa pada angka romawi II poin 9, Pelawan/Tergugat mendalilkan bahwa Pelawan tidak memperoleh pemberitahuan mengenai Surat Panggilan (Relaas) sidang kedua, Pelawan kemudian melakukan pengecekan informasi perkara melalui Sistem Informasi Penelusuran Perkara (SIPP) Pengadilan Agama Sumber dan mengetahui bahwa persidangan dijadwalkan pada tanggal 20 Juli 2026 dan atas dalil pelawan/Tergugat, Terlawan/Penggugat beranggapan bahwa Pelawan/Tergugat telah mengetahui akan adanya sidang
 
-`Halaman 3`
+`Halaman 3 dari 9 hal.`
 
 ---
+
+<a id="halaman-4"></a>
 
 berikutnya yaitu tanggal 20 Juli 2026, jadi menurut hemat Terlawan/Penggugat, tidak ada alasan lagi bagi Pelawan/Tergugat untuk tidak menghadiri sidang berikutnya;
 
@@ -54,9 +62,11 @@ berikutnya yaitu tanggal 20 Juli 2026, jadi menurut hemat Terlawan/Penggugat, ti
 
 Bahwa atas Verzet yang diajukan oleh Pelawan/Tergugat sangatlah tidak beralasan hukum, dan Pelawan/Tergugat sudah dipanggil secara patut oleh Pengadilan akan tetapi hadir dan dengan ketidakhadirannya Pelawan/Tergugat di persidangan, maka secara hukum dianggap Pelawan/Tergugat tidak menggunakan haknya untuk membela diri, memberikan keterangan, atau
 
-`Halaman 4`
+`Halaman 4 dari 9 hal.`
 
 ---
+
+<a id="halaman-5"></a>
 
 mengajukan keberatan, jadi sudah tepat apabila yang Mulia Majelis Hakim menjatuhkan putusan Verstek dalam Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr, sebagaimana diatur di dalam Ketentuan Utama Pasal 125 HIR (Jika tergugat tidak hadir dan tidak mengirim wakil atau kuasa hukum pada hari sidang yang ditentukan, gugatan dapat dikabulkan tanpa kehadiran tergugat)
 
@@ -66,9 +76,11 @@ mengajukan keberatan, jadi sudah tepat apabila yang Mulia Majelis Hakim menjatuh
 
 9. Bahwa pada romawi III poin 15 Pelawan/Tergugat mendalilkan bahwa Pelawan membantah gugatan angka 4 huruf (a), gugatan Terlawan/Penggugat, dan mungkin yang dimaksud Pelawan/Tergugat adalah poin 5 huruf (a) gugatan Terlawan/Penggugat, pada intinya Pelawan/Tergugat mendalilkan tidak mengabaikan kewajiban memberikan nafkah dan kebutuhan rumah tangga, dan menurut Terlawan/Penggugat itu adalah tidak benar karena fakta yang sebenarnya Pelawan/Tergugat jarang menafkahi Terlawan/Penggugat, dan jika memberi uang pun Terlawan selalu bilang untuk anak yang merupakan tanggung jawab Pelawan/Tergugat, dan pemberiannya pun jauh dari kebutuhan anak-anak, maka alasan Pelawan pada poin 15 haruslah ditolak;
 
-`Halaman 5`
+`Halaman 5 dari 9 hal.`
 
 ---
+
+<a id="halaman-6"></a>
 
 10. Bahwa pada romawi III poin 16 Pelawan/Tergugat mendalilkan bahwa Pelawan membantah poin 5 huruf (b) gugatan Terlawan/Penggugat yang pada intinya Pelawan/Tergugat mendalilkan setiap bertengkar tidak pernah melontarkan kata-kata kasar, dan atas dalil tersebut Terlawan/Penggugat beranggapan bahwa Pelawan/Tergugat secara tidak langsung telah mengakui sering adanya pertengkaran di dalam rumah tangga antara Pelawan dengan Terlawan, dan fakta yang sebenarnya Pelawan/Tergugat setiap bertengkar dengan Terlawan/Penggugat, Pelawan/Tergugat sering sekali melontarkan kata-kata kasar, bahkan terkadang bersikap kasar terhadap Terlawan/Penggugat;
 
@@ -78,9 +90,11 @@ mengajukan keberatan, jadi sudah tepat apabila yang Mulia Majelis Hakim menjatuh
 
 13. Bahwa pada romawi III poin 19 Pelawan/Tergugat mendalilkan bahwa Pelawan membantah dengan tegas dalil Terlawan/Penggugat yang menyatakan atas sikap Pelawan yang tidak mengubah perilakunya kepada Terlawan, tepatnya pada bulan Oktober tahun 2023, Terlawan memutuskan pisah rumah dengan Pelawan, dan Terlawan memutuskan untuk pulang ke rumah Orang Tua Terlawan yang beralamat di Blok Wonosari, RT. 006, RW. 003, Desa Wonosari, Kecamatan Bawang, Kabupaten Batang, yang artinya sejak bulan Oktober tahun 2023 antara Terlawan dengan Pelawan sudah 2 (dua) tahun, 7 (tujuh) bulan lamanya pisah rumah; dan Pelawan mendalilkan Bahwa faktanya, keadaan tidak tinggal serumah antara Pelawan dan Terlawan bukan disebabkan oleh perilaku Pelawan sebagaimana didalilkan oleh Terlawan Bahwa Terlawan tidak pulang dan bertempat tinggal di rumah orang tuanya di Kabupaten Batang sebagaimana didalilkan dalam Gugatan, dan atas dalil
 
-`Halaman 6`
+`Halaman 6 dari 9 hal.`
 
 ---
+
+<a id="halaman-7"></a>
 
 tersebut menurut Terlawan/Penggugat, Pelawan/Tergugat secara tidak langsung telah membenarkan gugatan pada posita poin 6 Terlawan/Penggugat, yang artinya antara Pelawan/Tergugat dengan Terlawan/Penggugat sudah pisah rumah dan Pelawan/Tergugat juga tidak membantah bahwa antara Pelawan/Tergugat dengan Terlawan/Penggugat sudah 2 (dua) tahun, 7 (tujuh) bulan lamanya pisah rumah yang artinya gugatan Terlawan/Penggugat sudah telah memenuhi syarat kumulatif sebagaimana diatur di dalam SEMA Nomor 3 tahun 2023;
 
@@ -90,9 +104,11 @@ tersebut menurut Terlawan/Penggugat, Pelawan/Tergugat secara tidak langsung tela
 
 16. Bahwa pada romawi III poin 22 Pelawan/Tergugat mendalilkan bahwa Pelawan membantah dengan tegas dalil Terlawan pada Posita Gugatan angka 8, karena
 
-`Halaman 7`
+`Halaman 7 dari 9 hal.`
 
 ---
+
+<a id="halaman-8"></a>
 
 tujuan perkawinan antara Pelawan/Tergugat dan Terlawan/Penggugat masih dapat diupayakan untuk diwujudkan, dan tanggapan Terlawan/Penggugat atas poin 22 Pelawan/Tergugat, menurut Terlawan/Penggugat, rumah tangga antara Pelawan/Tergugat dengan Terlawan/Penggugat sangat sulit untuk dipertahankan mengingat dahulu Terlawan/Penggugat sudah beberapa kali memberikan kesempatan kepada Pelawan/Tergugat untuk berubah, akan tetapi nasihat Terlawan/Penggugat selalu diabaikan oleh Pelawan/Tergugat dan rumah tangga antara Pelawan/Tergugat dengan Terlawan/Penggugat yang ada selalu berselisih, sedangkan tujuan Perkawinan adalah untuk membina keluarga yang bahagia, Sakinah, Mawaddah Warahmah, Berdasarkan Ketuhanan Yang Maha Esa, yang dalam hal ini tidak terwujud, jadi tidak ada harapan lagi bagi Terlawan/Penggugat untuk rukun kembali dengan Pelawan/Tergugat, dan jika rumah tangga antara Pelawan/Tergugat dengan Terlawan/Penggugat dipertahankan, yang ada hanya akan menimbulkan kemudaratan bagi kedua belah Pihak.
 
@@ -110,9 +126,11 @@ Berdasarkan hal-hal tersebut di atas, maka Terlawan/Penggugat Memohon Kepada yan
 
 6. Menghukum Pelawan untuk membayar seluruh biaya perkara yang timbul dalam perkara ini.
 
-`Halaman 8`
+`Halaman 8 dari 9 hal.`
 
 ---
+
+<a id="halaman-9"></a>
 
 Atau
 
@@ -128,4 +146,4 @@ Demikian Kami selaku Terlawan yang dahulu sebagai Penggugat menyampaikan Replik 
 
 **SAMSUL KOMAR, S.H.**
 
-`Halaman 9`
+`Halaman 9 dari 9 hal.`

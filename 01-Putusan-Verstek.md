@@ -1,3 +1,5 @@
+<a id="halaman-1"></a>
+
 ## PUTUSAN
 
 Nomor 4135/Pdt.G/2026/PA.Sbr.
@@ -16,9 +18,11 @@ Pengadilan Agama tersebut;
 
 Setelah mempelajari berkas perkara yang bersangkutan;
 
-`Halaman 1 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 1 dari 12 hal.`
 
 ---
+
+<a id="halaman-2"></a>
 
 Setelah mendengar keterangan Penggugat di persidangan;
 
@@ -36,9 +40,11 @@ Bahwa, Penggugat dalam gugatannya tertanggal 22 Juni 2026 telah mengajukan Cerai
 
 a\) Bahwa sebab Faktor Ekonomi yang mana Tergugat jarang menafkahi Penggugat, dan Tergugat jika dapat uang yang ada bukannya buat kebutuhan rumah tangga, akan tetapi malah buat kepentingannya sendiri, dan Penggugat pun sudah menasehati Tergugat, akan tetapi yang ada Tergugat jika dinasehati Oleh Penggugat, Tergugat selalu tidak terima dan ujung ujungnya selalu bertengkar dan membentak-bentak Penggugat, sehingga selalu membuat rasa takut, dan sedih hati Penggugat;
 
-`Halaman 2 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 2 dari 12 hal.`
 
 ---
+
+<a id="halaman-3"></a>
 
 b\) Bahwa Tergugat setiap bertengkar dengan Penggugat. Tergugat sering sekali menelontarkan kata-kata kasar, bahkan terkadang bersikap kasar;
 
@@ -51,9 +57,11 @@ d\) Bahwa Tergugat pun Jika bertengkar dengan Penggugat, Tergugat sering sekali 
 8\. Bahwa sudah cukup kiranya alasan Penggugat untuk mengajukan gugatan Cerai ini dan telah memenuhi ketentuan pasal 19 huruf (f), Peraturan Pemerintah Nomor 9 Tahun 1975 yang pada pokoknya menyebutkan "Perceraian dapat terjadi karena antara Suami dan Istri terus menerus terjadi Perselisihan dan Pertengkaran dan tidak ada harapan akan hidup rukun lagi dalam rumah tangga. dan telah memenuhi syarat komulatif sebagai mana diatur di dalam SEMA Nomor 3 tahun 2023;
 9\. Bahwa perkawinan antara Penggugat dengan Tergugat sesuai dengan tujuan Perkawinan adalah untuk membina keluarga yang bahagia, Sakinah, Mawadah Warokhmah, Berdasarkan Ketuhanan Yang Maha Esa, dalam hal ini tidak terwujud.
 
-`Halaman 3 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 3 dari 12 hal.`
 
 ---
+
+<a id="halaman-4"></a>
 
 10\. Bahwa Penggugat sanggup membayar biaya yang timbul atas gugatan cerai yang diajukan Oleh Penggugat.
 
@@ -73,9 +81,11 @@ Bahwa, pada hari sidang yang telah ditetapkan, Penggugat dengan didampingi kuasa
 
 Bahwa, Majelis Hakim telah berusaha menasehati Penggugat baik secara prinsipal maupun melalui kuasa hukumnya agar Penggugat dapat membina kembali rumah tangganya dengan Tergugat, akan tetapi tidak berhasil dan Majelis Hakim memandang perkara *a quo* tidak mungkin untuk dilaksanakan mediasi karena Tergugat tidak pernah hadir di persidangan;
 
-`Hal. 4 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 4 dari 12 hal.`
 
 ---
+
+<a id="halaman-5"></a>
 
 Bahwa karena dalam perkara ini diajukan secara *e-court* sesuai surat persetujuan *e-court* pihak Penggugat tertanggal 17 Juni 2026 sedangkan selanjutnya Tergugat tidak pernah hadir dalam persidangan tanpa alasan yang sah, maka ketidakhadiran Tergugat tersebut harus dinyatakan cukup, dianggap telah menyetujui, sehingga sesuai Peraturan Mahkamah Agung Republik Indonesia Nomor 1 Tahun 2019 yang diubah dengan Peraturan Mahkamah Agung Republik Indonesia Nomor 7 Tahun 2022 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik jo. Surat Keputusan Ketua Mahkamah Agung, R.I. Nomor 129/KMA/SK/VI/2019 yang diubah dengan Surat Keputusan Ketua Mahkamah Agung, R.I. Nomor 363/KMA/SK/XII/2022 tentang Petunjuk Teknis Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik, perkara ini harus diperiksa dan diputus secara *e-litigasi*.
 
@@ -88,9 +98,11 @@ Bahwa, untuk membuktikan dalil gugatannyanya, Penggugat telah mengajukan alat bu
 
 Bahwa, di samping itu, Penggugat juga telah mengajukan alat bukti saksi yaitu :
 
-`Hal. 5 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 5 dari 12 hal.`
 
 ---
+
+<a id="halaman-6"></a>
 
 1\. Nuryanti Binti Muhyinin, umur 44 tahun, agama Islam, pekerjaan ibu rumah Tangga, tempat tinggal di Blok wonosari RT.08 RW.04 Desa wonosari, dibawah sumpah menerangkan pada pokoknya sebagai berikut :
 
@@ -110,9 +122,11 @@ Bahwa, terhadap keterangan saksi tersebut Penggugat membenarkannya;
 - Bahwa awalnya rumah tangga Penggugat dan Tergugat rukun dan harmonis rumah kontrakan dan telah dikaruniai tiga orang anak; 
 - Bahwa sejak bulan Agustus 2019 rumah tangganya sudah tidak harmonis, karena Tergugat jarang menafkahi Penggugat, sering menghabiskan waktunya untuk main game online, sering melontarkan kata-kata kasar kepada Penggugat, serta sering mengucapkan talak kepada Penggugat; rumah tangganya sudah tidak harmonis lagi;
 
-`Hal. 6 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 6 dari 12 hal.`
 
 ---
+
+<a id="halaman-7"></a>
 
 - Bahwa sejak Oktober 2023 Penggugat pulang ke rumah orang tuanya, sehingga antara Penggugat dan Tergugat berpisah tempat tinggal selama dua tahun lebih, dan tidak pernah berkumpul kembali;
 - Bahwa sejak itu pula Tergugat tidak pernah datang lagi menemui Penggugat;
@@ -132,9 +146,11 @@ Menimbang, bahwa Penggugat telah memberikan kuasa khusus kepada **SAMSUL KOMAR, 
 
 Menimbang, bahwa Tergugat telah dipanggil dengan resmi dan patut, akan tetapi tidak datang dan tidak pula menyuruh orang lain sebagai wakilnya/kuasanya dan tidak ternyata tidak datangnya itu disebabkan suatu alasan yang sah, sedangkan gugatan Penggugat telah cukup beralasan dan tidak melawan hukum, maka Tergugat yang telah dipanggil tersebut harus dinyatakan tidak hadir dan sesuai dengan Pasal 125 ayat (1) HIR perkaranya dapat diputuskan dengan verstek;
 
-`Hal. 7 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 7 dari 12 hal.`
 
 ---
+
+<a id="halaman-8"></a>
 
 Menimbang, bahwa dari identitas Penggugat dan sesuai dengan bukti surat (P-1), telah ternyata bahwa domisili Penggugat berada di wilayah hukum Pengadilan Agama Sumber, dan berdasarkan ketentuan dalam Pasal 73 Undang-Undang Nomor 7 Tahun 1989, tentang Peradilan Agama, yang telah dirubah dengan Undang-Undang Nomor 3 Tahun 2006, tentang Perubahan atas Undang-Undang Nomor 7 Tahun 1989, tentang Peradilan Agama, maka Pengadilan Agama Sumber berwenang memeriksa dan mengadili perkara a quo, sehingga gugatan Penggugat dapat diterima untuk diperiksa lebih lanjut;
 
@@ -144,9 +160,11 @@ Menimbang, bahwa di samping itu oleh karena Tergugat tidak pernah hadir di persi
 
 Menimbang, bahwa karena dalam perkara ini diajukan secara *e-court* sesuai surat persetujuan *e-court* pihak Penggugat tertanggal 17 Juni 2026 sedangkan selanjutnya Tergugat tidak pernah hadir dalam persidangan tanpa alasan yang sah, maka ketidakhadiran Tergugat tersebut harus dinyatakan cukup, dianggap telah menyetujui, sehingga sesuai Peraturan Mahkamah Agung Republik Indonesia Nomor 1 Tahun 2019 yang diubah dengan Peraturan Mahkamah Agung Republik Indonesia Nomor 7 Tahun 2022 tentang Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik jo. Surat Keputusan Ketua Mahkamah Agung, R.I. Nomor 129/KMA/SK/VI/2019 yang diubah dengan Surat Keputusan Ketua Mahkamah Agung, R.I. Nomor 363/KMA/SK/XII/2022 tentang Petunjuk Teknis Administrasi Perkara dan Persidangan di Pengadilan Secara Elektronik, maka dapat diterima;
 
-`Hal. 8 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 8 dari 12 hal.`
 
 ---
+
+<a id="halaman-9"></a>
 
 Menimbang, bahwa pada pokoknya Penggugat telah mendasarkan gugatan cerainya terhadap Tergugat dengan alasan sejak bulan Agustus 2019 rumah tangganya sudah tidak harmonis, karena Tergugat jarang menafkahi Penggugat, sering menghabiskan waktunya untuk main game online, sering melontarkan kata-kata kasar kepada Penggugat, serta sering mengucapkan talak kepada Penggugat. Dan puncaknya pada bulan Oktober 2023 Penggugat pulang ke rumah orang tuanya, sehingga antara Penggugat dan Tergugat berpisah tempat tinggal selama dua tahun lebih, dan tidak pernah berkumpul kembali;
 
@@ -161,9 +179,11 @@ Menimbang, bahwa di muka persidangan Penggugat telah mengajukan dua orang saksi 
 - Bahwa semula rumah tangga Penggugat dan Tergugat rukun dan harmonis; 
 - Bahwa sejak bulan Agustus 2019 rumah tangganya sudah tidak harmonis, karena Tergugat jarang menafkahi Penggugat, sering menghabiskan waktunya untuk main game online, sering melontarkan kata-kata kasar kepada Penggugat, serta sering mengucapkan talak kepada Penggugat; keadaan rumah tangganya tersebut sudah tidak harmonis lagi;
 
-`Hal. 9 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 9 dari 12 hal.`
 
 ---
+
+<a id="halaman-10"></a>
 
 - Bahwa sejak Oktober 2023 Penggugat pulang ke rumah orang tuanya, sehingga antara Penggugat dan Tergugat berpisah tempat tinggal selama dua tahun lebih, dan tidak pernah berkumpul kembali;
 - Bahwa sejak itu pula Tergugat tidak pernah datang lagi menemui Penggugat; 
@@ -178,9 +198,11 @@ Menimbang, bahwa dengan melihat kondisi rumah tangga Penggugat dan Tergugat ters
 
 Menimbang, bahwa Majelis Hakim perlu mengetengahkan dalil dalam kitab Al-Muhadzab juz II halaman 82 yang kemudian diambil alih menjadi pendapat Majelis Hakim sebagai berikut :
 
-`Hal. 10 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 10 dari 12 hal.`
 
 ---
+
+<a id="halaman-11"></a>
 
 **وإذا اشتد عدم رغبة الزوجة لزوجها طلق عليه القاضى طلقة**
 
@@ -200,9 +222,11 @@ MENGADILI
 
 Demikian Putusan ini dijatuhkan dalam permusyawaratan Majelis Hakim Pengadilan Agama Sumber pada hari Senin, tanggal 20 Juli 2026 Masehi, bertepatan dengan tanggal 05 Shafar 1448 Hijriyah, oleh Kami Drs. MUCHAMMADUN, sebagai Ketua Majelis, SAYYED SOFYAN, S.H.I., M.H. dan Dr. ELIS RAHMAHWATI, S.H.I., S.H., M.H. masing-masing sebagai
 
-`Hal. 11 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 11 dari 12 hal.`
 
 ---
+
+<a id="halaman-12"></a>
 
 Hakim Anggota, putusan tersebut diucapkan dalam sidang terbuka untuk umum dan disampaikan kepada para pihak melalui Sistem Informasi Pengadilan pada hari itu juga, bertepatan dengan tanggal tanggal 20 Juli 2026 Masehi, bertepatan dengan tanggal 05 Shafar 1448 Hijriyah, oleh Ketua Majelis tersebut dengan didampingi oleh Hakim Anggota dan HJ. LATIFAH, S.H., M.H., sebagai Panitera Pengganti serta dihadiri oleh Kuasa Hukum Penggugat secara elektronik tanpa dihadiri Tergugat;
 
@@ -236,7 +260,7 @@ Dicatat disini:
 - Amar putusan tersebut telah diberitahukan kepada Tergugat pada tanggal
 - Putusan tersebut telah mempunyai kekuatan hukum tetap sejak tanggal
 
-`Hal. 12 dari 12 hal. Putusan Nomor 4135/Pdt.G/2026/PA.Sbr.`
+`Halaman 12 dari 12 hal.`
 
 ---
 

@@ -1,3 +1,5 @@
+<a id="halaman-1"></a>
+
 Sumber, 23 November 2026
 
 **Perihal: Kesimpulan Pelawan**
@@ -28,9 +30,11 @@ Dengan ini Pelawan menyampaikan kesimpulan berdasarkan seluruh fakta persidangan
 
 2\. Bahwa berdasarkan Pasal 164 HIR *jo.* Pasal 173 HIR *jo.* Pasal 1866 KUH Perdata serta Pasal 5 ayat (1) UU Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik sebagaimana telah diubah terakhir dengan UU Nomor 1 Tahun 2024, alat bukti surat dan elektronik merupakan alat bukti yang sah dan mandiri dalam pembuktian perdata, sehingga ketiadaan saksi
 
-`Halaman 1 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 1 dari 9 hal.`
 
 ---
+
+<a id="halaman-2"></a>
 
 dari Pelawan tidak serta-merta menggugurkan nilai pembuktian PV-1 s.d. PV-37, melainkan nilai pembuktiannya diuji bersama alat bukti lain yang telah diajukan. Terlebih lagi, berdasarkan Pasal 163 HIR *jo.* Pasal 22 ayat (2) PP Nomor 9 Tahun 1975, kewajiban utama menghadirkan saksi untuk membuktikan alasan perceraian berada pada Terlawan selaku Penggugat asal, bukan dibebankan kepada Pelawan;
 
@@ -44,9 +48,11 @@ dari Pelawan tidak serta-merta menggugurkan nilai pembuktian PV-1 s.d. PV-37, me
 
 6\. Bahwa dalil Replik angka 3 yang merujuk pada pencantuman alamat KTP dalam Perkara Nomor 3436/Pdt.G/2026/PA.Sbr harus dikesampingkan, karena perkara tersebut telah dicabut pada 09 Juni 2026 dan berakhir berdasarkan Pasal 271 *jo.* Pasal 272 *Rv*. Penggunaan alamat KTP pada pendaftaran perkara semata-mata untuk memenuhi syarat administratif
 
-`Halaman 2 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 2 dari 9 hal.`
 
 ---
+
+<a id="halaman-3"></a>
 
 kependudukan, dan tidak menghapus fakta hukum bahwa sejak tahun 2015 Pelawan menetap di Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan Tengah Tani (PV-2 s.d. PV-5);
 
@@ -58,9 +64,11 @@ kependudukan, dan tidak menghapus fakta hukum bahwa sejak tahun 2015 Pelawan men
 
 10\. Bahwa ketidakhadiran Pelawan pada tahap verstek tidak dapat menutup cacat formil *relaas*, karena syarat patut bersumber dari cara *relaas* disampaikan dan diterima, bukan dari sikap Pelawan setelah *relaas* diterima. Kehadiran fisik Pelawan di Pengadilan Agama Sumber pada 20 Juli 2026 sekitar pukul 09.00 WIB serta keaktifan penuh selama sidang Verzet justru membuktikan iktikad baik Pelawan. Oleh karena panggilan tidak memenuhi syarat patut sebagaimana disyaratkan Pasal 125 ayat (1) HIR *jo.* SEMA
 
-`Halaman 3 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 3 dari 9 hal.`
 
 ---
+
+<a id="halaman-4"></a>
 
 Nomor 1 Tahun 2023, Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr cacat formil dan haruslah dibatalkan;
 
@@ -76,9 +84,11 @@ Nomor 1 Tahun 2023, Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr cacat formil da
 
 13\. Bahwa dua jenis alat bukti yang diajukan sendiri oleh Terlawan, yakni alat bukti surat (P-1) dan keterangan dua orang saksi di bawah sumpah (Nuryanti binti Muhyidin dan Tabahul Akla bin Muhyidin), saling bertentangan secara materiil. Di satu sisi, **kedua saksi Terlawan** menerangkan bahwa sejak Oktober 2023 Terlawan pulang ke rumah orang tuanya di Kabupaten Batang dan berpisah tempat tinggal selama “dua tahun lebih” tanpa pernah kembali, yang berarti hingga akhir tahun 2025 Terlawan berada di Kabupaten Batang. Namun di sisi lain, **bukti surat P-1** (Surat Keterangan Domisili Sementara
 
-`Halaman 4 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 4 dari 9 hal.`
 
 ---
+
+<a id="halaman-5"></a>
 
 Nomor 400.10.2.2/286/SKDS/Des-2026 tanggal 18 Juni 2026 dari Kuwu Tuk) justru menerangkan bahwa Terlawan “berdomisili dari Tahun 2024” di Blok Pancuran RT.001 RW.001, Desa Tuk, Kecamatan Kedawung, Kabupaten Cirebon;
 
@@ -88,9 +98,11 @@ Nomor 400.10.2.2/286/SKDS/Des-2026 tanggal 18 Juni 2026 dari Kuwu Tuk) justru me
 
 15\. Bahwa meskipun Pasal 76 ayat (1) UU Nomor 7 Tahun 1989 *jo.* Pasal 22 ayat (2) PP Nomor 9 Tahun 1975 *jo.* Pasal 134 KHI mengharuskan didengarnya keluarga atau orang dekat dalam perkara perceraian karena perselisihan, keterangan mereka tetap wajib diuji secara materiil. Berdasarkan Pasal 171 ayat (1) dan ayat (2) HIR *jo.* Pasal 1907 KUH Perdata, saksi wajib menerangkan apa yang ia lihat, dengar, dan alami sendiri beserta alasan pengetahuannya (*ratio sciendi*). Faktanya, kedua saksi Terlawan berdomisili di Kabupaten Batang, sedangkan Pelawan dan Terlawan berdomisili di Kabupaten Cirebon. Karena terpisah jarak lintas provinsi, kedua saksi tidak memiliki akses pengetahuan langsung atas kehidupan rumah tangga di Cirebon sejak Agustus 2019. Keterangan kedua saksi yang identik tersebut semata-mata bersumber dari cerita sepihak
 
-`Halaman 5 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 5 dari 9 hal.`
 
 ---
+
+<a id="halaman-6"></a>
 
 Terlawan (*testimonium de auditu*) dan merupakan kesimpulan belaka (*ratio concludendi*);
 
@@ -106,9 +118,11 @@ Oleh karena itu, berdasarkan Pasal 172 HIR *jo.* Pasal 1908 KUH Perdata, keteran
 
 17\. Membantah Dalil Kelalaian Nafkah (Posita 5 huruf a): Berdasarkan Pasal 163 HIR *jo.* Pasal 1865 KUH Perdata, kewajiban membuktikan dalil kelalaian nafkah sejak Agustus 2019 sepenuhnya berada pada Terlawan sebagai pihak yang mendalilkan. Faktanya, Terlawan tidak mengajukan satu pun alat bukti surat maupun saksi yang berdomisili di Cirebon dan mengetahui langsung pengelolaan keuangan rumah tangga pada periode 2019–2023. Oleh karena itu, secara hukum pembuktian (*negativa non sunt probanda*), Pelawan tidak dapat dibebani pembuktian mutlak atas hal negatif yang gagal dibuktikan oleh Terlawan sendiri;
 
-`Halaman 6 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 6 dari 9 hal.`
 
 ---
+
+<a id="halaman-7"></a>
 
 18\. Bahwa sebaliknya, merujuk Pasal 80 ayat (4) huruf a dan b Kompilasi Hukum Islam *jo.* Pasal 34 ayat (1) UU Nomor 1 Tahun 1974, bukti PV-15 s.d. PV-19 membuktikan kontinuitas pemenuhan kebutuhan pokok rumah tangga, yang diperkuat dengan bukti PV-20 s.d. PV-25. Adapun ketiadaan bukti transfer pada periode Agustus 2019 s.d. Oktober 2023 semata-mata karena nafkah belanja harian dalam pengelolaan kebutuhan rumah tangga sehari-hari diberikan secara tunai. Karena tidak lazim seorang suami meminta atau menyimpan kuitansi uang belanja harian dari istrinya sendiri, maka berdasarkan Pasal 164 HIR *jo.* Pasal 173 HIR *jo.* Pasal 1915 KUH Perdata *jo.* Pasal 1922 KUH Perdata, keadaan yang bersesuaian dengan kepatutan umum tersebut patut dinilai sebagai persangkaan hakim yang sah karena bersesuaian langsung dengan fakta pembiayaan rumah tangga pada PV-15 s.d. PV-25. Terlebih lagi, bukti PV-15 s.d. PV-19 turut mencatat pembayaran rutin nomor seluler pribadi Terlawan (08192221220), dan bukti PV-20 s.d. PV-25 secara eksplisit mencantumkan nama Terlawan (“Beti”) sebagai penerima barang kebutuhan anak dan rumah tangga, sehingga pemenuhan kewajiban nafkah Pelawan telah terbukti secara nyata;
 
@@ -118,9 +132,11 @@ Oleh karena itu, berdasarkan Pasal 172 HIR *jo.* Pasal 1908 KUH Perdata, keteran
 
 - Bahwa berdasarkan Pasal 163 HIR *jo.* Pasal 1865 KUH Perdata, kewajiban membuktikan kebenaran dalil pisah tempat tinggal sejak Oktober 2023 (Posita 6) berada pada Terlawan. Namun, dalil tersebut telah terbantahkan secara telak oleh bukti PV-28 s.d. PV-32 yang membuktikan Terlawan masih berada di Cirebon hingga Februari 2024. Dengan gugurnya Posita 6, Terlawan gagal membuktikan terpenuhinya syarat kumulatif pisah tempat tinggal minimal 6 (enam) bulan akibat
 
-`Halaman 7 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 7 dari 9 hal.`
 
 ---
+
+<a id="halaman-8"></a>
 
 perselisihan terus-menerus sebagaimana disyaratkan SEMA Nomor 3 Tahun 2023;
 
@@ -140,9 +156,11 @@ perselisihan terus-menerus sebagaimana disyaratkan SEMA Nomor 3 Tahun 2023;
 
 3\. Membatalkan Putusan Verstek Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026;
 
-`Halaman 8 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 8 dari 9 hal.`
 
 ---
+
+<a id="halaman-9"></a>
 
 4\. Menolak Gugatan Cerai Terlawan untuk seluruhnya;
 
@@ -160,4 +178,4 @@ Demikian Kesimpulan ini Pelawan sampaikan sebagai bahan pertimbangan bagi Yang M
 
 **MACHMUD bin MAMNUN**
 
-`Halaman 9 dari 9 hal. Kesimpulan Pelawan`
+`Halaman 9 dari 9 hal.`

@@ -1,3 +1,5 @@
+<a id="halaman-1"></a>
+
 # **PERLAWANAN (VERZET) ATAS PUTUSAN VERSTEK**
 
 Perkara No. 4135/Pdt.G/2026/PA.Sbr
@@ -24,9 +26,11 @@ melawan
 
 Dengan ini Pelawan mengajukan Perlawanan (Verzet) terhadap Putusan Verstek Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026.
 
-`Hal. 1 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 1 dari 8 hal.`
 
 ---
+
+<a id="halaman-2"></a>
 
 Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
@@ -48,9 +52,11 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
 7\. Bahwa dalam Gugatan, Terlawan mencantumkan alamat di Blok Curug RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru, Kabupaten Cirebon sebagai alamat Pelawan, sehingga Surat Panggilan (Relaas) persidangan dikirimkan ke alamat tersebut dan bukan ke tempat tinggal faktual Pelawan;
 
-`Hal. 2 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 2 dari 8 hal.`
 
 ---
+
+<a id="halaman-3"></a>
 
 8\. Bahwa Surat Panggilan (Relaas) sidang pertama baru diambil Pelawan di alamat orang tua Pelawan beberapa hari menjelang jadwal persidangan pertama. Setelah itu Pelawan berada dalam kondisi kurang sehat sehingga tidak dapat menghadiri persidangan pertama;
 
@@ -66,9 +72,11 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
 11\. Bahwa berdasarkan keadaan tersebut di atas, Pelawan mengajukan Perlawanan (Verzet) agar perkara *a quo* diperiksa kembali secara kontradiktor sehingga Pelawan memperoleh kesempatan untuk mengajukan jawaban, alat bukti, saksi, serta menggunakan hak-hak Pelawan sesuai ketentuan hukum acara yang berlaku;
 
-`Hal. 3 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 3 dari 8 hal.`
 
 ---
+
+<a id="halaman-4"></a>
 
 ## **III. JAWABAN ATAS DALIL GUGATAN TERLAWAN**
 
@@ -92,9 +100,11 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
 - Bahwa faktanya, Pelawan tidak mengabaikan kewajiban memberikan nafkah dan memenuhi kebutuhan rumah tangga sebagaimana didalilkan oleh Terlawan;
 
-`Hal. 4 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 4 dari 8 hal.`
 
 ---
+
+<a id="halaman-5"></a>
 
 - Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka 4 huruf (a) adalah tidak benar;
 
@@ -120,9 +130,11 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
 - Bahwa Pelawan membantah dengan tegas dalil Terlawan yang menyatakan Pelawan pun Jika bertengkar dengan Terlawan, Pelawan sering sekali mengatakan Talak kepada Terlawan, sehingga membuat Terlawan sakit hati;
 
-`Hal. 5 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 5 dari 8 hal.`
 
 ---
+
+<a id="halaman-6"></a>
 
 - Bahwa dalil Terlawan yang menyatakan Pelawan sering sekali mengatakan talak adalah tidak benar, dan ikatan perkawinan antara Pelawan dan Terlawan secara hukum masih utuh;
 
@@ -144,9 +156,11 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
 - Bahwa namun demikian, tidak benar apabila Terlawan menyatakan upaya tersebut tidak bisa tercapai, karena Pelawan tetap bersedia mempertahankan rumah tangga;
 
-`Hal. 6 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 6 dari 8 hal.`
 
 ---
+
+<a id="halaman-7"></a>
 
 - Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka 6 adalah tidak benar sepanjang menyatakan upaya perdamaian tersebut tidak bisa tercapai;
 
@@ -168,9 +182,11 @@ Berdasarkan seluruh alasan Perlawanan (Verzet) dan bantahan terhadap dalil-dalil
 
 2\. Menyatakan Pelawan sebagai Pelawan yang benar;
 
-`Hal. 7 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 7 dari 8 hal.`
 
 ---
+
+<a id="halaman-8"></a>
 
 3\. Menyatakan bahwa Perlawanan Pelawan terhadap Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 adalah tepat dan beralasan;
 
@@ -192,4 +208,4 @@ Cirebon, 03 Agustus 2026
 
 **MACHMUD bin MAMNUN**
 
-`Hal. 8 dari 8 hal. | Verzet 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 8 dari 8 hal.`

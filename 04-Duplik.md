@@ -1,3 +1,5 @@
+<a id="halaman-1"></a>
+
 # **DUPLIK PELAWAN/TERGUGAT ATAS**
 
 **REPLIK TERLAWAN/PENGGUGAT**
@@ -22,9 +24,11 @@ Dalam Perkara Perlawanan (Verzet) Atas Putusan Verstek Nomor: 4135/Pdt.G/2026/PA
 
 Bahwa Pelawan telah menerima dan mempelajari Replik Terlawan tertanggal 07 Oktober 2026, dan dengan ini Pelawan menyampaikan Duplik sebagai berikut:
 
-`Hal. 1 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 1 dari 17 hal.`
 
 ---
+
+<a id="halaman-2"></a>
 
 ## **I. DALAM EKSEPSI TENTANG ALAMAT FAKTUAL PELAWAN PADA SAAT PERKARA DIDAFTARKAN**
 
@@ -40,9 +44,11 @@ Bahwa Pelawan telah menerima dan mempelajari Replik Terlawan tertanggal 07 Oktob
 
 5\. Bahwa Terlawan mengetahui alamat faktual Pelawan, karena Terlawan pernah tinggal bersama Pelawan di Blok Masjid, Desa Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon, dan hal ini justru diakui sendiri oleh Terlawan dalam gugatan angka 2 yang menyebutkan, Bahwa setelah menikah Penggugat dengan Tergugat Terakhir bertempat tinggal dirumah Kontrakan yang beralamat di Blok Masjid, Desa Tengahtani, Kecamatan Tengahtani, Kabupaten Cirebon, meskipun terdapat kekeliruan penulisan nama desa yang benar adalah Desa Dawuan, bukan Desa Tengahtani, namun dalil tersebut membuktikan secara telak bahwa Terlawan mengetahui Pelawan tinggal di Kecamatan Tengahtani;
 
-`Hal. 2 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 2 dari 17 hal.`
 
 ---
+
+<a id="halaman-3"></a>
 
 6\. Bahwa pengetahuan Terlawan atas alamat faktual Pelawan juga terbukti dari adanya komunikasi antara Terlawan dengan Pelawan di wilayah Desa Dawuan, Kecamatan Tengahtani, sehingga tidak ada alasan sedikitpun bagi Terlawan untuk berdalih tidak mengetahui alamat faktual Pelawan;
 
@@ -62,9 +68,11 @@ c\) Relaas 3 dengan nomor resi P2607210107742 untuk pemberitahuan isi putusan, d
 
 10\. Bahwa seluruh relaas tersebut tidak pernah diterima secara pribadi oleh Pelawan, dan Pelawan hanya mengetahui adanya Relaas 1 setelah orang tua Pelawan memberitahukan melalui WhatsApp pada tanggal 25 Juni 2026
 
-`Hal. 3 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 3 dari 17 hal.`
 
 ---
+
+<a id="halaman-4"></a>
 
 pukul 18.56 WIB, sedangkan Relaas 2 baru diketahui Pelawan pada tanggal 20 Juli 2026 pukul 14.18 WIB setelah sidang kedua selesai, dan Relaas 3 baru diketahui Pelawan pada tanggal 22 Juli 2026 pukul 19.09 WIB melalui WhatsApp orang tua Pelawan;
 
@@ -78,9 +86,11 @@ pukul 18.56 WIB, sedangkan Relaas 2 baru diketahui Pelawan pada tanggal 20 Juli 
 
 14\. Bahwa yang menjadi ukuran dalam penentuan alamat untuk pengiriman relaas adalah alamat faktual, bukan alamat administrasi, terlebih lagi Terlawan sendiri mengetahui alamat faktual Pelawan sebagaimana diuraikan dalam angka 5 dan 6 di atas, sehingga seharusnya Terlawan mencantumkan alamat faktual tersebut dalam gugatannya, dan justru dengan mencantumkan alamat administrasi padahal mengetahui alamat faktual Pelawan, Terlawan telah bertindak dengan iktikad tidak baik yang mengakibatkan Pelawan tidak menerima panggilan secara resmi dan patut;
 
-`Hal. 4 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 4 dari 17 hal.`
 
 ---
+
+<a id="halaman-5"></a>
 
 15\. Bahwa perlu Pelawan tegaskan, Permohonan Cerai Talak Nomor 3436/Pdt.G/2026/PA.Sbr diajukan Pelawan pada tanggal 22 Mei 2026, yaitu SETELAH Terlawan terlebih dahulu mengajukan Gugatan Cerai Gugat Nomor 623/Pdt.G/2026/PA.Btg yang didaftarkan pada tanggal 23 April 2026 di Pengadilan Agama Batang, sehingga tidak benar apabila Terlawan menggambarkan seolah-olah Pelawan yang lebih dahulu menginginkan perceraian;
 
@@ -94,9 +104,11 @@ pukul 18.56 WIB, sedangkan Relaas 2 baru diketahui Pelawan pada tanggal 20 Juli 
 
 19\. Bahwa keterangan tracking DITERIMA ORANG SERUMAH justru membuktikan bahwa relaas tidak diterima oleh Pelawan secara pribadi, dan Pelawan tidak pernah menerima, melihat, atau mendengar secara langsung mengenai adanya relaas-relaas tersebut, kecuali setelah diberitahu oleh
 
-`Hal. 5 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 5 dari 17 hal.`
 
 ---
+
+<a id="halaman-6"></a>
 
 orang tua atau adik Pelawan, maka oleh karenanya dalil Terlawan tersebut haruslah ditolak untuk seluruhnya;
 
@@ -120,9 +132,11 @@ f\) Beberapa saat kemudian petugas kembali dan menyampaikan bahwa sedang dilakuk
 
 g\) Pelawan menunggu di lorong depan pintu masuk Ruang Sidang Nomor 4 agar panggilan pengeras suara terdengar jelas;
 
-`Hal. 6 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 6 dari 17 hal.`
 
 ---
+
+<a id="halaman-7"></a>
 
 h\) Setelah menunggu, Pelawan melihat Terlawan keluar dari Ruang Sidang Nomor 4 bersama kuasa hukumnya dan dua orang saksi, dan Pelawan sempat berjabat tangan serta berinteraksi dengan saksi NURYANTI;
 
@@ -146,9 +160,11 @@ b\) Diterima oleh Tergugat sendiri atau orang yang berwenang di tempat tinggalny
 
 c\) Dilakukan sesuai dengan tenggang waktu yang cukup;
 
-`Hal. 7 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 7 dari 17 hal.`
 
 ---
+
+<a id="halaman-8"></a>
 
 25\. Bahwa dalam perkara a quo, panggilan tidak ditujukan ke alamat faktual Pelawan, melainkan ke alamat administrasi (KTP) yang bukan tempat tinggal faktual Pelawan, dan dengan demikian panggilan dalam perkara a quo tidak memenuhi syarat resmi dan patut sebagaimana dimaksud dalam Pasal 125 HIR;
 
@@ -162,9 +178,11 @@ c\) Dilakukan sesuai dengan tenggang waktu yang cukup;
 
 2\. Bahwa kondisi kurang sehat Pelawan pada saat itu adalah fakta yang benar dan bukan alasan yang dibuat-buat, dan justru Terlawan dengan dalilnya tersebut sengaja mengalihkan perhatian dari pokok permasalahan yang sebenarnya, padahal yang perlu diperhatikan dalam perkara ini adalah perihal alamat, yaitu bahwa relaas tidak pernah dikirimkan dan diterima secara resmi dan patut oleh Pelawan di alamat faktualnya, sehingga dalil Terlawan yang
 
-`Hal. 8 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 8 dari 17 hal.`
 
 ---
+
+<a id="halaman-9"></a>
 
 menyatakan alasan Pelawan mengada-ada adalah dalil yang tidak berdasar dan haruslah ditolak;
 
@@ -180,9 +198,11 @@ menyatakan alasan Pelawan mengada-ada adalah dalil yang tidak berdasar dan harus
 
 6\. Bahwa dalil Terlawan yang menyatakan Pelawan tidak hadir adalah merupakan suatu kebohongan belaka, dan hanya untuk mempertahankan putusan verstek yang secara nyata-nyata cacat hukum, maka oleh karenanya
 
-`Hal. 9 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 9 dari 17 hal.`
 
 ---
+
+<a id="halaman-10"></a>
 
 dalil Terlawan tersebut haruslah ditolak untuk seluruhnya atau setidak-tidaknya dinyatakan tidak dapat diterima;
 
@@ -198,9 +218,11 @@ dalil Terlawan tersebut haruslah ditolak untuk seluruhnya atau setidak-tidaknya 
 
 9\. Bahwa Terlawan dalam Replik poin 9 mendalilkan bahwa Pelawan jarang menafkahi Terlawan, dan jika memberi uang pun selalu bilang untuk anak serta pemberiannya jauh dari kebutuhan anak-anak, namun dalil Terlawan tersebut adalah tidak benar karena Pelawan tidak mengabaikan kewajiban memberikan nafkah dan memenuhi kebutuhan rumah tangga sebagaimana didalilkan oleh Terlawan, sehingga dalil Terlawan tersebut haruslah ditolak;
 
-`Hal. 10 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 10 dari 17 hal.`
 
 ---
+
+<a id="halaman-11"></a>
 
 ### **G. Tanggapan Atas Replik Poin 10 (Posita Gugatan Angka 5 Huruf b)**
 
@@ -218,9 +240,11 @@ c\) Bahwa dalil Terlawan yang menyatakan fakta yang sebenarnya adalah dalil yang
 
 12\. Bahwa Terlawan dalam Replik poin 11 mendalilkan bahwa bantahan Pelawan terhadap posita gugatan angka 5 huruf (c) tidak menguraikan alasan-alasan,
 
-`Hal. 11 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 11 dari 17 hal.`
 
 ---
+
+<a id="halaman-12"></a>
 
 dan dalil Terlawan tersebut tidak benar karena Pelawan telah menguraikan bantahannya dalam Verzet angka 17, dan lebih dari itu, Pelawan tidak pernah mengabaikan kepentingan keluarga sebagaimana didalilkan Terlawan, sehingga dalil Terlawan tersebut haruslah ditolak;
 
@@ -236,9 +260,11 @@ a\) Bahwa yang dibantah oleh Pelawan dalam Verzet angka 19 adalah dalil Terlawan
 
 b\) Bahwa Pelawan juga menemukan kontradiksi internal dalam gugatan Terlawan sendiri, di mana pada bagian identitas Penggugat, Terlawan mendalilkan tempat tinggalnya di Blok Pancuran, RT.01 RW.01, Desa
 
-`Hal. 12 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 12 dari 17 hal.`
 
 ---
+
+<a id="halaman-13"></a>
 
 Tuk, Kecamatan Kedawung, Kabupaten Cirebon, akan tetapi pada posita angka 6, Terlawan mendalilkan telah pulang dan bertempat tinggal di rumah orang tuanya di Blok Wonosari, Desa Wonosari, Kecamatan Bawang, Kabupaten Batang, sehingga terdapat kontradiksi yang nyata antara identitas Terlawan dengan dalil posita gugatannya sendiri, dan oleh karena itu dalil Terlawan mengenai tanggal dan tempat pisah rumah adalah dalil yang tidak dapat dipercaya dan haruslah dikesampingkan;
 
@@ -250,9 +276,11 @@ c\) Bahwa selain itu, Terlawan sebelumnya pernah mengajukan gugatan cerai pada P
 
 16\. Bahwa Terlawan dalam Replik poin 14 mendalilkan bahwa Terlawan sepaham dengan Pelawan bahwa sudah ada upaya mendamaikan yang dilakukan keluarga akan tetapi tidak bisa tercapai, dan justru dalil sepaham tersebut merupakan pengakuan Terlawan bahwa upaya perdamaian memang pernah dilakukan, namun Pelawan menolak dengan tegas dalil
 
-`Hal. 13 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 13 dari 17 hal.`
 
 ---
+
+<a id="halaman-14"></a>
 
 Terlawan yang menyatakan upaya perdamaian tersebut tidak bisa tercapai, karena yang sebenarnya terjadi adalah Terlawan yang menolak upaya perdamaian tersebut, sedangkan Pelawan justru secara aktif mengupayakan perdamaian;
 
@@ -266,9 +294,11 @@ c\) Bahwa yang secara aktif mengupayakan perdamaian hanya NURYANTI binti Muhyidi
 
 18\. Bahwa dengan demikian, dalil Terlawan dalam Replik poin 14 yang menyatakan bahwa upaya perdamaian tidak bisa tercapai adalah tidak benar sepanjang menyangkut kesediaan Pelawan, dan justru dalil sepaham tersebut haruslah dibaca sebagai pengakuan Terlawan bahwa upaya perdamaian memang pernah dilakukan, namun Terlawan sendiri yang menolak untuk duduk bersama dan bermusyawarah, sehingga dengan demikian unsur tidak ada harapan untuk hidup rukun kembali sebagaimana
 
-`Hal. 14 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 14 dari 17 hal.`
 
 ---
+
+<a id="halaman-15"></a>
 
 disyaratkan dalam SEMA Nomor 3 Tahun 2023 tidak terpenuhi, dan oleh karenanya dalil Terlawan tersebut haruslah ditolak untuk seluruhnya;
 
@@ -284,9 +314,11 @@ disyaratkan dalam SEMA Nomor 3 Tahun 2023 tidak terpenuhi, dan oleh karenanya da
 
 Berdasarkan seluruh uraian di atas, Pelawan memohon kepada Majelis Hakim Pengadilan Agama Sumber yang memeriksa dan mengadili perkara ini, berkenan memutuskan sebagai berikut:
 
-`Hal. 15 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 15 dari 17 hal.`
 
 ---
+
+<a id="halaman-16"></a>
 
 ### **PRIMER:**
 
@@ -318,12 +350,14 @@ Wassalamu'alaikum Wr. Wb.
 
 Cirebon, 12 Oktober 2026
 
-`Hal. 16 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 16 dari 17 hal.`
 
 ---
+
+<a id="halaman-17"></a>
 
 **Hormat Pelawan,**
 
 **MACHMUD bin MAMNUN**
 
-`Hal. 17 dari 17 hal. | Duplik 4135/Pdt.G/2026/PA.Sbr`
+`Halaman 17 dari 17 hal.`
