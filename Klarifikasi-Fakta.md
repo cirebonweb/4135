@@ -11,6 +11,7 @@
 | KF-003 | Perbedaan penulisan nama dalam kutipan amar Verstek | [Amar Verstek](02-Putusan-Verstek.md#mengadili), [kutipan dalam Putusan Verzet](08-Putusan-Verzet.md#kutipan-amar-verstek) | Belum diverifikasi terhadap PDF |
 | KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Telah diklarifikasi; tangkapan layar mendukung; lanjut audit |
 | KF-005 | Identitas pelanggan PLN, XL, IndiHome dan konteks pembayaran kartu kredit | [PV-3–5](06-Pembuktian.md#pv-3), [PV-15–19](06-Pembuktian.md#pv-15), [PV-29](06-Pembuktian.md#pv-29), [Kesimpulan angka 18](07-Kesimpulan.md), [Posita Gugatan angka 2](01-Gugatan.md#posita) | Telah dijawab; sumber PV cocok untuk nomor dan transaksi; batas verifikasi dicatat |
+| KF-006 | Dua SKD Dawuan: pendaftaran Verzet dan pembuktian | [SKD 30 Juli](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [PV-2](06-Pembuktian.md#pv-2), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | Telah dijawab; penyerahan SKD Juli menurut Pelawan; status berkas pengadilan belum diketahui |
 
 <a id="kf-004"></a>
 
@@ -36,6 +37,14 @@ Pelawan menegaskan tidak ada unggahan Kesimpulan Terlawan, unggahan susulan maup
 **Validasi sampel:** transaksi dan nomor layanan pada lima periode yang sama dalam `Bukti_Kredit.md` sesuai dengan PV-15–19 pada bagian pembayaran PLN, Telkom dan XL. Untuk perhitungan gunakan PDF PV; catatan internal memuat periode Desember 2020 dua kali dengan isi identik, sehingga tidak boleh dihitung ganda. Nominal XL Beti pada lima sampel Rp517.610; XL Machmud pada tiga sampel Rp291.890; pisahkan keduanya. Nominal tersebut adalah total sampel yang diajukan, bukan akumulasi pembayaran seluruh periode.
 
 **Status:** klarifikasi telah dijawab sejauh pengetahuan Pelawan; keterbatasan tanggal/identitas dan status sumber dipertahankan. Tidak perlu mengulang pertanyaan yang sama tanpa alasan material. Rujuk pada tahap audit nafkah/domisili; tidak menetapkan nilai pembuktian hukum atau membuat AUD/ARG baru dalam pekerjaan dokumentasi ini.
+
+<a id="kf-006"></a>
+
+### KF-006 — Dua SKD Dawuan dan dokumen pendaftaran Verzet
+
+Pelawan menjelaskan pada 16 Desember 2026 bahwa saat mendaftarkan Verzet pada 3 Agustus 2026 ia menyerahkan **fotokopi KTP beserta SKD Dawuan tanggal 30 Juli 2026**, nomor 474.5/0238/SKD/Des/VII/2026. Surat Juli dibuat untuk administrasi pendaftaran; saat itu belum terpikir menyertakan tahun awal menetap. Untuk tahap pembuktian ia memperbarui surat menjadi PV-2 nomor 474.5/0239/SKD/Des/X/2026 tanggal 14 Oktober 2026, dengan tambahan keterangan sejak 2015. Kedua surat menyebut domisili faktual yang sama, Blok Masjid RT 003 RW 002 Desa Dawuan, dan alamat KTP Setu Kulon. Isi material SKD Juli tercatat pada [File-Bukti](File-Bukti.md#skd-dawuan-verzet-2026-07-30); PV-2 telah diperiksa langsung.
+
+**Status:** jawaban Pelawan telah jelas; tidak ada pertanyaan tambahan. Keterangan penyerahan SKD Juli belum dikonfirmasi dengan berkas resmi pendaftaran atau tanda terima pengadilan; tidak mengasumsikan Majelis telah membaca surat itu. Perbedaan dengan pertimbangan hal. 52–53 dicatat pada [AUD-003](Audit-Putusan-Verzet.md#aud-003). SKD Juli bukan kode PV baru. Batas sumber ini bukan tugas tambahan yang harus diselesaikan sebelum audit dapat berlanjut.
 
 ## Format entri
 
