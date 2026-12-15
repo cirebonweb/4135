@@ -35,3 +35,8 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [UU 1/2024](https://peraturan.go.id/files/uu-no-1-tahun-2024.pdf) — Ditjen PP, perubahan kedua UU ITE, Pasal I angka 1 dan penjelasan, Pasal II.
 - [MK 20/PUU-XIV/2016](https://www.mkri.id/public/content/persidangan/putusan/20_PUU-XIV_2016.pdf) — MK, 7 September 2016, bagian [3.8]–[3.9] dan amar 1.1–1.2 hlm. 97–98.
 - [Rv](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf) — Kepaniteraan MA, Reglemen Acara Perdata bahasa Indonesia hlm. 51, Pasal 271–272.
+- [PERMA 1/2016](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download) — JDIH MA, Prosedur Mediasi di Pengadilan, Pasal 4, 7, 25, 27, 30–31.
+- [PP 5/2019](https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf) — JDIH BPK, lampiran tarif Peradilan Agama angka 24, hlm. 10 lampiran.
+- [SEMA 6/1994](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) — JDIH MA, Surat Kuasa Khusus, 14 Oktober 1994.
+- [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) — JDIH BPK, Advokat, Pasal 30.
+- [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) — MK, 19 Januari 2026, konklusi dan amar hlm. 26–27.

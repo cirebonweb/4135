@@ -1,6 +1,8 @@
 # Bank Hukum — Perkara 4135
 
-**Status 16 Desember 2026 WIB — Inventaris awal selesai. HK-001–009, 011–012 dan 014–016 siap pakai sesuai cakupan. HK-010, 013 dan 017–020 terbatas.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
+**Status 16 Desember 2026 WIB — Inventaris awal selesai. 16 kaidah siap pakai dalam cakupannya dan 9 terbatas. Empat rujukan putusan dalam inventaris masih memerlukan salinan lengkap.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
+
+**Perhatian waktu.** [HK-017](#hk-017) memisahkan jangka permohonan banding elektronik dari jangka memori setelah pernyataan banding. [Titik lanjut penelitian](#titik-lanjut-setelah-hk-025).
 
 ## Cara menggunakan
 
@@ -17,6 +19,8 @@ Perkara 4135/Pdt.G/2026/PA.Sbr, PA Sumber, Jawa Barat; Peradilan Agama, cerai gu
 Prioritas awal: beban pembuktian; alamat faktual dan pemanggilan/relaas melalui surat tercatat; Verstek/Verzet dan Banding; penilaian alat bukti dan kesaksian termasuk elektronik; unsur alasan perceraian; kecukupan pertimbangan hakim; hadhanah dan isu amar lain jika material. Daftar ini arah riset, bukan penetapan kaidah atau pembatasan penelitian.
 
 ## Indeks kaidah siap pakai
+
+[Progres dan titik lanjut](#progres-dan-titik-lanjut) · [Catatan validasi](Hukum/Validasi.md#register-validasi) · [Sumber](Hukum/Sumber/README.md)
 
 Perhatikan label **Terbatas** untuk bagian yang belum boleh dipakai sebagai kesimpulan.
 
@@ -42,10 +46,15 @@ Perhatikan label **Terbatas** untuk bagian yang belum boleh dipakai sebagai kesi
 | [HK-018](#hk-018) | Akta, pengakuan dan pihak ketiga | HIR 165, BW 1868–1871, 1874–1877 dan 1880. Uji klasifikasi lebih dahulu. | Tidak menggolongkan SKD, pesan atau tagihan secara otomatis. | **Terbatas** r1 | [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-002](Audit-Putusan-Verzet.md#aud-002), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-012](Audit-Putusan-Verzet.md#aud-012) |
 | [HK-019](#hk-019) | Informasi, dokumen dan hasil cetak | UU ITE 5–7. Uji penerimaan, integritas, asal dan bobot terpisah. | Keabsahan perolehan rekaman tertentu belum diputuskan. | **Terbatas** r1 | [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-014](Audit-Putusan-Verzet.md#aud-014) |
 | [HK-020](#hk-020) | Pencabutan dan alamat terdahulu | Rv 271–272. Pisahkan berakhirnya proses dari bobot informasi alamat. | Rujukan pelengkap. Tidak menilai keabsahan pencabutan perkara lain. | **Terbatas** r1 | [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-017](Audit-Putusan-Verzet.md#aud-017) |
+| [HK-021](#hk-021) | Perdamaian dan iktikad baik | PERMA 4, 7. Verzet termasuk ruang mediasi, dengan pengecualian. | Tidak menyamakan kesungguhan rukun dengan penilaian formal mediator. | **Siap pakai** r1 | [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-019](Audit-Putusan-Verzet.md#aud-019) |
+| [HK-022](#hk-022) | Kesepakatan sebagian di luar gugatan | PERMA 25, 27, 30–31. Bedakan materi perundingan, perubahan gugatan dan pelaksanaan. | Belum menetapkan akibat bila tuntutan tambahan belum dikumulasikan. | **Terbatas** r1 | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) |
+| [HK-023](#hk-023) | Hadhanah dan akses orang tua | UU 41 a, SEMA 1/2017 angka 4 dan SEMA 1/2025 angka 1. | Jangan memindahkan syarat tanpa kesepakatan ke perkara yang mencatat kesepakatan. | **Siap pakai** r1 | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) |
+| [HK-024](#hk-024) | Biaya perlawanan | UU PA 89(1), PP 5/2019 dan SK 363 VII.A.4. Pisahkan tarif dari penanggung. | Jangan menyimpulkan salah pungut atau seluruh biaya gugur. | **Terbatas** r1 | [AUD-020](Audit-Putusan-Verzet.md#aud-020) |
+| [HK-025](#hk-025) | Surat kuasa dan profesi | HIR 123(1), SEMA 6/1994. Pisahkan spesifikasi kuasa dari status advokat. | Belum memeriksa naskah kuasa, cakupan atau status profesi individual. | **Terbatas** r1 | [08 hlm. 42](08-Putusan-Verzet.md#halaman-42) |
 
 ## Kaidah per isu
 
-Cakupan bersama untuk r1 adalah cerai gugat PA Sumber (Jawa Barat), tindakan dan putusan tahun 2026. Rumusan berikut merupakan parafrasa dan analisis penerapan. Batas tiap kaidah pada indeks tetap berlaku.
+Cakupan bersama adalah cerai gugat PA Sumber (Jawa Barat), tindakan dan putusan tahun 2026. Rumusan berikut merupakan parafrasa dan analisis penerapan. Batas tiap kaidah pada indeks tetap berlaku.
 
 <a id="hk-001"></a>
 
@@ -255,7 +264,59 @@ UU ITE mengakui informasi/dokumen elektronik dan hasil cetak sebagai perluasan a
 
 Sebelum jawaban, penggugat dapat mencabut. Setelah jawaban diperlukan persetujuan lawan. Pemulihan keadaan para pihak dan biaya pencabutan tidak memuat aturan eksplisit yang menghapus seluruh informasi historis. Nilai tujuan dan tanggal pencantuman alamat dalam perkara lama dengan pembanding dari masa pemanggilan.
 
+<a id="hk-021"></a>
+
+### HK-021 — Perdamaian dan iktikad baik
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-021) · [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-019](Audit-Putusan-Verzet.md#aud-019)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=5) Pasal 130(1), [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 65 dan 82, [PERMA 1/2016](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download) Pasal 4(1), 4(2) b dan 7.
+
+Hakim mengupayakan perdamaian. Bedakan pengecualian mediasi saat pihak yang dipanggil patut tidak hadir dari tahap Verzet dengan kedua pihak hadir. Iktikad baik mediasi dinilai dalam konteks kehadiran dan partisipasi, tanggapan atas resume serta penandatanganan hasil yang disepakati. Tidak menghadirkan saksi saat pembuktian bukan indikator yang disebut Pasal 7(2).
+
+<a id="hk-022"></a>
+
+### HK-022 — Kesepakatan sebagian di luar gugatan
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-022) · [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019)
+
+[PERMA 1/2016](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download#page=20) Pasal 25, 27(1)–(3), 30, 31, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 86(1), [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1337–1338, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=124) hlm. 722–723 (4) c–e.
+
+Materi mediasi boleh melampaui gugatan. Jika disepakati di luar posita dan petitum, penggugat memasukkannya melalui perubahan gugatan. Periksa naskah tertulis, tanda tangan, persetujuan bila diwakili, kepentingan pihak ketiga serta keterlaksanaan. Pasal 30 mewajibkan pencantuman kesepakatan sebagian atas objek/tuntutan dalam pertimbangan dan amar. Pasal 31 khusus cerai kumulatif mensyaratkan klausul keterkaitan, pelaksanaan setelah pengabulan cerai berkekuatan tetap dan tidak berlakunya kesepakatan jika gugatan ditolak atau para pihak bersedia rukun kembali selama pemeriksaan.
+
+<a id="hk-023"></a>
+
+### HK-023 — Hadhanah dan akses orang tua
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-023) · [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019)
+
+[UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf#page=15) Pasal 41 a, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2017 angka 4 dan 2025 angka 1, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=221) hlm. 819 huruf k.
+
+Kepentingan anak tetap menjadi ukuran. Dalam amar hadhanah, pemegang hak wajib memberi akses pertemuan kepada orang tua lainnya. Hambatan akses dapat menjadi alasan menggugat pencabutan, tanpa pemindahan otomatis. Jika hadhanah tidak diminta, hakim dapat menggali fakta. Kewenangan menetapkan menurut jalur khusus rumusan 2025 mencakup keadaan tanpa kesepakatan dengan dasar fakta untuk kepentingan terbaik anak.
+
+<a id="hk-024"></a>
+
+### HK-024 — Biaya perlawanan
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-024) · [AUD-020](Audit-Putusan-Verzet.md#aud-020)
+
+[UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 89(1), [PP 5/2019](https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf#page=17) lampiran Peradilan Agama B angka 24, [SK KMA 363/KMA/SK/XII/2022](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SK%20KMA%20NOMOR%20363%20/KMA/SK/XII/2022/1671614998_2022skkma363.pdf#page=54) VII.A.4, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=9) hlm. 607 p dan hlm. 884 (12) o.
+
+UU menyebut penggugat atau pemohon untuk biaya bidang perkawinan. Contoh amar penolakan Verzet menyediakan pilihan Pelawan atau Terlawan. Tarif khusus PNBP pendaftaran perlawanan terhadap Verstek Rp10.000 berbeda dari ketentuan SK bahwa pendaftaran perlawanan elektronik tidak dikenai biaya. Uji lingkup dan komponen yang sebenarnya dipungut.
+
+<a id="hk-025"></a>
+
+### HK-025 — Surat kuasa dan profesi
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-025)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4) Pasal 123(1), [SEMA 6/1994](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) angka 1 a dan 2, [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) Pasal 30(1)–(2), [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) hlm. 26–27.
+
+Periksa pihak, posisi, keperluan dan pokok sengketa tertentu. Jika kuasa secara tegas mencakup banding dan kasasi, pedoman mengakui kelanjutannya tanpa kuasa khusus baru. Pasal 30 UU Advokat mengatur pengangkatan dan keanggotaan, tidak merinci isi surat kuasa.
+
 ## Progres dan titik lanjut
+
+[Lompat ke titik lanjut setelah HK-025](#titik-lanjut-setelah-hk-025) · [Putusan yang belum terverifikasi](#putusan-yang-harus-dilacak)
 
 Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb/4135/tree/45eeb286cdf37f4187b63586ef600b7a488d57f0). Penelusuran rujukan eksplisit 01–08 dan AUD-001–018, termasuk kutipan yang dinavigasi ke dokumen asal. Angka setelah nama peraturan menunjuk pasal kecuali dinyatakan lain. **Daftar ini bukan pengesahan rujukan.** Yang belum dipetakan ke HK tetap **Belum tervalidasi**.
 
@@ -278,7 +339,14 @@ Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb
 | MA 938/K/Pdt./1986, 30 Juli 1987 | 08 hlm. 54, lingkup perlawanan | Salinan belum teridentifikasi. Gunakan [HK-015](#hk-015) sebagai pedoman langsung untuk pemeriksaan kembali, tanpa menisbatkan rumusannya pada putusan ini. |
 | [Pembanding tanpa identitas lengkap](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) | AUD-013/018, pengetahuan saksi | Akses langsung belum berhasil. Cuplikan tidak cukup untuk menetapkan pengadilan, nomor, ratio atau amar. |
 
-**Lanjutkan** dari akibat mediasi sebagian dan amar terkait. Untuk putusan, cari salinan lengkap, halaman ratio, konteks fakta serta amar. Ketiadaan hasil pencarian tidak membuktikan putusan tidak ada.
+### Titik lanjut setelah HK-025
+
+1. **Salinan putusan.** Prioritaskan 547 K/Sip/1971 dan pembanding AUD-018. Cari halaman pertimbangan, fakta pembeda, amar dan pembanding MA/PTA Bandung tentang kecukupan alasan. Nomor 935 dan 938 masih perlu sumber asli bila hendak diatribusikan. Untuk substansi tersedia [HK-014](#hk-014) dan [HK-015](#hk-015). Penelusuran Direktori dan pencarian nomor di luar Direktori baru menemukan rujukan turunan.
+2. **KHI dan yurisdiksi.** Cari edisi resmi Buku I beserta dasar pemberlakuannya. Cocokkan 116 b/f, 133–134, 80 termasuk syarat ayat lanjutannya, 132 dan 3. Periksa perbedaan frasa [HK-007](#hk-007) dan [HK-010](#hk-010). Doktrin Al-Muhadzab belum dicocokkan dengan edisi asli.
+3. **Pertanyaan terbatas.** Uji hubungan PP 26 dengan jalur penerima serumah dan akibatnya sesudah Verzet. Lanjutkan HK-018–020 hanya untuk titik yang belum terjawab, terutama kewenangan penerbit surat dan perolehan rekaman. Untuk HK-022 dan HK-024 lihat [AUD-019](Audit-Putusan-Verzet.md#aud-019) dan [AUD-020](Audit-Putusan-Verzet.md#aud-020). HK-025 tidak memerlukan audit individual tanpa indikasi material.
+4. **Waktu.** Periksa [HK-017](#hk-017) dan [IS-08](Info-Sidang.md#is-08) terhadap akta pernyataan serta SIP. Tenggat memori dihitung dari pernyataan banding. Sebelum finalisasi periksa hanya perubahan material atas rujukan yang digunakan, termasuk pemberlakuan rumusan pleno 2026 bila tersedia.
+
+**Jejak pekerjaan 16 Desember 2026.** Inventaris awal → HK-001–006 pembuktian → HK-007–009 alasan cerai → HK-010–014 acara → HK-015–017 Buku II dan banding, termasuk revisi HK-004/008/010/013 → HK-018–020 bukti dan pencabutan → HK-021–025 mediasi, pengasuhan, biaya dan kuasa. Lihat [riwayat berkas](https://github.com/cirebonweb/4135/commits/main/Bank-Hukum.md).
 
 ## Status dan format entri
 

@@ -72,7 +72,7 @@ Pasal 171 mensyaratkan keterangan “bagaimana saksi mengetahui” dan mengecual
 
 ### HK-004 — Keluarga, perselisihan dan syiqaq
 
-**Siap pakai · r2 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-004) · [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+**Siap pakai · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.12 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-004) · [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
 
 [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=12) Pasal 22(2) beserta penjelasan, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 76 dan penjelasan, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=8) Pasal 145–147, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 7 (SEMA 3/2015) dan Kamar Perdata 2014 angka 4 (SEMA 5/2014).
 
@@ -118,7 +118,7 @@ PP hlm. 10–11 membedakan subjek umum “salah satu pihak” dari pemicu “sej
 
 ### HK-008 — Perselisihan berkelanjutan
 
-**Siap pakai · r2 · 16 Desember 2026, 06.14 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-008) · [AUD-009](../Audit-Putusan-Verzet.md#aud-009), [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+**Siap pakai · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.14 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-008) · [AUD-009](../Audit-Putusan-Verzet.md#aud-009), [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
 
 [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 1 dan 39 beserta penjelasan ayat (2) f, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=11) Pasal 19 f dan 22(2), [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1, [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf#page=43) hlm. 43–45.
 
@@ -140,7 +140,7 @@ UU menyebut “sesuai dengan kemampuannya”. Penilaian belanja langsung adalah 
 
 ### HK-010 — Alamat dan jenis penyampaian
 
-**Terbatas · r2 · 16 Desember 2026, 06.16 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-010) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006)
+**Terbatas · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.16 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-010) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006)
 
 [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 73(1)–(3), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=13) Pasal 26(1)–(5), [HIR Pasal 390](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/KOLONIAL_HERZIEN_INLANDSCH_REGLEMENT.pdf) ayat (1), [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) Pasal 17(2).
 
@@ -172,7 +172,7 @@ Pasal 73 adalah aturan forum khusus PA, jangan langsung memakai forum tergugat p
 
 ### HK-013 — Pelaksanaan dan tenggang Verzet
 
-**Terbatas · r2 · 16 Desember 2026, 06.16 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-013) · [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006), [AUD-013](../Audit-Putusan-Verzet.md#aud-013)
+**Terbatas · r2 · 16 Desember 2026, 06.20 WIB (r1 pukul 06.16 WIB) · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-013) · [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006), [AUD-013](../Audit-Putusan-Verzet.md#aud-013)
 
 [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=5) Pasal 128 dan 129(1)–(4), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Perdata 2012 IV d–f (SEMA 7/2012) sebagai pembanding.
 
@@ -253,3 +253,57 @@ Pasal 1 memakai angka 1 dan 4, bukan ayat seperti transkripsi 08 hlm. 48–50, 5
 [Rv](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf#page=51) Pasal 271–272, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=125) hlm. 723–724 butir (5) dan catatan 867.
 
 Redaksi Rv memuat frasa “sebelum diberikan jawaban” serta pemulihan keadaan sebelum gugatan. Buku II 2026 menautkan 271–272 dan membedakan sebelum/sesudah jawaban. Ini konfirmasi penggunaan sebagai pedoman pelengkap, bukan dasar memberlakukan seluruh Rv di PA. Peristiwa 9 Juni dalam 07 angka 6 mendahului pedoman 19 Agustus. Belum diperiksa penetapan asli, tahap jawaban atau dasar lokal saat itu. Inferensi bahwa alamat lama mengikat mutlak maupun bahwa semua informasi lama tak bernilai tidak berasal dari teks tersebut.
+
+### Pemeriksaan amar tambahan dan kuasa
+
+Periksa [amar Verzet](../08-Putusan-Verzet.md#mengadili) dan [riwayat mediasi](../08-Putusan-Verzet.md#riwayat-mediasi). Rujukan [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10) mengikuti tanggal pemberlakuan pada catatan sebelumnya. Pasal 1337–1338 dinilai sebagai rujukan yang digunakan putusan, tanpa menyamakan kewajiban pengasuhan dengan transaksi privat biasa.
+
+<a id="hk-021"></a>
+
+### HK-021 — Perdamaian dan iktikad baik
+
+**Siap pakai · r1 · 16 Desember 2026, 06.25 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-021) · [AUD-006](../Audit-Putusan-Verzet.md#aud-006), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-019](../Audit-Putusan-Verzet.md#aud-019)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=5) Pasal 130(1), [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 65 dan 82, [PERMA 1/2016](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download) Pasal 4(1), 4(2) b dan 7.
+
+[Status PERMA](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/detail) berlaku. Pasal 4(1) secara eksplisit menyebut verzet. Ayat (2) b memerlukan pemanggilan patut, sehingga tidak dapat dipakai untuk membuktikan kepatutan itu sendiri. UU PA 82(1) dan (4) serta penjelasan membedakan upaya sidang pertama dan kemungkinan selanjutnya. Pasal 7(2) menempatkan penilaian pada mediator. Bandingkan 02 alasan tidak bermediasi, 08 hlm. 10, 55 dan 59–60. Tidak menisbatkan sanksi mediasi yang tidak disebut hakim.
+
+<a id="hk-022"></a>
+
+### HK-022 — Kesepakatan sebagian di luar gugatan
+
+**Terbatas · r1 · 16 Desember 2026, 06.25 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-022) · [AUD-015](../Audit-Putusan-Verzet.md#aud-015), [AUD-019](../Audit-Putusan-Verzet.md#aud-019)
+
+[PERMA 1/2016](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download#page=20) Pasal 25, 27(1)–(3), 30, 31, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 86(1), [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1337–1338, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=124) hlm. 722–723 (4) c–e.
+
+Pasal 25(2) memakai “penggugat mengubah gugatan”. Buku II mengulangnya dan menyebut persetujuan tergugat setelah jawaban. Jangan menerapkan kalender perubahan perkara biasa secara mekanis pada Verzet. Pasal 86(1) memungkinkan kumulasi penguasaan anak atau gugatan sesudah cerai berkekuatan tetap. Pasal 1337–1338 membahas sebab terlarang, daya ikat persetujuan sah, penarikan dan iktikad baik. Itu tidak menjawab sendiri tata cara memasukkan hasil ke amar. Permintaan kedua pihak pada 08 hlm. 61–62 mendukung kehendak bersama, tetapi belum memastikan perubahan gugatan atau seluruh isi dokumen. Status terbatas karena Pasal 31(1) mensyaratkan kumulasi, sementara transkripsi menyebut tidak ada perbaikan. Jangan menyamakan penolakan Verzet dengan penolakan gugatan cerai.
+
+<a id="hk-023"></a>
+
+### HK-023 — Hadhanah dan akses orang tua
+
+**Siap pakai · r1 · 16 Desember 2026, 06.25 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-023) · [AUD-015](../Audit-Putusan-Verzet.md#aud-015), [AUD-019](../Audit-Putusan-Verzet.md#aud-019)
+
+[UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf#page=15) Pasal 41 a, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2017 angka 4 dan 2025 angka 1, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=221) hlm. 819 huruf k.
+
+[SEMA 1/2017](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-1-tahun-2017/detail) dan [SEMA 1/2025](https://jdih.mahkamahagung.go.id/index.php/legal-product/sema-nomor-1-tahun-2025/detail) tercatat berlaku. Kompilasi menempatkan akses di angka 4 Kamar Agama 2017. Pencabutan melalui gugatan adalah kemungkinan, bukan akibat langsung. Rumusan 2025 merevisi angka 10 tahun 2015. Buku II menghubungkan ketiadaan kesepakatan dengan penetapan hak dan akses. Bedakan jalur ini dari Pasal 25 PERMA. Tidak menetapkan identitas anak atau orang tua yang paling layak.
+
+<a id="hk-024"></a>
+
+### HK-024 — Biaya perlawanan
+
+**Terbatas · r1 · 16 Desember 2026, 06.25 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-024) · [AUD-020](../Audit-Putusan-Verzet.md#aud-020)
+
+[UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 89(1), [PP 5/2019](https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf#page=17) lampiran Peradilan Agama B angka 24, [SK KMA 363/KMA/SK/XII/2022](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SK%20KMA%20NOMOR%20363%20/KMA/SK/XII/2022/1671614998_2022skkma363.pdf#page=54) VII.A.4, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=9) hlm. 607 p dan hlm. 884 (12) o.
+
+[PP 5/2019](https://peraturan.bpk.go.id/Details/101011/pp-no-5-tahun-2019) tercatat berlaku. Angka 24 khusus berbeda dari tarif umum B.1. SK VII.A.4 menyangkut pendaftaran elektronik. Perlu penjelasan pelaksanaan dan rincian transaksi untuk menilai pertemuan dua aturan berbeda tingkat itu. Buku II hlm. 607 menyebut biaya panggilan dan pemberitahuan, berlaku sesudah tanggal pendaftaran. Contoh amar hlm. 884 relevan untuk putusan Desember. Tidak menetapkan perintah pengembalian, status pungutan atau audit rekening.
+
+<a id="hk-025"></a>
+
+### HK-025 — Surat kuasa dan profesi
+
+**Terbatas · r1 · 16 Desember 2026, 06.25 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-025)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4) Pasal 123(1), [SEMA 6/1994](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) angka 1 a dan 2, [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) Pasal 30(1)–(2), [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) hlm. 26–27.
+
+[SEMA 6/1994](https://jdih.mahkamahagung.go.id/index.php/legal-product/sema-no-06-tahun-1994/detail) tercatat berlaku. Perhatikan pengecualian kehadiran sendiri dan cara pemberian kuasa dalam HIR. MK 227/PUU-XXIII/2025 mengenai antara lain Pasal 30(2) diputus tidak dapat diterima 19 Januari 2026, tanpa penetapan substantif atas sahnya kuasa ini. Rujukan [08 hlm. 42](../08-Putusan-Verzet.md#halaman-42) dan hlm. 55. Tidak ada temuan material baru mengenai cacat kuasa. Tidak membuat AUD tersendiri.
