@@ -21,7 +21,7 @@ Pelawan menegaskan tidak ada unggahan Kesimpulan Terlawan, unggahan susulan maup
 
 ## Format entri
 
-Gunakan ID KF-NNN yang tetap. Catat pertanyaan spesifik, dokumen/halaman rujukan, jawaban pengguna (tanggal dan sumber), bukti pendukung, status verifikasi, kaitan AUD/ARG. Status: belum diklarifikasi / telah dijawab / perlu bukti / terverifikasi / tidak relevan. Jangan memulai tanya jawab substantif sebelum perapihan dinyatakan cukup.
+Gunakan ID KF-NNN yang tetap. Catat pertanyaan spesifik, dokumen/halaman rujukan, jawaban pengguna (tanggal dan sumber), bukti pendukung, status verifikasi, kaitan AUD/ARG. Status: belum diklarifikasi / telah dijawab / perlu bukti / terverifikasi / tidak relevan. Ajukan klarifikasi hanya untuk informasi material yang belum dapat diselesaikan melalui pemeriksaan sumber; jangan mengulang pertanyaan yang sudah dijawab.
 
 <a id="catatan-lama-verstek"></a>
 
