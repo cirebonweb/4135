@@ -116,7 +116,7 @@ Untuk membuktikan dalil Terlawan pada Posita Gugatan Angka 1 mengenai adanya ika
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pernikahan 26 November 2010; nomor kutipan akta nikah 566/88/XI/2010. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-1) · [Pencatatan PL/T-1](08-Putusan-Verzet.md#bukti-plt-1).
+**Inti isi lampiran digital:** Duplikat Kutipan Akta Nikah No. 566/88/XI/2010, nomor surat B.0371/Kua. 11.25.03/PW.01/V/2026, mencantumkan KMA RI No. 75 Tahun 2014. Akad: Jumat, 26 November 2010 (20 Dzulhijjah 1431), pukul 07:00. Suami: MACHMUD bin MAMNUN, lahir Cirebon 17 November 1984, wiraswasta, alamat BLOK CURUG RT.02 RW.01 DS. SETU KULON KEC. WERU KAB. CIREBON. Istri: BATROTIN binti MUHYIDIN, lahir Batang 01 November 1985, wiraswasta, alamat DS. WONOSARI KEC. BAWANG KAB. BATANG. Keduanya tercantum berkewarganegaraan Indonesia dan beragama Islam; NIK masing-masing tercantum. Wali nikah: MUHYIDIN, Batang, 60 tahun, Indonesia, Islam, petani, alamat Ds. Wonosari Kec. Bawang Kab. Batang; pilihan wali nasab (hakim dicoret). Mas kawin: “UANG Rp. 500.000 & EMAS 2 GRAM”, tunai (hutang dicoret). Pembacaan dan penandatanganan Sighat Taklik: pilihan Ya (Tidak dicoret). Duplikat bertanggal Batang, 06 Mei 2026, Kepala KUA Kecamatan Bawang; terlihat tanda tangan, cap, dan cap mengetahui/legalisir bertanggal 6-5-2026. Nama pejabat sebagian tertutup cap/tanda tangan. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.01 WIB).** [Sumber PV-1](https://drive.google.com/file/d/1fMT3NqXooSKuG6s_VrwHSSiMtJYavDb2/view). Hasil: Tanggal dan nomor akta sesuai daftar pengajuan; alamat yang tercantum merupakan alamat dalam dokumen nikah, bukan penetapan domisili saat gugatan. Nomor legalisir tulisan tangan sebagian tertutup cap. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-1) · [Pencatatan PL/T-1](08-Putusan-Verzet.md#bukti-plt-1).
 
 `Halaman 5 dari 72 hal.`
 
@@ -172,7 +172,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode tagihan Juli 2015; ID pelanggan PLN 533311069777. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-3) · [Pencatatan PL/T-3](08-Putusan-Verzet.md#bukti-plt-3).
+**Inti isi lampiran digital:** Informasi Tagihan Listrik PT. PLN PERSERO JAWA BARAT & BANTEN, atas nama RIDWAN MACHFUD, alamat “KP FATAHILLAH No.0 RT.000 RW.00 KEDAWUNG”, ID pelanggan 533311069777, rekening Juli 2015, tarif/daya R1/900. Stand lalu tanggal baca 26-05-2015 (LWBP 169590000); stand akhir 25-06-2015 (LWBP 171090000); WBP dan KVARH masing-masing 0. Biaya beban Rp18.000; biaya LWBP Rp67.850; total rupiah pemakaian tenaga listrik Rp85.850; PPJ Rp4.293; biaya WBP, kVArh, diskon TMP/Capping, PPN, biaya lain dan meterai Rp0. Jumlah tagihan Rp90.143 (terbilang sembilan puluh ribu seratus empat puluh tiga rupiah). Kolom tanggal pelunasan kosong. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.01 WIB).** [Sumber PV-3](https://drive.google.com/file/d/1Cg3jd5Ked0gLQUnxIWSBHzp3PKfMmOUp/view). Hasil: ID dan periode sesuai daftar pengajuan. Alamat pada rekening tertulis Kedawung, bukan Dawuan; lampiran merupakan informasi tagihan, tidak mencantumkan tanggal pelunasan atau identitas pembayar. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-3) · [Pencatatan PL/T-3](08-Putusan-Verzet.md#bukti-plt-3).
 
 `Halaman 9 dari 72 hal.`
 
@@ -186,7 +186,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode tagihan Mei 2026; ID pelanggan PLN 533311069777. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-4) · [Pencatatan PL/T-4](08-Putusan-Verzet.md#bukti-plt-4).
+**Inti isi lampiran digital:** Rincian Rekening PT. PLN (Persero), rekening 05-2026 No. 533311069777-0526, ID pelanggan 533311069777, nama RIDWAN MACHFUD, alamat “KP FATAHILLAH 0 RT.000 RW.00 KEDAWUNG”; NPWP seluruhnya nol, NIK pelanggan tercantum, golongan tarif R1M/900 VA, faktor kali meter 1/0. Stand awal 26-03-2026: 37.323; stand akhir 25-04-2026: 37.419; LWBP 96 kWh, tarif Rp1.352/kWh; WBP dan kVArh 0. Rupiah TTL terpakai Rp129.792, kompensasi Rp0, DPP Nilai Lain (11/12) Rp118.976, PPN (12%) Rp14.277, PBJT-TL/PPJ (5%) Rp6.490. Total tagihan dan total yang dibayarkan Rp136.282; subsidi Rp57.305; jatuh tempo 20 Mei 2026; status “LUNAS - (11)”; tanggal bayar 02/05/2026; biaya keterlambatan, meterai lunas, tunggakan sebelumnya dan cicilan Rp0. Grafik info tagihan bulanan dan perkiraan subsidi mencakup Desember 2025–Mei 2026. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.01 WIB).** [Sumber PV-4](https://drive.google.com/file/d/1EnNSMMhp2du_-9Gemx_u9FZNsnZ9bTpB/view). Hasil: ID dan periode sesuai daftar pengajuan serta sama dengan PV-3; alamat rekening tetap tertulis Kedawung. Status dan tanggal pembayaran terlihat, tetapi identitas pembayar tidak tercantum. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-4) · [Pencatatan PL/T-4](08-Putusan-Verzet.md#bukti-plt-4).
 
 `Halaman 10 dari 72 hal.`
 
@@ -200,7 +200,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** ID pelanggan PLN 533311069777; titik lokasi 7GRC+3GR, Dawuan, Kecamatan Tengah Tani. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-5) · [Pencatatan PL/T-5](08-Putusan-Verzet.md#bukti-plt-5).
+**Inti isi lampiran digital:** Tangkapan layar fitur “Cek Padam Sekitar Saya”. Peta menampilkan pin rumah dengan label “ID Pelanggan 533311069777”; panel “Titik Lokasi” menampilkan plus code 7GRC+3GR dan alamat “Unamed Road, Dawuan, Kecamatan Tengah Tani, Kabupaten Cirebon, Jawa Barat 45153” (ejaan sesuai tampilan). Penanda sekitar yang terbaca antara lain Miftahul jannah, Warung Ang Miming, ketan gurih bu onah, Warung Bu Haya dan TPQ MATHLABUL KHULUQ. Tidak terlihat tanggal tangkapan layar atau koordinat lintang/bujur numerik. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.01 WIB).** [Sumber PV-5](https://drive.google.com/file/d/1Sthu2AcYk4PTuTTYIA6kTq0nwUpjPNUt/view). Hasil: ID pelanggan sama dengan PV-3 dan PV-4; titik dan alamat pada tampilan peta sesuai daftar pengajuan, berbeda dengan alamat rekening PLN yang tertulis Kedawung. Pemeriksaan terbatas pada tampilan lampiran, bukan penelusuran lokasi secara independen. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-5) · [Pencatatan PL/T-5](08-Putusan-Verzet.md#bukti-plt-5).
 
 `Halaman 11 dari 72 hal.`
 
