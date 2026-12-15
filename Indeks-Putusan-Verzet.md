@@ -19,14 +19,14 @@ Git blob transkripsi yang menjadi dasar rentang baris: `bc36dc250d86ace5116faa37
 | [Riwayat mediasi](08-Putusan-Verzet.md#riwayat-mediasi) | 10 | 186–192 | — |
 | [Kutipan Replik](08-Putusan-Verzet.md#kutipan-replik) | 10–18 | 217–283 | [04-Replik.md](04-Replik.md#halaman-1) |
 | [Kutipan Duplik](08-Putusan-Verzet.md#kutipan-duplik) | 19–35 | 297–427 | [05-Duplik.md](05-Duplik.md#halaman-1) |
-| [Daftar bukti PL/T-1–37](08-Putusan-Verzet.md#daftar-bukti) | 35–41 | 435–754 | [06-Pembuktian.md](06-Pembuktian.md#halaman-1) |
-| [Penyampaian kesimpulan](08-Putusan-Verzet.md#penyampaian-kesimpulan) | 41 | 761–770 | [07-Kesimpulan.md](07-Kesimpulan.md#halaman-1) |
+| [Daftar bukti PL/T-1–37](08-Putusan-Verzet.md#daftar-bukti) | 35–41 | 435–754 | [06-Pembuktian.md](06-Pembuktian.md#halaman-1); [IS-04](Info-Sidang.md#is-04); [IS-06](Info-Sidang.md#is-06) |
+| [Penyampaian kesimpulan](08-Putusan-Verzet.md#penyampaian-kesimpulan) | 41 | 761–770 | [07-Kesimpulan.md](07-Kesimpulan.md#halaman-1); [IS-07](Info-Sidang.md#is-07) |
 | [Tentang Hukumnya](08-Putusan-Verzet.md#tentang-hukumnya) | 41–63 | 777–1755 | — |
-| [Dalam Eksepsi](08-Putusan-Verzet.md#dalam-eksepsi) | 42–54 | 812–1353 | — |
+| [Dalam Eksepsi](08-Putusan-Verzet.md#dalam-eksepsi) | 42–54 | 812–1353 | [IS-03](Info-Sidang.md#is-03) |
 | [Uraian eksepsi dari Verzet](08-Putusan-Verzet.md#uraian-eksepsi-verzet) | 42–43 | 825–880 | [03-Verzet.md](03-Verzet.md) |
 | [Uraian eksepsi dari Replik](08-Putusan-Verzet.md#uraian-eksepsi-replik) | 43–46 | 881–997 | [04-Replik.md](04-Replik.md) |
 | [Uraian eksepsi dari Duplik](08-Putusan-Verzet.md#uraian-eksepsi-duplik) | 46–48 | 998–1076 | [05-Duplik.md](05-Duplik.md) |
-| [Penilaian PL/T-2 — domisili](08-Putusan-Verzet.md#pertimbangan-plt-2) | 48 | 1083–1093 | — |
+| [Penilaian PL/T-2 — domisili](08-Putusan-Verzet.md#pertimbangan-plt-2) | 48 | 1083–1093 | [IS-07](Info-Sidang.md#is-07) |
 | [Penilaian PL/T-3 dan PL/T-4 — PLN](08-Putusan-Verzet.md#pertimbangan-plt-3-4) | 48–49 | 1094–1115 | — |
 | [Penilaian PL/T-5 — lokasi PLN](08-Putusan-Verzet.md#pertimbangan-plt-5) | 49 | 1116–1130 | — |
 | [Penilaian amplop relaas](08-Putusan-Verzet.md#pertimbangan-plt-6-9-12) | 49 | 1131–1141 | — |
@@ -34,9 +34,9 @@ Git blob transkripsi yang menjadi dasar rentang baris: `bc36dc250d86ace5116faa37
 | [Penilaian WhatsApp relaas](08-Putusan-Verzet.md#pertimbangan-plt-8-11-14) | 50 | 1169–1188 | — |
 | [Keberatan tentang alamat faktual](08-Putusan-Verzet.md#alamat-faktual) | 51–53 | 1223–1293 | — |
 | [Pertimbangan lanjutan domisili dan PLN](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan) | 52–53 | 1266–1293 | — |
-| [Keberatan tentang relaas](08-Putusan-Verzet.md#relaas) | 53–54 | 1294–1354 | — |
-| [Dalam Pokok Perkara](08-Putusan-Verzet.md#dalam-pokok-perkara) | 54–63 | 1355–1755 | — |
-| [Bukti Terlawan dan rujukan Putusan Verstek](08-Putusan-Verzet.md#bukti-terlawan) | 57 | 1463–1473 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md) |
+| [Keberatan tentang relaas](08-Putusan-Verzet.md#relaas) | 53–54 | 1294–1354 | [IS-01](Info-Sidang.md#is-01); [IS-06](Info-Sidang.md#is-06) |
+| [Dalam Pokok Perkara](08-Putusan-Verzet.md#dalam-pokok-perkara) | 54–63 | 1355–1755 | [IS-05](Info-Sidang.md#is-05); [IS-06](Info-Sidang.md#is-06) |
+| [Bukti Terlawan dan rujukan Putusan Verstek](08-Putusan-Verzet.md#bukti-terlawan) | 57 | 1463–1473 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md); [IS-03](Info-Sidang.md#is-03) |
 | [Penilaian akta nikah](08-Putusan-Verzet.md#pertimbangan-plt-1) | 57 | 1479–1488 | — |
 | [Penilaian pembayaran tagihan](08-Putusan-Verzet.md#pertimbangan-plt-15-19) | 57–58 | 1489–1512 | — |
 | [Penilaian belanja keluarga](08-Putusan-Verzet.md#pertimbangan-plt-20-25) | 58 | 1513–1528 | — |

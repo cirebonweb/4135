@@ -21,7 +21,7 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 - [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
 - [Indeks-Duplikasi.md](Indeks-Duplikasi.md): pemetaan kutipan ekuivalen, lokasi sumber dan arsip.
-- [Info-Sidang.md](Info-Sidang.md): kronologi dan tenggat banding; keterangan tambahan harus diperiksa statusnya.
+- [Info-Sidang.md](Info-Sidang.md): catatan kejadian persidangan dari Pelawan yang berkaitan langsung dengan Putusan Verzet, termasuk dialog, pemeriksaan bukti, saksi, unggahan Kesimpulan dan catatan tenggat. Bukan BAS atau fakta yang otomatis terbukti; gunakan sebagai pembanding sesuai isu. Pertanyaan/verifikasi yang belum selesai dirujuk ke Klarifikasi-Fakta.
 - [File-Bukti.md](File-Bukti.md): bukti pendukung.
 - [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md): register pertanyaan dan jawaban pengguna; bukan otomatis fakta persidangan yang terbukti.
 

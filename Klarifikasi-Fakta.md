@@ -9,6 +9,13 @@
 | KF-001 | Tanggal surat gugatan dan pendaftaran (18/22/12 Juni 2026) | [Gugatan](01-Gugatan.md#halaman-1), [Verstek](02-Putusan-Verstek.md#halaman-2), [Replik](04-Replik.md#pokok-replik) | Belum diklarifikasi |
 | KF-002 | Variasi tanggal, jam, dan kode bukti | [Catatan integritas indeks putusan](Indeks-Putusan-Verzet.md) | Perlu pemeriksaan sumber apabila relevan |
 | KF-003 | Perbedaan penulisan nama dalam kutipan amar Verstek | [Amar Verstek](02-Putusan-Verstek.md#mengadili), [kutipan dalam Putusan Verzet](08-Putusan-Verzet.md#kutipan-amar-verstek) | Belum diverifikasi terhadap PDF |
+| KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Keterangan pengguna tersedia; perlu verifikasi SIP/BAS/berkas |
+
+<a id="kf-004"></a>
+
+### KF-004 — Kesimpulan Terlawan
+
+Keterangan dan lokasi pertentangan dicatat satu kali pada [IS-07](Info-Sidang.md#is-07). Verifikasi kemudian apakah ada unggahan Kesimpulan, dokumen yang dapat diakses, atau penyampaian melalui jalur lain. Periksa riwayat SIP/e-Court, BAS, serta salinan yang dirujuk jika tersedia. Belum ada kesimpulan hukum.
 
 ## Format entri
 

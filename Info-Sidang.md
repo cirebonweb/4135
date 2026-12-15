@@ -1,53 +1,147 @@
-### Ringkasan Kronologi & Fakta Persidangan (Perkara No. 4135/Pdt.G/2026/PA.Sbr)
+# Catatan Kejadian Persidangan — Perkara 4135
 
-**Para Pihak & Kuasa:**
-* **Penggugat Asal / Terlawan:** Batrotin binti Muhyidin (Beti), didampingi Kuasa Hukum Samsul Komar, S.H. (Surat Kuasa 17 Juni 2026; diperbarui 15 September 2026 untuk tahap Verzet).
-* **Tergugat Asal / Pelawan:** Machmud bin Mamnun (Prinsipal Mandiri tanpa Advokat).
-* **Kronologi Pendaftaran & Tenggat:**
-  * 23 April 2026: Beti mendaftarkan Cerai Gugat di PA Batang (No. 623/Pdt.G/2026/PA.Btg), kemudian dicabut.
-  * 22 Mei 2026: Machmud mendaftarkan Permohonan Cerai Talak di PA Sumber (No. 3436/Pdt.G/2026/PA.Sbr), dicabut pada 09 Juni 2026.
-  * 21/22 Juni 2026: Beti mendaftarkan Cerai Gugat di PA Sumber (No. 4135/Pdt.G/2026/PA.Sbr).
-  * 20 Juli 2026: Putusan Verstek dijatuhkan (pemberitahuan isi putusan diterima keluarga 22 Juli 2026).
-  * 03 Agustus 2026: Pendaftaran Verzet & aktivasi akun *e-Court* Pelawan.
-  * 14 Desember 2026: Putusan Verzet dibacakan (Perlawanan ditolak / mempertahankan Verstek).
-  * **28 Desember 2026:** Batas akhir pengajuan upaya hukum Banding (14 hari kalender sejak 14 Desember 2026, PERMA No. 7 Tahun 2022).
+**Fungsi:** sumber pembanding mengenai kejadian persidangan yang dialami atau dicatat Pelawan, khususnya yang disebut, diringkas, atau berkaitan langsung dengan [08-Putusan-Verzet.md](08-Putusan-Verzet.md). Bukan berita acara persidangan (BAS), bukan teks putusan, dan bukan hasil audit hukum.
 
----
+**Status sumber:** kecuali diberi label lain, keterangan kejadian di bawah berasal dari catatan lama Pelawan. Belum diverifikasi secara independen terhadap BAS, riwayat SIP/e-Court, rekaman, atau dokumen asli. Keterangan tambahan 15 Desember 2026 berasal dari pengguna dalam percakapan proyek. Rujukan putusan menunjukkan bagian yang perlu diperbandingkan, bukan pembenaran otomatis atas keterangan mana pun. [Arsip catatan sebelum perapihan](https://github.com/cirebonweb/4135/blob/9a28acb41dcdf0bb3248457cad870bc36f2a54bf/Info-Sidang.md).
 
-#### A. Tahap Verstek (2026)
+## Navigasi berdasarkan kejadian
 
-1. **Sidang 1 — Senin, 06 Juli 2026 (Ruang Sidang 4):** Penggugat & Kuasa hadir; Tergugat tidak hadir (kurang sehat, tanpa surat dokter). Ditunda untuk pemanggilan kedua.
-2. **Sidang 2 — Senin, 20 Juli 2026 (Ruang Sidang 4):** Tergugat datang ke gedung PA Sumber sekitar pukul 09.00 WIB, namun tertahan miskomunikasi alur antrean petugas pelayanan hingga perkara terlanjur diputus **Verstek** (mengabulkan gugatan cerai dengan dasar Pasal 19 huruf b PP No. 9/1975 *jo.* Pasal 116 huruf b KHI).
+| ID | Tanggal / agenda | Fokus | Catatan |
+|---|---|---|---|
+| IS-01 | 06 dan 20 Juli 2026 | Ketidakhadiran dan kehadiran di gedung pengadilan | [Verstek](#is-01) |
+| IS-02 | 14 Agustus–12 Oktober 2026 | Verzet, kuasa, mediasi dan jawaban tertulis | [Tahap awal Verzet](#is-02) |
+| IS-03 | 19 Oktober 2026 | Eksepsi lisan, saksi dan bukti Terlawan | [Pemeriksaan 19 Oktober](#is-03) |
+| IS-04 | 26 Oktober 2026 | Penolakan teknis bukti dan kesempatan pembuktian | [Pemeriksaan 26 Oktober](#is-04) |
+| IS-05 | 16 November 2026 | Rujuk dan tidak menghadirkan saksi | [Saksi dan rujuk](#is-05) |
+| IS-06 | 16 November 2026 | Pemeriksaan PV-1–37 dan dialog | [Pemeriksaan alat bukti](#is-06) |
+| IS-07 | 23 November 2026 | Kesimpulan Pelawan dan Terlawan | [Kesimpulan](#is-07) |
+| IS-08 | 14 Desember 2026 | Pengucapan putusan dan catatan tenggat | [Putusan](#is-08) |
 
----
+<a id="kronologi-awal"></a>
 
-#### B. Tahap Verzet (2026)
+## Kronologi awal dan para pihak
 
-3. **Sidang 3 — Jumat, 14 Agustus 2026 (Sidang Terpadu Kec. Greged):** Sidang pertama Verzet; Pelawan hadir dan menyerahkan 5 rangkap revisi perbaikan penomoran posita Verzet. Ditunda memanggil Terlawan.
-4. **Sidang 4 — Senin, 31 Agustus 2026 (Ruang Sidang 4):** Semua pihak hadir; agenda Mediasi (dilanjutkan Mediasi ke-2 pada Senin, 07 September 2026).
-5. **Sidang 5 — Senin, 28 September 2026 (Ruang Sidang 4):** Pemeriksaan hasil mediasi dan penetapan jadwal *e-Litigasi* (Replik 05 Okt, Duplik 12 Okt, Pembuktian 19 Okt).
-6. **Sidang 6 — Senin, 05 Oktober 2026 (*e-Court*):** Penyampaian Replik Terlawan.
-7. **Sidang 7 — Senin, 12 Oktober 2026 (*e-Court*):** Penyampaian Duplik Pelawan (memuat Eksepsi alamat faktual & cacat *relaas*).
-8. **Sidang 8 — Senin, 19 Oktober 2026 (Ruang Sidang 4 | Antrean 12/54):**
-   * **Penolakan Eksepsi Lisan:** Ketua Majelis menegaskan berulang kali *"Tidak ada yang namanya eksepsi"* dalam pemeriksaan Verzet.
-   * **Pemeriksaan Saksi & Bukti Terlawan:** Saksi Nuryanti hadir di ruang tunggu (Tabahul Akla absen), namun Hakim hanya meminta Pelawan menanggapi keterangan saksi dalam Putusan Verstek tanpa pemeriksaan ulang/konfrontasi. Hakim memperlihatkan asli P-1 (SKDS Desa Tuk) dan P-2 (Buku Nikah) yang hanya bermeterai tanpa cap *nazegelen*.
-   * **Arahan Pembuktian:** Hakim memerintahkan Pelawan memperbaiki pemateraian/*nazegelen* bukti serta menghadirkan 2 saksi (1 keluarga, 1 pihak luar).
-9. **Sidang 9 — Senin, 26 Oktober 2026 (Ruang Sidang 4 | Antrean 6/53):**
-   * **Penolakan Teknis Bukti:** 4 jilid bukti awal Pelawan ditolak karena meterai hanya ditempel pada daftar pengantar, bukan per dokumen lampiran.
-   * **Catatan Dialog Penting:** Samsul berargumen bukti transfer harus sesuai periode gugatan (2019–2023); Beti menyangkal penggunaan kartu kredit tahun 2019 (*"Kapan saya pakai kartu kredit?!"*).
-   * **Perpanjangan Terakhir:** Diberi waktu 21 hari (ditolak keberatan "kelamaan" oleh Samsul karena Hakim cuti) sebagai kesempatan terakhir memperbaiki bukti dan menghadirkan saksi.
-10. **Sidang 10 — Senin, 16 November 2026 (Ruang Sidang 4 | Antrean 2/48):**
-    * **Upaya Rujuk:** Terlawan menolak saran rujuk Hakim dengan alasan *"sudah pernah memberikan kesempatan namun tidak digunakan"* (Hakim tidak menggali maksud pernyataan ini).
-    * **Saksi Pelawan:** Pelawan tidak menghadirkan saksi karena peristiwa 2019/2023 sudah lama dan mengira saksi harus menerangkan pokok perkara. Hakim menegaskan saksi *relaas* (orang tua/adik) sebenarnya boleh diajukan, namun menolak penundaan lagi atas keberatan Samsul karena tenggang waktu 21 hari sudah diberikan.
-    * **Pola Pemeriksaan Bukti PV-1 s.d. PV-37:** Berlangsung sangat cepat; Hakim hanya mencocokkan fisik lampiran dan menyatakan uraian dalam Daftar Alat Bukti (DAB) akan dibaca sendiri nanti.
-    * **Respons & Sikap Hakim per Kategori Bukti:**
-      * *Domisili (PV-1 s.d. PV-5):* Koordinat PLN Mobile (PV-5) diperiksa teliti di ponsel Pelawan.
-      * *Relaas (PV-6 s.d. PV-14):* Hakim hanya melihat tangkapan layar WA dan berpandangan *"yang terpenting panggilan tersebut pada intinya diterima dan diketahui"*. Terkait 20 Juli 2026, Hakim mengambil jalan tengah menganggap Pelawan terlambat hadir dan memotong bantahan soal miskomunikasi petugas maupun permintaan cek CCTV.
-      * *Nafkah & Kartu Kredit (PV-15 s.d. PV-19):* Hakim menilai kartu kredit dipegang Pelawan sehingga peruntukan untuk istri kurang jelas dan utilitas dianggap pengeluaran bersama. Soal nafkah tunai 2019–2023, Hakim berkomentar: *"Iya sih, tunai tidak dapat dibuktikan, tapi minimal ada satu atau dua."*
-      * *Shopee (PV-20 s.d. PV-25):* Beti mempertanyakan *"Vitamin yang mana dulu, Pak?"* dan diminta Hakim menanggapi dalam Kesimpulan.
-      * *Video 2020 (PV-26 & PV-27):* Sidang diskors agar Pelawan menyalin video ke *flashdisk* bermeterai/*nazegelen* sebelum pukul 11.00 WIB. Video diputar beberapa detik di laptop Hakim di hadapan Pelawan dan Terlawan (tanpa Samsul), lalu *flashdisk* disita sebagai berkas.
-      * *Rapor & Foto 2024 (PV-28 s.d. PV-32):* Terlawan dan Samsul diam saja saat bukti tanda tangan rapor Desember 2023 dan foto Februari 2024 dicocokkan.
-      * *Silaturahmi Mei 2026 (PV-33 s.d. PV-37):* Samsul memancing pertanyaan *"Berarti ini sudah pisah rumah ya?"* dan dijawab *"Iya"* oleh Pelawan sebelum sempat menjelaskan konteks waktunya karena langsung dipotong Hakim.
-11. **Sidang 11 — Senin, 23 November 2026 (*e-Court*):** Penyampaian Kesimpulan para pihak.
-12. **Sidang 12 — Akhir November / Awal Desember 2026:** Musyawarah Majelis Hakim.
-13. **Sidang 13 — Senin, 14 Desember 2026 (*e-Court*):** Pembacaan Putusan Verzet (Amar 1–6: menerima verzet secara formil, menyatakan perlawanan tidak benar/*kwaad opposant*, mempertahankan Putusan Verstek, serta menetapkan hak hadhanah dua anak laki-laki kepada Terlawan).
+Pelawan/Tergugat asal: Machmud bin Mamnun, prinsipal mandiri tanpa advokat. Terlawan/Penggugat asal: Batrotin binti Muhyidin (Beti), dengan kuasa Samsul Komar, S.H. Rujuk [identitas putusan](08-Putusan-Verzet.md#identitas-para-pihak).
+
+Catatan lama: 23 April 2026 Beti mendaftarkan cerai gugat No. 623/Pdt.G/2026/PA.Btg di PA Batang, kemudian dicabut; 22 Mei 2026 Machmud mendaftarkan cerai talak No. 3436/Pdt.G/2026/PA.Sbr, dicabut 09 Juni 2026; 21/22 Juni 2026 pendaftaran perkara 4135. Perbedaan tanggal surat/pendaftaran tetap dirujuk ke [KF-001 dalam register klarifikasi](Klarifikasi-Fakta.md). Catatan lama mencatat pemberitahuan isi putusan Verstek diterima keluarga 22 Juli 2026 dan pendaftaran Verzet/aktivasi e-Court Pelawan 03 Agustus 2026. Lihat [PV-12–14](06-Pembuktian.md#pv-12) dan [Putusan Verzet hal. 9](08-Putusan-Verzet.md#halaman-9).
+
+<a id="is-01"></a>
+
+## IS-01 — Tahap Verstek: 06 dan 20 Juli 2026
+
+**Catatan Pelawan:**
+
+- 06 Juli, sidang 1, ruang 4: Penggugat dan kuasa hadir; Pelawan tidak hadir karena kurang sehat, tanpa surat dokter. Sidang ditunda untuk pemanggilan kedua.
+- 20 Juli, sidang 2, ruang 4: Pelawan datang ke gedung PA Sumber sekitar pukul 09.00 WIB, namun menurut catatannya terjadi miskomunikasi alur antrean petugas pelayanan sampai perkara diputus Verstek. Kedatangan ke gedung dibedakan dari kehadiran di ruang persidangan.
+
+**Rujukan:** [Verzet, alasan perlawanan](03-Verzet.md#alasan-verzet); [Duplik, eksepsi](05-Duplik.md#dalam-eksepsi); [Putusan Verzet, hal. 53–54 tentang relaas](08-Putusan-Verzet.md#relaas); [amar Verstek](02-Putusan-Verstek.md#mengadili). Putusan Verzet mencatat kedatangan sekitar pukul 09.00 WIB sebagai uraian keberatan Pelawan dan mempertimbangkan pengetahuan atas jadwal sidang. Jangan menyamakan pengetahuan jadwal dengan penerimaan relaas atau kehadiran di ruang sidang tanpa pemeriksaan.
+
+<a id="is-02"></a>
+
+## IS-02 — Tahap awal Verzet: 14 Agustus–12 Oktober 2026
+
+**Catatan Pelawan:**
+
+- 14 Agustus, sidang 3 (sidang terpadu Kecamatan Greged): Pelawan hadir dan menyerahkan lima rangkap revisi perbaikan penomoran posita Verzet; sidang ditunda untuk memanggil Terlawan.
+- 31 Agustus, sidang 4 (ruang 4): semua pihak hadir; mediasi dilanjutkan 07 September.
+- Catatan lama menyebut surat kuasa awal 17 Juni 2026 dan pembaruan untuk Verzet 15 September 2026. Putusan Verzet hal. 9 menyebut register kuasa 09 September 2026, sejak sidang kedua Terlawan memberikan kuasa khusus. Belum diketahui hubungan tanggal pembaruan dan register; jangan langsung menyatakan bertentangan.
+- 28 September, sidang 5 (ruang 4): pemeriksaan hasil mediasi dan penetapan jadwal e-Litigasi (Replik 05 Oktober, Duplik 12 Oktober, pembuktian 19 Oktober).
+- 05 Oktober, sidang 6: Replik Terlawan; 12 Oktober, sidang 7: Duplik Pelawan.
+
+**Rujukan:** [Putusan Verzet hal. 8–9](08-Putusan-Verzet.md#halaman-8), [riwayat mediasi hal. 10](08-Putusan-Verzet.md#riwayat-mediasi), [Replik](04-Replik.md), [Duplik](05-Duplik.md), [kesepakatan mediasi hal. 60–63](08-Putusan-Verzet.md#kesepakatan-mediasi). Tanggal agenda merupakan catatan lama; BAS belum diperiksa.
+
+<a id="is-03"></a>
+
+## IS-03 — 19 Oktober 2026: eksepsi, saksi dan bukti Terlawan
+
+Sidang 8, ruang 4, antrean 12/54.
+
+**Catatan Pelawan:**
+
+- Ketua Majelis berulang kali menyatakan "Tidak ada yang namanya eksepsi" dalam pemeriksaan Verzet.
+- Nuryanti hadir di ruang tunggu; Tabahul Akla tidak hadir. Menurut Pelawan, hakim hanya meminta Pelawan menanggapi keterangan saksi dalam Putusan Verstek, tanpa pemeriksaan ulang atau konfrontasi.
+- Hakim memperlihatkan asli P-1 (SKDS Desa Tuk) dan P-2 (Buku Nikah). Catatan lama menyebut dokumen yang diperlihatkan hanya bermeterai tanpa cap nazegelen. Belum diperjelas apakah yang dimaksud dokumen asli, fotokopi yang diajukan, atau keduanya; jangan mengubah catatan ini menjadi kesimpulan tentang keabsahan bukti.
+- Hakim memerintahkan Pelawan memperbaiki pemeteraian/nazegelen bukti serta menghadirkan dua saksi (satu keluarga, satu pihak luar).
+
+**Rujukan putusan:**
+
+- [Dalam Eksepsi, hal. 42](08-Putusan-Verzet.md#dalam-eksepsi): majelis menyatakan surat perlawanan harus dimaknai sebagai dalam eksepsi dan menyebut Duplik.
+- [Hal. 35, pencukupan bukti Terlawan](08-Putusan-Verzet.md#halaman-35): putusan mencatat Terlawan mencukupkan bukti perkara asal dan Pelawan membenarkannya. Makna, ruang lingkup, dan konteks pembenaran belum diklarifikasi.
+- [Bukti Terlawan, hal. 57](08-Putusan-Verzet.md#bukti-terlawan): bukti P-1, P-2 dan dua saksi dirujuk ke pertimbangan Verstek. [Bukti surat](02-Putusan-Verstek.md#alat-bukti), [saksi](02-Putusan-Verstek.md#saksi), [transkripsi P-1](File-Bukti.md#p-1-transkripsi).
+
+<a id="is-04"></a>
+
+## IS-04 — 26 Oktober 2026: kesempatan memperbaiki bukti
+
+Sidang 9, ruang 4, antrean 6/53.
+
+**Catatan Pelawan:**
+
+- Empat jilid bukti awal tidak diterima karena meterai ditempel pada daftar pengantar, bukan pada setiap dokumen lampiran.
+- Samsul berargumen bukti transfer harus sesuai periode gugatan 2019–2023. Beti mempertanyakan penggunaan kartu kredit tahun 2019: "Kapan saya pakai kartu kredit?!"
+- Hakim memberikan waktu 21 hari sebagai kesempatan terakhir memperbaiki bukti dan menghadirkan saksi. Catatan lama menyebut keberatan Samsul bahwa waktu tersebut "kelamaan", dengan keterangan hakim cuti. Konteks dialog dan jadwal perlu dipastikan bila material.
+
+**Rujukan:** [Putusan Verzet hal. 41](08-Putusan-Verzet.md#halaman-41) menyatakan Pelawan telah diberi waktu dan kesempatan yang cukup mengajukan bukti lain namun tidak memanfaatkannya secara maksimal; [hal. 59–60](08-Putusan-Verzet.md#halaman-59) membahas kesempatan menghadirkan saksi.
+
+<a id="is-05"></a>
+
+## IS-05 — 16 November 2026: tawaran rujuk dan saksi Pelawan
+
+Sidang 10, ruang 4, antrean 2/48.
+
+**Catatan Pelawan:**
+
+- Hakim menyarankan rujuk kepada Terlawan. Terlawan menolak dengan alasan "sudah pernah memberikan kesempatan namun tidak digunakan". Menurut Pelawan, hakim tidak menggali maksud pernyataan itu.
+- Pelawan tidak menghadirkan saksi. Alasan yang dicatat: peristiwa 2019/2023 sudah lama dan Pelawan mengira saksi harus menerangkan pokok perkara.
+- Hakim menjelaskan bahwa saksi relaas (orang tua/adik Pelawan) sebenarnya boleh dihadirkan, tetapi penundaan lagi tidak diberikan setelah keberatan Samsul karena kesempatan 21 hari telah diberikan.
+
+**Rujukan putusan:** [hal. 9–10, usaha damai](08-Putusan-Verzet.md#halaman-9); [hal. 59–60](08-Putusan-Verzet.md#halaman-59), terutama baris 1578–1580 dan 1594–1621. Putusan mencatat Pelawan tidak menghadirkan saksi meskipun diberi kesempatan, kemudian mengaitkannya dengan keseriusan keinginan untuk rukun kembali. Alasan ketidakhadiran saksi dan konteks tawaran rujuk menurut catatan Pelawan harus tetap dibedakan dari penilaian hakim.
+
+<a id="is-06"></a>
+
+## IS-06 — 16 November 2026: pemeriksaan PV-1–37
+
+**Catatan Pelawan:** pemeriksaan berlangsung sangat cepat; hakim mencocokkan fisik lampiran dan menyatakan uraian Daftar Alat Bukti (DAB) akan dibaca sendiri kemudian. Rujuk [daftar bukti dalam putusan, hal. 35–41](08-Putusan-Verzet.md#daftar-bukti) dan [indeks pemetaan PV–PL/T](Indeks-Putusan-Verzet.md). Berikut catatan proses/dialog, bukan kesimpulan tentang kekuatan pembuktian.
+
+| Kelompok bukti | Kejadian menurut catatan Pelawan | Pertimbangan terkait dalam putusan |
+|---|---|---|
+| [PV-1–5](06-Pembuktian.md#pv-1) | Koordinat PLN Mobile PV-5 diperiksa teliti di ponsel Pelawan. | [PL/T-5, hal. 49](08-Putusan-Verzet.md#pertimbangan-plt-5); [PL/T-1, hal. 57](08-Putusan-Verzet.md#pertimbangan-plt-1) |
+| [PV-6–14](06-Pembuktian.md#pv-6) | Hakim hanya melihat tangkapan layar WA dan berpandangan "yang terpenting panggilan tersebut pada intinya diterima dan diketahui". Terkait 20 Juli, menurut Pelawan hakim menganggapnya terlambat hadir dan memotong bantahan soal miskomunikasi petugas maupun permintaan cek CCTV. | [Relaas, hal. 53–54](08-Putusan-Verzet.md#relaas); [penilaian WhatsApp, hal. 50](08-Putusan-Verzet.md#pertimbangan-plt-8-11-14) |
+| [PV-15–19](06-Pembuktian.md#pv-15) | Hakim menilai kartu kredit dipegang Pelawan sehingga peruntukan untuk istri kurang jelas; utilitas dianggap pengeluaran bersama. Soal nafkah tunai 2019–2023 hakim berkomentar "Iya sih, tunai tidak dapat dibuktikan, tapi minimal ada satu atau dua." | [PL/T-15–19, hal. 57–58](08-Putusan-Verzet.md#pertimbangan-plt-15-19) |
+| [PV-20–25](06-Pembuktian.md#pv-20) | Beti bertanya "Vitamin yang mana dulu, Pak?" dan diminta hakim menanggapi dalam Kesimpulan. | [PL/T-20–25, hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-20-25); [IS-07](#is-07) |
+| [PV-26–27](06-Pembuktian.md#pv-26) | Sidang diskors agar Pelawan menyalin video ke flashdisk bermeterai/nazegelen sebelum pukul 11.00 WIB. Video diputar beberapa detik di laptop hakim di hadapan Pelawan dan Terlawan (tanpa Samsul); flashdisk kemudian ditahan sebagai berkas menurut catatan lama (disebut "disita"). | [PL/T-26–27, hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-26-27) |
+| [PV-28–32](06-Pembuktian.md#pv-28) | Terlawan dan Samsul diam saat bukti tanda tangan rapor Desember 2023 dan foto Februari 2024 dicocokkan. | [PL/T-28–32, hal. 58–59](08-Putusan-Verzet.md#pertimbangan-plt-28-32) |
+| [PV-33–37](06-Pembuktian.md#pv-33) | Samsul bertanya "Berarti ini sudah pisah rumah ya?" dan Pelawan menjawab "Iya", sebelum sempat menjelaskan konteks waktunya karena menurut Pelawan langsung dipotong hakim. | [PL/T-33–37, hal. 59](08-Putusan-Verzet.md#pertimbangan-plt-33-37); [penilaian keseluruhan, hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan) |
+
+Jangan memperluas jawaban "Iya" menjadi pengakuan mengenai tanggal awal pisah rumah, dan jangan mengubah catatan dialog atau diamnya pihak lain menjadi pengakuan hukum. Konteks dan bukti pendukung perlu diperiksa jika relevan.
+
+<a id="is-07"></a>
+
+## IS-07 — 23 November 2026: penyampaian Kesimpulan
+
+Sidang 11 (e-Court).
+
+**Catatan Pelawan:** Pelawan menyampaikan Kesimpulan sebagaimana [07-Kesimpulan.md](07-Kesimpulan.md).
+
+**Keterangan tambahan pengguna, 15 Desember 2026:** Samsul tidak mengunggah Kesimpulan. Ini memperbarui catatan lama yang hanya menyatakan "Penyampaian Kesimpulan para pihak" dan tidak merinci unggahan masing-masing. Belum ada riwayat unggahan SIP/e-Court, BAS, atau salinan Kesimpulan Terlawan yang diperiksa untuk memverifikasi keterangan ini.
+
+**Pencatatan dalam Putusan Verzet:**
+
+- [Hal. 41, baris 768–770](08-Putusan-Verzet.md#penyampaian-kesimpulan): putusan menyatakan Terlawan menyampaikan Kesimpulan tertulis bertanggal 23 November 2026 yang diunggah ke SIP pada sidang e-Litigasi tanggal 23 November 2026.
+- [Hal. 48, baris 1083–1093](08-Putusan-Verzet.md#pertimbangan-plt-2): dalam penilaian PL/T-2, putusan secara khusus merujuk bantahan Terlawan dalam "kesimpulan halaman 6" tentang frasa "bukan penduduk desa kami (Dawuan)".
+
+**Status:** perbedaan keterangan material untuk pemeriksaan berikutnya, belum terverifikasi; [KF-004](Klarifikasi-Fakta.md#kf-004). Perlu membedakan tidak mengunggah, tidak terlihat oleh Pelawan, penyampaian melalui jalur lain, dan ada/tidaknya dokumen dalam berkas. Jangan menyatakan dokumen tersebut tidak pernah ada atau menarik kesimpulan pelanggaran hukum sebelum pemeriksaan.
+
+<a id="is-08"></a>
+
+## IS-08 — 14 Desember 2026: pengucapan Putusan Verzet dan tenggat
+
+Sidang 13 (e-Court) dalam catatan lama. Putusan mencatat permusyawaratan, pengucapan, dan penyampaian melalui SIP tanggal 14 Desember 2026. Untuk isi amar gunakan [Putusan Verzet hal. 63–64](08-Putusan-Verzet.md#mengadili), bukan ringkasan ulang. [Penutup putusan](08-Putusan-Verzet.md#penutup-putusan).
+
+Catatan lama menyebut sidang 12 pada akhir November/awal Desember sebagai musyawarah. Tanggal pasti dan dasar penamaan agenda tersebut belum tersedia; jangan menganggapnya sebagai tanggal musyawarah resmi yang berbeda dari tanggal dalam putusan.
+
+**Catatan administratif tenggat:** catatan lama menetapkan 28 Desember 2026 sebagai batas banding (14 hari kalender sejak 14 Desember 2026; menyebut PERMA No. 7 Tahun 2022). Pertahankan sebagai tenggat kerja yang perlu dikonfirmasi berdasarkan pemberitahuan resmi dan aturan yang berlaku; belum diverifikasi secara hukum pada tahap perapihan ini. Jangan menunda pengajuan berdasarkan catatan yang belum diverifikasi.
+
+## Pemeliharaan catatan
+
+Tambahkan atau koreksi hanya kejadian yang relevan terhadap objek audit. Catat tanggal, pihak yang hadir/berbicara, sumber informasi dan rujukan halaman/anchor putusan. Pertahankan versi lama melalui Git. Pertanyaan yang belum terjawab masuk register KF; hasil penilaian hukum masuk register AUD setelah tahap audit diizinkan. Tidak perlu menyalin ulang seluruh dalil, bukti atau pertimbangan.
