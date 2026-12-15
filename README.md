@@ -4,16 +4,18 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 ## Dokumen perkara
 
+**Objek utama audit: [08-Putusan-Verzet.md](08-Putusan-Verzet.md).** Audit berangkat dari pertimbangan dan amar Putusan Verzet. Dokumen 01–07 merupakan sumber pembanding dan pendukung yang ditelusuri sesuai isu, bukan rangkaian bacaan wajib dari awal hingga akhir. Prioritas ini menentukan fokus pemeriksaan, bukan anggapan bahwa isi putusan selalu benar.
+
 | No. | Dokumen | Fungsi |
 |---:|---|---|
 | 1 | [01-Gugatan.md](01-Gugatan.md) | Gugatan sumber |
-| 2 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | Putusan awal (versi rujukan) |
+| 2 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | Putusan terdahulu — sumber pembanding dan riwayat perkara |
 | 3 | [03-Verzet.md](03-Verzet.md) | Dalil perlawanan |
 | 4 | [04-Replik.md](04-Replik.md) | Tanggapan |
 | 5 | [05-Duplik.md](05-Duplik.md) | Bantahan lanjutan |
 | 6 | [06-Pembuktian.md](06-Pembuktian.md) | Alat bukti |
 | 7 | [07-Kesimpulan.md](07-Kesimpulan.md) | Kesimpulan Pelawan |
-| 8 | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | Pusat audit (versi rujukan) |
+| 8 | **[08-Putusan-Verzet.md](08-Putusan-Verzet.md)** | **Dokumen utama dan objek audit; pertimbangan serta amar** |
 
 ## Navigasi dan informasi pendukung
 
@@ -28,7 +30,7 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 | Tahap | Titik awal |
 |---|---|
 | Perapihan | README, indeks, dokumen sumber |
-| Audit | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) |
+| Audit | [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md) untuk navigasi → [08-Putusan-Verzet.md](08-Putusan-Verzet.md) sebagai objek utama → dokumen pembanding sesuai isu → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) sebagai register temuan |
 | Klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
 | Seleksi dan validasi | [Kerangka-Memori-Banding.md](Kerangka-Memori-Banding.md) |
 | Naskah akhir | Kerangka yang telah divalidasi; `Memori-Banding.md` baru dibuat setelah persetujuan |
@@ -45,4 +47,4 @@ Saat mengaudit satu isu, mulai dari pertimbangan terkait dalam indeks putusan, l
 
 ## Integritas dan arsip
 
-Versi aktif 02 dan 08 adalah versi kerja audit, bukan transkripsi verbatim. [Arsip lengkap pra-deduplikasi](https://github.com/cirebonweb/4135/tree/arsip-transkripsi-lengkap) pada [commit tetap `0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5`](https://github.com/cirebonweb/4135/commit/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5) mempertahankan teks lama. PDF asli tetap sumber otoritatif untuk verifikasi hukum bila tersedia; tidak diperlukan untuk pembacaan rutin. Anchor halaman dan penomoran asli dipertahankan; bila teks berubah, perbarui indeks rentang baris dan identitas blob bersamaan. Jangan melakukan koreksi diam-diam terhadap typo/perbedaan material.
+Versi aktif 02 dan 08 sama-sama menggunakan deduplikasi kutipan, tetapi berbeda fungsi: 02 merupakan dokumen pembanding, sedangkan 08 merupakan objek utama audit. Keduanya bukan transkripsi verbatim pada bagian kutipan yang diganti rujukan. [Arsip lengkap pra-deduplikasi](https://github.com/cirebonweb/4135/tree/arsip-transkripsi-lengkap) pada [commit tetap `0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5`](https://github.com/cirebonweb/4135/commit/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5) mempertahankan teks lama. PDF asli tetap sumber otoritatif untuk verifikasi hukum bila tersedia; tidak diperlukan untuk pembacaan rutin. Anchor halaman dan penomoran asli dipertahankan; bila teks berubah, perbarui indeks rentang baris dan identitas blob bersamaan. Jangan melakukan koreksi diam-diam terhadap typo/perbedaan material.
