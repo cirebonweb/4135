@@ -35,7 +35,7 @@ di Sumber
   - [PV-15 CC eBilling Mandiri Hypermart Periode Agustus 2020](#halaman-31) — 31
   - [PV-16 CC eBilling Mandiri Hypermart Periode Juni 2021](#halaman-34) — 34
 
-Hal. 1 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 1 dari 72 hal.`
 
 ---
 
@@ -68,7 +68,7 @@ Hal. 1 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 
 Demikian Daftar Alat Bukti ini saya ajukan sebagai wujud upaya maksimal saya dalam mencari dan menyampaikan kebenaran materiil. Saya menyerahkan sepenuhnya kepada kebijaksanaan Majelis Hakim untuk mempertimbangkan bukti-bukti ini dalam memeriksa dan memberikan putusan yang seadil-adilnya.
 
-Hal. 2 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 2 dari 72 hal.`
 
 ---
 
@@ -88,7 +88,7 @@ Keterangan:
 
 QR Code ini disediakan sebagai sarana bantu bagi Majelis Hakim untuk menelusuri arsip digital dengan kualitas resolusi tinggi dari alat bukti yang telah diserahkan.
 
-Hal. 3 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 3 dari 72 hal.`
 
 ---
 
@@ -102,7 +102,7 @@ Untuk membuktikan dalil Terlawan pada Posita Gugatan Angka 1 mengenai adanya ika
 | --- | --- | --- | --- |
 | PV-1 | Duplikat Kutipan Akta Nikah | Membuktikan Pelawan dan Terlawan melangsungkan pernikahan pada hari Jumat, tanggal 26 November 2010 dengan nomor 566/88/XI/2010. | 1 (satu) lembar cetakan pindai (scan) dari fotokopi legalisir KUA Bawang. |
 
-Hal. 4 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 4 dari 72 hal.`
 
 ---
 
@@ -114,7 +114,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 5 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 5 dari 72 hal.`
 
 ---
 
@@ -132,7 +132,7 @@ Bukti-bukti ini juga menegaskan bahwa Pelawan tidak bertempat tinggal di alamat 
 | PV-3 | Tagihan Rekening PLN Juli 2015 | Membuktikan historis tempat tinggal Pelawan di Desa Dawuan sejak tahun 2015, berdasarkan ID Pelanggan PLN 533311069777. | 1 (satu) lembar cetakan dokumen elektronik dari email Pelawan. |
 | PV-4 | Tagihan Rekening PLN Mei 2026 | Membuktikan Pelawan masih menetap dan beraktivitas di Desa Dawuan sebelum gugatan didaftarkan, dengan ID Pelanggan PLN 533311069777. | 1 (satu) lembar cetakan dokumen elektronik dari email Pelawan. |
 
-Hal. 6 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 6 dari 72 hal.`
 
 ---
 
@@ -142,7 +142,7 @@ Hal. 6 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | --- | --- | --- | --- |
 | PV-5 | PLN Mobile Cek Padam Sekitar Saya | Membuktikan bahwa titik lokasi ID Pelanggan PLN 533311069777 berada di 7GRC+3GR, Dawuan, Kecamatan Tengah Tani, bukan di Kedawung. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi PLN Mobile. |
 
-Hal. 7 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 7 dari 72 hal.`
 
 ---
 
@@ -154,7 +154,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 8 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 8 dari 72 hal.`
 
 ---
 
@@ -166,7 +166,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 9 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 9 dari 72 hal.`
 
 ---
 
@@ -178,7 +178,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 10 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 10 dari 72 hal.`
 
 ---
 
@@ -190,7 +190,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 11 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 11 dari 72 hal.`
 
 ---
 
@@ -209,7 +209,7 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 | PV-6 | Amplop Relaas 1 (satu) Panggilan Sidang Pertama | Membuktikan pengiriman Relaas Pertama ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal sidang 06 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2606240111273](https://www.posindonesia.co.id/id/tracking/P2606240111273) dan tanggal transaksi 24 Juni 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
 | PV-7 | Pelacakan Pos Indonesia Relaas 1 (satu) | Membuktikan nomor resi [P2606240111273](https://www.posindonesia.co.id/id/tracking/P2606240111273), diterima oleh Lutfi pada 25 Juni 2026 pukul 12:58:15 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
 
-Hal. 12 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 12 dari 72 hal.`
 
 ---
 
@@ -222,7 +222,7 @@ Hal. 12 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-10 | Pelacakan Pos Indonesia Relaas 2 (dua) | Membuktikan nomor resi [P2607070028314](https://www.posindonesia.co.id/id/tracking/P2607070028314), diterima oleh Lutfi pada 07 Juli 2026 pukul 15:24:23 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
 | PV-11 | WhatsApp Relaas 2 (dua) | Membuktikan Pelawan baru mengetahui info panggilan sidang kedua secara tidak langsung pada 20 Juli 2026 pukul 14.18 WIB, setelah agenda sidang berakhir dari WhatsApp Adik Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 
-Hal. 13 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 13 dari 72 hal.`
 
 ---
 
@@ -234,7 +234,7 @@ Hal. 13 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-13 | Pelacakan Pos Indonesia Relaas 3 (tiga) | Membuktikan nomor resi [P2607210107742](https://www.posindonesia.co.id/id/tracking/P2607210107742), diterima oleh Mamnun pada 22 Juli 2026 pukul 16:51:58 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
 | PV-14 | WhatsApp Relaas 3 (tiga) | Membuktikan Pelawan baru mengetahui info Pemberitahuan Isi Putusan secara tidak langsung pada 22 Juli 2026 pukul 19.09 WIB, dari WhatsApp Orang Tua Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 
-Hal. 14 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 14 dari 72 hal.`
 
 ---
 
@@ -246,7 +246,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 15 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 15 dari 72 hal.`
 
 ---
 
@@ -258,7 +258,7 @@ Lembar 1 dari 2 lembar
 
 [Lampiran]
 
-Hal. 16 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 16 dari 72 hal.`
 
 ---
 
@@ -270,7 +270,7 @@ Lembar 2 dari 2 lembar
 
 [Lampiran]
 
-Hal. 17 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 17 dari 72 hal.`
 
 ---
 
@@ -282,7 +282,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 18 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 18 dari 72 hal.`
 
 ---
 
@@ -294,7 +294,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 19 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 19 dari 72 hal.`
 
 ---
 
@@ -306,7 +306,7 @@ Lembar 1 dari 2 lembar
 
 [Lampiran]
 
-Hal. 20 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 20 dari 72 hal.`
 
 ---
 
@@ -318,7 +318,7 @@ Lembar 2 dari 2 lembar
 
 [Lampiran]
 
-Hal. 21 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 21 dari 72 hal.`
 
 ---
 
@@ -330,7 +330,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 22 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 22 dari 72 hal.`
 
 ---
 
@@ -342,7 +342,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 23 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 23 dari 72 hal.`
 
 ---
 
@@ -354,7 +354,7 @@ Lembar 1 dari 2 lembar
 
 [Lampiran]
 
-Hal. 24 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 24 dari 72 hal.`
 
 ---
 
@@ -366,7 +366,7 @@ Lembar 2 dari 2 lembar
 
 [Lampiran]
 
-Hal. 25 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 25 dari 72 hal.`
 
 ---
 
@@ -378,7 +378,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 26 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 26 dari 72 hal.`
 
 ---
 
@@ -398,7 +398,7 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 | --- | --- | --- | --- |
 | PV-15 | CC eBilling Mandiri Hypermart Periode Agustus 2020 | Membuktikan pembayaran tagihan Listrik PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220 pada periode tagihan Agustus 2020. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
 
-Hal. 27 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 27 dari 72 hal.`
 
 ---
 
@@ -412,7 +412,7 @@ Hal. 27 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-19 | CC eBilling Mandiri Platinum Periode Agustus 2024 | Membuktikan Pelawan masih membayar tagihan XL Pascabayar 08192221220 dan Internet Telkom 0131232130784 pada periode tagihan Agustus 2024. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
 | PV-20 | Shopee 26-03-2020 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: susulezattangsel, <u>Produk</u>: Nestle Dancow Fortigro Instant Cokelat 800gr, <u>No. Pesanan</u>: 200326S33XYNDB. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 
-Hal. 28 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 28 dari 72 hal.`
 
 ---
 
@@ -424,7 +424,7 @@ Hal. 28 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-22 | Shopee 20-05-2023 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: SGM Official shop, <u>Produk</u>: SGM Eksplor 3+ dengan IronC Susu Bubuk Rasa Vanilla 900GR x 4, <u>No. Pesanan</u>: 2305207JY0G489. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 | PV-23 | Shopee 25-05-2023 Belanja Smart TV | Membuktikan transaksi pembelian dan pengiriman Smart TV kepada Terlawan. <u>Penjual</u>: TCL Official Shop, <u>Produk</u>: TCL 32 inch Smart LED TV Android 11.0 Frameless HD Google Voice/Netflix/YouTube WiFi/HDMI/USB/Bluetooth Dolby Sound (Model : 32A7), <u>No. Pesanan</u>: 230525MKHXE795. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 
-Hal. 29 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 29 dari 72 hal.`
 
 ---
 
@@ -435,7 +435,7 @@ Hal. 29 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-24 | Shopee 11-06-2023 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: SGM Official shop, <u>Produk</u>: SGM Eksplor 5+ dengan IronC Susu Bubuk Rasa Madu 900GR x 3, <u>No. Pesanan</u>: 2306115JN84T25. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 | PV-25 | Shopee 30-06-2023 Belanja Vitamin | Membuktikan transaksi pembelian dan pengiriman vitamin kepada Terlawan. <u>Penjual</u>: Tomo Kenko Official Store, <u>Produk</u>: Tomo Kenko Vitamin D3 1000 IU Kemasan Box, <u>No. Pesanan</u>: 230701RGEACXW8. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 
-Hal. 30 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 30 dari 72 hal.`
 
 ---
 
@@ -447,7 +447,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 31 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 31 dari 72 hal.`
 
 ---
 
@@ -459,7 +459,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 32 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 32 dari 72 hal.`
 
 ---
 
@@ -471,7 +471,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 33 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 33 dari 72 hal.`
 
 ---
 
@@ -483,7 +483,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 34 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 34 dari 72 hal.`
 
 ---
 
@@ -495,7 +495,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 35 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 35 dari 72 hal.`
 
 ---
 
@@ -507,7 +507,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 36 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 36 dari 72 hal.`
 
 ---
 
@@ -519,7 +519,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 37 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 37 dari 72 hal.`
 
 ---
 
@@ -531,7 +531,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 38 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 38 dari 72 hal.`
 
 ---
 
@@ -543,7 +543,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 39 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 39 dari 72 hal.`
 
 ---
 
@@ -555,7 +555,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 40 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 40 dari 72 hal.`
 
 ---
 
@@ -567,7 +567,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 41 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 41 dari 72 hal.`
 
 ---
 
@@ -579,7 +579,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 42 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 42 dari 72 hal.`
 
 ---
 
@@ -591,7 +591,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 43 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 43 dari 72 hal.`
 
 ---
 
@@ -603,7 +603,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 44 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 44 dari 72 hal.`
 
 ---
 
@@ -615,7 +615,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 45 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 45 dari 72 hal.`
 
 ---
 
@@ -627,7 +627,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 46 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 46 dari 72 hal.`
 
 ---
 
@@ -639,7 +639,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 47 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 47 dari 72 hal.`
 
 ---
 
@@ -651,7 +651,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 48 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 48 dari 72 hal.`
 
 ---
 
@@ -663,7 +663,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 49 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 49 dari 72 hal.`
 
 ---
 
@@ -675,7 +675,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 50 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 50 dari 72 hal.`
 
 ---
 
@@ -687,7 +687,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 51 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 51 dari 72 hal.`
 
 ---
 
@@ -704,7 +704,7 @@ Untuk membantah dalil yang bersifat generalisasi tersebut, Pelawan menyajikan bu
 | PV-26 | Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama | Membantah dalil membentak, membuat takut dan sedih, kata-kata kasar, bersikap kasar, serta sering mengucapkan talak. Terekam interaksi santai di meja makan, di mana Terlawan merekam video dan membalas candaan Pelawan dengan tawa lepas. Hal ini membuktikan tidak ada rasa takut atau bentakan dalam interaksi tersebut. | 1 (satu) lembar cetakan dari tangkapan layar produk Google Photos, tautan: [15 Jan 2020](https://photos.app.goo.gl/DhvCp7Lt3Bj9swQ39). |
 | PV-27 | Rekaman Video 29 Nov 2020 Rekreasi Keluarga | Membantah dalil kebiasaan bermain game hingga lupa keluarga. Terekam Pelawan yang sepenuhnya fokus berada di dalam kolam menjaga anak kedua dan ketiga, sementara Terlawan terlihat asyik merekam video, tertawa lepas, dan mengobrol santai dengan temannya di pinggir kolam. | 1 (satu) lembar cetakan dari tangkapan layar produk Google Photos, tautan: [29 Nov 2020](https://photos.app.goo.gl/pFnsjgjQEuqYvAYv8). |
 
-Hal. 52 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 52 dari 72 hal.`
 
 ---
 
@@ -716,7 +716,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 53 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 53 dari 72 hal.`
 
 ---
 
@@ -728,7 +728,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 54 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 54 dari 72 hal.`
 
 ---
 
@@ -748,7 +748,7 @@ Fakta bahwa Terlawan masih menjalankan perannya sebagai ibu, termasuk antar-jemp
 | PV-29 | Halaman Identitas Murid | Membuktikan identitas anak, nama Pelawan sebagai wali, alamat rumah di Dawuan, serta nomor 08192221220 yang terdaftar sebagai nomor HP Terlawan. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
 | PV-30 | Halaman Nilai Rapor Semester II (Dua) Juni 2023 | Membuktikan Terlawan masih berada di Cirebon dan menandatangani rapor sebagai Wali Murid pada 24 Juni 2023. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
 
-Hal. 55 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 55 dari 72 hal.`
 
 ---
 
@@ -759,7 +759,7 @@ Hal. 55 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-31 | Halaman Nilai Rapor Semester I (Satu) Desember 2023 | Membuktikan Terlawan masih berada di Cirebon dan menandatangani rapor sebagai Wali Murid pada 30 Desember 2023, serta mencatat anak kedua tidak masuk 7 hari karena sakit dan izin. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
 | PV-32 | Foto Acara TPQ Nurul Huda | Membuktikan Pelawan dan Terlawan berfoto bersama anak kedua pada 24 Februari 2024 di Cirebon. Membantah dalil gugatan yang menyatakan tidak pernah bertemu dan berkumpul sejak Oktober 2023. | 1 (satu) lembar cetakan foto ulang dari bingkai foto fisik TPQ Nurul Huda. |
 
-Hal. 56 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 56 dari 72 hal.`
 
 ---
 
@@ -771,7 +771,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 57 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 57 dari 72 hal.`
 
 ---
 
@@ -783,7 +783,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 58 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 58 dari 72 hal.`
 
 ---
 
@@ -795,7 +795,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 59 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 59 dari 72 hal.`
 
 ---
 
@@ -807,7 +807,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 60 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 60 dari 72 hal.`
 
 ---
 
@@ -819,7 +819,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 61 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 61 dari 72 hal.`
 
 ---
 
@@ -841,7 +841,7 @@ Oleh karena itu, seluruh bukti ini harus dinilai secara utuh sebagai satu rangka
 | --- | --- | --- | --- |
 | PV-33 | Dokumentasi Foto Tugu Desa Wonosari | Membuktikan Pelawan benar-benar datang ke Kabupaten Batang pada 5 Mei 2026 untuk menemui keluarga Terlawan. | 1 (satu) lembar cetakan foto dari handphone Pelawan. Merupakan gabungan foto asli (bagian atas) dan hasil perbesaran (bagian bawah) untuk memperjelas tulisan pada tugu desa Wonosari. |
 
-Hal. 62 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 62 dari 72 hal.`
 
 ---
 
@@ -854,7 +854,7 @@ Hal. 62 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
 | PV-36 | WhatsApp Riwayat Panggilan Keluarga Terlawan | Membuktikan keaktifan jalinan komunikasi dari Terlawan, Nuryanti, dan Mas Royo (suami Nuryanti) berupa panggilan suara dan video pada 5 Mei 2026. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 | PV-37 | WhatsApp Komunikasi dengan Mas Royo | Membuktikan bahwa Mas Royo turut serta menunggu dan memantau perjalanan Pelawan. Komunikasi pada 6 Mei 2026 menunjukkan Mas Royo menanyakan kondisi Pelawan yang tersesat. Hal ini membuktikan bahwa pihak keluarga Terlawan masih menjalin komunikasi dan hubungan kekeluargaan yang baik dengan Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 
-Hal. 63 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 63 dari 72 hal.`
 
 ---
 
@@ -866,7 +866,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 64 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 64 dari 72 hal.`
 
 ---
 
@@ -878,7 +878,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 65 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 65 dari 72 hal.`
 
 ---
 
@@ -890,7 +890,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 66 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 66 dari 72 hal.`
 
 ---
 
@@ -902,7 +902,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 67 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 67 dari 72 hal.`
 
 ---
 
@@ -914,7 +914,7 @@ Lembar 1 dari 3 lembar
 
 [Lampiran]
 
-Hal. 68 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 68 dari 72 hal.`
 
 ---
 
@@ -926,7 +926,7 @@ Lembar 2 dari 3 lembar
 
 [Lampiran]
 
-Hal. 69 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 69 dari 72 hal.`
 
 ---
 
@@ -938,7 +938,7 @@ Lembar 3 dari 3 lembar
 
 [Lampiran]
 
-Hal. 70 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 70 dari 72 hal.`
 
 ---
 
@@ -950,7 +950,7 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 71 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 71 dari 72 hal.`
 
 ---
 
@@ -962,4 +962,4 @@ Lembar 1 dari 1 lembar
 
 [Lampiran]
 
-Hal. 72 dari 72 hal. Daftar Alat Bukti Pelawan Verzet (PV)
+`Halaman 72 dari 72 hal.`

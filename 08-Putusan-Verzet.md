@@ -2,7 +2,7 @@
 
 Transkripsi lengkap dari `putusan verzet.pdf`, Putusan Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (65 halaman). Ejaan, angka, penomoran yang berulang, kekeliruan ketik, ketidakkonsistenan, dan kutipan dokumen para pihak dipertahankan sebagaimana teks sumber. Tidak dilakukan koreksi redaksi atau penyelarasan dengan dokumen pembanding.
 
-Penyesuaian hanya pada spasi, pemisahan paragraf, format Markdown, anchor dan navigasi. Tata letak visual, QR dan tanda tangan elektronik tidak direproduksi; PDF asli dalam sumber proyek tetap menjadi rujukan otoritatif, termasuk untuk memeriksa keakuratan ekstraksi teks dan letak visual. Catatan ini bukan bagian dari putusan.
+Penyesuaian hanya pada spasi, pemisahan paragraf, format Markdown, standardisasi footer halaman, anchor dan navigasi. Tata letak visual, QR dan tanda tangan elektronik tidak direproduksi. Gunakan Markdown ini sebagai rujukan utama analisis dan audit rutin; PDF asli tetap merupakan sumber otoritatif untuk verifikasi apabila diperlukan dan tersedia, tetapi tidak perlu dibaca ulang untuk setiap analisis. Catatan ini bukan bagian dari putusan.
 
 **Navigasi:** [Indeks halaman, struktur, isu dan bukti](Indeks-Putusan-Verzet.md) · [Duduk perkara](#duduk-perkara) · [Tentang hukumnya](#tentang-hukumnya) · [Dalam eksepsi](#dalam-eksepsi) · [Dalam pokok perkara](#dalam-pokok-perkara) · [Mengadili](#mengadili) · [Biaya perkara](#perincian-biaya-perkara).
 
@@ -49,7 +49,7 @@ Khusus tanggal 08 September 2026 dan memilih domisili hukum
 pada kantor kuasa hukum tersebut serta telah terdaftar pada
 register surat kuasa di Kepaniteraan Pengadilan Agama Sumber
 
-`Hal. 1 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 1 dari 65 hal.`
 
 ---
 
@@ -100,7 +100,7 @@ II\. ALASAN DIAJUKANNYA PERLAWANAN (VERZET)
 tinggal di Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan
 Tengahtani, Kabupaten Cirebon. Sedangkan alamat di Blok Curug
 
-`Hal. 2 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 2 dari 65 hal.`
 
 ---
 
@@ -141,7 +141,7 @@ maksud mengikuti persidangan perkara a quo, yang selanjutnya;
 - Pelawan menyerahkan nomor perkara kepada petugas pelayanan
 untuk memperoleh informasi mengenai proses persidangan;
 
-`Hal. 3 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 3 dari 65 hal.`
 
 ---
 
@@ -186,7 +186,7 @@ angka 4 adalah tidak benar;
 
 15\. Terhadap Posita Gugatan angka 4 huruf (a)
 
-`Hal. 4 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 4 dari 65 hal.`
 
 ---
 
@@ -229,7 +229,7 @@ sesuai dengan keadaan yang sebenarnya;
 
 17\. Terhadap Posita Gugatan angka 4 huruf (c)
 
-`Hal. 5 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 5 dari 65 hal.`
 
 ---
 
@@ -275,7 +275,7 @@ Terlawan memutuskan untuk pulang ke rumah Orang Tua
 Terlawan yang beralamat di Blok Wonosari, RT. 006, RW. 003,
 Desa Wonosari, Kecamatan Bawang, Kabupaten Batang, yang
 
-`Hal. 6 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 6 dari 65 hal.`
 
 ---
 
@@ -321,7 +321,7 @@ dimaksud dalam Pasal 19 huruf (f) PP Nomor 9 Tahun 1975 serta
 syarat kumulatif sebagaimana diatur dalam SEMA Nomor 3 Tahun
 2023 adalah tidak benar;
 
-`Hal. 7 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 7 dari 65 hal.`
 
 ---
 
@@ -370,7 +370,7 @@ Apabila Majelis Hakim berpendapat lain, mohon putusan yang seadil-adilnya
 Bahwa, pada hari sidang yang telah ditetapkan, Pelawan/Tergugat
 asal telah datang menghadap di persidangan, sedangkan Terlawan/
 
-`Hal. 8 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 8 dari 65 hal.`
 
 ---
 
@@ -419,7 +419,7 @@ putusan verstek;
 Bahwa, kemudian Majelis Hakim telah berusaha maksimal
 menasehati dan mendamaikan Pelawan/Tergugat asal dan Terlawan/
 
-`Hal. 9 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 9 dari 65 hal.`
 
 ---
 
@@ -466,7 +466,7 @@ Pelawan, kecuali atas hal-hal yang secara tegas dan bulat diakui
 kebenarannya oleh Terlawan/Penggugat dan tetap berpegang teguh
 pada gugatan yang telah diajukan Terlawan/Penggugat tertanggal 12
 
-`Hal. 10 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 10 dari 65 hal.`
 
 ---
 
@@ -508,7 +508,7 @@ Pelawan/Tergugat, yang artinya relaas sudah sampai kepada orang yang
 tepat yaitu Pelawan/Tergugat, dan Pelawan/Tergugat pun sebelum
 Terlawan/Penggugat mengajukan gugatan, Pelawan/Tergugat pada
 
-`Hal. 11 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 11 dari 65 hal.`
 
 ---
 
@@ -549,7 +549,7 @@ untuk ditolak;
 bahwa Pelawan tidak memperoleh pemberitahuan mengenai Surat
 Panggilan (Relaas) sidang kedua, Pelawan kemudian melakukan
 
-`Hal. 12 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 12 dari 65 hal.`
 
 ---
 
@@ -590,7 +590,7 @@ akan tetapi pas waktu persidangan di mulai Pelawan/Tergugat tidak
 masuk di Persidangana dan di panggil melalui (pengeras suara) oleh
 panitera sampai 2(dua) kali, tetap saja Pelawan/Tergugat, tidak masuk
 
-`Hal. 13 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 13 dari 65 hal.`
 
 ---
 
@@ -630,7 +630,7 @@ menguraikan dengan jelas atas bantahanya, dan menurut
 Terlawan/penggugat pada posita 5 gugatan Terlawan/Pengugat sudah
 sesuai dengan fakta yang sebenarnya;
 
-`Hal. 14 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 14 dari 65 hal.`
 
 ---
 
@@ -670,7 +670,7 @@ dengan fakta yang sebenarnya;
 12\. Bahwa pada romawi III poin 18 Pelawan/Tergugat mendalilkan bahwa
 Pelawan membantah poin 5 huruf (d) akan tetapi tanpa menguraikan
 
-`Hal. 15 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 15 dari 65 hal.`
 
 ---
 
@@ -710,7 +710,7 @@ Pelawan Bahwa Pelawan tidak membantah telah adanya upaya keluarga
 untuk mendamaikan antara Terlawan dengan Pelawan dan
 Pelawan/Tergugat mendalilkan tidak benar apabila
 
-`Hal. 16 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 16 dari 65 hal.`
 
 ---
 
@@ -750,7 +750,7 @@ dahulu Terlawan/Penggugat sudah beberapa kali memberikan
 kesempatan kepada Pelawan/Tergugat untuk berubah, akan tetapi
 nasehat Terlawan/Pengugat selalu di abaikan oleh Pelawan/Tergugat
 
-`Hal. 17 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 17 dari 65 hal.`
 
 ---
 
@@ -797,7 +797,7 @@ tersebut, Pelawan telah mengajukan duplik secara tertulis bertanggal
 Pengadilan (SIP) pada sidang tanggal 12 Oktober pada pokoknya sebagai
 berikut :
 
-`Hal. 18 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 18 dari 65 hal.`
 
 ---
 
@@ -842,7 +842,7 @@ Tergugat Terakhir bertempat tinggal dirumah Kontrakan yang
 beralamat di Blok Masjid, Desa Tengahtani, Kecamatan
 Tengahtani, Kabupaten Cirebon, meskipun terdapat kekeliruan
 
-`Hal. 19 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 19 dari 65 hal.`
 
 ---
 
@@ -886,7 +886,7 @@ ORANG SERUMAH;
 b\) Relaas 2 dengan nomor resi P2607070028314 untuk sidang
 tanggal 20 Juli 2026, diterima oleh Lutfi (adik Pelawan) pada
 
-`Hal. 20 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 20 dari 65 hal.`
 
 ---
 
@@ -929,7 +929,7 @@ Curug;
 13\. Bahwa dalil Terlawan tersebut tidak dapat dijadikan alasan untuk
 membenarkan pengiriman relaas ke alamat yang salah, karena
 
-`Hal. 21 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 21 dari 65 hal.`
 
 ---
 
@@ -969,7 +969,7 @@ selesai dan tidak dapat dijadikan dasar atau alasan apapun oleh
 Terlawan untuk menjustifikasi tindakannya mengirim relaas ke
 alamat yang salah dalam perkara a quo;
 
-`Hal. 22 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 22 dari 65 hal.`
 
 ---
 
@@ -1010,7 +1010,7 @@ berada di ruang tunggu antrian sidang, akan tetapi pada saat
 persidangan dimulai Pelawan tidak masuk ke persidangan, dan
 dalil Terlawan tersebut justru membuktikan iktikad baik Pelawan
 
-`Hal. 23 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 23 dari 65 hal.`
 
 ---
 
@@ -1054,7 +1054,7 @@ Ruang Sidang Nomor 4 bersama kuasa hukumnya dan dua
 orang saksi, dan Pelawan sempat berjabat tangan serta
 berinteraksi dengan saksi NURYANTI;
 
-`Hal. 24 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 24 dari 65 hal.`
 
 ---
 
@@ -1099,7 +1099,7 @@ c\) Dilakukan sesuai dengan tenggang waktu yang cukup;
 25\. Bahwa dalam perkara a quo, panggilan tidak ditujukan ke alamat
 faktual Pelawan, melainkan ke alamat administrasi (KTP) yang
 
-`Hal. 25 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 25 dari 65 hal.`
 
 ---
 
@@ -1140,7 +1140,7 @@ yang perlu diperhatikan dalam perkara ini adalah perihal alamat,
 yaitu bahwa relaas tidak pernah dikirimkan dan diterima secara
 resmi dan patut oleh Pelawan di alamat faktualnya, sehingga
 
-`Hal. 26 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 26 dari 65 hal.`
 
 ---
 
@@ -1183,7 +1183,7 @@ eksepsi di atas;
 6\. Bahwa dalil Terlawan yang menyatakan Pelawan tidak hadir
 adalah merupakan suatu kebohongan belaka, dan hanya untuk
 
-`Hal. 27 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 27 dari 65 hal.`
 
 ---
 
@@ -1226,7 +1226,7 @@ anak-anak, namun dalil Terlawan tersebut adalah tidak benar
 karena Pelawan tidak mengabaikan kewajiban memberikan
 nafkah dan memenuhi kebutuhan rumah tangga sebagaimana
 
-`Hal. 28 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 28 dari 65 hal.`
 
 ---
 
@@ -1267,7 +1267,7 @@ sebenarnya adalah dalil yang bersifat asumsi dan bukan
 fakta yang terbukti, karena Terlawan tidak menguraikan
 secara spesifik kapan, di mana, dan dalam konteks apa
 
-`Hal. 29 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 29 dari 65 hal.`
 
 ---
 
@@ -1312,7 +1312,7 @@ tersebut haruslah ditolak;
 
 J\. Tanggapan Atas Replik Poin 13 (Posita Gugatan Angka 6)
 
-`Hal. 30 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 30 dari 65 hal.`
 
 ---
 
@@ -1353,7 +1353,7 @@ perkara a quo, dan perpindahan forum tersebut justru
 menunjukkan bahwa Terlawan sendiri mengakui bahwa
 domisilinya berada di wilayah hukum Pengadilan Agama
 
-`Hal. 31 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 31 dari 65 hal.`
 
 ---
 
@@ -1395,7 +1395,7 @@ a\) Bahwa Pelawan pernah melakukan kunjungan ke rumah
 Orang Tua Terlawan dan ke rumah NURYANTI di Desa
 Wonosari, Kecamatan Bawang, Kabupaten Batang, dalam
 
-`Hal. 32 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 32 dari 65 hal.`
 
 ---
 
@@ -1436,7 +1436,7 @@ untuk seluruhnya;
 
 L\. Tanggapan Atas Replik Poin 15 (Posita Gugatan Angka 8)
 
-`Hal. 33 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 33 dari 65 hal.`
 
 ---
 
@@ -1479,7 +1479,7 @@ ini, berkenan memutuskan sebagai berikut:
 
 1\. Menerima dan mengabulkan seluruh Duplik Pelawan;
 
-`Hal. 34 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 34 dari 65 hal.`
 
 ---
 
@@ -1530,7 +1530,7 @@ B.0371/Kua.11.25.03/PW.01/V/2026, yang dikeluarlkan oleh KUA
 Kecamatan Bawang Kabupaten Batang Provinsi Jawa Tengah pada
 tanggal 06 Mei 2026, bukti surat tersebut telah diberi meterai cukup,
 
-`Hal. 35 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 35 dari 65 hal.`
 
 ---
 
@@ -1587,7 +1587,7 @@ Majelis diparaf dan diberi tanda (PL/T-6);
 dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh
 Ketua Majelis diparaf dan diberi tanda (PL/T-7);
 
-`Hal. 36 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 36 dari 65 hal.`
 
 ---
 
@@ -1648,7 +1648,7 @@ Majelis diparaf dan diberi tanda (PL/T-14);
 Mandiri Periode Agustus 2020, An. MACHMUD, bukti surat tersebut
 telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 
-`Hal. 37 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 37 dari 65 hal.`
 
 ---
 
@@ -1708,7 +1708,7 @@ Majelis diparaf dan diberi tanda (PL/T-21);
 22\. Screenshot Shopee Belanja Susu pertanggal 20 Mei 2023, An. BETI,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 
-`Hal. 38 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 38 dari 65 hal.`
 
 ---
 
@@ -1768,7 +1768,7 @@ bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
 Majelis diparaf dan diberi tanda (PL/T-29);
 
-`Hal. 39 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 39 dari 65 hal.`
 
 ---
 
@@ -1830,7 +1830,7 @@ Majelis diparaf dan diberi tanda (PL/T-36);
 37\. Screenshot percakapan whatsApp Pelawan dengan Mas Royo tanggal
 06 Mei 2026, bukti surat tersebut telah diberi meterai cukup, telah
 
-`Hal. 40 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 40 dari 65 hal.`
 
 ---
 
@@ -1878,7 +1878,7 @@ Tergugat asal secara inperson telah datang menghadap di persidangan,
 sedangkan Terlawan/Penggugat asal didampingi Kuasa hukumnya datang
 menghadap di persidangan;
 
-`Hal. 41 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 41 dari 65 hal.`
 
 ---
 
@@ -1925,7 +1925,7 @@ administrasi dalam Kartu Tanda Penduduk Pelawan;
 tinggal faktual Pelawan di Desa Dawuan, Kecamatan Tengahtani,
 Kabupaten Cirebon;
 
-`Hal. 42 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 42 dari 65 hal.`
 
 ---
 
@@ -1973,7 +1973,7 @@ Terlawan/Penggugat asal dalam repliknya menyatakan sebagai berikut :
 itu hanyalah alasan Pelawan/Tergugat sangat mengada-ada dan patut
 untuk di kesampingkan, karena Terlawan/Penggugat dalam gugatannya
 
-`Hal. 43 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 43 dari 65 hal.`
 
 ---
 
@@ -2012,7 +2012,7 @@ Pelawan/Tergugat tidak hadir di persidangan yang terlah ditentukan
 dengan alasan kurang sehat, tetapi tidak ada pemberitahuan secara
 resmi dari Pelawan/Tergugat. Jadi menurut hemat Terlawan/Penggugat
 
-`Hal. 44 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 44 dari 65 hal.`
 
 ---
 
@@ -2055,7 +2055,7 @@ Persidangan di mulai Terlawan/Penggugat bersama dengan Saksi
 NURYANTI dan TABAKHUL AKLA telah melihat Pelawan/Tergugat
 sudah berada di ruang tunggu antrian sidang, pikir
 
-`Hal. 45 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 45 dari 65 hal.`
 
 ---
 
@@ -2097,7 +2097,7 @@ Kecamatan Tengahtani, Kabupaten Cirebon, meskipun terdapat
 kekeliruan penulisan nama desa yang benar adalah Desa Dawuan,
 bukan Desa Tengahtani. Sehingga dalil Terlawan yang menyatakan
 
-`Hal. 46 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 46 dari 65 hal.`
 
 ---
 
@@ -2140,7 +2140,7 @@ tidak benar, karena Relaas 1 dan Relaas 2 diterima oleh Lutfi (adik
 Pelawan), bukan oleh Pelawan sendiri, dan Relaas 3 diterima oleh
 Mamnun (orang tua Pelawan), bukan oleh Pelawan sendiri. Dan
 
-`Hal. 47 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 47 dari 65 hal.`
 
 ---
 
@@ -2187,7 +2187,7 @@ ditentukan dalam pasal 1 ayat (1), dan (4), dan pasal 5 ayat (1), (2) dan (3)
 UU Nomor 11 Tahun 2008, tentang ITE (Informasi dan Transaksi Elektronik),
 yang telah dirubah dengan UU Nomor 19 Tahun 2016, tentang Perubahan
 
-`Hal. 48 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 48 dari 65 hal.`
 
 ---
 
@@ -2234,7 +2234,7 @@ diterima LUTFI (Adik Pelawan) (DITERIMA ORANG SERUMAH)
 masing-masing tanggal 25 Juni 2026 pukul 12:58:15, dan tanggal 07 Juli
 2026 pukul 15:24:23, sedangkan Relaas Pemberitahuan Putusan diterima
 
-`Hal. 49 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 49 dari 65 hal.`
 
 ---
 
@@ -2277,7 +2277,7 @@ Menimbang, bahwa dari alasan-alasan perlawanan (verzet) Pelawan/
 jawaban Tergugat asal tentang eksepsi, replik Terlawan/Penggugat asal dan
 duplik Tergugat, dihubungkan dengan bukti-bukti surat Pelawan/Tergugat
 
-`Hal. 50 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 50 dari 65 hal.`
 
 ---
 
@@ -2322,7 +2322,7 @@ tersebut, kecuali baru mengetahui setelah ada pemberitahuan dari pihak
 keluarga yang tinggal di alamat Blok Curug RT 002 RW 001 Desa Setu
 Kulon Kecamatan Weru Kabuaten Cirebon, yang dalam hal ini adalah Ummi
 
-`Hal. 51 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 51 dari 65 hal.`
 
 ---
 
@@ -2365,7 +2365,7 @@ dan telah dibantah oleh Terlawan/Penggugat asal. Begitu pula bukti-bukti
 surat PL/T-3, PL/T-4, dan PL/T-5 tidak menunjukkan domisili
 Pelawan/Tergugat asal berada di Blok Masjid RT 003 RW 002 Desa Dawuan
 
-`Hal. 52 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 52 dari 65 hal.`
 
 ---
 
@@ -2408,7 +2408,7 @@ diterima Adik Pelawan/Tergugat asal yang bernama Lutfi, masing-masing
 pada tanggal 25 Juni 2026 pukul 12:58 WIB dan pada tanggal 07 Juli 2026
 pukul 15:24 WIB, serta telah diberitahukan oleh Ummi (orang tua Pelawan)
 
-`Hal. 53 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 53 dari 65 hal.`
 
 ---
 
@@ -2451,7 +2451,7 @@ sebagaimana dalam pasal 129 HIR (Het Herziene Indonesisch Reglement)
 Staatsblad 1941 No. 44, sehingga perlawanan Pelawan / Tergugat asal
 dapat diterima untuk diperiksa lebih lanjut;
 
-`Hal. 54 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 54 dari 65 hal.`
 
 ---
 
@@ -2494,7 +2494,7 @@ Nomor 1 Tahun 2019 yang diubah dengan Peraturan Mahkamah Agung
 Republik Indonesia Nomor 7 Tahun 2022 tentang Administrasi Perkara dan
 Persidangan di Pengadilan Secara Elektronik jo. Surat Keputusan Ketua
 
-`Hal. 55 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 55 dari 65 hal.`
 
 ---
 
@@ -2537,7 +2537,7 @@ oleh pasal 22 Peraturan Pemerintah Nomor 9 Tahun 1975 tentang
 Pelaksanaan Undang-Undang Nomor 1 Tahun 1974 tentang Perkawinan,
 juncto pasal 76 Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan
 
-`Hal. 56 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 56 dari 65 hal.`
 
 ---
 
@@ -2587,7 +2587,7 @@ atas UU Nomor 11 Tahun 2008, tentang ITE, dan Perubahan terakhir dengan
 UU Nomor 1 Tahun 2024, dan telah memenuhi syarat materiil dengan tidak
 adanya bantahan dari Terlawan. Oleh karena itu bukti tersebut mempunyai
 
-`Hal. 57 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 57 dari 65 hal.`
 
 ---
 
@@ -2634,7 +2634,7 @@ Menimbang, bahwa surat bukti PL/T-28 s/d PL/T-32 (Fotokopi Prestasi
 Anak), merupakan akta dibawah tangan, yang membuktikan prestasi anak
 yang bernama Muhammad Hafidzul Furqon, bukti tersebut tidak ditanggapi
 
-`Hal. 58 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 58 dari 65 hal.`
 
 ---
 
@@ -2681,7 +2681,7 @@ Menimbang, bahwa di satu sisi Pelawan/Tergugat asal masih
 berkeinginan rukun kembali bersama Terlawan/Penggugat asal, akan tetapi
 di sisi lain keinginan Pelawan/Tergugat asal tersebut tidak diwujudkan
 
-`Hal. 59 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 59 dari 65 hal.`
 
 ---
 
@@ -2727,7 +2727,7 @@ Menimbang, bahwa dalam proses mediasi yang dilaksanakan pada
 tanggal .07 September 2026 telah terjadi kesepakatan antara Penggugat dan
 Tergugat pada pokoknya sebagai berikut :
 
-`Hal. 60 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 60 dari 65 hal.`
 
 ---
 
@@ -2770,7 +2770,7 @@ hanya bisa dilakukan manakala antara Pelawan/Tergugat asal dan
 Terlawan/Penggugat asal menyepakatinya, atau karena alasan-alasan yang
 dibenarkan oleh hukum;
 
-`Hal. 61 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 61 dari 65 hal.`
 
 ---
 
@@ -2811,7 +2811,7 @@ Terlawan/Penggugat asal selaku pemegang hak hadhanah harus
 memberikan akses kepada Pelawan/Tergugat asal selaku Ayah kandung dari
 anak tersebut untuk mencurahkan kasih dan sayangnya dengan bertemu
 
-`Hal. 62 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 62 dari 65 hal.`
 
 ---
 
@@ -2860,7 +2860,7 @@ adalah perlawanan yang tidak benar;
 bernama Muhammad Hafidz Zul Furqon (L), lahir di Cirebon, 18 April
 2016, dan Muhammad Alif (L), lahir di Cirebon, 14 April 2018 diserahkan
 
-`Hal. 63 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 63 dari 65 hal.`
 
 ---
 
@@ -2903,7 +2903,7 @@ ttd ttd
 
 SAYYED SOFYAN, S.H.I., M.H. Dr. ELIS RAHMAHWATI, S.H.I., S.H., M.H.
 
-`Hal. 64 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 64 dari 65 hal.`
 
 ---
 
@@ -2936,7 +2936,7 @@ Jumlah Rp. 90.000,00
 Dicatat disini :
 Putusan tersebut telah mempunyai kekuatan hukum tetap sejak tanggal
 
-`Hal. 65 dari 65 hal. Putusan Nomor 4135/Pdt.G/2026/PA. Sbr.`
+`Halaman 65 dari 65 hal.`
 
 <a id="keterangan-tanda-tangan-elektronik"></a>
 

@@ -1,10 +1,10 @@
 # Indeks Putusan Verzet — Perkara 4135
 
-Indeks navigasi dan audit; bukan bagian dari teks resmi putusan dan bukan kesimpulan hukum. Sumber: [08-Putusan-Verzet.md](08-Putusan-Verzet.md), transkripsi lengkap 65 halaman. PDF asli `putusan verzet.pdf` tersedia dalam sumber proyek (tidak disalin ke repository).
+Indeks navigasi dan audit; bukan bagian dari teks resmi putusan dan bukan kesimpulan hukum. Sumber: [08-Putusan-Verzet.md](08-Putusan-Verzet.md), transkripsi lengkap 65 halaman. PDF asli `putusan verzet.pdf` digunakan sebagai sumber konversi dan tidak disalin ke repository; keberadaannya di sumber proyek tidak diperlukan untuk pembacaan rutin. PDF asli tetap menjadi rujukan verifikasi apabila diperlukan dan tersedia.
 
 SHA-256 PDF asli: `2e81ded1cf2fe7212440c096a17d92fd725ed86196a569feb4ee050c50712595`
 
-Git blob transkripsi yang menjadi dasar rentang baris: `ce4bc7e3abb9ebd6948e6beef19df79b0f1793a6`
+Git blob transkripsi yang menjadi dasar rentang baris: `a49dacd134a6523702adc12893d18201371de355`
 
 **Cara membaca untuk AI:** identifikasi isu dari indeks; ambil rentang baris 1-based inklusif pada `08-Putusan-Verzet.md` menggunakan pembacaan parsial bila tersedia. Anchor HTML adalah navigasi stabil; tautan ke anchor tidak menjamin alat AI hanya mengambil bagian tersebut. Jika konteks belum cukup, perluas ke halaman sebelum/sesudahnya dan periksa dokumen pembanding. Kutip nama dokumen dan halaman PDF, bukan nomor baris saja. Nomor baris dihitung dari versi transkripsi yang dibuat bersama indeks ini; regenerasi indeks jika teks atau format berubah. Jangan mengoreksi typo sumber secara otomatis.
 
