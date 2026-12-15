@@ -1,6 +1,6 @@
 # Bank Hukum — Perkara 4135
 
-**Status 16 Desember 2026 WIB — Inventaris awal selesai. Validasi per isu berjalan.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
+**Status 16 Desember 2026 WIB — Inventaris awal selesai. HK-001–006 siap pakai sesuai cakupan.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
 
 ## Cara menggunakan
 
@@ -20,7 +20,76 @@ Prioritas awal: beban pembuktian; alamat faktual dan pemanggilan/relaas melalui 
 
 | HK | Isu | Dasar hukum dan kaidah ringkas | Cakupan/batas penerapan | Status dan revisi | AUD terkait |
 |---|---|---|---|---|---|
-| — | — | Belum ada entri tervalidasi | — | — | — |
+| [HK-001](#hk-001) | Beban pembuktian dalam Verzet | HIR 129(3), 163–164. Uji peristiwa yang didalilkan setiap pihak. | Tidak membalik beban hanya karena kedudukan Pelawan. | **Siap pakai** r1 | [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-002](#hk-002) | Satu saksi dan ketiadaan saksi | HIR 169–170, 173. Bedakan saksi tunggal tanpa dukungan dari tidak membawa saksi. | Syarat khusus perceraian tetap berlaku. Pasal 173 mengatur persangkaan. | **Siap pakai** r1 | [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013) |
+| [HK-003](#hk-003) | Pengetahuan dan bobot saksi | HIR 171–172. Cocokkan sumber pengetahuan tiap saksi dengan sumber lain. | Ringkasan putusan belum menggantikan BAS. MA 547 belum tervalidasi. | **Siap pakai** r1 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-004](#hk-004) | Keluarga, perselisihan dan syiqaq | PP 22(2) dan UU PA 76 mempunyai prasyarat berbeda. | Tidak ada kuota per pihak dalam ketentuan ini. | **Siap pakai** r1 | [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-005](#hk-005) | Alasan putusan dan pelengkapan hukum | UU PA 60A, 62 dan HIR 178, 184. Bedakan tuntutan dengan dalil. | Tidak menentukan sanksi batal atau mewajibkan jawaban per kalimat. | **Siap pakai** r1 | [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-006](#hk-006) | Verstek dalam perkara cerai | HIR 125(1) dan SEMA 3/2015 angka 3. Alasan cerai tetap dibuktikan. | Tidak menyimpulkan harus selalu mendengar ulang saksi. | **Siap pakai** r1 | [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+
+## Kaidah per isu
+
+Cakupan bersama untuk r1 adalah cerai gugat PA Sumber (Jawa Barat), tindakan dan putusan tahun 2026. Rumusan berikut merupakan parafrasa dan analisis penerapan. Batas tiap kaidah pada indeks tetap berlaku.
+
+<a id="hk-001"></a>
+
+### HK-001 — Beban pembuktian dalam Verzet
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-001) · [AUD-007](Audit-Putusan-Verzet.md#aud-007), [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+
+[UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 54, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=5) Pasal 129(3), [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=11) Pasal 163–164, pembanding [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1865–1866.
+
+Perlawanan diperiksa dengan acara perdata biasa. Pisahkan dalil asal yang dibantah, fakta yang diakui dan peristiwa baru untuk membantah. Penggugat asal tetap perlu membuktikan alasan cerai yang disengketakan. Pelawan yang mengandalkan pembayaran tertentu wajib membuktikan pembayaran serta kaitannya dengan kebutuhan yang diklaim. Kekurangan bukti kecukupan pembayaran tidak dengan sendirinya membuktikan seluruh periode kelalaian atau unsur perceraian.
+
+<a id="hk-002"></a>
+
+### HK-002 — Satu saksi dan ketiadaan saksi
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-002) · [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=12) Pasal 169–170 dan 173, [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1905–1906.
+
+Satu saksi tanpa alat bukti lain tidak cukup. Kesaksian terpisah yang bertaut dapat saling menguatkan menurut penilaian hakim. Ketentuan ini tidak mensyaratkan dua saksi dari tiap pihak. Ketiadaan saksi dapat menyisakan fakta tanpa dukungan. Bila ketidakseriusan disimpulkan melalui persangkaan hakim, tunjukkan fakta dasar dan kaitannya, termasuk kesesuaiannya dengan bukti lain.
+
+<a id="hk-003"></a>
+
+### HK-003 — Pengetahuan dan bobot saksi
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-003) · [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=12) Pasal 171(1)–(2), 172–173, [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1907–1908.
+
+Periksa peristiwa demi peristiwa. Saksi yang mendengar pernyataan dapat mengetahui bahwa pernyataan itu diucapkan. Kebenaran kejadian yang diceritakan memerlukan penilaian tersendiri. Pisahkan pengamatan, laporan pihak lain dan dugaan. Nilai kesesuaian antarsaksi, bukti di luar kesaksian, alasan memberi keterangan dan kredibilitas. Cerita serupa bisa berasal dari satu sumber.
+
+<a id="hk-004"></a>
+
+### HK-004 — Keluarga, perselisihan dan syiqaq
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-004) · [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+
+[PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=12) Pasal 22(2) beserta penjelasan, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 76 dan penjelasan, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=8) Pasal 145–147, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 7 (SEMA 3/2015) dan Kamar Perdata 2014 angka 4 (SEMA 5/2014).
+
+Untuk huruf f, sebab pertengkaran harus cukup jelas. Pengadilan mendengar keluarga serta orang dekat dan menilai pengaruh mendasar sebab itu pada keutuhan rumah tangga. Untuk syiqaq (perselisihan tajam dan terus-menerus), periksa dasar gugatan sejak awal. UU menyebut saksi keluarga atau orang dekat, pedoman Kamar Agama menekankan keluarga sebagai saksi di bawah sumpah. Pengangkatan hakam bersifat fakultatif.
+
+<a id="hk-005"></a>
+
+### HK-005 — Alasan putusan dan pelengkapan hukum
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-005) · [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+
+[UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 62(1), [UU 50/2009](https://pa-ambon.go.id/images/e-dokumen/Pedoman_Lainnya/8%20UU_NO_50_2009.PDF) Pasal I angka 22 (Pasal 60A), [UU 48/2009](https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm) Pasal 50(1) dan 53(2), [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=13) Pasal 178(1)–(3) dan 184(1)–(2).
+
+Hakim wajib melengkapi alasan hukum dan memutus semua bagian tuntutan dalam batas objek dan jumlah yang diminta, dengan memperhatikan aturan khusus. Putusan harus memberi alasan, dasar dan rujukan hukum yang tepat. Pergantian dasar dari huruf f ke b tidak cukup untuk membuktikan pelanggaran. Telusuri fakta dan unsur yang menopang hasil, termasuk alasan yang masih menjawab bantahan setelah Verzet.
+
+<a id="hk-006"></a>
+
+### HK-006 — Verstek dalam perkara cerai
+
+**Siap pakai · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-006) · [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4) Pasal 125(1), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf) Pasal 22(2), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 3 dan 7.
+
+Periksa panggilan sah, ketidakhadiran dan tidak adanya wakil. Gugatan yang nyata melawan hak atau tidak beralasan dikecualikan. Pedoman Kamar Agama tetap mensyaratkan proses pembuktian perceraian secara verstek. Setelah Verzet, uji kembali daya dukung bukti terhadap dalil yang kini dibantah.
 
 ## Progres dan titik lanjut
 
@@ -45,7 +114,7 @@ Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb
 | MA 938/K/Pdt./1986, 30 Juli 1987 | 08 hlm. 54, lingkup perlawanan | Salinan belum teridentifikasi dari pencarian nomor. Uji batas kaidah terhadap bantahan pokok yang juga diajukan. |
 | [Pembanding tanpa identitas lengkap](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) | AUD-013/018, pengetahuan saksi | Akses langsung belum berhasil. Cuplikan tidak cukup untuk menetapkan pengadilan, nomor, ratio atau amar. |
 
-**Lanjutkan** dari beban pembuktian, saksi dan kecukupan pertimbangan, lalu dua alasan cerai. Untuk putusan, cari salinan lengkap, halaman ratio, konteks fakta serta amar. Ketiadaan hasil pencarian tidak membuktikan putusan tidak ada.
+**Lanjutkan** dari perbedaan alasan cerai, pemanggilan dan Verzet. Untuk putusan, cari salinan lengkap, halaman ratio, konteks fakta serta amar. Ketiadaan hasil pencarian tidak membuktikan putusan tidak ada.
 
 ## Status dan format entri
 

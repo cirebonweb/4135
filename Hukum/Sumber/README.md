@@ -6,4 +6,15 @@ Untuk setiap arsip catat identitas sumber, penerbit/pengadilan, versi/tanggal, t
 
 Rujuk arsip dari [catatan validasi](../Validasi.md) dan [Bank Hukum](../../Bank-Hukum.md). Buka hanya untuk verifikasi khusus, kebutuhan kutipan yang belum tersedia atau evaluasi pengguna.
 
-Status awal: belum ada naskah yang diarsipkan.
+## Rujukan langsung dan petikan
+
+Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konteks masing-masing tercantum dalam [register validasi](../Validasi.md#register-validasi). Tautan ke penerbit atau penyedia resmi, tanpa salinan biner atau hash lokal.
+
+- [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf) — JDIH MA, edisi Indonesia 27 halaman, riwayat S. 1926-559 dan S. 1941-44 pada hlm. 1. Rujukan halaman PDF. Bukan kutipan naskah Belanda.
+- [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) — PTA Bandung, Peradilan Agama beserta penjelasan.
+- [UU 3/2006](https://www.peraturan.go.id/files/uu3-2006.pdf) — Ditjen PP, perubahan pertama UU Peradilan Agama.
+- [UU 50/2009](https://pa-ambon.go.id/images/e-dokumen/Pedoman_Lainnya/8%20UU_NO_50_2009.PDF) — PA Ambon, perubahan kedua UU Peradilan Agama.
+- [UU 48/2009](https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm) — JDIH Kemenkeu, Kekuasaan Kehakiman.
+- [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) — JDIH MA, edisi bahasa Indonesia, Buku IV sebagai pembanding teks pembuktian.
+- [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf) — JDIH BPK, pelaksanaan UU Perkawinan beserta penjelasan.
+- [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) — Kepaniteraan MA, kompilasi rumusan pleno kamar sampai 2025, edisi 2026. Cari berdasarkan kamar, tahun dan nomor butir. Pedoman peradilan, bukan salinan putusan.

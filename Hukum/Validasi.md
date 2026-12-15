@@ -1,6 +1,6 @@
 # Catatan validasi hukum — 4135
 
-**Status awal: belum ada referensi yang tervalidasi.** Dokumen bukti riset dan evaluasi, bukan bacaan rutin. Ringkasan operasional berada di [Bank-Hukum.md](../Bank-Hukum.md).
+**Validasi bertahap sejak 16 Desember 2026 WIB.** Dokumen bukti riset dan evaluasi, bukan bacaan rutin. Ringkasan operasional berada di [Bank-Hukum.md](../Bank-Hukum.md).
 
 ## Standar validasi
 
@@ -29,4 +29,71 @@ Gunakan anchor stabil `hk-NNN` yang sama dengan Bank Hukum; versi/revisi harus d
 
 ## Register validasi
 
-Belum ada entri. Isi bertahap berdasarkan kebutuhan perkara; jangan mencatat hasil penelitian yang belum dilakukan.
+### Lingkup pemeriksaan bersama r1
+
+Tanggal 16 Desember 2026 WIB, GPT Hukum. Pemeriksaan naskah Indonesia melalui teks dokumen resmi. Petikan diapit tanda kutip, selebihnya parafrasa atau analisis. [Arsip dan edisi](Sumber/README.md). Lingkup perkara perdata 2026 di PA Sumber dan pengujian pertimbangan tersebut di tingkat banding, tanpa penetapan tenggat individual.
+
+- [JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/detail) mencatat HIR berlaku. Judul [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf) hlm. 1 dan [Kepaniteraan MA](https://kepaniteraan.mahkamahagung.go.id/id/featured-article?catid=8&id=43%3Ahir&view=article) menunjuk Jawa dan Madura. Pasal 54 [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) menjadi penghubung ke PA, dengan pengecualian acara khusus. RBg 153 dalam 03 angka 2 tidak diperlukan sebagai dasar kumulatif di Sumber. Buku IV [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) dipakai untuk membandingkan redaksi, tanpa menetapkan seluruh BW berlaku mandiri bagi para pihak.
+- [Status UU PA](https://peraturan.bpk.go.id/Details/46804/uu-no-7-tahun-1989) berlaku dengan dua perubahan. [UU 3/2006](https://www.peraturan.go.id/files/uu3-2006.pdf) Pasal I angka 37–40 mencakup kewenangan perkawinan pada 49 dan perubahan hingga 52A lalu 90. [UU 50/2009](https://pa-ambon.go.id/images/e-dokumen/Pedoman_Lainnya/8%20UU_NO_50_2009.PDF) angka 21–24 memuat perubahan 53, sisipan 60A–C, 64A, 91A–B. Tidak mengganti 54, 62, 73, 76 atau 89. [UU 48/2009](https://peraturan.bpk.go.id/Details/38793/uu-no-48-tahun-2009) tercatat berlaku. Uji 97/PUU-XI/2013 yang tercantum mengenai Pasal 29(1) e, di luar 50 dan 53.
+- [Status PP](https://peraturan.bpk.go.id/Details/67678/pp-no-9-tahun-1975) berlaku. Pemeriksaan riwayat dan pencarian MK terarah tidak menemukan amar yang meniadakan pasal pembuktian dan pertimbangan di bawah dalam cakupan ini. Daftar uji materi bukan jaminan kelengkapan. [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) dibandingkan menurut kamar dan tahun, termasuk rumusan Agama 2024–2025. Pleno [November 2026](https://marinews.mahkamahagung.go.id/serba-serbi/rapat-pleno-kamar-dari-rumusan-hukum-hingga-tata-kelola-0b6O) sendiri tidak membuktikan perubahan. Naskah pemberlakuan hasil 2026 yang mengubah butir ini belum ditemukan. Periksa pembaruan relevan sebelum penggunaan final.
+
+
+<a id="hk-001"></a>
+
+### HK-001 — Beban pembuktian dalam Verzet
+
+**Siap pakai · r1 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-001) · [AUD-007](../Audit-Putusan-Verzet.md#aud-007), [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+
+[UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 54, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=5) Pasal 129(3), [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=11) Pasal 163–164, pembanding [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1865–1866.
+
+Pasal 54 memberlakukan acara perdata umum sepanjang tidak diatur khusus. Pasal 129(3) memakai frasa “diperiksa dengan cara biasa bagi perkara perdata”. Pasal 163 mencakup kejadian untuk meneguhkan hak maupun “untuk membantah hak orang lain”. Pasal 164 menyebut tulisan, saksi, persangkaan, pengakuan dan sumpah. BW sejajar secara tekstual. Pembagian per fakta ialah penerapan gabungan, bukan kutipan aturan yang membebankan semua pembuktian pada satu pihak. Uji 07 angka 2, 17–19 terhadap 08 hlm. 56–60. Bukti elektronik memerlukan aturan tambahan.
+
+<a id="hk-002"></a>
+
+### HK-002 — Satu saksi dan ketiadaan saksi
+
+**Siap pakai · r1 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-002) · [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=12) Pasal 169–170 dan 173, [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1905–1906.
+
+Frasa pembatas Pasal 169 ialah “tanpa suatu alat bukti lain”. Pasal 170 menyerahkan bobot rangkaian kesaksian kepada hakim. Pasal 173 menguji dugaan non-undang-undang yang penting, saksama, tertentu dan saling sesuai. Karena itu 07 angka 2 tidak dapat memakai Pasal 173 sebagai sumber langsung keabsahan dokumen elektronik. Pada 08 hlm. 59–60 identifikasi dahulu apakah inferensi itu memang berfungsi sebagai persangkaan. Tidak ada praduga otomatis tentang niat rukun dalam pasal ini.
+
+<a id="hk-003"></a>
+
+### HK-003 — Pengetahuan dan bobot saksi
+
+**Siap pakai · r1 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-003) · [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=12) Pasal 171(1)–(2), 172–173, [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1907–1908.
+
+Pasal 171 mensyaratkan keterangan “bagaimana saksi mengetahui” dan mengecualikan pendapat/dugaan hasil pemikiran. Pasal 172 meluas ke informasi dari sumber lain. Pasal 173 tidak secara eksplisit mengubah cerita pihak lain menjadi persangkaan. Pada 02 hlm. 6–7, 9–10 dan 07 angka 15–16, jarak tempat tinggal atau kesamaan kalimat tidak membuktikan sendiri asal cerita. Belum dapat menarik larangan mutlak ataupun pengecualian yurisprudensial tanpa salinan putusan.
+
+<a id="hk-004"></a>
+
+### HK-004 — Keluarga, perselisihan dan syiqaq
+
+**Siap pakai · r1 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-004) · [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+
+[PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=12) Pasal 22(2) beserta penjelasan, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 76 dan penjelasan, [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=8) Pasal 145–147, [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 7 (SEMA 3/2015) dan Kamar Perdata 2014 angka 4 (SEMA 5/2014).
+
+PP memakai “serta”, UU memakai “atau”. Jangan menukar rumusan atau mengabaikan pihak yang keterangannya perlu digali. Pasal 76(2) memakai “dapat”. SEMA 3/2015 angka 7 mensyaratkan dasar syiqaq sejak pengajuan. Sebagai pembanding, rumusan Perdata 2014 angka 4 menyempurnakan rumusan lama dan memungkinkan keluarga bersumpah. HIR 145–146 membedakan garis lurus dan saudara yang dapat mengundurkan diri dengan pengecualian untuk perkara status. Dua saudara dalam 02 hlm. 6–7 tercatat bersumpah. Sumpah tidak menetapkan kategori perkara atau mutu pengetahuan. Pada 01 posita 5–8 dan 08 hlm. 56–57, uji kualifikasi dari isi gugatan. Tidak menetapkan kewajiban memanggil ulang, maupun kecukupan saksi dari satu sisi.
+
+<a id="hk-005"></a>
+
+### HK-005 — Alasan putusan dan pelengkapan hukum
+
+**Siap pakai · r1 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-005) · [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+
+[UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 62(1), [UU 50/2009](https://pa-ambon.go.id/images/e-dokumen/Pedoman_Lainnya/8%20UU_NO_50_2009.PDF) Pasal I angka 22 (Pasal 60A), [UU 48/2009](https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm) Pasal 50(1) dan 53(2), [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=13) Pasal 178(1)–(3) dan 184(1)–(2).
+
+UU 50/2009 menyisipkan Pasal 60A(2) yang menuntut “alasan dan dasar hukum yang tepat dan benar”, sejalan dengan UU 48/2009. Pasal 62(1) dan 50(1) merinci sumber hukum. Pasal 184 menghendaki ringkasan jelas dan penyebutan aturan. Pasal 178 membedakan pelengkapan hukum, kewajiban mengadili semua bagian tuntutan dan larangan melampaui tuntutan. Pada 08 hlm. 57, 59–60 dan 63, baca pertimbangan yang diadopsi bersama jawaban atas materi baru. Uji apakah hasil bisa ditelusuri, tanpa menganggap pengesampingan umum cukup atau otomatis batal. Ruang khusus hadhanah diperiksa terpisah.
+
+<a id="hk-006"></a>
+
+### HK-006 — Verstek dalam perkara cerai
+
+**Siap pakai · r1 · 16 Desember 2026, 06.12 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-006) · [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4) Pasal 125(1), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf) Pasal 22(2), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 3 dan 7.
+
+SEMA 3/2015 Kamar Agama angka 3 memuat “tetap harus melalui proses pembuktian”. Pembacaan umum yang cukup memeriksa posita pada verstek tidak dipindahkan ke perceraian PA. Berkas 02 memang memuat P-1, P-2 dan saksi. Isu 08 hlm. 57 dan 60 ialah kecukupan sesudah bantahan, bukan ketiadaan seluruh proses pembuktian. Batas khusus Pasal 22(2) untuk huruf f dipertahankan.
