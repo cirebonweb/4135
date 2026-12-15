@@ -15,7 +15,7 @@
 
 ### KF-004 — Kesimpulan Terlawan
 
-Pelawan menegaskan tidak ada unggahan Kesimpulan Terlawan, unggahan susulan maupun penyampaian melalui jalur lain. Tangkapan layar e-Court mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, termasuk pesan Samsul pukul 17.31 WIB mengenai kegagalan unggah. Ketidaksesuaian dengan putusan dicatat pada [IS-07](Info-Sidang.md#is-07).
+Pelawan menegaskan tidak ada unggahan Kesimpulan Terlawan, unggahan susulan maupun penyampaian melalui jalur lain. Tangkapan layar e-Court mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, termasuk pesan Samsul pukul 17.31 WIB mengenai kegagalan unggah. Sumber: [tangkapan layar e-Court — Kesimpulan](File-Bukti.md#ecourt-kesimpulan-2026-11-23). Ketidaksesuaian dengan putusan dicatat pada [IS-07](Info-Sidang.md#is-07).
 
 **Klarifikasi selesai.** Tidak perlu mengulang pertanyaan kepada Pelawan tanpa informasi baru yang material. Pada tahap audit, periksa dasar pernyataan unggahan pada hal. 41, sumber Kesimpulan halaman 6 yang dirujuk pada hal. 48, dan konsekuensi hukumnya. Tidak ada bukti tersedia mengenai unggahan susulan atau penyampaian melalui jalur lain.
 
