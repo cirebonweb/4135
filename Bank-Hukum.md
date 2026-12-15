@@ -1,6 +1,6 @@
 # Bank Hukum — Perkara 4135
 
-**Status 16 Desember 2026 WIB — Inventaris awal selesai. 16 kaidah siap pakai dalam cakupannya dan 9 terbatas. Empat rujukan putusan dalam inventaris masih memerlukan salinan lengkap.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
+**Status 16 Desember 2026 WIB — Inventaris awal selesai. 16 kaidah siap pakai dalam cakupannya dan 10 terbatas. Tiga nomor MA masih memerlukan naskah asli. Pembanding PTA Bandung telah diidentifikasi.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
 
 **Perhatian waktu.** [HK-017](#hk-017) memisahkan jangka permohonan banding elektronik dari jangka memori setelah pernyataan banding. [Titik lanjut penelitian](#titik-lanjut-setelah-hk-025).
 
@@ -51,6 +51,7 @@ Perhatikan label **Terbatas** untuk bagian yang belum boleh dipakai sebagai kesi
 | [HK-023](#hk-023) | Hadhanah dan akses orang tua | UU 41 a, SEMA 1/2017 angka 4 dan SEMA 1/2025 angka 1. | Jangan memindahkan syarat tanpa kesepakatan ke perkara yang mencatat kesepakatan. | **Siap pakai** r1 | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) |
 | [HK-024](#hk-024) | Biaya perlawanan | UU PA 89(1), PP 5/2019 dan SK 363 VII.A.4. Pisahkan tarif dari penanggung. | Jangan menyimpulkan salah pungut atau seluruh biaya gugur. | **Terbatas** r1 | [AUD-020](Audit-Putusan-Verzet.md#aud-020) |
 | [HK-025](#hk-025) | Surat kuasa dan profesi | HIR 123(1), SEMA 6/1994. Pisahkan spesifikasi kuasa dari status advokat. | Belum memeriksa naskah kuasa, cakupan atau status profesi individual. | **Terbatas** r1 | [08 hlm. 42](08-Putusan-Verzet.md#halaman-42) |
+| [HK-026](#hk-026) | Sumber pengetahuan saksi dan alasan putusan banding | PTA Bandung 104/2024 menguji kesaksian bersama bukti lain dan peluang rukun. | Pembanding faktual. Pisah baru sekitar satu bulan saat menggugat. Riwayat kasasi belum terkonfirmasi. | **Terbatas** r1 | [AUD-013](Audit-Putusan-Verzet.md#aud-013), [018](Audit-Putusan-Verzet.md#aud-018) |
 
 ## Kaidah per isu
 
@@ -314,6 +315,16 @@ UU menyebut penggugat atau pemohon untuk biaya bidang perkawinan. Contoh amar pe
 
 Periksa pihak, posisi, keperluan dan pokok sengketa tertentu. Jika kuasa secara tegas mencakup banding dan kasasi, pedoman mengakui kelanjutannya tanpa kuasa khusus baru. Pasal 30 UU Advokat mengatur pengangkatan dan keanggotaan, tidak merinci isi surat kuasa.
 
+<a id="hk-026"></a>
+
+### HK-026 — Sumber pengetahuan saksi dan alasan putusan banding
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-026)
+
+[PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html), 15 Mei 2024, cerai gugat. **Pembanding persuasif.** PTA menguji cara saksi mengetahui pertengkaran, frekuensi, waktu, tempat dan wujudnya serta kesesuaian dengan hasil pemeriksaan lain menurut HIR 171–172. PTA juga menilai belum terbukti konflik terus-menerus tanpa harapan rukun, tidak menemukan KDRT dan mempertimbangkan singkatnya pisah rumah serta kedekatan menjelang perpisahan. Banding diterima, putusan PA Cikarang dibatalkan dan gugatan dinyatakan tidak dapat diterima saat PTA mengadili sendiri.
+
+**Batas analogi.** Pertanyaan itu membantu menguji uraian kesaksian, tanpa menciptakan daftar syarat mutlak atau menggugurkan saksi keluarga. PTA menganggap keberatan telah terjawab secara keseluruhan setelah menilai pokok sengketa. Uji apakah alasan nyata menjawab keberatan material, bukan jumlah paragraf jawaban. Di 4135 ada Verzet, rentang pisah yang diperselisihkan, dua dasar b/f dan kesepakatan sebagian. Akibat terhadap gugatan dan tuntutan anak tidak dapat dipindahkan begitu saja. Lihat [HK-003](#hk-003), [HK-005](#hk-005), [HK-008](#hk-008), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [018](Audit-Putusan-Verzet.md#aud-018) dan [AUD-017](Audit-Putusan-Verzet.md#aud-017).
+
 ## Progres dan titik lanjut
 
 [Lompat ke titik lanjut setelah HK-025](#titik-lanjut-setelah-hk-025) · [Putusan yang belum terverifikasi](#putusan-yang-harus-dilacak)
@@ -337,16 +348,16 @@ Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb
 | MA 547 K/Sip/1971, 15 Maret 1972 | 07 angka 16, AUD-013/018, de auditu | [Artikel MA](https://marinews.mahkamahagung.go.id/artikel/kedudukan-hukum-testimonium-de-auditu-dalam-perkara-perdata-0iQ) menyebut kompilasi. Salinan dan ratio belum diverifikasi. Jangan pakai untuk penolakan otomatis. |
 | MA 935 K/Sip/1985, 30 September 1986 | 08 sekitar hlm. 50–51, eksepsi nonkompetensi | Belum ditemukan salinan dalam penelusuran Direktori berdasarkan nomor. Periksa pula variasi register, tanpa menormalkan nomor asli. |
 | MA 938/K/Pdt./1986, 30 Juli 1987 | 08 hlm. 54, lingkup perlawanan | Salinan belum teridentifikasi. Gunakan [HK-015](#hk-015) sebagai pedoman langsung untuk pemeriksaan kembali, tanpa menisbatkan rumusannya pada putusan ini. |
-| [Pembanding tanpa identitas lengkap](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) | AUD-013/018, pengetahuan saksi | Akses langsung belum berhasil. Cuplikan tidak cukup untuk menetapkan pengadilan, nomor, ratio atau amar. |
+| [PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html), 15 Mei 2024 | AUD-013/018, pengetahuan saksi | [HK-026](#hk-026) menguraikan pertimbangan, amar dan fakta pembeda. Halaman dan riwayat upaya hukum lanjutan belum terkonfirmasi. |
 
 ### Titik lanjut setelah HK-025
 
-1. **Salinan putusan.** Prioritaskan 547 K/Sip/1971 dan pembanding AUD-018. Cari halaman pertimbangan, fakta pembeda, amar dan pembanding MA/PTA Bandung tentang kecukupan alasan. Nomor 935 dan 938 masih perlu sumber asli bila hendak diatribusikan. Untuk substansi tersedia [HK-014](#hk-014) dan [HK-015](#hk-015). Penelusuran Direktori dan pencarian nomor di luar Direktori baru menemukan rujukan turunan.
+1. **Salinan putusan.** Prioritaskan naskah asli 547 K/Sip/1971. Untuk HK-026 cari hanya salinan bernomor halaman atau putusan lanjutan jika diperlukan. Nomor 935 dan 938 masih perlu sumber asli bila hendak diatribusikan. Untuk substansi tersedia [HK-014](#hk-014) dan [HK-015](#hk-015). Untuk tiga nomor MA, penelusuran nomor baru menemukan rujukan turunan.
 2. **KHI dan yurisdiksi.** Cari edisi resmi Buku I beserta dasar pemberlakuannya. Cocokkan 116 b/f, 133–134, 80 termasuk syarat ayat lanjutannya, 132 dan 3. Periksa perbedaan frasa [HK-007](#hk-007) dan [HK-010](#hk-010). Doktrin Al-Muhadzab belum dicocokkan dengan edisi asli.
 3. **Pertanyaan terbatas.** Uji hubungan PP 26 dengan jalur penerima serumah dan akibatnya sesudah Verzet. Lanjutkan HK-018–020 hanya untuk titik yang belum terjawab, terutama kewenangan penerbit surat dan perolehan rekaman. Untuk HK-022 dan HK-024 lihat [AUD-019](Audit-Putusan-Verzet.md#aud-019) dan [AUD-020](Audit-Putusan-Verzet.md#aud-020). HK-025 tidak memerlukan audit individual tanpa indikasi material.
 4. **Waktu.** Periksa [HK-017](#hk-017) dan [IS-08](Info-Sidang.md#is-08) terhadap akta pernyataan serta SIP. Tenggat memori dihitung dari pernyataan banding. Sebelum finalisasi periksa hanya perubahan material atas rujukan yang digunakan, termasuk pemberlakuan rumusan pleno 2026 bila tersedia.
 
-**Jejak pekerjaan 16 Desember 2026.** Inventaris awal → HK-001–006 pembuktian → HK-007–009 alasan cerai → HK-010–014 acara → HK-015–017 Buku II dan banding, termasuk revisi HK-004/008/010/013 → HK-018–020 bukti dan pencabutan → HK-021–025 mediasi, pengasuhan, biaya dan kuasa. Lihat [riwayat berkas](https://github.com/cirebonweb/4135/commits/main/Bank-Hukum.md).
+**Jejak pekerjaan 16 Desember 2026.** Inventaris awal → HK-001–006 pembuktian → HK-007–009 alasan cerai → HK-010–014 acara → HK-015–017 Buku II dan banding, termasuk revisi HK-004/008/010/013 → HK-018–020 bukti dan pencabutan → HK-021–025 mediasi, pengasuhan, biaya dan kuasa → HK-026 pembanding PTA Bandung. Lihat [riwayat berkas](https://github.com/cirebonweb/4135/commits/main/Bank-Hukum.md).
 
 ## Status dan format entri
 

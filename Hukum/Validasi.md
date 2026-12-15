@@ -307,3 +307,13 @@ Pasal 25(2) memakai “penggugat mengubah gugatan”. Buku II mengulangnya dan m
 [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4) Pasal 123(1), [SEMA 6/1994](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) angka 1 a dan 2, [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) Pasal 30(1)–(2), [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) hlm. 26–27.
 
 [SEMA 6/1994](https://jdih.mahkamahagung.go.id/index.php/legal-product/sema-no-06-tahun-1994/detail) tercatat berlaku. Perhatikan pengecualian kehadiran sendiri dan cara pemberian kuasa dalam HIR. MK 227/PUU-XXIII/2025 mengenai antara lain Pasal 30(2) diputus tidak dapat diterima 19 Januari 2026, tanpa penetapan substantif atas sahnya kuasa ini. Rujukan [08 hlm. 42](../08-Putusan-Verzet.md#halaman-42) dan hlm. 55. Tidak ada temuan material baru mengenai cacat kuasa. Tidak membuat AUD tersendiri.
+
+<a id="hk-026"></a>
+
+### HK-026 — Sumber pengetahuan saksi dan alasan putusan banding
+
+**Terbatas · r1 · 16 Desember 2026, 06.34 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-026)
+
+[PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html), 15 Mei 2024. Teks terindeks Direktori Putusan MA pada kolom *Amar Lainnya* memuat uraian perkara sampai amar. Identitas cocok dengan tautan [AUD-013](../Audit-Putusan-Verzet.md#aud-013). Telusuri bagian pertimbangan PTA sesudah rumusan Kamar Agama SEMA 3/2023, alinea yang menerapkan Pasal 171 dan 172 HIR dan alinea berikutnya mengenai 17 Agustus 2023. Bedakan dari dalil dalam memori. PTA menilai dua saksi yang diajukan penggugat, bukti lain dan jawaban mengenai hubungan menjelang pisah yang tidak dibantah. Gugatan diajukan September 2023. Jadi kekurangan uraian saksi hanya satu bagian dari penalaran.
+
+Periksa pula alinea tentang gugatan aksesori dan alinea sesudahnya tentang keberatan yang tercakup dalam pertimbangan. Amar I–II dan mengadili sendiri angka 1 membedakan penerimaan banding dari tidak diterimanya gugatan. Asal PA Cikarang 3152/Pdt.G/2023/PA.Ckr, 22 Januari 2024. Akses langsung dibatasi sehingga halaman salinan belum dicocokkan. Pencarian kedua nomor belum mengonfirmasi kasasi atau inkracht. Jangan menyebutnya yurisprudensi tetap atau mengatribusikan kepadanya kaidah MA 547 K/Sip/1971. Untuk [AUD-018](../Audit-Putusan-Verzet.md#aud-018) periksa alasan yang diberikan dan bukti pembanding, tanpa mengasumsikan isi BAS.

@@ -40,3 +40,4 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [SEMA 6/1994](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) — JDIH MA, Surat Kuasa Khusus, 14 Oktober 1994.
 - [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) — JDIH BPK, Advokat, Pasal 30.
 - [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) — MK, 19 Januari 2026, konklusi dan amar hlm. 26–27.
+- [PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) — Direktori Putusan MA, 15 Mei 2024, teks terindeks bagian pertimbangan HIR 171–172 dan amar. Lihat [batas pemeriksaan](../Validasi.md#hk-026).
