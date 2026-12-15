@@ -8,7 +8,7 @@
 
 - Mulai dari isu pertimbangan/amar Putusan Verzet dan AUD terkait. Gunakan kaidah HK yang sudah tervalidasi dan tersedia dalam konteks/AUD/ARG secara langsung sesuai cakupannya. Jika belum tersedia, ambil hanya entri terkait dari indeks ini; jangan membaca seluruh Bank Hukum secara rutin.
 - Catatan pemeriksaan di [Hukum/Validasi.md](Hukum/Validasi.md) dan [arsip sumber](Hukum/Sumber/README.md) dibuka hanya untuk kebutuhan khusus: kutipan yang belum tersedia, konflik/perubahan hukum material, keraguan yang berdasar, koreksi, atau evaluasi pengguna.
-- Pergantian sesi, model atau spesialis bukan alasan mengulang validasi. Status siap pakai tidak meniadakan kewajiban menilai penerapan hukum terhadap fakta dan bukti. Sebelum finalisasi Banding, periksa terfokus keberlakuan rujukan yang benar-benar dipakai dan dampak koreksi yang diketahui.
+- Pergantian sesi, model atau spesialis bukan alasan mengulang validasi. Status siap pakai tidak meniadakan kewajiban menilai penerapan hukum terhadap fakta dan bukti. Menjelang finalisasi Banding, tindak lanjuti hanya perkembangan atau koreksi hukum material atas rujukan yang dipakai.
 - GPT Hukum meneliti, memvalidasi, mengoreksi, melengkapi dan memperkuat dasar hukum; semua spesialis boleh menambah/memperbarui HK dengan standar yang sama, tanpa meminta izin spesialis lain. Riset tidak menghambat audit yang bisa berjalan mandiri.
 - Jangan membatasi riset pada pasal yang sudah dikutip dokumen 01–08. Cari norma khusus, pelengkap, konsekuensi, pengecualian, yurisprudensi dan dasar tandingan yang material. Prioritas bukan jumlah referensi, melainkan kekuatan dan relevansi.
 
@@ -18,7 +18,7 @@ Perkara 4135/Pdt.G/2026/PA.Sbr, PA Sumber, Jawa Barat; Peradilan Agama, cerai gu
 
 Prioritas awal: beban pembuktian; alamat faktual dan pemanggilan/relaas melalui surat tercatat; Verstek/Verzet dan Banding; penilaian alat bukti dan kesaksian termasuk elektronik; unsur alasan perceraian; kecukupan pertimbangan hakim; hadhanah dan isu amar lain jika material. Daftar ini arah riset, bukan penetapan kaidah atau pembatasan penelitian.
 
-## Indeks kaidah siap pakai
+## Indeks kaidah hukum
 
 [Progres dan titik lanjut](#progres-dan-titik-lanjut) · [Catatan validasi](Hukum/Validasi.md#register-validasi) · [Sumber](Hukum/Sumber/README.md)
 
@@ -350,13 +350,13 @@ Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb
 
 ## Status dan format entri
 
-Status: **Siap pakai** (sumber, redaksi, keberlakuan, yurisdiksi, kaidah dan relevansi diperiksa sesuai cakupan); **Terbatas** (hanya bagian yang dinyatakan terverifikasi dapat digunakan); **Belum tervalidasi** (jangan menjadi dasar kesimpulan); **Dalam evaluasi** (konflik/koreksi material belum selesai); **Tergantikan/tidak berlaku** (pertahankan catatan historis, gunakan hanya sesuai periode yang sah).
+Status: **Siap pakai** (sumber, redaksi, keberlakuan, yurisdiksi, kaidah dan relevansi diperiksa sesuai cakupan); **Terbatas** (gunakan langsung bagian norma/kaidah yang telah terverifikasi; teliti hanya persoalan hukum yang belum selesai bila material. Ketidakpastian penerapan pada fakta bukan alasan mengulang validasi norma); **Belum tervalidasi** (jangan menjadi dasar kesimpulan); **Dalam evaluasi** (konflik/koreksi material belum selesai); **Tergantikan/tidak berlaku** (pertahankan catatan historis, gunakan hanya sesuai periode yang sah).
 
 Setiap entri memakai ID HK tetap, anchor stabil `hk-NNN`, dan revisi. Gunakan satu entri per kaidah/isu yang koheren; beberapa pasal dapat saling melengkapi. Jangan menggandakan entri jika kaidah yang sama sudah tersedia.
 
 Format ringkas entri (template, bukan hasil riset):
 - HK-NNN — judul; status/revisi dan tanggal validasi WIB.
-- Dasar hukum: identitas dan pasal/ayat/huruf atau nomor putusan, halaman relevan; tautan resmi langsung.
+- Dasar hukum: identitas dan pasal/ayat/huruf atau nomor putusan, halaman relevan bila perlu; rujukan resmi yang dapat ditelusuri (tautan detail atau naskah, tidak wajib keduanya).
 - Kaidah siap pakai: unsur, kondisi dan konsekuensi hukum; kutipan singkat bila diperlukan, bedakan dari interpretasi.
 - Cakupan: periode keberlakuan, yurisdiksi, tahap perkara, pengecualian dan batas material; rujuk HK pelengkap/kontra.
 - Rujukan [catatan validasi](Hukum/Validasi.md), AUD terkait dan keterbatasan jika ada.
