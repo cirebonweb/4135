@@ -258,7 +258,7 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Amplop panggilan sidang pertama: tanggal sidang 06 Juli 2026; resi P2606240111273; tanggal transaksi 24 Juni 2026. Daftar pengajuan menyatakan alamat tujuan adalah alamat KTP Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-6) · [Pencatatan PL/T-6](08-Putusan-Verzet.md#bukti-plt-6).
+**Inti isi lampiran digital:** Gambar gabungan bagian depan dan belakang amplop. Depan: kop Mahkamah Agung RI, Direktorat Jenderal Badan Peradilan Agama, Pengadilan Tinggi Agama Bandung, Pengadilan Agama Sumber; jenis surat “SURAT TERCATAT — Panggilan Sidang”; nomor perkara 4135/Pdt.G/2026/PA.Sbr; tanggal sidang Senin, 06 Juli 2026 di Ruang Sidang 4; Due Date Pos 02 Juli 2026; jenis layanan Next Day. Tujuan: MACHMUD BIN MAMNUN, Blok Curug RT 002 RW 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon. Belakang: label POS Express Dokumen, resi P2606240111273, KCP SUMBER 45600, kode transaksi 45162202606247266495, ID Pel LNMAPAG03451B, pengirim MA. PENGADILAN AGAMA SUMBER KABUPATEN CIREBON; alamat penerima pada label Blok Curug RT002 RW001 Desa Setu Kulon Kec. Weru, Kab. Cirebon, Weru, Setu Kulon, 45644; tanggal transaksi 24-Jun-2026, estimasi antaran 25-Jun-2026, berat 0,1 kg, NON COD; opsi kembali ke pengirim ditandai. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.06 WIB).** [Sumber PV-6](https://drive.google.com/file/d/1x9ZYJ08u-ZrAbv5MrMXNc0xgVcce-evN/view). Hasil: Nomor perkara, tanggal sidang, alamat tujuan, resi dan tanggal transaksi terbaca; gambar memuat kedua sisi amplop, bukan isi surat di dalamnya. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-6) · [Pencatatan PL/T-6](08-Putusan-Verzet.md#bukti-plt-6).
 
 `Halaman 15 dari 72 hal.`
 
@@ -272,7 +272,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 2 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Resi P2606240111273; diterima Lutfi pada 25 Juni 2026 pukul 12:58:15 WIB; status DITERIMA ORANG SERUMAH. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-7) · [Pencatatan PL/T-7](08-Putusan-Verzet.md#bukti-plt-7).
+**Inti isi lampiran digital:** PDF Pos Indonesia berjudul “Lacak Keberadaan Paket”, 2 halaman. Lembar 1: resi P2606240111273, tanggal pengiriman 24 Juni 2026 pukul 14:50:06; nama dan alamat pengirim serta penerima disamarkan pada tampilan. Riwayat 24 Juni 2026: 14:50:06 dan 16:45:43 — Accepted at Post Office, diterima di Cabang KAB. CIREBON; 17:42:45 dan 20:36:56 — On Shipping, diproses di Cabang KOTA CIREBON. Lembar 2: 25 Juni 2026 pukul 08:00:45 — keluar dari Cabang KOTA CIREBON; 10:01:46 — diproses di Cabang KAB. CIREBON; 10:23:54 — On Delivery, Irmih Saputra sudah ditugaskan dan paket siap diantar; 12:58:15 — “Delivered | Paket telah diterima oleh ( lutfi ( adiknyq) yidak mau foto ktp ) - ( DITERIMA ORANG SERUMAH )” (ejaan asli). **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.06 WIB).** [Sumber PV-7](https://drive.google.com/file/d/1yoJWpljyTNTnpTNIkQ5Ici4In3iPLZqR/view). Hasil: Kedua halaman PDF telah diperiksa; resi sesuai PV-6. Status dan nama penerima sesuai uraian pengajuan; tambahan keterangan petugas tentang foto KTP dipertahankan apa adanya. Tampilan tidak menunjukkan foto KTP atau tanda tangan penerima; zona waktu tidak tertulis pada hasil pelacakan. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-7) · [Pencatatan PL/T-7](08-Putusan-Verzet.md#bukti-plt-7).
 
 `Halaman 16 dari 72 hal.`
 
@@ -284,7 +284,7 @@ Lembar 1 dari 2 lembar
 
 Lembar 2 dari 2 lembar
 
-[Lembar lanjutan PV-7](#pv-7) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-7](#pv-7) — telah diperiksa bersama lembar 1; riwayat pengiriman 25 Juni 2026 dan catatan penerimaan pukul 12:58:15 dicatat pada anchor PV-7.
 
 `Halaman 17 dari 72 hal.`
 
@@ -298,7 +298,7 @@ Lembar 2 dari 2 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Pemberitahuan WhatsApp dari orang tua Pelawan pada 25 Juni 2026 pukul 18.56 WIB, mengenai panggilan sidang pertama. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-8) · [Pencatatan PL/T-8](08-Putusan-Verzet.md#bukti-plt-8).
+**Inti isi lampiran digital:** Tangkapan layar percakapan WhatsApp dengan kontak “Ummi”. Pada 25 Juni 2026 terdapat pesan masuk berupa foto amplop panggilan PA Sumber nomor perkara 4135/Pdt.G/2026/PA.Sbr, tanggal sidang Senin, 06 Juli 2026 di Ruang Sidang 4, tujuan MACHMUD BIN MAMNUN, Blok Curug RT 002 RW 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon, disertai teks “Amud kesini ta” pukul 18.56. Berikutnya, pada 1 Juli 2026, terlihat pesan masuk berlabel “Diteruskan”: “Assalamualaikum warahmatullahi wabarokatuh Diberitahukan kepada seluruh wali santri untuk penjengukan dan jadwal nelpon in syaa Allah akan dibuka kembali pada hari Kamis-Jumat tanggal 09-10 Juli 2026. Sekian informasi yg dapat kami sampaikan” diikuti emoji tangan terkatup. Waktu pesan kedua tidak terlihat. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.06 WIB).** [Sumber PV-8](https://drive.google.com/file/d/1SXF3vRaBnqEKTd95duCWQeuu9Vvi6vz8/view). Hasil: Tanggal, waktu pesan pertama dan foto amplop sesuai uraian pengajuan serta bagian depan PV-6. Identitas kontak sebagai orang tua Pelawan berasal dari uraian pengajuan; tangkapan layar sendiri memperlihatkan nama kontak Ummi, bukan identitas kependudukan. Tidak terlihat balasan atau waktu pembacaan pesan; zona waktu tidak tertulis. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-8) · [Pencatatan PL/T-8](08-Putusan-Verzet.md#bukti-plt-8).
 
 `Halaman 18 dari 72 hal.`
 
