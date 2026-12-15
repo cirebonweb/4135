@@ -51,3 +51,8 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 
 - [Permendagri 2/2017](https://peraturan.bpk.go.id/Download/102257/PERMENDAGRI%20Nomor%202%20Tahun%202017.pdf) — Mendagri, Standar Pelayanan Minimal Desa, Pasal 5 c, 7(2), 9–10.
 - [Perbup Cirebon 201/2023](https://peraturan.bpk.go.id/Download/368172/2023pb3209201.pdf) — Bupati Cirebon, Tata Naskah Dinas di Lingkungan Pemerintah Desa, 28 Desember 2023. Pasal 16, 23–26, 53–55, lampiran surat keterangan dan singkatan jabatan. [Catatan pengundangan](../Validasi.md#hk-018).
+
+### Penyampaian dan praktik peradilan
+
+- [PERMA 1/2019](https://peraturan.bpk.go.id/Download/257625/PERMA_01_2019.pdf#page=10) — MA, Pasal 18 tentang domisili elektronik. Baca bersama PERMA 7/2022 Pasal 1 angka 13, 17 dan 20.
+- [PA Probolinggo 43/Pdt.G/2025/PA.Prob](https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2025/2025PA353343-Pdt.G-2025-PA.Prob.pdf#page=8) — JDIH MA, cerai talak, 20 Februari 2025, pertimbangan hlm. 8 dan amar hlm. 15. [Perbedaan konteks](../Validasi.md#hk-010).

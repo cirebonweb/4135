@@ -156,7 +156,7 @@ UU menyebut “sesuai dengan kemampuannya”. Penilaian belanja langsung adalah 
 
 ### HK-010 — Alamat dan jenis penyampaian
 
-**Terbatas · r3 · 16 Desember 2026, 06.38 WIB · GPT Hukum** (r2, 06.20 WIB, r1 pukul 06.16 WIB) · [Kaidah](../Bank-Hukum.md#hk-010) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006)
+**Terbatas · r4 · 16 Desember 2026, 06.42 WIB · GPT Hukum** (r3, 06.38 WIB, r2, 06.20 WIB, r1 pukul 06.16 WIB) · [Kaidah](../Bank-Hukum.md#hk-010) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006)
 
 [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 73(1)–(3), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=13) Pasal 26(1)–(5), [HIR Pasal 390](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/KOLONIAL_HERZIEN_INLANDSCH_REGLEMENT.pdf) ayat (1), [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) Pasal 17(2).
 
@@ -165,6 +165,10 @@ Pasal 73 adalah aturan forum khusus PA, jangan langsung memakai forum tergugat p
 **Pembaruan r2 · 06.20 WIB, GPT Hukum.** [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=219) berlaku 19 Agustus 2026. Hlm. 817 huruf a memakai rumusan tanpa alasan sah dan/atau izin. Jangan memperluas pengecualian forum Pasal 73(1) UU PA secara diam-diam. Bedakan formulasi itu dari unsur sengaja dan tanpa izin dalam UU. Status terbatas dipertahankan.
 
 **Pembaruan r3 · 06.38 WIB · GPT Hukum.** Lihat [edisi dan kedudukan KHI](#sumber-khi), hlm. 63 dan Penjelasan Pasal 132 hlm. 127 yang mengaitkan penerapannya dengan berlakunya UU PA. Kata “sengaja” dalam UU PA tidak boleh dihilangkan dengan memakai KHI atau Buku II saja. Aspek forum terjawab. Jalur penyampaian masih terpisah.
+
+**Pembaruan r4 · 06.42 WIB · GPT Hukum.** [PERMA 1/2019](https://peraturan.bpk.go.id/Download/257625/PERMA_01_2019.pdf#page=10) Pasal 18 tetap dibaca untuk jalur elektronik. [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) hlm. 4, 7–8 membedakan penerima tanpa domisili elektronik dan pemberitahuan Verstek. Pasal 20(6) mengandaikan pemanggilan sah dan patut. Tidak dapat membuktikan premis itu dengan mengutip akibatnya. PP 26(3) menyebut pribadi lalu lurah. SEMA mengatur perantara serumah di jalur surat tercatat. Untuk [AUD-005](../Audit-Putusan-Verzet.md#aud-005) dan [006](../Audit-Putusan-Verzet.md#aud-006) uji dahulu syarat jalur yang benar-benar dipakai, termasuk bukti foto, identitas dan tinggal serumah. Pemberitahuan putusan mempunyai objek dan akibat waktu tersendiri menurut HK-013.
+
+[PA Probolinggo 43/Pdt.G/2025/PA.Prob](https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2025/2025PA353343-Pdt.G-2025-PA.Prob.pdf#page=8), salinan JDIH MA, hakim tunggal tingkat pertama, 20 Februari 2025. Pertimbangan hlm. 8 sebelum bagian upaya damai mengandalkan pelacakan penerimaan oleh orang serumah pada 25 Januari dan 11 Februari. Amar hlm. 15 angka 1–3 menyatakan ketidakhadiran setelah panggilan patut, mengabulkan secara verstek dan memberi izin ikrar talak. **Ilustrasi praktik, bukan yurisprudensi pengikat.** Berbeda dari cerai gugat yang sudah dilawan. Pertimbangan itu tidak memeriksa sengketa alamat, penolakan dokumentasi atau akibat Verzet sebagaimana dipersoalkan di sini. Tidak dipakai untuk menyelesaikan pertentangan norma atau menyatakan inkracht.
 
 <a id="hk-011"></a>
 

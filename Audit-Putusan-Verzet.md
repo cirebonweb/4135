@@ -109,6 +109,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
 
+**Pembanding prosedur.** [HK-010 r4](Bank-Hukum.md#hk-010) · Terbatas. PA Probolinggo 43/Pdt.G/2025/PA.Prob menerima penyampaian kepada orang serumah. Dalam perkara itu tidak diuji keberatan Verzet tentang alamat atau dokumentasi. Untuk perkara ini pisahkan pembuktian panggilan dari pemberitahuan putusan dan dari kecukupan pemeriksaan kembali menurut [HK-015](Bank-Hukum.md#hk-015).
+
 **Validasi prosedur.** [HK-010](Bank-Hukum.md#hk-010) (terbatas), [HK-011](Bank-Hukum.md#hk-011) dan [HK-012](Bank-Hukum.md#hk-012) melengkapi angka 3 yang dirujuk [Verzet hlm. 54](08-Putusan-Verzet.md#halaman-54). Angka 6 b mencakup kartu identitas. Catatan mengenai KTP perlu dicocokkan dengan dokumentasi lain dan bukti jalur desa. Pisahkan [PV-7](06-Pembuktian.md#pv-7) dan [PV-10](06-Pembuktian.md#pv-10) sebagai panggilan dari [PV-13](06-Pembuktian.md#pv-13) sebagai pemberitahuan putusan. Uji tiap pengiriman menurut angka 12–13. Tidak lengkapnya tampilan pelacakan publik belum membuktikan bahwa arsip pengadilan juga tidak lengkap.
 
 **Posisi dan sumber:** Relaas dikirim ke alamat KTP dan diterima keluarga yang menurut Pelawan tidak serumah. [PV-6–14](06-Pembuktian.md#halaman-12), terutama [PV-7](06-Pembuktian.md#pv-7), [PV-10](06-Pembuktian.md#pv-10), [PV-13](06-Pembuktian.md#pv-13). **Pertimbangan:** [Hal. 49–50](08-Putusan-Verzet.md#pertimbangan-plt-6-9-12), [pelacakan](08-Putusan-Verzet.md#pertimbangan-plt-7-10-13), [hal. 53–54](08-Putusan-Verzet.md#relaas).
