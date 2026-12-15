@@ -1,6 +1,6 @@
 # 4135
 
-Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit terfokus. **Tahap aktif: perapihan dokumentasi; belum memulai audit substantif atau penyusunan Memori Banding.** Pengguna menentukan kapan dokumentasi dianggap cukup.
+Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit terfokus. **Tahap aktif: audit substantif Formil dan Materiil.** Dokumentasi telah dinyatakan cukup untuk audit; pemeriksaan lampiran dan perbaikan sumber dapat dilanjutkan sesuai kebutuhan. Penyusunan naskah Memori Banding mengikuti validasi kerangka oleh pengguna.
 
 ## Dokumen perkara
 
@@ -19,6 +19,8 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 ## Navigasi dan informasi pendukung
 
+- [AGENTS.md](AGENTS.md): pedoman berpikir, peran dan cara kerja GPT.
+
 - [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
 - [Indeks-Duplikasi.md](Indeks-Duplikasi.md): pemetaan kutipan ekuivalen, lokasi sumber dan arsip.
 - [Info-Sidang.md](Info-Sidang.md): catatan kejadian persidangan dari Pelawan yang berkaitan langsung dengan Putusan Verzet, termasuk dialog, pemeriksaan bukti, saksi, unggahan Kesimpulan dan catatan tenggat. Bukan BAS atau fakta yang otomatis terbukti; gunakan sebagai pembanding sesuai isu. Pertanyaan/verifikasi yang belum selesai dirujuk ke Klarifikasi-Fakta.
@@ -29,7 +31,6 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 | Tahap | Titik awal |
 |---|---|
-| Perapihan | README, indeks, dokumen sumber |
 | Audit | [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md) untuk navigasi → [08-Putusan-Verzet.md](08-Putusan-Verzet.md) sebagai objek utama → dokumen pembanding sesuai isu → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) sebagai register temuan |
 | Klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
 | Seleksi dan validasi | [Kerangka-Memori-Banding.md](Kerangka-Memori-Banding.md) |
@@ -39,7 +40,7 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 Mulai dari dokumen utama sesuai tahap. Baca indeks untuk memilih isu, gunakan anchor dan rentang baris, kemudian buka dokumen pembanding hanya bila relevan. Jangan mengulang pembacaan dalil yang telah dirujuk atau memperlakukannya sebagai bukti tambahan. Kutipan ekuivalen dalam Putusan Verstek dan Putusan Verzet disajikan melalui rujukan; perbedaan material, keterangan unik, bukti, pertimbangan hakim dan amar tetap dipertahankan. Bedakan dalil, bukti, fakta yang dinilai hakim, keterangan pengguna, pertimbangan, dan interpretasi AI. Jangan otomatis menganggap salah satu pihak atau hakim benar. Jika informasi ambigu berpengaruh pada analisis, catat KF dan ajukan klarifikasi pada tahap yang sesuai. Jangan mengasumsikan jawaban.
 
-Setiap temuan diberi AUD tetap dan rujukan dokumen/halaman; argumentasi terpilih diberi ARG dalam kerangka. Simpan temuan yang tidak terpilih di audit, bukan di naskah. Validasi dasar hukum dan yurisprudensi sebelum menetapkan prioritas. Jangan memulai audit atau penyusunan sebelum tahap perapihan dinyatakan cukup.
+Setiap temuan diberi AUD tetap dan rujukan dokumen/halaman; argumentasi terpilih diberi ARG dalam kerangka. Simpan temuan yang tidak terpilih di audit, bukan di naskah. Validasi dasar hukum dan yurisprudensi sebelum menetapkan prioritas. Laksanakan audit dan klarifikasi sesuai domain; susun naskah akhir setelah kerangka divalidasi pengguna.
 
 ## Fokus per isu dan status sumber
 
