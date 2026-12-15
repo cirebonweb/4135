@@ -366,7 +366,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Amplop pemberitahuan isi putusan: tanggal putus 20 Juli 2026; resi P2607210107742; tanggal transaksi 21 Juli 2026. Daftar pengajuan menyatakan alamat tujuan adalah alamat KTP Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-12) · [Pencatatan PL/T-12](08-Putusan-Verzet.md#bukti-plt-12).
+**Inti isi lampiran digital:** Gambar gabungan sisi depan dan belakang amplop. Depan: kop Mahkamah Agung Republik Indonesia, Direktorat Jenderal Badan Peradilan Agama, Pengadilan Tinggi Agama Bandung, Pengadilan Agama Sumber; “SURAT TERCATAT — Pemberitahuan isi putusan”; nomor perkara 4135/Pdt.G/2026/PA.Sbr; perihal Pemberitahuan isi putusan; tanggal putus Senin, 20 Juli 2026; jenis layanan Next Day. Tujuan: MACHMUD BIN MAMNUN, Blok Curug RT 002 RW 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon. Belakang: POS Express Dokumen, resi P2607210107742, KCP SUMBER 45600, kode transaksi 451622026072110858738, ID Pel LNMAPAG03451B, pengirim MA. PENGADILAN AGAMA SUMBER KABUPATEN CIREBON; label penerima “4135/PDT.G/2026/PA.SBR MACHMUD”, Blok Curug RT002 RW001 Desa Setu Kulon Kec Weru, Kab. Cirebon, Weru, Setu Kulon, 45644; tanggal transaksi 21-Jul-2026, estimasi antaran 22-Jul-2026, berat 0,1 KG, NON COD; pilihan kembali ke pengirim ditandai. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.14 WIB).** [Sumber PV-12](https://drive.google.com/file/d/1fH7ISQNIMMBywKd9_LWdlWi5fgeWjdJf/view). Hasil: Kedua sisi amplop telah diperiksa. Nomor perkara, jenis surat, tanggal putus, alamat tujuan, resi, dan tanggal transaksi terbaca sesuai uraian pengajuan; isi surat di dalam amplop tidak terlihat. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-12) · [Pencatatan PL/T-12](08-Putusan-Verzet.md#bukti-plt-12).
 
 `Halaman 23 dari 72 hal.`
 
@@ -380,7 +380,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 2 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Resi P2607210107742; diterima Mamnun pada 22 Juli 2026 pukul 16:51:58 WIB; status DITERIMA ORANG SERUMAH. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-13) · [Pencatatan PL/T-13](08-Putusan-Verzet.md#bukti-plt-13).
+**Inti isi lampiran digital:** PDF Pos Indonesia “Lacak Keberadaan Paket”, 2 halaman. Lembar 1: resi P2607210107742; tanggal pengiriman 21 Juli 2026 pukul 14:46:31; nama dan alamat pengirim serta penerima disamarkan. Riwayat 21 Juli 2026: 14:46:32 dan 16:34:51 — Accepted at Post Office, paket diterima di Cabang KAB. CIREBON; 19:10:23 dan 23:16:37 — On Shipping, paket diproses di Cabang KOTA CIREBON. Lembar 2: 22 Juli 2026 pukul 08:23:19 — On Shipping, paket keluar dari Cabang KOTA CIREBON; 09:44:24 — On Shipping, paket diproses di Cabang KAB. CIREBON; 10:30:20 — On Delivery, Irmih Saputra sudah ditugaskan dan paket siap diantar; 16:51:58 — “Delivered | Paket telah diterima oleh ( mamnun( orang tua) tidak mau foto ktp ) - ( DITERIMA ORANG SERUMAH )” (ejaan asli). **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.14 WIB).** [Sumber PV-13](https://drive.google.com/file/d/1iCfDdTQEVDzNHogTY9EUwMALmOw1RjKy/view). Hasil: Kedua halaman PDF diperiksa; resi sesuai PV-12. Nama, status dan waktu penerimaan sesuai uraian pengajuan; keterangan petugas “orang tua” dan “tidak mau foto ktp” dipertahankan. Foto KTP dan tanda tangan penerima tidak ditampilkan; zona waktu tidak tertulis pada hasil pelacakan. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-13) · [Pencatatan PL/T-13](08-Putusan-Verzet.md#bukti-plt-13).
 
 `Halaman 24 dari 72 hal.`
 
@@ -392,7 +392,7 @@ Lembar 1 dari 2 lembar
 
 Lembar 2 dari 2 lembar
 
-[Lembar lanjutan PV-13](#pv-13) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-13](#pv-13) — telah diperiksa bersama lembar 1; riwayat pengiriman 22 Juli 2026 dan catatan penerimaan pukul 16:51:58 dicatat pada anchor PV-13.
 
 `Halaman 25 dari 72 hal.`
 
@@ -406,7 +406,7 @@ Lembar 2 dari 2 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Pemberitahuan WhatsApp dari orang tua Pelawan pada 22 Juli 2026 pukul 19.09 WIB, mengenai isi putusan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-14) · [Pencatatan PL/T-14](08-Putusan-Verzet.md#bukti-plt-14).
+**Inti isi lampiran digital:** Tangkapan layar WhatsApp dengan kontak “Ummi”. Sebelum pemisah tanggal 22 Juli 2026 terdapat pesan masuk pukul 17.31: “Assalamualaikum warahmatullahi wabarokatuh Diberitahukan kepada seluruh wali santri untuk penjengukan dan jadwal nelpon in syaa Allah akan dibuka kembali pada hari Kamis-Jumat tanggal 09-10 Juli 2026. Sekian informasi yg dapat kami sampaikan” diikuti emoji tangan terkatup dan “Wassalamu'alaikum warahmatullahi wabarokatuh”; balasan keluar “Terimakasih” pukul 17.39, dua tanda centang. Tanggal kedua pesan tersebut tidak tampak pada PV-14. Setelah pemisah tanggal “22 Juli 2026” terlihat satu pesan masuk berupa foto bagian depan amplop dalam posisi terbalik pukul 19.09. Pada amplop terbaca PA Sumber, nomor perkara 4135/Pdt.G/2026/PA.Sbr, perihal Pemberitahuan isi putusan, tanggal putus Senin, 20 Juli 2026, layanan Next Day, tujuan MACHMUD BIN MAMNUN di Blok Curug RT 002 RW 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon. Tidak tampak pesan teks pendamping foto atau balasan sesudah foto. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.14 WIB).** [Sumber PV-14](https://drive.google.com/file/d/17sAUFdhut-sPmBaEoSxXTrrkFIYYgP2Z/view). Hasil: Tanggal dan waktu pengiriman foto sesuai uraian pengajuan; foto bagian depan amplop konsisten dengan PV-12. Nama kontak yang terlihat adalah Ummi; identitas sebagai orang tua Pelawan berasal dari uraian pengajuan. Lampiran tidak menunjukkan kapan foto dibaca atau isi surat di dalam amplop; zona waktu tidak tertulis. Pesan terdahulu mengenai jadwal penjengukan serupa dengan bagian pesan yang terlihat pada PV-8, tetapi tanggalnya tidak disimpulkan dari PV-14. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-14) · [Pencatatan PL/T-14](08-Putusan-Verzet.md#bukti-plt-14).
 
 `Halaman 26 dari 72 hal.`
 
