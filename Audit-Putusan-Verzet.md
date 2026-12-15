@@ -1,6 +1,6 @@
 # Audit Putusan Verzet
 
-**Status: belum dimulai — tahap perapihan dokumentasi.** Register seluruh temuan audit, bukan naskah Memori Banding. Jangan menetapkan kekuatan alasan banding atau kesimpulan hukum sebelum tahap audit diizinkan.
+**Status: aktif — siap diisi melalui audit Formil dan Materiil.** Register seluruh temuan audit, bukan naskah Memori Banding. Nilai temuan berdasarkan bukti dan dasar hukum yang relevan.
 
 ## Sumber kerja
 
@@ -12,7 +12,7 @@
 
 | ID | Isu | Dalil/posisi | Bukti | Pertimbangan hakim | Perbedaan/pertanyaan | Status |
 |---|---|---|---|---|---|---|
-| — | Belum ada temuan yang disahkan | — | — | — | — | Belum dimulai |
+| — | Belum ada temuan audit tercatat | — | — | — | — | Siap diisi |
 
 ## Format pemeriksaan
 
@@ -24,4 +24,4 @@ Domisili faktual; keabsahan relaas; pemeriksaan saksi; penilaian bukti; nafkah; 
 
 ## Catatan proses
 
-Tahap aktif: perapihan dokumen. Lanjut ke audit substantif hanya setelah pengguna menyatakan dokumentasi cukup.
+Audit Formil dan Materiil dapat berjalan berdasarkan domain. Pemeriksaan lampiran yang masih berlangsung tidak menghalangi audit isu lain. Periksa versi terbaru sebelum menulis register bersama.
