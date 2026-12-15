@@ -9,13 +9,15 @@
 | KF-001 | Tanggal surat gugatan dan pendaftaran (18/22/12 Juni 2026) | [Gugatan](01-Gugatan.md#halaman-1), [Verstek](02-Putusan-Verstek.md#halaman-2), [Replik](04-Replik.md#pokok-replik) | Belum diklarifikasi |
 | KF-002 | Variasi tanggal, jam, dan kode bukti | [Catatan integritas indeks putusan](Indeks-Putusan-Verzet.md) | Perlu pemeriksaan sumber apabila relevan |
 | KF-003 | Perbedaan penulisan nama dalam kutipan amar Verstek | [Amar Verstek](02-Putusan-Verstek.md#mengadili), [kutipan dalam Putusan Verzet](08-Putusan-Verzet.md#kutipan-amar-verstek) | Belum diverifikasi terhadap PDF |
-| KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Tangkapan layar e-Court tersedia; perlu verifikasi riwayat lengkap SIP/BAS/berkas |
+| KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Telah diklarifikasi; tangkapan layar mendukung; lanjut audit |
 
 <a id="kf-004"></a>
 
 ### KF-004 — Kesimpulan Terlawan
 
-Tangkapan layar e-Court dan lokasi ketidaksesuaian dicatat pada [IS-07](Info-Sidang.md#is-07), termasuk unggahan Pelawan dan pesan Samsul pukul 17.31 WIB mengenai kendala unggah. Verifikasi berikutnya: apakah ada unggahan susulan, penyampaian melalui jalur lain, dan salinan Kesimpulan Terlawan yang dirujuk putusan. Periksa riwayat lengkap SIP/e-Court, BAS dan berkas terkait. Belum ada kesimpulan hukum.
+Pelawan menegaskan tidak ada unggahan Kesimpulan Terlawan, unggahan susulan maupun penyampaian melalui jalur lain. Tangkapan layar e-Court mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, termasuk pesan Samsul pukul 17.31 WIB mengenai kegagalan unggah. Ketidaksesuaian dengan putusan dicatat pada [IS-07](Info-Sidang.md#is-07).
+
+**Klarifikasi selesai.** Tidak perlu mengulang pertanyaan kepada Pelawan tanpa informasi baru yang material. Pada tahap audit, periksa dasar pernyataan unggahan pada hal. 41, sumber Kesimpulan halaman 6 yang dirujuk pada hal. 48, dan konsekuensi hukumnya. Tidak ada bukti tersedia mengenai unggahan susulan atau penyampaian melalui jalur lain.
 
 ## Format entri
 
