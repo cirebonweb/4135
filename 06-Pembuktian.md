@@ -553,7 +553,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Maret 2022; tagihan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-17) · [Pencatatan PL/T-17](08-Putusan-Verzet.md#bukti-plt-17).
+**Inti isi lampiran digital (lembar 1):** Lembar Tagihan Kartu Kredit Bank Mandiri, ditujukan kepada BAPAK MACHMUD, MULYATAMA ABADI CV, JL DR CIPTO MANGUNKUSUMO NO 31, KESAMBI, KESAMBI, CIREBON 45131 (alamat surat tagihan, bukan alamat pemasangan layanan). Tanggal cetak 05-Mar-22, jatuh tempo 25-Mar-22; tipe Basic, nomor kartu tersamar 4902 84** **** 9404, produk MANDIRI PLATINUM; total tagihan/sub-total Rp1.616.130, pembayaran minimum Rp80.810; tagihan bulan lalu Rp914.553. Seluruh baris transaksi sesuai urutan sumber (tanggal transaksi/pembukuan, rupiah): 09-Feb-22/12-Feb-22 GOOGLE *ADS6554867904 JAKARTA ID Rp700.000; 19-Feb-22/19-Feb-22 XL - POST 08192221220 Rp88.000 dan XL - POST 087829400227 Rp114.290; 24-Feb-22/24-Feb-22 TRX NOTIFICATION CHARGE Rp5.000; 27-Feb-22/02-Mar-22 GOOGLE *ADS6554867904 JAKARTA ID Rp700.000; 05-Mar-22/05-Mar-22 MANDIRI PROTECTION Rp8.840; 13-Feb-22/13-Feb-22 PAYMENT THANK YOU - Livin Rp914.553 CR. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.42 WIB).** [Sumber PV-17](https://drive.google.com/file/d/1hf77dojzFE65yFgakTYXC6pirZp43qnR/view). Hasil: Seluruh 3 halaman diperiksa. XL 08192221220 sesuai uraian pengajuan dan nomor layanan pada PV-15/16; transaksi tanggal 19 Februari 2022, bukan Maret (bulan cetak). Terdapat nomor XL lain 087829400227 pada tanggal yang sama; keduanya berjumlah Rp202.290. Nomor kartu tersamar sama dengan PV-15/16, tetapi nama produk yang tercetak berubah dari Hypermart menjadi Platinum; alasan perubahan tidak ditunjukkan. Perhitungan: debit Rp1.616.130, pembayaran kartu Rp914.553 CR sama dengan saldo awal Rp914.553; saldo akhir Rp1.616.130 sesuai sumber. Identitas pengguna akhir dan peruntukan setiap transaksi tidak ditetapkan oleh lembar tagihan. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-17) · [Pencatatan PL/T-17](08-Putusan-Verzet.md#bukti-plt-17).
 
 `Halaman 37 dari 72 hal.`
 
@@ -565,7 +565,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-17](#pv-17) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-17](#pv-17) — **Isi lembar 2 (diperiksa):** Pagu dan total pagu Rp5.000.000; sisa pagu dan total sisa pagu Rp3.383.870; sisa tagihan cicilan Rp0; kualitas kredit LANCAR; batas penarikan tunai Rp2.000.000; Livin'poin 2375; bunga pembelanjaan dan penarikan tunai masing-masing 1,750% per bulan atau 21,00% per tahun. Iklan keamanan OTP/data pribadi dan promo Traveloka hingga 4 April 2022; tidak terdapat daftar transaksi tambahan.
 
 `Halaman 38 dari 72 hal.`
 
@@ -577,7 +577,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-17](#pv-17) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-17](#pv-17) — **Isi lembar 3 (diperiksa):** Syarat dan Ketentuan mandiri kartu kredit mencakup saldo terhutang, pilihan/sarana pembayaran (termasuk Livin' by Mandiri), bunga, jatuh tempo, biaya, kartu hilang/dicuri, sanggahan tagihan maksimal 30 hari sejak tanggal cetak, transaksi luar negeri, penyesuaian limit/penutupan kartu, hak Bank Mandiri dan informasi layanan. Tabel biaya mencantumkan bunga retail dan tunai 1,75% sejak 1 Juli 2021; pembayaran minimum 5% atau Rp50.000 mana lebih besar; penarikan tunai 6% atau Rp100.000 mana lebih besar; pelampauan limit Rp150.000; kenaikan limit gratis; cetak tagihan Rp15.000 dan salinan Rp25.000; pembayaran tunai Rp25.000, direct debit dan ATM Mandiri/e-banking gratis, transfer bank lain sesuai biaya bank; penggantian kartu Rp50.000. Terdapat 12 bagian, dimulai dengan definisi Mandiri Kartu Kredit. Biaya keterlambatan 1% dari saldo terhutang maksimum Rp100.000; pembayaran minimum dan biaya keterlambatan diberi catatan berlaku hingga 31 Desember 2021 sebagaimana tercetak meskipun tagihan bertanggal Maret 2022; SMS notifikasi Rp5.000/bulan. Ketentuan umum ini bukan daftar transaksi nasabah.
 
 `Halaman 39 dari 72 hal.`
 
@@ -591,7 +591,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Oktober 2023; tagihan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-18) · [Pencatatan PL/T-18](08-Putusan-Verzet.md#bukti-plt-18).
+**Inti isi lampiran digital (lembar 1):** Lembar Tagihan Kartu Kredit Bank Mandiri, ditujukan kepada BAPAK MACHMUD, MULYATAMA ABADI CV, JL DR CIPTO MANGUNKUSUMO NO 31, KESAMBI, KESAMBI, CIREBON 45131 (alamat surat tagihan, bukan alamat pemasangan layanan). Tanggal cetak 05-Oct-23, jatuh tempo 25-Oct-23; tipe Basic, nomor kartu tersamar 4902 84** **** 2082, produk MANDIRI PLATINUM; total tagihan/sub-total Rp186.194, pembayaran minimum Rp50.000; tagihan bulan lalu Rp269.501. Seluruh baris transaksi sesuai urutan sumber (tanggal transaksi/pembukuan, rupiah): 10-Sep-23/10-Sep-23 XL - POST 087829400227 Rp88.800 dan XL - POST 08192221220 Rp88.800; 05-Oct-23/05-Oct-23 MANDIRI PROTECTION Rp1.018; 26-Sep-23/26-Sep-23 LATE PAYMENT FEE Rp2.695; 04-Oct-23/04-Oct-23 PAYMENT THANK YOU - Livin Rp269.501 CR; 05-Oct-23/05-Oct-23 INTEREST Rp4.881. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.42 WIB).** [Sumber PV-18](https://drive.google.com/file/d/1cN_o_93WRFSH6BZYsV-G_wQJxUISaNBC/view). Hasil: Seluruh 3 halaman diperiksa. Kedua nomor XL sama dengan PV-17; jumlah Rp177.600. Transaksi XL 08192221220 bertanggal 10 September 2023, sedangkan tagihan dicetak 5 Oktober 2023 dan pembayaran kartu tercatat 4 Oktober 2023. Karena uraian pengajuan mengaitkannya dengan bulan pisah rumah Oktober 2023, tanggal tersebut harus dibedakan; tidak terlihat transaksi XL bertanggal Oktober dalam lampiran ini. Empat digit akhir nomor kartu tersamar berubah dari 9404 (PV-15–17) menjadi 2082; sebab perubahan tidak dicantumkan. Perhitungan: debit Rp186.194, pembayaran kartu Rp269.501 CR sama dengan saldo awal Rp269.501, saldo akhir Rp186.194 sesuai sumber. Biaya keterlambatan dan bunga tercatat; tidak menyimpulkan pengguna akhir atau peruntukan masing-masing transaksi. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-18) · [Pencatatan PL/T-18](08-Putusan-Verzet.md#bukti-plt-18).
 
 `Halaman 40 dari 72 hal.`
 
@@ -603,7 +603,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-18](#pv-18) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-18](#pv-18) — **Isi lembar 2 (diperiksa):** Pagu dan total pagu Rp5.000.000; sisa pagu Rp4.813.806 dan total sisa pagu Rp4.813.807 (selisih Rp1 sebagaimana tercetak, tidak dikoreksi); sisa tagihan cicilan Rp0; kualitas kredit LANCAR; batas penarikan tunai Rp2.000.000; Livin'poin 2103; bunga pembelanjaan dan penarikan tunai masing-masing 1,750% per bulan atau 21,00% per tahun. Iklan ubah cicilan transaksi kartu kredit admin fee Rp25 ribu, tenor 7–12 bulan sampai 31 Oktober 2023, dan peringatan modus update data/OTP. Tidak ada daftar transaksi tambahan.
 
 `Halaman 41 dari 72 hal.`
 
@@ -615,7 +615,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-18](#pv-18) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-18](#pv-18) — **Isi lembar 3 (diperiksa):** Syarat dan Ketentuan mandiri kartu kredit mencakup saldo terhutang, pilihan/sarana pembayaran (termasuk Livin' by Mandiri), bunga, jatuh tempo, biaya, kartu hilang/dicuri, sanggahan tagihan maksimal 30 hari sejak tanggal cetak, transaksi luar negeri, penyesuaian limit/penutupan kartu, hak Bank Mandiri dan informasi layanan. Tabel biaya mencantumkan bunga retail dan tunai 1,75% sejak 1 Juli 2021; pembayaran minimum 5% atau Rp50.000 mana lebih besar; penarikan tunai 6% atau Rp100.000 mana lebih besar; pelampauan limit Rp150.000; kenaikan limit gratis; cetak tagihan Rp15.000 dan salinan Rp25.000; pembayaran tunai Rp25.000, direct debit dan ATM Mandiri/e-banking gratis, transfer bank lain sesuai biaya bank; penggantian kartu Rp50.000. Terdapat 11 bagian, dimulai dengan saldo terhutang; definisi Mandiri Kartu Kredit tidak menjadi bagian tersendiri. Biaya keterlambatan 1% dari jumlah tagihan maksimum Rp100.000; minimum pembayaran dan biaya keterlambatan diberi catatan berlaku hingga 31 Desember 2022 sebagaimana tercetak meskipun tagihan bertanggal Oktober 2023; SMS notifikasi Rp7.500/bulan. Ketentuan umum ini bukan daftar transaksi nasabah.
 
 `Halaman 42 dari 72 hal.`
 
@@ -629,7 +629,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Agustus 2024; tagihan XL Pascabayar 08192221220 dan Internet Telkom 0131232130784. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-19) · [Pencatatan PL/T-19](08-Putusan-Verzet.md#bukti-plt-19).
+**Inti isi lampiran digital (lembar 1):** Lembar Tagihan Kartu Kredit Bank Mandiri, ditujukan kepada BAPAK MACHMUD, MULYATAMA ABADI CV, JL DR CIPTO MANGUNKUSUMO NO 31, KESAMBI, KESAMBI, CIREBON 45131 (alamat surat tagihan, bukan alamat pemasangan layanan). Tanggal cetak 05-Aug-24, jatuh tempo 25-Aug-24; tipe Basic, nomor kartu tersamar 4902 84** **** 2082, produk MANDIRI PLATINUM; total tagihan/sub-total Rp872.086, pembayaran minimum Rp50.000; tagihan bulan lalu Rp876.724. Seluruh baris transaksi sesuai urutan sumber (tanggal transaksi/pembukuan, rupiah): 21-Jul-24/21-Jul-24 XL - POST 087829400227 Rp88.800 dan XL - POST 08192221220 Rp88.800; 23-Jul-24/23-Jul-24 MI STORE GRAGE CIREBON Cireb 003/012 Rp366.583 dan BUNGA CICILAN Rp0; 05-Aug-24/05-Aug-24 Telkom 0131232130784 Rp302.586, FEE BILL PAYMENT Rp2.500, MANDIRI PROTECTION Rp22.817; 12-Jul-24/12-Jul-24 PAYMENT THANK YOU - Livin Rp876.724 CR. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.42 WIB).** [Sumber PV-19](https://drive.google.com/file/d/1ZwqJomSOIqVUpCfQ2CS5oolll7DI513_/view). Hasil: Seluruh 3 halaman diperiksa. XL 08192221220 pada 21 Juli 2024 dan Telkom 0131232130784 pada 5 Agustus 2024 sesuai nomor layanan dalam uraian pengajuan serta PV-15/16; jumlah kedua transaksi Rp391.386, termasuk fee Telkom Rp393.886. Nomor XL lain 087829400227 juga tercatat Rp88.800; jika disertakan, total tiga transaksi layanan Rp480.186, termasuk fee Rp482.686. Nomor kartu tersamar sama dengan PV-18. Perhitungan: debit Rp872.086, pembayaran kartu Rp876.724 CR sama dengan saldo awal Rp876.724; saldo akhir Rp872.086 sesuai sumber. Jenis barang cicilan MI STORE, nama pengguna akhir dan alamat pemasangan layanan tidak terlihat. Sampel tagihan tidak menetapkan kontinuitas pembayaran setiap bulan di antara periode yang tersedia. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-19) · [Pencatatan PL/T-19](08-Putusan-Verzet.md#bukti-plt-19).
 
 `Halaman 43 dari 72 hal.`
 
@@ -641,7 +641,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-19](#pv-19) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-19](#pv-19) — **Isi lembar 2 (diperiksa):** Pagu dan total pagu Rp5.000.000; sisa pagu Rp828.667, total sisa pagu Rp828.668 (selisih Rp1 sebagaimana tercetak, tidak dikoreksi); sisa tagihan cicilan Rp3.299.247; kualitas kredit LANCAR; batas penarikan tunai Rp2.000.000; Livin'poin 2433; bunga pembelanjaan dan penarikan tunai masing-masing 1,750% per bulan atau 21,00% per tahun. Iklan fleksibel bayar tagihan dengan kartu kredit dan peringatan modus update data/OTP. Tidak ada daftar transaksi tambahan.
 
 `Halaman 44 dari 72 hal.`
 
@@ -653,7 +653,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-19](#pv-19) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-19](#pv-19) — **Isi lembar 3 (diperiksa):** Syarat dan Ketentuan mandiri kartu kredit mencakup saldo terhutang, pilihan/sarana pembayaran (termasuk Livin' by Mandiri), bunga, jatuh tempo, biaya, kartu hilang/dicuri, sanggahan tagihan maksimal 30 hari sejak tanggal cetak, transaksi luar negeri, penyesuaian limit/penutupan kartu, hak Bank Mandiri dan informasi layanan. Tabel biaya mencantumkan bunga retail dan tunai 1,75% sejak 1 Juli 2021; pembayaran minimum 5% atau Rp50.000 mana lebih besar; penarikan tunai 6% atau Rp100.000 mana lebih besar; pelampauan limit Rp150.000; kenaikan limit gratis; cetak tagihan Rp15.000 dan salinan Rp25.000; pembayaran tunai Rp25.000, direct debit dan ATM Mandiri/e-banking gratis, transfer bank lain sesuai biaya bank; penggantian kartu Rp50.000. Terdapat 11 bagian seperti PV-18; biaya keterlambatan 1% dari jumlah tagihan maksimum Rp100.000; minimum pembayaran dan biaya keterlambatan diberi catatan berlaku hingga 31 Desember 2022 sebagaimana tercetak meskipun tagihan bertanggal Agustus 2024; SMS notifikasi Rp7.500/bulan. Ketentuan umum ini bukan daftar transaksi nasabah.
 
 `Halaman 45 dari 72 hal.`
 
