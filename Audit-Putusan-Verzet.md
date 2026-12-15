@@ -41,6 +41,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-001 — Formil — penafsiran surat domisili
 
+**Kewenangan penerbit dan penandatangan.** [HK-018 r2](Bank-Hukum.md#hk-018) · Terbatas. Pasal 23–26 Perbup Cirebon 201/2023 tidak mencantumkan kepala dusun sebagai penandatangan surat keterangan atas nama kuwu. Pada [PV-2](06-Pembuktian.md#pv-2) dasar kewenangan itu perlu ditelusuri. Pada [P-1](02-Putusan-Verstek.md#halaman-5) identitas penerbit dalam putusan belum menggantikan pemeriksaan penandatangan. Jangan mengandaikan keduanya setara secara formal. Keterbatasan ini tidak menghapus kebutuhan menilai isi dan bukti alamat lainnya.
+
 **Uji dasar Pasal 1880.** [HK-018](Bank-Hukum.md#hk-018) membatasi uji pada jenis surat, kualitas pihak ketiga dan waktu berlakunya. [Verzet hlm. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) menghubungkan bantahan isi dengan hilangnya kekuatan terhadap pihak lain. Periksa dasar peralihan itu dan bandingkan perlakuan P-1 dalam [Verstek hlm. 9](02-Putusan-Verstek.md#halaman-9). Surat yang diterbitkan pejabat tidak otomatis memenuhi syarat akta autentik. Perbedaan tanggal penerbitan dan masa yang diceritakan tetap perlu dinilai.
 
 **Posisi dan sumber:** Alamat KTP berbeda dari domisili faktual sejak 2015. [PV-2](06-Pembuktian.md#pv-2), [tujuan bagian B](06-Pembuktian.md#halaman-6). **Pertimbangan:** [Hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2).
@@ -68,6 +70,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-003"></a>
 
 ### AUD-003 — Formil — waktu penerbitan surat dan alamat KTP
+
+**Dua surat Dawuan.** [HK-018 r2](Bank-Hukum.md#hk-018) membedakan data dasar layanan, penandatangan dan masa tinggal yang diterangkan. Jangan menisbatkan jabatan pada PV-2 kepada penandatangan surat Juli hanya karena namanya sama. Penerimaan dokumen pendaftaran adalah pertanyaan tersendiri.
 
 **Pencabutan.** [HK-020](Bank-Hukum.md#hk-020) membatasi kesimpulan yang dapat ditarik dari Pasal 271–272 Rv dalam [Kesimpulan angka 6](07-Kesimpulan.md#halaman-2). Akibat terhadap proses perkara lama tidak menyelesaikan nilai pembuktian alamat dalam perkara ini.
 

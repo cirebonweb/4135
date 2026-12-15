@@ -46,3 +46,8 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 
 - [Inpres 1/1991](https://peraturan.bpk.go.id/Download/352679/Inpres%20Nomor%201%20Tahun%201991.pdf) — Presiden RI, 10 Juni 1991, konsiderans b dan diktum Pertama–Kedua, JDIH BPK.
 - [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) — edisi Kementerian Agama RI 2018 pada peladen Wikimedia. Hlm. 4, 41–44, 56–57, 63–64, 127 dan lampiran KMA 154/1991. Bandingkan [salinan pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf). Lihat [pemeriksaan sumber](../Validasi.md#sumber-khi).
+
+### Surat pemerintah desa
+
+- [Permendagri 2/2017](https://peraturan.bpk.go.id/Download/102257/PERMENDAGRI%20Nomor%202%20Tahun%202017.pdf) — Mendagri, Standar Pelayanan Minimal Desa, Pasal 5 c, 7(2), 9–10.
+- [Perbup Cirebon 201/2023](https://peraturan.bpk.go.id/Download/368172/2023pb3209201.pdf) — Bupati Cirebon, Tata Naskah Dinas di Lingkungan Pemerintah Desa, 28 Desember 2023. Pasal 16, 23–26, 53–55, lampiran surat keterangan dan singkatan jabatan. [Catatan pengundangan](../Validasi.md#hk-018).
