@@ -946,7 +946,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Komunikasi WhatsApp 5 Mei 2026; menurut uraian pengajuan Terlawan mengajak jalan/renang, menelepon, dan memandu perjalanan Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-34) · [Pencatatan PL/T-34](08-Putusan-Verzet.md#bukti-plt-34).
+**Inti isi lampiran digital:** Lembar 1, gabungan dua tangkapan layar percakapan kontak “Beti 1”, pemisah tanggal 5 Mei 2026. M 09.51 “Ayo nanti pulang skolah Apis jalan”; M 10.21 “Renang”; K 10.50 foto jalan tanah dan perbukitan/persawahan; K 10.51 “Telp in mba nur”, “Nyasar di bukit mana ini”, foto jalan di depan tembok bertuliskan SD NEGERI SENDANG (waktu 10.51 terlihat pada bagian lanjutan foto); M 10.53 telepon suara 2 mnt; K 10.58 “Sidang cerai kan sebentar lagi. Jadi mas cuma mau salaman sama mbok. Terus sudah ga ke kampung lagi.”; M telepon suara tak terjawab 11.05 dan 11.06; M telepon video 11.06 (1 dtk), telepon grup suara 11.07 (2 diundang), telepon grup video 11.08 (2 diundang). **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 02.16 WIB).** [Sumber PV-34](https://drive.google.com/file/d/1WDe1evmMJakaD0H0umkdJJvxf5-A31ON/view) (lembar 1; sumber tiap lembar lanjutan di bawah). Hasil: Ketiga lembar diperiksa; bagian lanjutan tanggal yang sama dicatat di halaman 66–67. Ajakan jalan/renang, maksud salaman, komunikasi telepon dan petunjuk perjalanan terlihat; pesan 10.58 juga secara eksplisit menyebut sidang cerai yang akan datang. Jam dicatat sebagaimana tampil pada WhatsApp; zona waktu tidak ditulis. Pesan masuk (M) dan keluar (K) dibedakan berdasarkan posisi/warna gelembung. Identitas nama kontak sebagai orang yang disebut dalam uraian pengajuan belum diverifikasi melalui nomor telepon atau profil akun. Tangkapan layar tidak membuktikan isi panggilan, lokasi fisik atau kelengkapan seluruh percakapan. Ajakan dan komunikasi tidak dengan sendirinya menetapkan persetujuan rujuk atau keadaan hubungan sepanjang periode gugatan. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-34) · [Pencatatan PL/T-34](08-Putusan-Verzet.md#bukti-plt-34).
 
 `Halaman 65 dari 72 hal.`
 
@@ -958,7 +958,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-34](#pv-34) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-34](#pv-34) — **Isi lembar 2 (diperiksa):** kontak Beti 1, lanjutan rangkaian 5 Mei 2026 (pemisah tanggal pada lembar 1). K 11.10 kiriman peta Google dengan pin dekat label “Sungai Punh”; M 11.12 telepon suara 3 mnt; K 11.17 “Kemarin mimpi disuruh salim sama mbok”; K 11.18 “Akhir² ini lagi banyak mimpi aneh, dari pada pusing tak lakuin saja.”; M 11.56 “Jangan kerumah mbok LG di rumah MB nur”; K 12.13 “Ya gpp”; K 12.16 foto jalan pertokoan dengan keterangan “Sudah di pasar batang”; M 12.40 “Bawang”; K 12.41 “Ok nanti tanya bawang”; K 12.46 “Ga ada pasar bawang sudah digusur katanya.”; foto berikutnya berlanjut ke lembar 3. Koordinat numerik tidak terlihat pada peta. [Sumber PV-34 lembar 2](https://drive.google.com/file/d/1sb7dhivVPDL1X4QFJRH7il8UqjwEO3Xi/view).
 
 `Halaman 66 dari 72 hal.`
 
@@ -970,7 +970,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-34](#pv-34) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-34](#pv-34) — **Isi lembar 3 (diperiksa):** kontak Beti 1, lanjutan 5 Mei 2026. K 12.59 foto tugu dan lingkungan sekitar, “Sdh sampe” (motif foto bersesuaian dengan PV-33, tanpa menetapkan metadata foto); K 13.14 “Terkenal juga batrotin disini. Sampe ada yang bilang: ‘ngapain mas kesini? Bukannya sudah cerai sama bat?’ Ga nyangka di usir ibu² yang ada di warung.”; K 13.15 membalas pesan 11.56, “Tenang saja nanti saya tidur di masjid, pas subuh langsung pulang. Mau pulang sekarang kepala pening.”; M 13.40 “Ibu2 yg mana?”, “Ngadi ngadi”; M telepon suara tak terjawab 13.41 dan 13.44; M 13.44 “Di tungguin MB nur”, “Lurus aja jalanya”; K 14.20 membalas pertanyaan ibu-ibu, “Ga percaya?”; M 14.28 “Di tungguin MB nur”; K 14.30 “Ya bentar, tadi ketiduran. Kepala jadi agak berat, kalau sudah bisa jalan nanti kesana”. Pernyataan mengenai pengusiran di warung adalah laporan pengirim pesan, bukan fakta yang diverifikasi dari foto; respons Beti 13.40 turut dipertahankan. [Sumber PV-34 lembar 3](https://drive.google.com/file/d/1or0IhvFkSNLBCpv95pSaAKzXHAoAb0KT/view).
 
 `Halaman 67 dari 72 hal.`
 
@@ -984,7 +984,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Komunikasi WhatsApp dengan Nuryanti: 5 Mei 2026, menurut uraian pengajuan membatalkan pijat dan menawarkan kamar menginap; 7 Mei 2026 tercatat ungkapan "Slmat brjuang". Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-35) · [Pencatatan PL/T-35](08-Putusan-Verzet.md#bukti-plt-35).
+**Inti isi lampiran digital:** Lembar 1, gabungan dua tangkapan layar kontak “Mba Nur”, tanggal 5 Mei 2026. Tampak pemberitahuan sistem Meta mengenai pengelolaan obrolan bisnis, “Mba Nur kini menjadi kontak”, dan pemberitahuan tanggapan AI (agen hanya menanggapi jika obrolan tidak aktif 7 hari; bukan pesan percakapan). M telepon suara tak terjawab 13.58; M 14.01 (Diedit) “Ktanya mau kesini kok gk nyampe2”; M telepon suara tak terjawab 14.02 dan 14.12; K 14.21 (Diedit) “Kata beti lagi ga ada di rumah?”, K 14.21 “Saya lagi istirahat di masjid”; M 14.24 membalas pertanyaan rumah, “Simbok”; M 14.25 “Di sisini”, membalas pesan istirahat di masjid: “Ksini aja saya mau mijet gk jdi nunguin kmu ktanta mau ksini”; M 14.25 “Mbok juga disini dari tadi sekarang udah pulang”, “Nunguin kmu gk dateng2”; K 14.29 “Ya bentar, tadi ketiduran. Kepala jadi agak berat, kalau sudah bisa jalan nanti kesana.”; M 15.47 “Blm sampe mud”; foto berikutnya berlanjut pada lembar 2. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 02.16 WIB).** [Sumber PV-35](https://drive.google.com/file/d/10sYdIiiApce4llGhsoGKCb586y69Y3Hd/view) (lembar 1; sumber tiap lembar lanjutan di bawah). Hasil: Ketiga lembar diperiksa; isi selanjutnya di halaman 69–70. Kontak Mba Nur menyatakan tidak jadi mijet karena menunggu, memberikan petunjuk dan menawarkan kamar (lembar 2), serta menanggapi perjalanan pulang (lembar 3). Ungkapan dukungan 7 Mei dicatat apa adanya tanpa menafsirkan objek perjuangan sebagai persetujuan khusus atas rekonsiliasi. Jam dicatat sebagaimana tampil pada WhatsApp; zona waktu tidak ditulis. Pesan masuk (M) dan keluar (K) dibedakan berdasarkan posisi/warna gelembung. Identitas nama kontak sebagai orang yang disebut dalam uraian pengajuan belum diverifikasi melalui nomor telepon atau profil akun. Tangkapan layar tidak membuktikan isi panggilan, lokasi fisik atau kelengkapan seluruh percakapan. Foto dapur dan pernyataan sampai merupakan bagian percakapan; identitas orang dalam foto dan lokasi tidak ditetapkan secara independen. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-35) · [Pencatatan PL/T-35](08-Putusan-Verzet.md#bukti-plt-35).
 
 `Halaman 68 dari 72 hal.`
 
@@ -996,7 +996,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-35](#pv-35) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-35](#pv-35) — **Isi lembar 2 (diperiksa):** kontak Mba Nur. Lanjutan 5 Mei 2026: K 16.13 foto seseorang berpakaian gelap di depan kompor/dapur, “Sudah sampai barusan”; M 17.44 “Oh kok gak kesini”; K 17.46 “Gatau rumah mba nur”; M 17.47 “Msjid lurus aja nnti ada joglo”; K 17.47 “Nanti sama bagus katanya dianter”; M 17.47 “Yg dpn rumah nya ada mubil hitam”, membalas pesan Bagus “Oh iya”, “Nginep sini aja kmr rosed kosong”; K 17.48 “Ok”. Pemisah tanggal 7 Mei 2026: M 06.14 “Smpai jm brapa mud ktanya nyasar”; K 10.30 “Sampai cirebon jam 9 malam”, “Nyasar di pamulang hutan belantara”; K 11.04 “Kalau di ingat² lagi lumayan seru juga perjalanan kemarin”; K 11.05 “Berangkat habis sholat subuh, sampai tujuan jam 1 siang. Nyasar tebing bukit persawahan.”; K 11.06 “Pulang jam 1 siang, sampai tujuan jam 9 malam. Masuk hutan belantara sampai diperingati google.”; K 11.08 “Nyerempet jalan layang, ada apis alip, tapi yang paling nyata apis. Jadinya selamat wal afiat.”; pesan 11.09 berlanjut di lembar 3. Uraian perjalanan berasal dari pesan pengirim, bukan penelusuran rute independen. [Sumber PV-35 lembar 2](https://drive.google.com/file/d/1cbf5GDF5Lem-OS9vPw-4dY3NCnsrElP0/view).
 
 `Halaman 69 dari 72 hal.`
 
@@ -1008,7 +1008,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-35](#pv-35) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-35](#pv-35) — **Isi lembar 3 (diperiksa):** kontak Mba Nur; mengulang pesan 7 Mei 2026 pukul 06.14–11.08 pada lembar 2 (bukan percakapan tambahan). K 11.09 “Mantap kan mba Nur, ingatanku makin tajem karena tongkol” diikuti emoji senyum; M 11.15 enam emoji tertawa dan “ngakak”; M 11.15 “Alhmdulilkah klu udah sampai dngan slamat”; M 11.15 “Slmat brjuang” diikuti enam emoji lengan berotot dan “pokoknya”. Penulisan pesan dipertahankan. [Sumber PV-35 lembar 3](https://drive.google.com/file/d/1i9qNRTQOOVrZIvAaIcM92JpDp8F8hMc4/view).
 
 `Halaman 70 dari 72 hal.`
 
@@ -1022,7 +1022,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Riwayat panggilan suara dan video pada 5 Mei 2026; daftar pengajuan menyebut Terlawan, Nuryanti dan Mas Royo. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-36) · [Pencatatan PL/T-36](08-Putusan-Verzet.md#bukti-plt-36).
+**Inti isi lampiran digital:** Tangkapan layar tab “Panggilan” WhatsApp. Sepuluh baris riwayat yang terbaca, semuanya 5 Mei (tahun tidak ditampilkan pada layar): Mas Royo 16.02, panah masuk merah, ikon suara; Mba Nur (3) 14.12, merah, suara; Mas Royo (3) 13.58, merah, suara; Beti 1 (2) 13.44, merah, suara; Beti 1 11.12, panah masuk hijau, suara; “Beti 1 & Mba N...” 11.08, hijau, video; “Beti 1 & Mba N...” 11.07, hijau, suara; Beti 1 11.06, hijau, video; Beti 1 (2) 11.06, merah, suara; Beti 1 10.53, hijau, suara. Angka dalam kurung menunjukkan pengelompokan sebagaimana tampilan. Bagian atas terdapat potongan entri lain yang tidak terbaca. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 02.16 WIB).** [Sumber PV-36](https://drive.google.com/file/d/1yOsDZ8sSWxOJdyZ9IK65IYDQL8M0ZGbG/view). Hasil: Nama kontak, jam dan jenis panggilan sesuai rangkaian PV-34 dan PV-35; tahun 2026 berasal dari konteks kedua percakapan bertanggal lengkap. Entri merah konsisten dengan panggilan tak terjawab pada percakapan; lima baris hijau tampak, termasuk dua panggilan grup. Apabila angka kelompok dijumlahkan, terdapat 11 panggilan pada lima baris merah dan 5 pada lima baris hijau (16 entri panggilan terwakili), bukan 16 panggilan yang seluruhnya dijawab. Riwayat yang sama dengan PV-34/35 tidak dihitung ulang sebagai peristiwa berbeda. Nomor telepon, durasi tiap panggilan, isi panggilan, peserta lengkap grup dan zona waktu tidak terlihat; nama Mas Royo sebagai suami Nuryanti berasal dari uraian pengajuan. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-36) · [Pencatatan PL/T-36](08-Putusan-Verzet.md#bukti-plt-36).
 
 `Halaman 71 dari 72 hal.`
 
@@ -1036,6 +1036,6 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Komunikasi WhatsApp 6 Mei 2026; menurut uraian pengajuan Mas Royo menanyakan kondisi Pelawan yang tersesat. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-37) · [Pencatatan PL/T-37](08-Putusan-Verzet.md#bukti-plt-37).
+**Inti isi lampiran digital:** Gabungan dua tangkapan layar WhatsApp kontak “Mas Royo”, pemisah tanggal 6 Mei 2026. M 05.35 kiriman peta Google dengan pin, label “Solihin tukang gigi” dan “Waroeng Al-hana (Plakat, Nametag...” (terpotong); K 05.55 “Semalam kesana ga ada”, “Nanti kesana bisa jam berapa?”; M 07.09 “sekarang  bisa”; K 07.11 “Iya, nanti kalau mbok sudah selesai masak.”; M 07.18 telepon suara 36 dtk; M 17.43 “udah sampe blm mud”; K 18.07 “Belum”, “Nyasar gtau kemana” disertai emoji; M 23.12 “kok bisa”, “skrang di mna”; K 23.18 “Sudah sampai di Cirebon tadi jam 9 malam.”, membalas “kok bisa”: “Gegara ngikutin google maps”. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 02.16 WIB).** [Sumber PV-37](https://drive.google.com/file/d/1n_PKdhDsxCuplts9Zz6reaIO3fHOplrj/view). Hasil: Kedua bagian gambar diperiksa; pesan berulang pada batas gambar dicatat sekali. Petunjuk lokasi, respons atas permintaan waktu berkunjung, panggilan suara, pertanyaan tentang perjalanan dan kabar tiba di Cirebon terlihat. Keterangan tiba jam 9 malam konsisten dengan pesan kepada Mba Nur 7 Mei pada PV-35. Tidak terlihat koordinat numerik atau bukti pertemuan fisik secara langsung. Jam dicatat sebagaimana tampil pada WhatsApp; zona waktu tidak ditulis. Pesan masuk (M) dan keluar (K) dibedakan berdasarkan posisi/warna gelembung. Identitas nama kontak sebagai orang yang disebut dalam uraian pengajuan belum diverifikasi melalui nomor telepon atau profil akun. Tangkapan layar tidak membuktikan isi panggilan, lokasi fisik atau kelengkapan seluruh percakapan. Hubungan Mas Royo dengan Nuryanti berasal dari uraian pengajuan. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-37) · [Pencatatan PL/T-37](08-Putusan-Verzet.md#bukti-plt-37).
 
 `Halaman 72 dari 72 hal.`
