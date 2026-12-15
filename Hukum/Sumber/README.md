@@ -30,3 +30,8 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10) — Lampiran Peradilan Agama, JDIH MA, 336 halaman PDF. Angka dalam uraian memakai halaman tercetak.
 - [SEMA 3/2015](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_03_2015.pdf) — JDIH MA, Kamar Agama C.3 dan C.7.
 - [UU 20/1947](https://peraturan.bpk.go.id/Download/14072/UU%20Nomor%2020%20Tahun%201947.pdf) — JDIH BPK, peradilan ulangan Jawa dan Madura, Pasal 7, 8, 11, 15.
+- [UU 11/2008](https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf) — JDIH BPK, UU ITE, Pasal 6–7.
+- [UU 19/2016](https://peraturan.bpk.go.id/Download/26676/UU%20Nomor%20%2019%20Tahun%202016.pdf) — JDIH BPK, perubahan pertama UU ITE, Pasal I angka 1–2.
+- [UU 1/2024](https://peraturan.go.id/files/uu-no-1-tahun-2024.pdf) — Ditjen PP, perubahan kedua UU ITE, Pasal I angka 1 dan penjelasan, Pasal II.
+- [MK 20/PUU-XIV/2016](https://www.mkri.id/public/content/persidangan/putusan/20_PUU-XIV_2016.pdf) — MK, 7 September 2016, bagian [3.8]–[3.9] dan amar 1.1–1.2 hlm. 97–98.
+- [Rv](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf) — Kepaniteraan MA, Reglemen Acara Perdata bahasa Indonesia hlm. 51, Pasal 271–272.

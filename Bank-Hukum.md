@@ -1,6 +1,6 @@
 # Bank Hukum — Perkara 4135
 
-**Status 16 Desember 2026 WIB — Inventaris awal selesai. HK-001–009, 011–012 dan 014–016 siap pakai sesuai cakupan. HK-010, 013 dan 017 terbatas.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
+**Status 16 Desember 2026 WIB — Inventaris awal selesai. HK-001–009, 011–012 dan 014–016 siap pakai sesuai cakupan. HK-010, 013 dan 017–020 terbatas.** Basis pengetahuan hukum bersama, bukan dokumen perkara, naskah argumentasi atau bacaan rutin.
 
 ## Cara menggunakan
 
@@ -39,6 +39,9 @@ Perhatikan label **Terbatas** untuk bagian yang belum boleh dipakai sebagai kesi
 | [HK-015](#hk-015) | Pemeriksaan kembali dan amar | Buku II PA (12) c–i, o. Surat perlawanan berfungsi sebagai jawaban. | Tidak memerintahkan pengulangan seluruh tindakan atau pembatalan otomatis. | **Siap pakai** r1 | [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
 | [HK-016](#hk-016) | Banding atas putusan Verzet | Buku II PA hlm. 884–885. Kedua pihak dapat banding, satu berkas. | Tidak menjamin sidang lisan atau penerimaan bukti tertentu. | **Siap pakai** r1 | [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-017](Audit-Putusan-Verzet.md#aud-017), [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
 | [HK-017](#hk-017) | Jangka administrasi banding elektronik | Permohonan 14 hari kalender, memori 7 hari kalender setelah pernyataan. | Terbatas pada pedoman umum. Perlu akta dan riwayat SIP untuk tanggal perkara. | **Terbatas** r1 | [AUD-018](Audit-Putusan-Verzet.md#aud-018) |
+| [HK-018](#hk-018) | Akta, pengakuan dan pihak ketiga | HIR 165, BW 1868–1871, 1874–1877 dan 1880. Uji klasifikasi lebih dahulu. | Tidak menggolongkan SKD, pesan atau tagihan secara otomatis. | **Terbatas** r1 | [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-002](Audit-Putusan-Verzet.md#aud-002), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-012](Audit-Putusan-Verzet.md#aud-012) |
+| [HK-019](#hk-019) | Informasi, dokumen dan hasil cetak | UU ITE 5–7. Uji penerimaan, integritas, asal dan bobot terpisah. | Keabsahan perolehan rekaman tertentu belum diputuskan. | **Terbatas** r1 | [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-014](Audit-Putusan-Verzet.md#aud-014) |
+| [HK-020](#hk-020) | Pencabutan dan alamat terdahulu | Rv 271–272. Pisahkan berakhirnya proses dari bobot informasi alamat. | Rujukan pelengkap. Tidak menilai keabsahan pencabutan perkara lain. | **Terbatas** r1 | [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-017](Audit-Putusan-Verzet.md#aud-017) |
 
 ## Kaidah per isu
 
@@ -222,6 +225,36 @@ Objeknya putusan Verzet. Satukan berkas Verstek dan Verzet untuk tingkat banding
 
 Untuk pihak yang mengikuti sidang elektronik, hitungan permohonan 14 hari kalender setelah pengucapan elektronik. Pastikan syarat jalur SIP, pernyataan, pembayaran dan akta. Jika memori diajukan, jangka administrasinya paling lambat tujuh hari kalender setelah pernyataan banding. Kontra memori tujuh hari kalender setelah pemberitahuan memori. Setelah berkas dikirim, penerimaan elektronik memori/kontra ditutup.
 
+<a id="hk-018"></a>
+
+### HK-018 — Akta, pengakuan dan pihak ketiga
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-018) · [AUD-001](Audit-Putusan-Verzet.md#aud-001), [AUD-002](Audit-Putusan-Verzet.md#aud-002), [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-012](Audit-Putusan-Verzet.md#aud-012)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=12) Pasal 165, [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1868–1871, 1874–1877 dan 1880.
+
+Periksa pejabat, kewenangan di tempat pembuatan dan bentuk yang diwajibkan. Daya bukti akta autentik tidak meliputi semua penuturan lepas. Pasal 1875 menyangkut tulisan di bawah tangan yang diakui atau dianggap dibenarkan dan lingkup penandatangan serta penerus haknya. Pasal 1880 mengatur sejak kapan akta bawah tangan dapat dipertentangkan kepada pihak ketiga. Identifikasi dahulu akta, penandatangan, pihak ketiga dan peristiwa yang menentukan tanggal itu.
+
+<a id="hk-019"></a>
+
+### HK-019 — Informasi, dokumen dan hasil cetak
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-019) · [AUD-004](Audit-Putusan-Verzet.md#aud-004), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006), [AUD-009](Audit-Putusan-Verzet.md#aud-009), [AUD-011](Audit-Putusan-Verzet.md#aud-011), [AUD-012](Audit-Putusan-Verzet.md#aud-012), [AUD-013](Audit-Putusan-Verzet.md#aud-013), [AUD-014](Audit-Putusan-Verzet.md#aud-014)
+
+[UU 11/2008](https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf) Pasal 6–7, [UU 19/2016](https://peraturan.bpk.go.id/Download/26676/UU%20Nomor%20%2019%20Tahun%202016.pdf) Pasal I angka 1–2, [UU 1/2024](https://peraturan.go.id/files/uu-no-1-tahun-2024.pdf#page=3) Pasal I angka 1 dan penjelasannya serta Pasal II, [MK 20/PUU-XIV/2016](https://www.mkri.id/public/content/persidangan/putusan/20_PUU-XIV_2016.pdf#page=97) amar 1.1–1.2, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=132) hlm. 730–731 (11) a–e.
+
+UU ITE mengakui informasi/dokumen elektronik dan hasil cetak sebagai perluasan alat bukti, tunduk pada sistem elektronik yang sesuai serta aturan lain dalam UU. Bila berlaku syarat tertulis/asli, periksa akses, tampilan, keutuhan dan pertanggungjawaban sesuai Pasal 6. Pasal 7 menyangkut asal sistem. Pengakuan jenis bukti tidak menyelesaikan identitas pembuat, konteks, relevansi atau kekuatan pembuktian. Cocokkan dokumen yang diunggah dengan catatan pemeriksaan.
+
+<a id="hk-020"></a>
+
+### HK-020 — Pencabutan dan alamat terdahulu
+
+**Terbatas · r1 · 16 Desember 2026 WIB** · [Validasi](Hukum/Validasi.md#hk-020) · [AUD-003](Audit-Putusan-Verzet.md#aud-003), [AUD-017](Audit-Putusan-Verzet.md#aud-017)
+
+[Rv](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf#page=51) Pasal 271–272, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=125) hlm. 723–724 butir (5) dan catatan 867.
+
+Sebelum jawaban, penggugat dapat mencabut. Setelah jawaban diperlukan persetujuan lawan. Pemulihan keadaan para pihak dan biaya pencabutan tidak memuat aturan eksplisit yang menghapus seluruh informasi historis. Nilai tujuan dan tanggal pencantuman alamat dalam perkara lama dengan pembanding dari masa pemanggilan.
+
 ## Progres dan titik lanjut
 
 Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb/4135/tree/45eeb286cdf37f4187b63586ef600b7a488d57f0). Penelusuran rujukan eksplisit 01–08 dan AUD-001–018, termasuk kutipan yang dinavigasi ke dokumen asal. Angka setelah nama peraturan menunjuk pasal kecuali dinyatakan lain. **Daftar ini bukan pengesahan rujukan.** Yang belum dipetakan ke HK tetap **Belum tervalidasi**.
@@ -245,7 +278,7 @@ Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb
 | MA 938/K/Pdt./1986, 30 Juli 1987 | 08 hlm. 54, lingkup perlawanan | Salinan belum teridentifikasi. Gunakan [HK-015](#hk-015) sebagai pedoman langsung untuk pemeriksaan kembali, tanpa menisbatkan rumusannya pada putusan ini. |
 | [Pembanding tanpa identitas lengkap](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) | AUD-013/018, pengetahuan saksi | Akses langsung belum berhasil. Cuplikan tidak cukup untuk menetapkan pengadilan, nomor, ratio atau amar. |
 
-**Lanjutkan** dari klasifikasi surat, bukti digital dan akibat mediasi sebagian. Untuk putusan, cari salinan lengkap, halaman ratio, konteks fakta serta amar. Ketiadaan hasil pencarian tidak membuktikan putusan tidak ada.
+**Lanjutkan** dari akibat mediasi sebagian dan amar terkait. Untuk putusan, cari salinan lengkap, halaman ratio, konteks fakta serta amar. Ketiadaan hasil pencarian tidak membuktikan putusan tidak ada.
 
 ## Status dan format entri
 

@@ -223,3 +223,33 @@ UU PA 61 memuat hak banding dengan pengecualian undang-undang. Bedakan larangan 
 [UU 20/1947](https://peraturan.bpk.go.id/Download/14072/UU%20Nomor%2020%20Tahun%201947.pdf) Pasal 7, [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) Pasal 28A–D, [SK KMA 363/KMA/SK/XII/2022](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SK%20KMA%20NOMOR%20363%20/KMA/SK/XII/2022/1671614998_2022skkma363.pdf) VII.B.1–3 dan definisi Hari, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=15) hlm. 613–615 bagian 2 a (1)–(13).
 
 Buku II membedakan pihak yang sejak awal beracara elektronik dan menerima salinan SIP dari yang tidak menyetujui, dengan pemicu pemberitahuan tersendiri. SK 363 VII.B.3.b.3 memakai “dapat”, bukan syarat otomatis penerimaan banding. UU 20/1947 Pasal 7(1) mulai hari berikutnya. Ayat (2) memuat pengecualian historis luar karesidenan, tidak dipakai memperpanjang tenggat ini. Pasal 28D(2) membatasi kanal elektronik. Untuk [08 hlm. 64](../08-Putusan-Verzet.md#halaman-64) dan [IS-08](../Info-Sidang.md#is-08), jika pemicu 14 Desember 2026, hari ke-14 adalah 28 Desember 2026. Belum diperiksa akta, pembayaran dan riwayat resmi. Tidak menaksir tanggal memori dari tanggal putusan, tidak menyatakan banding sudah atau belum diajukan.
+
+<a id="hk-018"></a>
+
+### HK-018 — Akta, pengakuan dan pihak ketiga
+
+**Terbatas · r1 · 16 Desember 2026, 06.22 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-018) · [AUD-001](../Audit-Putusan-Verzet.md#aud-001), [AUD-002](../Audit-Putusan-Verzet.md#aud-002), [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-012](../Audit-Putusan-Verzet.md#aud-012)
+
+[HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=12) Pasal 165, [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) Pasal 1868–1871, 1874–1877 dan 1880.
+
+[Status BW di JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/detail) berlaku, tanpa menganggap semua ketentuannya berlaku seragam. Pasal 1869 mensyaratkan tanda tangan pihak untuk akibat yang disebutnya. Pasal 1876–1877 membedakan pemungkiran tulisan/tanda tangan dari sanggahan isi. Pasal 1880 membatasi terhadap pihak ketiga dengan pengecualian dan penanda waktu, antara lain pembukuan oleh pejabat, kematian penanda tangan, adanya akta yang terbukti dari akta pejabat atau pengakuan tertulis pihak ketiga. Frasa “terhadap pihak ketiga” tidak serta-merta berarti semua lawan berperkara. Pada 02 hlm. 9 dan 08 hlm. 48–50, 57–59 periksa konsistensi P-1 dan PL/T-2, serta alasan menghubungkan 165 dengan 1875. Tidak ada klasifikasi final tanpa dasar kewenangan dan bentuk surat. Norma HIR siap digunakan, BW sebatas perbandingan kaidah dan uji alasan yang dikutip hakim.
+
+<a id="hk-019"></a>
+
+### HK-019 — Informasi, dokumen dan hasil cetak
+
+**Terbatas · r1 · 16 Desember 2026, 06.22 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-019) · [AUD-004](../Audit-Putusan-Verzet.md#aud-004), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006), [AUD-009](../Audit-Putusan-Verzet.md#aud-009), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-014](../Audit-Putusan-Verzet.md#aud-014)
+
+[UU 11/2008](https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf) Pasal 6–7, [UU 19/2016](https://peraturan.bpk.go.id/Download/26676/UU%20Nomor%20%2019%20Tahun%202016.pdf) Pasal I angka 1–2, [UU 1/2024](https://peraturan.go.id/files/uu-no-1-tahun-2024.pdf#page=3) Pasal I angka 1 dan penjelasannya serta Pasal II, [MK 20/PUU-XIV/2016](https://www.mkri.id/public/content/persidangan/putusan/20_PUU-XIV_2016.pdf#page=97) amar 1.1–1.2, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=132) hlm. 730–731 (11) a–e.
+
+Pasal 1 memakai angka 1 dan 4, bukan ayat seperti transkripsi 08 hlm. 48–50, 57–59. Perubahan 2016 mempertahankan batang tubuh Pasal 5, mengubah penjelasan. Perubahan 2024 mengganti ayat (4) serta penjelasan ayat (1) dan (4). [Status berlaku](https://peraturan.bpk.go.id/Details/274494/uu-no-1-tahun-2024). Daftar transisi KUHP pada Pasal II tidak memuat Pasal 5–7. MK mengabulkan sebagian, dengan amar bersyarat yang merujuk permintaan penegak hukum. Baca pertimbangan [3.8]–[3.9] tentang penyadapan dan Penjelasan Pasal 5(2) yang khusus menyebut intersepsi atau rekaman bagian penyadapan. Jangan menyamaratakan semua rekaman pribadi dan jangan mengesahkan PV-26/27 tanpa uji cara perolehan. Pedoman pencocokan asli dengan fotokopi dan pencatatan BAS tidak dengan sendirinya memvalidasi konten digital atau memberi bobot sempurna. Petikan hasil pemeriksaan lampiran di 06 bukan pemeriksaan forensik.
+
+<a id="hk-020"></a>
+
+### HK-020 — Pencabutan dan alamat terdahulu
+
+**Terbatas · r1 · 16 Desember 2026, 06.22 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-020) · [AUD-003](../Audit-Putusan-Verzet.md#aud-003), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
+
+[Rv](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf#page=51) Pasal 271–272, [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=125) hlm. 723–724 butir (5) dan catatan 867.
+
+Redaksi Rv memuat frasa “sebelum diberikan jawaban” serta pemulihan keadaan sebelum gugatan. Buku II 2026 menautkan 271–272 dan membedakan sebelum/sesudah jawaban. Ini konfirmasi penggunaan sebagai pedoman pelengkap, bukan dasar memberlakukan seluruh Rv di PA. Peristiwa 9 Juni dalam 07 angka 6 mendahului pedoman 19 Agustus. Belum diperiksa penetapan asli, tahap jawaban atau dasar lokal saat itu. Inferensi bahwa alamat lama mengikat mutlak maupun bahwa semua informasi lama tak bernilai tidak berasal dari teks tersebut.
