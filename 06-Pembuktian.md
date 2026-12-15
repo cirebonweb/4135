@@ -158,7 +158,7 @@ Bukti-bukti ini juga menegaskan bahwa Pelawan tidak bertempat tinggal di alamat 
 
 Lembar 1 dari 1 lembar
 
-**Inti isi surat (berdasarkan transkripsi yang tersedia):** Surat Keterangan No. 474.5/ 0239 /SKD/Des/ X /2026, Kantor Kuwu Dawuan, tanggal 14 Oktober 2026, An/ Kuwu Dawuan, LUCKY ANDIYANTO. Nama tercantum: MACHMUD. Alamat yang dicantumkan: Blok Curug Rt 002 / Rw 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon. Kutipan inti: “Bahwa nama tersebut di atas Bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap di alamat Blok Masjid Rt 003 / Rw 002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon selama 11 tahun terhitung dari tahun 2015.” [Transkripsi lengkap](File-Bukti.md#pv-2-transkripsi). Status: belum dicocokkan langsung dengan lampiran asli. [Uraian pengajuan](#daftar-pv-2) · [Pencatatan PL/T-2](08-Putusan-Verzet.md#bukti-plt-2).
+**Inti isi surat (dicocokkan dengan lampiran digital):** Surat Keterangan No. 474.5/ 0239 /SKD/Des/ X /2026, Kantor Kuwu Dawuan, tanggal 14 Oktober 2026, An/ Kuwu Dawuan, LUCKY ANDIYANTO (Kepala Dusun). Nama tercantum: MACHMUD. Alamat yang dicantumkan: Blok Curug Rt 002 / Rw 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon. Kutipan inti: “Bahwa nama tersebut di atas adalah Bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap di alamat Blok Masjid Rt 003 / Rw 002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon selama 11 tahun terhitung dari tahun 2015.” [Transkripsi lengkap](File-Bukti.md#pv-2-transkripsi). **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 00.46 WIB).** [Sumber PV-2](https://drive.google.com/file/d/1uRnc_5UR0W_Mt5B7ElJTIzJXoGJ5vxgt/view). Hasil: isi pokok sesuai; kata “adalah” dan jabatan Kepala Dusun dipulihkan dari gambar, terlihat tanda tangan serta cap. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-2) · [Pencatatan PL/T-2](08-Putusan-Verzet.md#bukti-plt-2).
 
 `Halaman 8 dari 72 hal.`
 
@@ -932,7 +932,7 @@ Oleh karena itu, seluruh bukti ini harus dinilai secara utuh sebagai satu rangka
 
 Lembar 1 dari 1 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Foto tugu Desa Wonosari, Kabupaten Batang, terkait kunjungan 5 Mei 2026; daftar pengajuan menyebut gabungan foto asli dan perbesaran tulisan tugu. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-33) · [Pencatatan PL/T-33](08-Putusan-Verzet.md#bukti-plt-33).
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Foto tugu Desa Wonosari, Kabupaten Batang, terkait kunjungan 5 Mei 2026; daftar pengajuan menyebut gabungan foto asli dan perbesaran tulisan tugu. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 00.46 WIB).** [Sumber PV-33](https://drive.google.com/file/d/1rCZAarmKM6HycWtQI16BQJXUrtxybDc6/view). Hasil: gambar gabungan tampak umum dan perbesaran tugu dengan tulisan “Ds. WONOSARI”, “Kec. BAWANG”, “Kab. BATANG”; tanggal kunjungan berasal dari uraian pengajuan, bukan informasi yang tampak pada gambar. [Uraian pengajuan](#daftar-pv-33) · [Pencatatan PL/T-33](08-Putusan-Verzet.md#bukti-plt-33).
 
 `Halaman 64 dari 72 hal.`
 
