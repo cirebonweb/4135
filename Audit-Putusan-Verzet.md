@@ -28,7 +28,7 @@
 | [AUD-014](#aud-014) | Integritas — variasi tanggal bukti | PV-3 Juli 2015; PV-26 15 Januari 2020 | [PV-3](06-Pembuktian.md#pv-3), [PV-26](06-Pembuktian.md#pv-26), [catatan integritas indeks](Indeks-Putusan-Verzet.md) | [Hal. 36](08-Putusan-Verzet.md#halaman-36), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-3-4), [hal. 39](08-Putusan-Verzet.md#bukti-plt-26), [hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-26-27) | PV-3 ditulis Juli 2025 pada daftar putusan namun Juli 2015 pada pertimbangan; PV-26 05 Januari pada putusan versus 15 Januari pada lampiran/judul. | Catatan integritas/konteks; evaluasi bila material |
 | [AUD-015](#aud-015) | Integritas — perbedaan identitas anak dalam amar hadhanah | Identitas murid anak kedua berbeda penulisan nama dan tanggal lahir dari amar | [PV-29](06-Pembuktian.md#pv-29) | [Hal. 61–62](08-Putusan-Verzet.md#halaman-61), [amar hal. 63–64](08-Putusan-Verzet.md#mengadili) | PV-29: Muhammad Hafidzul Furqon, 14 April 2015; amar: Muhammad Hafidz Zul Furqon, 18 April 2016. | Catatan integritas/konteks; evaluasi bila material |
 | [AUD-016](#aud-016) | Integritas — batas konteks dan informasi yang telah dijelaskan | Sampel transaksi dan bukti keluarga dibaca sesuai tujuan; rincian administrasi telah dicatat | [PV-18](06-Pembuktian.md#pv-18), [PV-29](06-Pembuktian.md#pv-29), [PV-20–25](06-Pembuktian.md#pv-20), [KF-005](Klarifikasi-Fakta.md#kf-005) | [Hal. 57–59](08-Putusan-Verzet.md#pertimbangan-plt-15-19), [indeks](Indeks-Putusan-Verzet.md) | Periode Oktober 2023 PV-18 berbeda dari tanggal transaksi 10 September; RT PV-29 berbeda dari PV-2; rincian kartu, identitas kontak dan status serah terima tidak dipersoalkan hakim. | Catatan integritas/konteks; evaluasi bila material |
-| [AUD-017](#aud-017) | Materiil/Formil — ketidaksesuaian unsur alasan perceraian | Gugatan huruf f; Verstek huruf b; Verzet mempertahankan Verstek | [Posita 6–8](01-Gugatan.md#halaman-3), [Kesimpulan angka 12–16](07-Kesimpulan.md#halaman-4), [PV-28–37](06-Pembuktian.md#pv-28) | [Verstek hal. 9–11](02-Putusan-Verstek.md#halaman-9), [Verzet hal. 56–60](08-Putusan-Verzet.md#halaman-56) | Pasal 21 ayat (2)–(3) PP 9/1975 mensyaratkan pengujian Tergugat meninggalkan rumah dan sikap tidak mau kembali; pertimbangan tertulis belum menjelaskan pemenuhan unsur ini. | Temuan awal; audit unsur dan yurisprudensi |
+| [AUD-017](#aud-017) | Materiil/Formil — ketidaksesuaian unsur alasan perceraian | Gugatan huruf f; Verstek huruf b; Verzet mempertahankan Verstek | [Posita 6–8](01-Gugatan.md#halaman-3), [Kesimpulan angka 12–16](07-Kesimpulan.md#halaman-4), [PV-28–37](06-Pembuktian.md#pv-28) | [Verstek hal. 9–11](02-Putusan-Verstek.md#halaman-9), [Verzet hal. 56–60](08-Putusan-Verzet.md#halaman-56) | Pasal 21 ayat (2)–(3) PP 9/1975 mensyaratkan pengujian Tergugat meninggalkan rumah dan sikap tidak mau kembali; pertimbangan tertulis belum menjelaskan pemenuhan unsur ini. | HK-004/005/007–009 siap pakai, KHI dan penerapan terbuka |
 | [AUD-018](#aud-018) | Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian | Kesimpulan angka 12–16 meminta pengujian unsur dan kualitas kesaksian | [Kesimpulan hal. 4–6](07-Kesimpulan.md#halaman-4), P-1, [PV-28–37](06-Pembuktian.md#pv-28) | [Verstek hal. 9–10](02-Putusan-Verstek.md#halaman-9), [Verzet hal. 57](08-Putusan-Verzet.md#bukti-terlawan), [hal. 59–60](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan) | Keberatan terhadap alat bukti utama telah disampaikan sebelum putusan; belum terlihat alasan penilaian ulang yang memadai. Uji potensi onvoldoende gemotiveerd. | Norma alasan putusan siap pakai, preseden dan penerapan terbuka |
 
 ## Temuan hasil perbandingan pembuktian PV-1–37
@@ -121,13 +121,15 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Observasi:** Pembayaran PLN dan XL berkala diakui tanpa bantahan, namun dinyatakan bukan nafkah yang dapat dimanfaatkan langsung oleh Terlawan; Telkom tidak disebut dalam ringkasan pertimbangan.
 
-**Evaluasi awal, batas dan arah pengujian:** Lima sampel XL Beti Rp517.610; PLN dan IndiHome merupakan fasilitas rumah tangga sesuai konteks saat serumah. PV-19 menunjukkan XL Beti pada Juli 2024; IndiHome Dawuan jangan disamakan dengan layanan Beti setelah pisah. Uji sifat kebutuhan yang dibayar langsung, tidak hanya uang tunai. Perubahan nomor/produk kartu tidak menjadi isu sengketa; transaksi pribadi Machmud tidak dimasukkan sebagai belanja Beti. Pasal 80 ayat (4) KHI dan Pasal 34 ayat (1) UU Perkawinan disebut Kesimpulan; perlu validasi hukum.
+**Evaluasi awal, batas dan arah pengujian:** Lima sampel XL Beti Rp517.610; PLN dan IndiHome merupakan fasilitas rumah tangga sesuai konteks saat serumah. PV-19 menunjukkan XL Beti pada Juli 2024; IndiHome Dawuan jangan disamakan dengan layanan Beti setelah pisah. Uji sifat kebutuhan yang dibayar langsung, tidak hanya uang tunai. Perubahan nomor/produk kartu tidak menjadi isu sengketa; transaksi pribadi Machmud tidak dimasukkan sebagai belanja Beti. Untuk Kesimpulan angka 17–18, lihat [HK-001](Bank-Hukum.md#hk-001) dan [HK-009](Bank-Hukum.md#hk-009) (Pasal 34 ayat (1) UU Perkawinan). Pasal 80 ayat (4) KHI masih terbuka.
 
-**Status:** Observasi terdokumentasi; penilaian dan dasar hukum belum difinalkan.
+**Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
 <a id="aud-008"></a>
 
 ### AUD-008 — Materiil — sampel nafkah dan pembelian Shopee
+
+**Dasar hukum.** [HK-009](Bank-Hukum.md#hk-009) membedakan sampel pengeluaran dari keteraturan dan kecukupan nafkah.
 
 **Posisi dan sumber:** Sampel periodik 2020–2024; nafkah harian menurut Pelawan tunai; Beti penerima enam pesanan. [Bagian D](06-Pembuktian.md#halaman-27), [PV-20–25](06-Pembuktian.md#pv-20), [Kesimpulan angka 17–18](07-Kesimpulan.md#bantahan-pokok-perkara). **Pertimbangan:** [Hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-20-25), [hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan).
 
@@ -135,11 +137,13 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Evaluasi awal, batas dan arah pengujian:** Total enam nota Rp2.940.716; nama Beti, alamat keluarga dan kontak Machmud konsisten. Bukti sampel tidak diklaim sebagai seluruh nafkah; nafkah tunai tetap merupakan dalil Pelawan. Hakim dapat menilai kecukupan berdasarkan keseluruhan perkara; uji alasan penilaian dan beban pembuktian terhadap dalil kelalaian sejak Agustus 2019. Tidak perlu memperluas audit ke resi/serah terima atau rekening sumber dana yang tidak dipersengketakan. Rujukan hukum dalam Kesimpulan perlu diverifikasi.
 
-**Status:** Observasi terdokumentasi; penilaian dan dasar hukum belum difinalkan.
+**Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
 <a id="aud-009"></a>
 
 ### AUD-009 — Materiil — dinamika rumah tangga
+
+**Dasar hukum.** [HK-008](Bank-Hukum.md#hk-008) menguji keberlanjutan perselisihan dan prospek rukun. Kegiatan bersama sesaat perlu dinilai dalam konteks waktunya.
 
 **Posisi dan sumber:** Video keluarga membantah generalisasi pertengkaran, bentakan dan pengabaian. [PV-26–27](06-Pembuktian.md#halaman-52), [Kesimpulan angka 19](07-Kesimpulan.md#halaman-7). **Pertimbangan:** [Hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-26-27), [hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan).
 
@@ -151,11 +155,13 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Pembanding audio (16 Desember 2026):** Laporan transkripsi kerja AI dari sesi lain (7 halaman) telah dibaca penuh dan SHA-256 arsip serta empat M4A dihitung ulang, cocok dengan daftar laporan; rincian sumber, pemetaan PV, hash dan segmen material pada [KF-007](Klarifikasi-Fakta.md#kf-007). PV-26: beberapa dialog bersesuaian dengan klarifikasi sebelumnya; khususnya catatan tawa 00:50,9 berada segera setelah gerakan tangan ke arah kamera pada sampel visual 49,75–50,5, lalu kegiatan makan tetap terlihat hingga akhir. Ini memperkuat alasan agar adegan tidak dinilai secara terisolasi. PV-27: pada 090816 terdapat percakapan dan tawa; pada 091006 penggal mengenai busa dan keramaian; pada 091412 tawa berulang, bersesuaian dengan konteks rekreasi. Penggal tentang mengurus “dia doang” dan “Yang duanya [dititipin?]” (091006, 00:28,0–31,6) tidak jelas penutur, referen dan konteksnya; bukan pengakuan pihak. Tidak menarik simpulan motif, identitas penutur atau keadaan batin dari laporan. Transkripsi bersifat pembanding, bukan verifikasi audio independen atau alat bukti baru yang telah dinilai Majelis; fokus tetap relevansi PV-26/27 terhadap generalisasi pertengkaran/pengabaian serta penolakan kolektif pada hal. 59. Tidak menjadikan metadata salinan yang tidak dipersoalkan sebagai PR, dan tidak mengulang pemeriksaan tanpa alasan material.
 
-**Status:** Observasi terdokumentasi; penilaian dan dasar hukum belum difinalkan.
+**Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
 <a id="aud-010"></a>
 
 ### AUD-010 — Materiil — kronologi kepindahan ke Batang
+
+**Dasar hukum.** [HK-007](Bank-Hukum.md#hk-007) dan [HK-008](Bank-Hukum.md#hk-008) membedakan awal meninggalkan pasangan dari pisah tempat tinggal. Terapkan [HK-003](Bank-Hukum.md#hk-003) pada sumber pengetahuan tentang waktu kepindahan.
 
 **Posisi dan sumber:** Buku sekolah, nama/tanda tangan wali Batrotin dan foto acara setelah Oktober 2023. [PV-28–32](06-Pembuktian.md#halaman-55), [PV-31](06-Pembuktian.md#pv-31), [PV-32](06-Pembuktian.md#pv-32), [Kesimpulan angka 20](07-Kesimpulan.md#halaman-7). **Pertimbangan:** [Hal. 58–59](08-Putusan-Verzet.md#pertimbangan-plt-28-32), [hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan).
 
@@ -163,11 +169,13 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Evaluasi awal, batas dan arah pengujian:** Rapor 30 Desember 2023 memuat nama Batrotin dan tanda tangan; foto acara 24 Februari 2024 di Dawuan menunjukkan pose bersama yang diidentifikasi Pelawan. Pertemuan atau kunjungan tidak otomatis sama dengan menetap terus-menerus; uji bobot rangkaian terhadap dalil absolut dan kesaksian. Kaitkan dengan kontradiksi P-1 dan saksi yang disebut Kesimpulan angka 13–16; bukan sekadar bukti prestasi.
 
-**Status:** Observasi terdokumentasi; penilaian dan dasar hukum belum difinalkan.
+**Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
 <a id="aud-011"></a>
 
 ### AUD-011 — Materiil — kunjungan dan komunikasi keluarga
+
+**Dasar hukum.** [HK-007](Bank-Hukum.md#hk-007) dan [HK-008](Bank-Hukum.md#hk-008) membedakan kunjungan, kembali ke kediaman bersama dan prospek rukun.
 
 **Posisi dan sumber:** Kunjungan Batang serta komunikasi santun 5–7 Mei 2026. [PV-33–37](06-Pembuktian.md#halaman-62), [PV-34](06-Pembuktian.md#pv-34), [PV-35](06-Pembuktian.md#pv-35), [Kesimpulan angka 20](07-Kesimpulan.md#halaman-8). **Pertimbangan:** [Hal. 59](08-Putusan-Verzet.md#pertimbangan-plt-33-37), [hal. 59–60](08-Putusan-Verzet.md#halaman-60).
 
@@ -175,7 +183,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Evaluasi awal, batas dan arah pengujian:** PV-34 pukul 10.58 juga memuat pesan akan sidang cerai, maksud salaman dan tidak ke kampung lagi; catat sebagai potensi kontra. Baca bersama respons hangat, petunjuk, foto tugu, panggilan dan komunikasi pulang. Komunikasi tidak otomatis persetujuan rujuk, namun relevan dengan iktikad baik dan kesaksian tidak pernah datang. Jangan menghapus konteks yang tidak menguntungkan.
 
-**Status:** Observasi terdokumentasi; penilaian dan dasar hukum belum difinalkan.
+**Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
 <a id="aud-012"></a>
 
@@ -187,7 +195,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Observasi:** Hakim menolak seluruh PL/T-15–37 berdasarkan tidak tergambarnya kecukupan nafkah, meskipun telah mengakui syarat dan nilai pembuktian kelompok masing-masing; 12 dari 23 bukti bukan diajukan terutama untuk nafkah.
 
-**Evaluasi awal, batas dan arah pengujian:** PV-15–25 (11) nafkah, PV-26–27 (2) dinamika, PV-28–32 (5) kronologi, PV-33–37 (5) iktikad baik. Penerimaan formal dan kekuatan bukti berbeda dari penilaian relevansi/kecukupan; bukan otomatis kontradiksi hanya karena bukti sah tetapi tidak cukup. Yang diuji ialah penggunaan alasan nafkah untuk menolak kelompok dengan tujuan lain, serta pengaruh terhadap pembuktian alasan perceraian. Hubungkan AUD-007–011 dan AUD-013; seleksi pada kerangka.
+**Evaluasi awal, batas dan arah pengujian:** PV-15–25 (11) nafkah, PV-26–27 (2) dinamika, PV-28–32 (5) kronologi, PV-33–37 (5) iktikad baik. Penerimaan formal dan kekuatan bukti berbeda dari penilaian relevansi/kecukupan; bukan otomatis kontradiksi hanya karena bukti sah tetapi tidak cukup. Yang diuji ialah penggunaan alasan nafkah untuk menolak kelompok dengan tujuan lain, serta pengaruh terhadap pembuktian alasan perceraian. Hubungkan AUD-007–011 dan AUD-013 dengan [HK-008](Bank-Hukum.md#hk-008) dan [HK-009](Bank-Hukum.md#hk-009). Seleksi pada kerangka.
 
 **Status:** Dasar umum siap pakai. Penilaian per bukti dan aturan khusus masih terbuka.
 
@@ -251,13 +259,19 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Kualifikasi hukum.** [HK-005](Bank-Hukum.md#hk-005) membedakan pelengkapan alasan hukum dan perubahan objek tuntutan. Untuk [Gugatan posita 5–8](01-Gugatan.md#halaman-3) dan [Verzet hlm. 56–60](08-Putusan-Verzet.md#halaman-56), pisahkan tiga pengujian.
+
+- [HK-007](Bank-Hukum.md#hk-007) menguji siapa meninggalkan rumah dan sikap kembali. Pernyataan tidak pernah dikunjungi perlu dihubungkan dengan unsur tersebut.
+- [HK-008](Bank-Hukum.md#hk-008) dan [HK-004](Bank-Hukum.md#hk-004) menguji sebab yang prinsipil, kesinambungan konflik, prospek rukun dan masa pisah sesuai SEMA 3/2023 C.1. Periksa pengecualian KDRT hanya jika ada dasar faktual. Putusan MK 38/PUU-IX/2011 memberi konteks konstitusional tanpa memutus fakta perkara ini.
+- [HK-009](Bank-Hukum.md#hk-009) membedakan keluhan jarang menafkahi yang memicu perselisihan dari alasan tersendiri tidak melaksanakan kewajiban nafkah. SEMA 1/2022 angka 1 b 1 tidak boleh diterapkan otomatis pada keluhan pertama.
+
 **Sumber:** Gugatan posita 6–8 menyebut Penggugat pulang ke orang tua dan mendasarkan perceraian pada Pasal 19 huruf f PP 9/1975. Verstek hal. 6–7 dan 9–11 menetapkan kepulangan Penggugat sejak Oktober 2023 dan pisah rumah, tetapi menggunakan Pasal 19 huruf b jo. Pasal 116 huruf b KHI. Kesimpulan angka 12–16 sudah mempersoalkan perbedaan dasar hukum dan persesuaian P-1 dengan saksi. Verzet hal. 56 membahas perselisihan; hal. 57 merujuk pertimbangan Verstek sebagai bagian tidak terpisahkan; hal. 59–60 menolak bukti secara kolektif berdasarkan nafkah dan menilai ketiadaan saksi Pelawan sebagai ketidakseriusan, lalu mempertahankan Verstek.
 
-**Temuan awal:** [Pasal 21 ayat (2) dan (3) PP 9/1975 (PDF BPK, hal. 11)](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=11) mengatur tenggang dua tahun terhitung sejak Tergugat meninggalkan rumah dan sikap Tergugat tidak mau kembali ke kediaman bersama. Teks telah dibaca; render halaman melalui alat web tidak tersedia. Uji pula Pasal 133 KHI sebagai ketentuan terkait. Tidak terlihat pengujian khusus dalam pertimbangan tertulis mengenai siapa yang meninggalkan pasangan, sejak kapan, izin/alasan yang sah, dan sikap Tergugat untuk kembali. Dalil nafkah tidak terbukti atau pisah rumah saja bukan otomatis pemenuhan unsur huruf b. Bedakan bukti tentang lokasi tempat tinggal dari keberlanjutan pisah rumah.
+**Temuan awal:** [HK-007](Bank-Hukum.md#hk-007) (Pasal 21 ayat (2) dan (3) PP 9/1975) mengatur tenggang dua tahun terhitung sejak Tergugat meninggalkan rumah dan sikap Tergugat tidak mau kembali ke kediaman bersama. Naskah PP dan perbedaan redaksi dengan Penjelasan UU tercatat dalam validasi. Uji pula Pasal 133 KHI sebagai ketentuan terkait. Tidak terlihat pengujian khusus dalam pertimbangan tertulis mengenai siapa yang meninggalkan pasangan, sejak kapan, izin/alasan yang sah, dan sikap Tergugat untuk kembali. Dalil nafkah tidak terbukti atau pisah rumah saja bukan otomatis pemenuhan unsur huruf b. Bedakan bukti tentang lokasi tempat tinggal dari keberlanjutan pisah rumah.
 
 **Arah audit:** Uji Pasal 19 huruf b jo. Pasal 21 PP 9/1975 dan Pasal 116 huruf b jo. Pasal 133 KHI; uji dasar huruf f secara tersendiri termasuk SEMA yang berlaku, kejelasan sebab perselisihan dan harapan rukun. Kewenangan hakim menerapkan hukum tidak otomatis salah hanya karena berbeda dari pasal dalam gugatan; yang perlu diuji adalah dasar faktual, kesempatan menanggapi, pemenuhan unsur dan kecukupan alasan putusan. Antisipasi PTA dapat menilai ulang perkara dan menggunakan huruf f; jangan menyimpulkan kegagalan unsur b pasti menggugurkan perceraian. Rujuk AUD-010–013, P-1, kesaksian, PV-28–37, riwayat permohonan cerai talak dan pencabutannya. Telaah yurisprudensi dan aturan khusus Peradilan Agama sebelum penetapan ARG.
 
-**Status:** Temuan awal terdokumentasi; audit hukum dan seleksi belum selesai.
+**Status:** UU, PP, pedoman dan putusan MK pada HK di atas siap pakai sesuai cakupan. KHI, yurisprudensi MA dan penerapan faktual belum tuntas.
 
 <a id="aud-018"></a>
 

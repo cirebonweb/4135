@@ -18,3 +18,7 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) — JDIH MA, edisi bahasa Indonesia, Buku IV sebagai pembanding teks pembuktian.
 - [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf) — JDIH BPK, pelaksanaan UU Perkawinan beserta penjelasan.
 - [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) — Kepaniteraan MA, kompilasi rumusan pleno kamar sampai 2025, edisi 2026. Cari berdasarkan kamar, tahun dan nomor butir. Pedoman peradilan, bukan salinan putusan.
+- [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) — Ditjen PP, Perkawinan dan penjelasan Pasal 39 hlm. 35–36.
+- [UU 16/2019](https://jatim.kemenag.go.id/file/file/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019.pdf) — Kemenag Jawa Timur, perubahan UU Perkawinan.
+- [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen) — JDIH MA, hlm. 2 dan 5–6, Kamar Agama C.1.
+- [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf) — MK, putusan 27 Maret 2012, pertimbangan mayoritas hlm. 43–44, amar hlm. 45.

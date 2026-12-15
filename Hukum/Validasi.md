@@ -97,3 +97,37 @@ UU 50/2009 menyisipkan Pasal 60A(2) yang menuntut “alasan dan dasar hukum yang
 [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4) Pasal 125(1), [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf) Pasal 22(2), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2015 angka 3 dan 7.
 
 SEMA 3/2015 Kamar Agama angka 3 memuat “tetap harus melalui proses pembuktian”. Pembacaan umum yang cukup memeriksa posita pada verstek tidak dipindahkan ke perceraian PA. Berkas 02 memang memuat P-1, P-2 dan saksi. Isu 08 hlm. 57 dan 60 ialah kecukupan sesudah bantahan, bukan ketiadaan seluruh proses pembuktian. Batas khusus Pasal 22(2) untuk huruf f dipertahankan.
+
+### Pemeriksaan tambahan perkawinan
+
+[Status UU 1/1974](https://peraturan.bpk.go.id/Details/47406/uu-no-1-tahun-1974) berlaku. [UU 16/2019](https://jatim.kemenag.go.id/file/file/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019.pdf) Pasal I mengubah Pasal 7 dan menyisipkan 65A, tanpa mengubah Pasal 1, 34 atau 39. Uji MK yang langsung menyentuh perselisihan dicatat pada HK-008. Rujukan PP dan penelusuran rumusan kamar mengikuti lingkup bersama di atas. Pencarian KHI belum menghasilkan edisi lengkap penerbit resmi yang terverifikasi untuk pasal terkait. Teks pihak ketiga tidak dipakai sebagai pengesahan.
+
+<a id="hk-007"></a>
+
+### HK-007 — Meninggalkan pasangan
+
+**Siap pakai · r1 · 16 Desember 2026, 06.14 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-007) · [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
+
+[UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 39(1)–(2) dan penjelasan ayat (2) b, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=10) Pasal 19 b dan 21, [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) Pasal 65.
+
+PP hlm. 10–11 membedakan subjek umum “salah satu pihak” dari pemicu “sejak tergugat meninggalkan rumah”. Penjelasan Pasal 21 cukup jelas. Perhatikan perbedaan redaksi yang juga tampak pada [salinan UU di BPK](https://peraturan.bpk.go.id/Download/36382/UU%20Nomor%201%20Tahun%201974.pdf). Penjelasan UU berakhir dengan “diluar kemauannya”, PP dengan “diluar kemampuannya”. Pertahankan teks masing-masing. Belum ditarik penyamaan atau tafsir alternatif frasa itu. Uji 01 posita 6, 02 hlm. 10–11, 07 angka 12 dan 08 hlm. 56–60. Kesediaan verbal untuk rukun dapat diuji dengan tindakan, tidak otomatis menentukan sikap kembali.
+
+<a id="hk-008"></a>
+
+### HK-008 — Perselisihan berkelanjutan
+
+**Siap pakai · r1 · 16 Desember 2026, 06.14 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-008) · [AUD-009](../Audit-Putusan-Verzet.md#aud-009), [AUD-010](../Audit-Putusan-Verzet.md#aud-010), [AUD-011](../Audit-Putusan-Verzet.md#aud-011), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-013](../Audit-Putusan-Verzet.md#aud-013), [AUD-017](../Audit-Putusan-Verzet.md#aud-017), [AUD-018](../Audit-Putusan-Verzet.md#aud-018)
+
+[UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 1 dan 39 beserta penjelasan ayat (2) f, [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf#page=11) Pasal 19 f dan 22(2), [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1, [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf#page=43) hlm. 43–45.
+
+[JDIH MA](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/detail) mencatat berlaku. SEMA hlm. 2 dan 5–6 mengganti alternatif lama pada 1 b 2 dengan hubungan “diikuti dengan” serta pengecualian KDRT. Norma tidak menyatakan sendiri bahwa titik ukur harus tanggal tertentu. Hindari menetapkan titik hitung atau menganggap setiap dalil sebagai fakta KDRT. Putusan MK 38/PUU-IX/2011 diucapkan 27 Maret 2012. Pertimbangan mayoritas hlm. 43–44 termasuk [3.11] menjelaskan fungsi alasan cerai jika ikatan telah pecah dan tujuan perkawinan tidak tercapai. Amar hlm. 45 menolak permohonan. MK tidak menguji syarat enam bulan yang muncul kemudian atau menetapkan fakta 4135. Ini dasar tandingan terhadap anggapan bahwa keinginan satu pihak selalu menutup perceraian. Uji fakta yang tersisa seandainya dasar b tidak memadai.
+
+<a id="hk-009"></a>
+
+### HK-009 — Nafkah sebagai sebab atau alasan tersendiri
+
+**Siap pakai · r1 · 16 Desember 2026, 06.14 WIB · GPT Hukum** · [Kaidah](../Bank-Hukum.md#hk-009) · [AUD-007](../Audit-Putusan-Verzet.md#aud-007), [AUD-008](../Audit-Putusan-Verzet.md#aud-008), [AUD-012](../Audit-Putusan-Verzet.md#aud-012), [AUD-017](../Audit-Putusan-Verzet.md#aud-017)
+
+[UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) Pasal 34(1), [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) Kamar Agama 2022 angka 1 b 1 dan 2, [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen#page=5) C.1.
+
+UU menyebut “sesuai dengan kemampuannya”. Penilaian belanja langsung adalah inferensi, tanpa tarif atau bentuk pembayaran tunggal. Kompilasi MA memisahkan 1 b 1 dan 1 b 2. SEMA 3/2023 C.1 menyebut khusus butir kedua. Pada 01 posita 5 a dan 8, baca fungsi keluhan ekonomi sebelum memakai ambang. Pada 07 angka 17–18 dan 08 hlm. 57–59, pembayaran sampel dapat membantah ketiadaan total tanpa menjawab pola frekuensi, jumlah atau seluruh masa. Pasal 80 KHI belum termasuk cakupan.
