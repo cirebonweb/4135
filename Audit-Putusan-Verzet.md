@@ -1,6 +1,6 @@
 # Audit Putusan Verzet
 
-**Status: aktif — siap diisi melalui audit Formil dan Materiil.** Register seluruh temuan audit, bukan naskah Memori Banding. Nilai temuan berdasarkan bukti dan dasar hukum yang relevan.
+**Status: aktif — siap diisi melalui audit Formil dan Materiil.** Register seluruh temuan audit Formil dan Materiil, termasuk temuan yang belum pasti, tidak terpilih atau akhirnya tidak digunakan; bukan naskah Memori Banding. Nilai temuan berdasarkan bukti dan dasar hukum yang relevan.
 
 ## Sumber kerja
 
@@ -16,7 +16,7 @@
 
 ## Format pemeriksaan
 
-Setiap AUD-NNN memuat isu, dokumen dan halaman sumber, fakta yang diklaim masing-masing pihak, alat bukti dan status verifikasinya, pertimbangan hakim beserta rujukan, hasil perbandingan, alternatif penjelasan, keterbatasan, kaitan KF-NNN, serta dasar hukum yang telah diverifikasi. Pisahkan observasi, inferensi, dugaan, dan kesimpulan. Temuan tidak otomatis menjadi argumentasi banding.
+Setiap AUD-NNN memuat isu, dokumen dan halaman sumber, fakta yang diklaim masing-masing pihak, alat bukti dan status verifikasinya, pertimbangan hakim beserta rujukan, hasil perbandingan, alternatif penjelasan, keterbatasan, kaitan KF-NNN, serta dasar hukum yang telah diverifikasi. Pisahkan observasi, inferensi, dugaan, dan kesimpulan. Catat ketidaksesuaian dan persoalan material meskipun belum diketahui penempatannya dalam Memori Banding. Temuan tidak otomatis menjadi argumentasi banding; hubungkan temuan yang saling terkait dan jelaskan dampak potensial terhadap pertimbangan atau amar. Seleksi dan keputusan penempatan dilakukan di [09-Kerangka.md](09-Kerangka.md), termasuk risiko jika suatu temuan tidak disinggung. Jangan menghapus temuan hanya karena tidak dipilih.
 
 ## Kandidat isu (bukan temuan)
 
