@@ -22,3 +22,7 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [UU 16/2019](https://jatim.kemenag.go.id/file/file/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019.pdf) — Kemenag Jawa Timur, perubahan UU Perkawinan.
 - [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen) — JDIH MA, hlm. 2 dan 5–6, Kamar Agama C.1.
 - [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf) — MK, putusan 27 Maret 2012, pertimbangan mayoritas hlm. 43–44, amar hlm. 45.
+- [HIR Pasal 390](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/KOLONIAL_HERZIEN_INLANDSCH_REGLEMENT.pdf) — JDIH MA, edisi panjang HIR bahasa Indonesia dengan penjelasan. Bedakan teks ayat dari komentar.
+- [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) — JDIH MA, perubahan PERMA 1/2019, Pasal 17 dan 20.
+- [SK KMA 363/KMA/SK/XII/2022](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SK%20KMA%20NOMOR%20363%20/KMA/SK/XII/2022/1671614998_2022skkma363.pdf) — JDIH MA, 20 Desember 2022, diktum Kedua–Keempat hlm. 2–3.
+- [SEMA 1/2023](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SEMA%20NOMOR%201%20TAHUN%202023/1688530325_2023sema001.pdf) — JDIH MA, pedoman surat tercatat, hlm. 1–5.
