@@ -16,8 +16,8 @@
 | [AUD-002](#aud-002) | Formil — sumber bantahan atas PV-2 | Bantahan terhadap surat domisili menurut hakim | [PV-2](06-Pembuktian.md#pv-2), [KF-004](Klarifikasi-Fakta.md#kf-004), [IS-07](Info-Sidang.md#is-07) | [Hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2), [hal. 41](08-Putusan-Verzet.md#halaman-41) | Hakim merujuk Kesimpulan Terlawan halaman 6; KF-004 mencatat tidak ada unggahan Kesimpulan Terlawan berdasarkan keterangan Pelawan dan riwayat e-Court. | Temuan perbandingan; uji hukum |
 | [AUD-003](#aud-003) | Formil — waktu penerbitan surat dan alamat KTP | Surat 14 Oktober 2026 menerangkan domisili sejak 2015; perkara cerai talak terdahulu menggunakan alamat KTP | [PV-2–5](06-Pembuktian.md#halaman-6), [Kesimpulan angka 5–7](07-Kesimpulan.md#halaman-2) | [Hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan), [hal. 52](08-Putusan-Verzet.md#halaman-52) | Tanggal penerbitan PV-2 setelah Verzet dan KTP saat pendaftaran dipakai untuk menolak domisili. Menurut KF-006, SKD Dawuan 30 Juli 2026 yang berbeda dari PV-2 telah diserahkan bersama KTP saat pendaftaran 3 Agustus 2026. | Temuan perbandingan; uji hukum |
 | [AUD-004](#aud-004) | Formil — inkonsistensi penilaian PLN dan lokasi pelanggan | PLN historis dan peta menunjukkan Dawuan | [PV-3](06-Pembuktian.md#pv-3), [PV-4](06-Pembuktian.md#pv-4), [PV-5](06-Pembuktian.md#pv-5), [PV-15–16](06-Pembuktian.md#pv-15), [KF-005](Klarifikasi-Fakta.md#kf-005) | [Hal. 48–49](08-Putusan-Verzet.md#pertimbangan-plt-3-4), [PV-5](08-Putusan-Verzet.md#pertimbangan-plt-5), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan) | Hakim mengakui historis tempat tinggal sejak 2015 dan lokasi Dawuan bukan Kedawung, lalu menolak domisili dengan mengandalkan alamat rekening Kedawung dan nama pelanggan. | Temuan perbandingan; uji hukum |
-| [AUD-005](#aud-005) | Formil — penerima relaas dan prosedur penolakan foto KTP | Relaas dikirim ke alamat KTP dan diterima keluarga yang menurut Pelawan tidak serumah | [PV-6–14](06-Pembuktian.md#halaman-12), terutama [PV-7](06-Pembuktian.md#pv-7), [PV-10](06-Pembuktian.md#pv-10), [PV-13](06-Pembuktian.md#pv-13) | [Hal. 49–50](08-Putusan-Verzet.md#pertimbangan-plt-6-9-12), [pelacakan](08-Putusan-Verzet.md#pertimbangan-plt-7-10-13), [hal. 53–54](08-Putusan-Verzet.md#relaas) | Penerima Lutfi dan Mamnun serta alamat KTP diakui; putusan menyatakan sah dan patut dengan merujuk SEMA 1/2023 angka 3, tetapi tidak terlihat jawaban spesifik terhadap penolakan foto KTP. | HK-010 terbatas, HK-011–014 sesuai cakupan |
-| [AUD-006](#aud-006) | Formil — pengetahuan jadwal versus penyampaian panggilan | Pelawan mengetahui jadwal melalui SIPP dan hadir di pengadilan; panggilan kedua baru difoto setelah sidang | [PV-8](06-Pembuktian.md#pv-8), [PV-11](06-Pembuktian.md#pv-11), [PV-14](06-Pembuktian.md#pv-14), [Kesimpulan angka 9–10](07-Kesimpulan.md#halaman-3) | [Hal. 50](08-Putusan-Verzet.md#pertimbangan-plt-8-11-14), [hal. 53–54](08-Putusan-Verzet.md#relaas) | Hakim memakai pengetahuan jadwal dan kehadiran untuk menyimpulkan sah-patut; pengetahuan jadwal tidak identik dengan penyampaian relaas sesuai prosedur. | HK-010 terbatas, HK-011–014 sesuai cakupan |
+| [AUD-005](#aud-005) | Formil — penerima relaas dan prosedur penolakan foto KTP | Relaas dikirim ke alamat KTP dan diterima keluarga yang menurut Pelawan tidak serumah | [PV-6–14](06-Pembuktian.md#halaman-12), terutama [PV-7](06-Pembuktian.md#pv-7), [PV-10](06-Pembuktian.md#pv-10), [PV-13](06-Pembuktian.md#pv-13) | [Hal. 49–50](08-Putusan-Verzet.md#pertimbangan-plt-6-9-12), [pelacakan](08-Putusan-Verzet.md#pertimbangan-plt-7-10-13), [hal. 53–54](08-Putusan-Verzet.md#relaas) | Penerima Lutfi dan Mamnun serta alamat KTP diakui; putusan menyatakan sah dan patut dengan merujuk SEMA 1/2023 angka 3, tetapi tidak terlihat jawaban spesifik terhadap penolakan foto KTP. | HK-010/013 terbatas, HK-011/012/014–015 sesuai cakupan |
+| [AUD-006](#aud-006) | Formil — pengetahuan jadwal versus penyampaian panggilan | Pelawan mengetahui jadwal melalui SIPP dan hadir di pengadilan; panggilan kedua baru difoto setelah sidang | [PV-8](06-Pembuktian.md#pv-8), [PV-11](06-Pembuktian.md#pv-11), [PV-14](06-Pembuktian.md#pv-14), [Kesimpulan angka 9–10](07-Kesimpulan.md#halaman-3) | [Hal. 50](08-Putusan-Verzet.md#pertimbangan-plt-8-11-14), [hal. 53–54](08-Putusan-Verzet.md#relaas) | Hakim memakai pengetahuan jadwal dan kehadiran untuk menyimpulkan sah-patut; pengetahuan jadwal tidak identik dengan penyampaian relaas sesuai prosedur. | HK-010/013 terbatas, HK-011/012/014–015 sesuai cakupan |
 | [AUD-007](#aud-007) | Materiil — manfaat langsung pembayaran kebutuhan rumah tangga | PLN, IndiHome dan nomor pribadi Beti dibayar berkala; nomor pribadi Machmud dipisahkan | [PV-15–19](06-Pembuktian.md#pv-15), [bagian D](06-Pembuktian.md#halaman-27), [Kesimpulan angka 18](07-Kesimpulan.md#halaman-7), [KF-005](Klarifikasi-Fakta.md#kf-005) | [Hal. 57–58](08-Putusan-Verzet.md#pertimbangan-plt-15-19) | Pembayaran PLN dan XL berkala diakui tanpa bantahan, namun dinyatakan bukan nafkah yang dapat dimanfaatkan langsung oleh Terlawan; Telkom tidak disebut dalam ringkasan pertimbangan. | Temuan perbandingan; uji hukum |
 | [AUD-008](#aud-008) | Materiil — sampel nafkah dan pembelian Shopee | Sampel periodik 2020–2024; nafkah harian menurut Pelawan tunai; Beti penerima enam pesanan | [Bagian D](06-Pembuktian.md#halaman-27), [PV-20–25](06-Pembuktian.md#pv-20), [Kesimpulan angka 17–18](07-Kesimpulan.md#bantahan-pokok-perkara) | [Hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-20-25), [hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan) | Hakim mengakui pembelian kebutuhan keluarga tetapi menganggap hanya bagian kecil dari nafkah; tidak terlihat tanggapan khusus terhadap penjelasan sampel dan nafkah tunai. | Temuan perbandingan; uji hukum |
 | [AUD-009](#aud-009) | Materiil — dinamika rumah tangga | Video keluarga membantah generalisasi pertengkaran, bentakan dan pengabaian | [PV-26–27](06-Pembuktian.md#halaman-52), [Kesimpulan angka 19](07-Kesimpulan.md#halaman-7) | [Hal. 58](08-Putusan-Verzet.md#pertimbangan-plt-26-27), [hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan) | Hakim mengakui kebersamaan dengan anak dan bukti tanpa bantahan, tetapi tidak terlihat penilaian khusus atas fungsi bantahan dinamika rumah tangga. | Temuan perbandingan; uji hukum |
@@ -103,11 +103,13 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Evaluasi awal, batas dan arah pengujian:** Uji apakah status DITERIMA ORANG SERUMAH pada tracking memenuhi fakta tinggal serumah dan apakah catatan tidak mau foto KTP memicu prosedur pengalihan. Kesimpulan angka 8 merujuk angka 6 huruf b dan 7 SEMA 1/2023. Prosedur angka 6–7 telah diverifikasi. Akibat konkret dan hubungan PP 26 dengan jalur serumah masih terbuka bagi spesialis Formil. Terkait AUD-004 dan AUD-006.
 
-**Status:** Pedoman prosedur siap pakai sesuai HK, hubungan norma pada HK-010 terbatas. Fakta penyampaian, akibat dan preseden tetap terbuka.
+**Status:** Pedoman prosedur siap pakai sesuai HK, HK-010 dan HK-013 terbatas. Fakta penyampaian, akibat dan preseden tetap terbuka.
 
 <a id="aud-006"></a>
 
 ### AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan
+
+**Pedoman yang berlaku saat putusan Verzet.** [HK-015](Bank-Hukum.md#hk-015) mengonfirmasi batas keberatan yang hanya menjelaskan ketidakhadiran sekaligus kewajiban pemeriksaan kembali. Rujukan ini berdiri sendiri dari nomor MA 938. Contoh amar penolakan membolehkan format mempertahankan Verstek. Pembebanan akhir pada [amar angka 6](08-Putusan-Verzet.md#halaman-64) berbeda dari pembayaran panjar.
 
 **Koreksi dasar hukum dalam transkripsi aktif.** [HK-006](Bank-Hukum.md#hk-006) dan [HK-012](Bank-Hukum.md#hk-012) membedakan izin melanjutkan sidang elektronik dari pembuktian panggilan. [Verstek](02-Putusan-Verstek.md) menyebut dianggap setuju. PERMA 20(6) langsung mensyaratkan panggilan sah dan patut. Nomor SK 129 dalam 02 serta [08 hlm. 10](08-Putusan-Verzet.md#halaman-10) dan [56](08-Putusan-Verzet.md#halaman-56) ditulis VI/2019 dan disebut diubah. Diktum Ketiga SK 363 mencabut SK 129/KMA/SK/VIII/2019. Perbedaan itu sendiri belum membuktikan cacat panggilan.
 
@@ -119,7 +121,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Evaluasi awal, batas dan arah pengujian:** PV-11: 11.54 bertanya, 14.01 konfirmasi ada surat, 14.17 surat masih pada Upi, 14.18 foto panggilan. Putusan hal. 50 menyebut 14.01, sedangkan dalil hal. 21/47 menyebut 14.18. Pada hal. 54 pemberitahuan 25 Juni oleh Ummi hanya terkait relaas pertama. Lawan menyatakan Pelawan terlihat di ruang tunggu namun tidak masuk ketika dipanggil; ini potensi kontra material, bukan bukti otomatis sah-patut. Uji kaitan cacat prosedur dan akibat hukum dengan [HK-006](Bank-Hukum.md#hk-006), [HK-011](Bank-Hukum.md#hk-011) serta fakta persidangan. Tidak perlu menyamakan tidak mengetahui jadwal dengan tidak menerima panggilan resmi.
 
-**Status:** Pedoman prosedur siap pakai sesuai HK, hubungan norma pada HK-010 terbatas. Fakta penyampaian, akibat dan preseden tetap terbuka.
+**Status:** Pedoman prosedur siap pakai sesuai HK, HK-010 dan HK-013 terbatas. Fakta penyampaian, akibat dan preseden tetap terbuka.
 
 <a id="aud-007"></a>
 
@@ -211,6 +213,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
 
+**Pemeriksaan kembali.** [HK-015](Bank-Hukum.md#hk-015) dan [HK-016](Bank-Hukum.md#hk-016) menghubungkan kewajiban memeriksa kembali dengan satu berkas banding. Verzet hlm. 57 dan 59–60 perlu dibaca bersama. Rujukan lama tidak otomatis cukup atau cacat. Untuk perbedaan kategori syiqaq lihat [HK-004](Bank-Hukum.md#hk-004) r2.
+
 **Posisi dan sumber:** Pelawan mengajukan bukti surat/elektronik tanpa saksi; Terlawan mendalilkan alasan perceraian. [PV-15–37](06-Pembuktian.md#halaman-27), [Kesimpulan angka 1–2](07-Kesimpulan.md#pendahuluan), [PV-33–37](06-Pembuktian.md#halaman-62). **Pertimbangan:** [Hal. 56–57](08-Putusan-Verzet.md#halaman-56), [hal. 59–60](08-Putusan-Verzet.md#halaman-60).
 
 **Observasi:** Tidak hadirnya saksi Pelawan dipakai untuk menyimpulkan tidak serius ingin rukun; hakim mempertahankan pertimbangan Verstek tanpa terlihat pengujian rinci bantahan bukti terhadap kesaksian Terlawan.
@@ -225,7 +229,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Kecukupan alasan putusan:** [HK-005](Bank-Hukum.md#hk-005) mencakup UU PA Pasal 60A dan 62 serta UU 48/2009 Pasal 50 dan 53. Putusan wajib beralasan dan berdasar hukum yang tepat dan benar. Kesimpulan angka 14–16 telah mengajukan keberatan konkret atas sumber pengetahuan dan persesuaian kesaksian dengan P-1 serta PV-28–37 sebelum putusan. Verzet hal. 57 merujuk kembali penilaian Verstek; hal. 59–60 menolak bukti dengan parameter nafkah dan ketiadaan saksi. Uji kecukupan alasan mempertahankan fakta hukum yang disengketakan (potensi onvoldoende gemotiveerd), bukan semata-mata tidak adanya jawaban satu per satu atas semua dalil. Rujukan ke pertimbangan terdahulu tidak otomatis cacat, tetapi harus dinilai apakah menjawab bukti bantahan material yang baru diperiksa dalam Verzet. Hubungkan AUD-010–012 dan AUD-017; tidak menyimpulkan putusan otomatis batal atau bahwa hakim tidak membaca Kesimpulan. Riset yurisprudensi tetap diperlukan sebelum seleksi ARG. Audit kecukupan alasan putusan diperdalam secara khusus pada [AUD-018](#aud-018).
 
-**Status:** Norma HK-001–006 siap pakai sesuai cakupan. BAS, putusan pembanding dan bobot kesaksian belum final.
+**Status:** Norma HK-001–006 dan HK-015–016 siap pakai sesuai cakupan. BAS, putusan pembanding dan bobot kesaksian belum final.
 
 <a id="aud-014"></a>
 
@@ -267,6 +271,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Pedoman PA 2026.** [HK-004](Bank-Hukum.md#hk-004) dan [HK-008](Bank-Hukum.md#hk-008) r2 membedakan alasan huruf f dari syiqaq. Rujukan Pasal 76 pada hlm. 56–57 perlu diuji fungsinya. Jika hanya pelengkap mengenai pendengaran keluarga, belum tentu ada perubahan alasan. Jika mengalihkan kategori perkara, bandingkan Buku II hlm. 819–820. Untuk pemeriksaan berkas lihat [HK-016](Bank-Hukum.md#hk-016).
+
 **Kualifikasi hukum.** [HK-005](Bank-Hukum.md#hk-005) membedakan pelengkapan alasan hukum dan perubahan objek tuntutan. Untuk [Gugatan posita 5–8](01-Gugatan.md#halaman-3) dan [Verzet hlm. 56–60](08-Putusan-Verzet.md#halaman-56), pisahkan tiga pengujian.
 
 - [HK-007](Bank-Hukum.md#hk-007) menguji siapa meninggalkan rumah dan sikap kembali. Pernyataan tidak pernah dikunjungi perlu dihubungkan dengan unsur tersebut.
@@ -284,6 +290,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Tahap pemeriksaan.** [HK-015](Bank-Hukum.md#hk-015) menjelaskan pemeriksaan kembali, [HK-016](Bank-Hukum.md#hk-016) menjelaskan penyatuan berkas dan kewenangan tingkat banding. Batas administrasi pada [HK-017](Bank-Hukum.md#hk-017) berbeda dari tanggal putusan dan tidak menetapkan tenggat individual.
 
 **Hukum tervalidasi.** [HK-005](Bank-Hukum.md#hk-005) memberikan dasar khusus Peradilan Agama. Hubungkan [HK-001](Bank-Hukum.md#hk-001), [HK-003](Bank-Hukum.md#hk-003), [HK-004](Bank-Hukum.md#hk-004) dan [HK-006](Bank-Hukum.md#hk-006) dengan tabel di bawah. Periksa juga [Verzet hlm. 63](08-Putusan-Verzet.md#halaman-63) yang mengesampingkan hal lain secara umum. Uji apakah gabungan alasannya menjawab benturan bukti yang dapat mengubah unsur, tanpa menyimpulkan hakim mengabaikan dokumen.
 
@@ -305,7 +313,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Riset khusus per domain:**
 
-- Formil: uji kewajiban memberi alasan putusan berdasarkan [HK-005](Bank-Hukum.md#hk-005) (UU PA, UU Kekuasaan Kehakiman dan HIR) dan hukum pemeriksaan banding. Cari putusan MA/PTA mengenai onvoldoende gemotiveerd ketika bantahan atau bukti material tidak dipertimbangkan, termasuk batas kecukupan rujukan pertimbangan terdahulu. Verifikasi sumber lengkap, relevansi fakta, ratio decidendi dan akibat hukumnya; bedakan kekurangan alasan dari ketidaksetujuan atas penilaian fakta.
+- Formil: uji kewajiban memberi alasan putusan berdasarkan [HK-005](Bank-Hukum.md#hk-005) (UU PA, UU Kekuasaan Kehakiman dan HIR) dan [HK-016](Bank-Hukum.md#hk-016). Cari putusan MA/PTA mengenai onvoldoende gemotiveerd ketika bantahan atau bukti material tidak dipertimbangkan, termasuk batas kecukupan rujukan pertimbangan terdahulu. Verifikasi sumber lengkap, relevansi fakta, ratio decidendi dan akibat hukumnya; bedakan kekurangan alasan dari ketidaksetujuan atas penilaian fakta.
 - Materiil: petakan secara spesifik setiap fakta hukum yang bergantung pada kesaksian, keberatan Kesimpulan angka 14–16, bukti pembanding serta respons Verzet; uji Pasal 171–172 HIR, Pasal 1907–1908 KUH Perdata, pembagian beban pembuktian dan aturan khusus saksi perceraian. Validasi Putusan MA 547 K/Sip/1971 dan petunjuk putusan pembanding pada AUD-013. Nilai apakah tanpa penilaian kesaksian yang memadai fakta hukum untuk huruf b atau f tetap dapat ditopang oleh alat bukti lain. Jangan menganggap perbedaan domisili otomatis membuktikan de auditu atau semua bukti pembanding membuktikan seluruh bantahan.
 - Banding (tahap seleksi): uji apakah AUD-018 layak sebagai argumentasi utama, digabung dengan AUD-012/013/017, atau pendukung. Rumuskan permohonan yang sesuai hasil audit; antisipasi kewenangan PTA sebagai judex facti memperbaiki pertimbangan dan menilai ulang bukti. Tidak menyimpulkan cacat alasan pasti membatalkan putusan cerai.
 

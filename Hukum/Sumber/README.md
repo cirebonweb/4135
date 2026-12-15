@@ -26,3 +26,7 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) — JDIH MA, perubahan PERMA 1/2019, Pasal 17 dan 20.
 - [SK KMA 363/KMA/SK/XII/2022](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SK%20KMA%20NOMOR%20363%20/KMA/SK/XII/2022/1671614998_2022skkma363.pdf) — JDIH MA, 20 Desember 2022, diktum Kedua–Keempat hlm. 2–3.
 - [SEMA 1/2023](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SEMA%20NOMOR%201%20TAHUN%202023/1688530325_2023sema001.pdf) — JDIH MA, pedoman surat tercatat, hlm. 1–5.
+- [SK KMA 159/KMA/SK.HK2/VIII/2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-159kmaskhk2viil2026/download/dokumen) — JDIH MA, diktum Kesatu–Kelima hlm. 3–4, berlaku 19 Agustus 2026.
+- [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10) — Lampiran Peradilan Agama, JDIH MA, 336 halaman PDF. Angka dalam uraian memakai halaman tercetak.
+- [SEMA 3/2015](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_03_2015.pdf) — JDIH MA, Kamar Agama C.3 dan C.7.
+- [UU 20/1947](https://peraturan.bpk.go.id/Download/14072/UU%20Nomor%2020%20Tahun%201947.pdf) — JDIH BPK, peradilan ulangan Jawa dan Madura, Pasal 7, 8, 11, 15.
