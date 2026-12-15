@@ -17,25 +17,25 @@ di Sumber
 ## Daftar Alat Bukti
 
 - [A. Pembuktian Ikatan Perkawinan (Posita Angka 1)](#halaman-4) — 4
-  - [PV-1 Duplikat Kutipan Akta Nikah](#halaman-5) — 5
+  - [PV-1 Duplikat Kutipan Akta Nikah](#pv-1) — 5
 - [B. Pembuktian Domisili Faktual Pelawan (Posita Angka 2)](#halaman-6) — 6
-  - [PV-2 Surat Keterangan Domisili Desa Dawuan](#halaman-8) — 8
-  - [PV-3 Tagihan Rekening PLN Juli 2015](#halaman-9) — 9
-  - [PV-4 Tagihan Rekening PLN Mei 2026](#halaman-10) — 10
-  - [PV-5 PLN Mobile Cek Padam Sekitar Saya](#halaman-11) — 11
+  - [PV-2 Surat Keterangan Domisili Desa Dawuan](#pv-2) — 8
+  - [PV-3 Tagihan Rekening PLN Juli 2015](#pv-3) — 9
+  - [PV-4 Tagihan Rekening PLN Mei 2026](#pv-4) — 10
+  - [PV-5 PLN Mobile Cek Padam Sekitar Saya](#pv-5) — 11
 - [C. Pembuktian Penyampaian Relaas (Replik Angka 3)](#halaman-12) — 12
-  - [PV-6 Amplop Relaas 1 (satu) Panggilan Sidang Pertama](#halaman-15) — 15
-  - [PV-7 Pelacakan Pos Indonesia Relaas 1 (satu)](#halaman-16) — 16
-  - [PV-8 WhatsApp Relaas 1 (satu)](#halaman-18) — 18
-  - [PV-9 Amplop Relaas 2 (dua) Panggilan Sidang Kedua](#halaman-19) — 19
-  - [PV-10 Pelacakan Pos Indonesia Relaas 2 (dua)](#halaman-20) — 20
-  - [PV-11 WhatsApp Relaas 2 (dua)](#halaman-22) — 22
-  - [PV-12 Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan](#halaman-23) — 23
-  - [PV-13 Pelacakan Pos Indonesia Relaas 3 (tiga)](#halaman-24) — 24
-  - [PV-14 WhatsApp Relaas 3 (tiga)](#halaman-26) — 26
+  - [PV-6 Amplop Relaas 1 (satu) Panggilan Sidang Pertama](#pv-6) — 15
+  - [PV-7 Pelacakan Pos Indonesia Relaas 1 (satu)](#pv-7) — 16
+  - [PV-8 WhatsApp Relaas 1 (satu)](#pv-8) — 18
+  - [PV-9 Amplop Relaas 2 (dua) Panggilan Sidang Kedua](#pv-9) — 19
+  - [PV-10 Pelacakan Pos Indonesia Relaas 2 (dua)](#pv-10) — 20
+  - [PV-11 WhatsApp Relaas 2 (dua)](#pv-11) — 22
+  - [PV-12 Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan](#pv-12) — 23
+  - [PV-13 Pelacakan Pos Indonesia Relaas 3 (tiga)](#pv-13) — 24
+  - [PV-14 WhatsApp Relaas 3 (tiga)](#pv-14) — 26
 - [D. Pembuktian Pemenuhan Kewajiban Nafkah (Posita Angka 5 Huruf a)](#halaman-27) — 27
-  - [PV-15 CC eBilling Mandiri Hypermart Periode Agustus 2020](#halaman-31) — 31
-  - [PV-16 CC eBilling Mandiri Hypermart Periode Juni 2021](#halaman-34) — 34
+  - [PV-15 CC eBilling Mandiri Hypermart Periode Agustus 2020](#pv-15) — 31
+  - [PV-16 CC eBilling Mandiri Hypermart Periode Juni 2021](#pv-16) — 34
 
 `Halaman 1 dari 72 hal.`
 
@@ -43,30 +43,30 @@ di Sumber
 
 <a id="halaman-2"></a>
 
-  - [PV-17 CC eBilling Mandiri Platinum Periode Maret 2022](#halaman-37) — 37
-  - [PV-18 CC eBilling Mandiri Platinum Periode Oktober 2023](#halaman-40) — 40
-  - [PV-19 CC eBilling Mandiri Platinum Periode Agustus 2024](#halaman-43) — 43
-  - [PV-20 Shopee 26-03-2020 Belanja Susu](#halaman-46) — 46
-  - [PV-21 Shopee 07-05-2023 Belanja Popok](#halaman-47) — 47
-  - [PV-22 Shopee 20-05-2023 Belanja Susu](#halaman-48) — 48
-  - [PV-23 Shopee 25-05-2023 Belanja Smart TV](#halaman-49) — 49
-  - [PV-24 Shopee 11-06-2023 Belanja Susu](#halaman-50) — 50
-  - [PV-25 Shopee 30-06-2023 Belanja Vitamin](#halaman-51) — 51
+  - [PV-17 CC eBilling Mandiri Platinum Periode Maret 2022](#pv-17) — 37
+  - [PV-18 CC eBilling Mandiri Platinum Periode Oktober 2023](#pv-18) — 40
+  - [PV-19 CC eBilling Mandiri Platinum Periode Agustus 2024](#pv-19) — 43
+  - [PV-20 Shopee 26-03-2020 Belanja Susu](#pv-20) — 46
+  - [PV-21 Shopee 07-05-2023 Belanja Popok](#pv-21) — 47
+  - [PV-22 Shopee 20-05-2023 Belanja Susu](#pv-22) — 48
+  - [PV-23 Shopee 25-05-2023 Belanja Smart TV](#pv-23) — 49
+  - [PV-24 Shopee 11-06-2023 Belanja Susu](#pv-24) — 50
+  - [PV-25 Shopee 30-06-2023 Belanja Vitamin](#pv-25) — 51
 - [E. Pembuktian Dinamika Rumah Tangga (Posita Angka 5 Huruf a, b, c, d)](#halaman-52) — 52
-  - [PV-26 Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama](#halaman-53) — 53
-  - [PV-27 Rekaman Video 29 Nov 2020 Rekreasi Keluarga](#halaman-54) — 54
+  - [PV-26 Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama](#pv-26) — 53
+  - [PV-27 Rekaman Video 29 Nov 2020 Rekreasi Keluarga](#pv-27) — 54
 - [F. Pembuktian Dalil Kepindahan Terlawan ke Batang (Posita Angka 6)](#halaman-55) — 55
-  - [PV-28 Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda](#halaman-57) — 57
-  - [PV-29 Halaman Identitas Murid](#halaman-58) — 58
-  - [PV-30 Halaman Nilai Rapor Semester II (Dua) Juni 2023](#halaman-59) — 59
-  - [PV-31 Halaman Nilai Rapor Semester I (Satu) Desember 2023](#halaman-60) — 60
-  - [PV-32 Foto Acara TPQ Nurul Huda](#halaman-61) — 61
+  - [PV-28 Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda](#pv-28) — 57
+  - [PV-29 Halaman Identitas Murid](#pv-29) — 58
+  - [PV-30 Halaman Nilai Rapor Semester II (Dua) Juni 2023](#pv-30) — 59
+  - [PV-31 Halaman Nilai Rapor Semester I (Satu) Desember 2023](#pv-31) — 60
+  - [PV-32 Foto Acara TPQ Nurul Huda](#pv-32) — 61
 - [G. Pembuktian Upaya Damai dan Iktikad Baik Pelawan (Posita Angka 7)](#halaman-62) — 62
-  - [PV-33 Dokumentasi Foto Tugu Desa Wonosari](#halaman-64) — 64
-  - [PV-34 WhatsApp Komunikasi dengan Terlawan](#halaman-65) — 65
-  - [PV-35 WhatsApp Komunikasi dengan Nuryanti](#halaman-68) — 68
-  - [PV-36 WhatsApp Riwayat Panggilan Keluarga Terlawan](#halaman-71) — 71
-  - [PV-37 WhatsApp Komunikasi dengan Mas Royo](#halaman-72) — 72
+  - [PV-33 Dokumentasi Foto Tugu Desa Wonosari](#pv-33) — 64
+  - [PV-34 WhatsApp Komunikasi dengan Terlawan](#pv-34) — 65
+  - [PV-35 WhatsApp Komunikasi dengan Nuryanti](#pv-35) — 68
+  - [PV-36 WhatsApp Riwayat Panggilan Keluarga Terlawan](#pv-36) — 71
+  - [PV-37 WhatsApp Komunikasi dengan Mas Royo](#pv-37) — 72
 
 Demikian Daftar Alat Bukti ini saya ajukan sebagai wujud upaya maksimal saya dalam mencari dan menyampaikan kebenaran materiil. Saya menyerahkan sepenuhnya kepada kebijaksanaan Majelis Hakim untuk mempertimbangkan bukti-bukti ini dalam memeriksa dan memberikan putusan yang seadil-adilnya.
 
