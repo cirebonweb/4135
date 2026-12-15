@@ -1,6 +1,6 @@
 # Kerangka Memori Banding
 
-**Status: rancangan struktur; belum ada argumentasi disetujui.** Dokumen ini menjadi sumber utama penyusunan naskah Memori Banding setelah audit, klarifikasi, verifikasi, dan validasi pengguna. Selama tahap perapihan, jangan menyusun naskah atau menentukan kekuatan alasan banding.
+**Status: rancangan struktur; belum ada argumentasi disetujui.** Dokumen ini menjadi sumber utama penyusunan naskah Memori Banding setelah audit, klarifikasi, verifikasi, dan validasi pengguna. Evaluasi dan seleksi argumentasi berdasarkan hasil audit; penyusunan naskah akhir dilakukan setelah kerangka divalidasi pengguna.
 
 ## 1. Tujuan dan sasaran banding
 
@@ -60,4 +60,4 @@ Belum ditetapkan.
 
 ## 14. Catatan keputusan penyusunan
 
-Tidak ada keputusan argumentasi. Tahap aktif: perapihan dokumentasi; tunggu persetujuan pengguna untuk memulai audit. Validasi kerangka sebelum menyusun naskah akhir.
+Tidak ada keputusan argumentasi. Audit Formil dan Materiil telah diizinkan. Validasi kerangka sebelum menyusun naskah akhir.
