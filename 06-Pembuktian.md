@@ -477,7 +477,7 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Agustus 2020; tagihan PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-15) · [Pencatatan PL/T-15](08-Putusan-Verzet.md#bukti-plt-15).
+**Inti isi lampiran digital (lembar 1):** Lembar Tagihan Kartu Kredit Bank Mandiri, ditujukan kepada BAPAK MACHMUD, MULYATAMA ABADI CV, JL DR CIPTO MANGUNKUSUMO NO 31, KESAMBI, KESAMBI, CIREBON 45131 (alamat surat tagihan, bukan alamat pemasangan layanan). Tanggal cetak 05-Aug-20, jatuh tempo 25-Aug-20; tipe Basic, nomor kartu tersamar 4902 84** **** 9404, produk MANDIRI HYPERMART; total tagihan/sub-total Rp170.761 CR, pembayaran minimum Rp0; tagihan bulan lalu Rp540.371. Seluruh baris transaksi (tanggal transaksi/pembukuan, dalam rupiah; CR mengikuti tanda pada sumber): 07-Jul-20/07-Jul-20 PLN - POST 533311069777 Rp228.556; FEE BILL PAYMENT Rp3.500; Telkom 0131232130784 Rp311.000; FEE BILL PAYMENT Rp2.500 (keempat baris bertanggal sama). 11-Jul-20/15-Jul-20 GOOGLE *ADS6554867904 JAKARTA ID Rp700.000; 17-Jul-20/17-Jul-20 JINGDONG INDONESIA PERT 005/012 Rp182.666 dan BUNGA CICILAN Rp0; 18-Jul-20/18-Jul-20 XL - POST 08192221220 Rp111.100; 27-Jul-20/29-Jul-20 GOOGLE* Google Storage 650-2530000 US Rp269.000; 31-Jul-20/03-Aug-20 Lazada Jakarta ID Rp464.917; PAYMENT THANK YOU - IB pada 12-Jul-20 Rp540.371 CR, 13-Jul-20 Rp1.000.000 CR, 17-Jul-20 Rp600.000 CR, 19-Jul-20 Rp600.000 CR, 03-Aug-20 Rp250.000 CR (tanggal pembukuan sama dengan tanggal transaksi masing-masing); 05-Aug-20/05-Aug-20 STAMP DUTY/BIAYA MATERAI Rp6.000. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.19 WIB).** [Sumber PV-15](https://drive.google.com/file/d/1agjaDh7L0mAudnGAVh4OchyOtJhZS1yC/view). Hasil: Seluruh 3 halaman diperiksa. Tiga transaksi layanan yang dirujuk dalam uraian pengajuan tercatat pada Juli 2020, bukan Agustus (bulan cetak tagihan). Perhitungan dari baris transaksi: PLN + Telkom + XL Rp650.656; dengan dua fee Rp656.656; seluruh pembayaran kartu Rp2.990.371 CR; seluruh debit periode ini Rp2.279.239 sehingga saldo awal Rp540.371 ditambah debit dikurangi pembayaran menghasilkan Rp170.761 CR, sesuai sumber. Nama, nomor tersamar dan identitas pelanggan/layanan terbaca; tidak tercantum nama pengguna akhir, alamat pemasangan, atau rincian barang dari Lazada/Jingdong. Pencatatan transaksi kartu dan pembayaran kartu tidak dengan sendirinya menetapkan peruntukan setiap transaksi atau siapa yang menggunakan layanan. Rincian pagu dan syarat umum pada lembar 2–3 dicatat di bawah. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-15) · [Pencatatan PL/T-15](08-Putusan-Verzet.md#bukti-plt-15).
 
 `Halaman 31 dari 72 hal.`
 
@@ -489,7 +489,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-15](#pv-15) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-15](#pv-15) — **Isi lembar 2 (diperiksa):** Pagu kredit dan total pagu Rp5.000.000; sisa pagu dan total sisa pagu Rp3.892.099; kualitas kredit LANCAR; batas penarikan tunai Rp1.000.000; Fiestapoin 527; bunga pembelanjaan dan penarikan tunai masing-masing 2,000% per bulan atau 24,00% per tahun. Terdapat iklan keamanan OTP dan diskon belanja daring sampai Rp3 juta hingga 31 Agustus 2020. Tidak ada daftar transaksi tambahan.
 
 `Halaman 32 dari 72 hal.`
 
@@ -501,7 +501,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-15](#pv-15) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-15](#pv-15) — **Isi lembar 3 (diperiksa):** Syarat dan Ketentuan mandiri kartu kredit, 12 bagian: definisi kartu, saldo terhutang (saldo lalu ditambah transaksi, biaya, bunga dan koreksi dikurangi pembayaran dan kredit), pilihan/sarana pembayaran, bunga, jatuh tempo, biaya, kartu hilang/dicuri, sanggahan tagihan (maksimal 30 hari sejak tanggal cetak), transaksi luar negeri, penyesuaian limit/penutupan kartu, hak Bank Mandiri, informasi layanan. Tabel biaya: bunga retail dan tunai 2% (sejak 1 Mei 2020); minimum pembayaran 5% atau Rp50.000 mana lebih besar, keterlambatan 1% maksimal Rp100.000 (keduanya berlaku 1 Mei–31 Desember 2020); penarikan tunai 6% atau Rp100.000 mana lebih besar; pelampauan limit Rp150.000; kenaikan limit gratis; cetak tagihan Rp15.000 dan salinan Rp25.000; pembayaran tunai Rp25.000, direct debit dan ATM Mandiri/e-banking gratis, transfer bank lain sesuai biaya bank; penggantian kartu Rp50.000; SMS notifikasi Rp5.000/bulan. Ini ketentuan umum, bukan daftar transaksi nasabah.
 
 `Halaman 33 dari 72 hal.`
 
@@ -515,7 +515,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Juni 2021; tagihan PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-16) · [Pencatatan PL/T-16](08-Putusan-Verzet.md#bukti-plt-16).
+**Inti isi lampiran digital (lembar 1):** Lembar Tagihan Kartu Kredit Bank Mandiri, ditujukan kepada BAPAK MACHMUD, MULYATAMA ABADI CV, JL DR CIPTO MANGUNKUSUMO NO 31, KESAMBI, KESAMBI, CIREBON 45131 (alamat surat tagihan). Tanggal cetak 05-Jun-21, jatuh tempo 25-Jun-21; tipe Basic, nomor kartu tersamar 4902 84** **** 9404, produk MANDIRI HYPERMART; total tagihan/sub-total Rp274.822 CR, pembayaran minimum Rp0; tagihan bulan lalu Rp434.978 CR. Seluruh baris transaksi (tanggal transaksi/pembukuan, rupiah; CR sesuai sumber): 06-May-21/06-May-21 Telkom 0131232130784 Rp288.860 dan FEE BILL PAYMENT Rp2.500; 07-May-21/07-May-21 PLN - POST 533311069777 Rp200.164 dan FEE BILL PAYMENT Rp3.500; 19-May-21/19-May-21 JINGDONG INDONESIA PERT 010/012 Rp119.222 dan BUNGA CICILAN Rp0; 20-May-21/20-May-21 XL - POST 08192221220 Rp140.910; 24-May-21/24-May-21 TRX NOTIFICATION CHARGE Rp5.000; 28-May-21/01-Jun-21 GOOGLE *ADS6554867904 JAKARTA ID Rp700.000; 12-May-21/12-May-21 PAYMENT THANK YOU - Livin Rp500.000 CR; 28-May-21/28-May-21 PAYMENT THANK YOU - Livin Rp800.000 CR. **Status: isi lampiran digital telah diperiksa (16 Desember 2026, 01.19 WIB).** [Sumber PV-16](https://drive.google.com/file/d/142N2DjJjOI1BySZ1ZVjR6tzISAWbyEQV/view). Hasil: Seluruh 3 halaman diperiksa. Tiga transaksi layanan terjadi pada Mei 2021, bukan Juni (bulan cetak tagihan); nomor pelanggan PLN, Telkom dan XL serta nomor kartu tersamar sama dengan PV-15. Perhitungan dari baris transaksi: PLN + Telkom + XL Rp629.934; termasuk dua fee Rp635.934; pembayaran kartu Rp1.300.000 CR, seluruh debit Rp1.460.156; saldo awal Rp434.978 CR ditambah debit dikurangi pembayaran menghasilkan Rp274.822 CR sesuai sumber. Tidak tercantum nama pengguna akhir, alamat pemasangan layanan, atau rincian barang yang dibeli dari Jingdong. Tidak menyimpulkan peruntukan setiap transaksi atau identitas pengguna akhir dari tagihan kartu. Rincian pagu dan ketentuan umum pada lembar 2–3 dicatat di bawah. Pemeriksaan ini bukan autentikasi dokumen fisik atau penilaian hukum. [Uraian pengajuan](#daftar-pv-16) · [Pencatatan PL/T-16](08-Putusan-Verzet.md#bukti-plt-16).
 
 `Halaman 34 dari 72 hal.`
 
@@ -527,7 +527,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lembar lanjutan PV-16](#pv-16) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-16](#pv-16) — **Isi lembar 2 (diperiksa):** Pagu kredit dan total pagu Rp5.000.000; sisa pagu dan total sisa pagu Rp5.036.378 (sebagaimana tercetak, tidak dikoreksi); kualitas kredit LANCAR; batas penarikan tunai Rp2.000.000; Fiestapoin 519; bunga pembelanjaan dan penarikan tunai masing-masing 2,000% per bulan atau 24,00% per tahun. Iklan cicilan belanja online 0% hingga 31 Desember 2021 dan tips keamanan data kartu. Tidak ada daftar transaksi tambahan.
 
 `Halaman 35 dari 72 hal.`
 
@@ -539,7 +539,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lembar lanjutan PV-16](#pv-16) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
+[Lembar lanjutan PV-16](#pv-16) — **Isi lembar 3 (diperiksa):** Syarat dan Ketentuan mandiri kartu kredit dengan 12 bagian sebagaimana kategori pada lembar 3 PV-15. Definisi saldo terhutang, pembayaran, bunga, jatuh tempo, sanggahan maksimal 30 hari, dan tabel biaya diperiksa. Besaran biaya pada tabel sama dengan PV-15; perbedaan periode berlaku: bunga 2% sejak 1 Mei 2020; pembayaran minimum 5% atau Rp50.000 (mana lebih besar) berlaku 1 Mei 2020–31 Desember 2021; keterlambatan 1% maksimal Rp100.000 berlaku 1 Mei 2020–30 Juni 2021. Ini ketentuan umum, bukan daftar transaksi nasabah.
 
 `Halaman 36 dari 72 hal.`
 
