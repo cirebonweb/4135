@@ -12,6 +12,7 @@
 | KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Telah diklarifikasi; tangkapan layar mendukung; lanjut audit |
 | KF-005 | Identitas pelanggan PLN, XL, IndiHome dan konteks pembayaran kartu kredit | [PV-3–5](06-Pembuktian.md#pv-3), [PV-15–19](06-Pembuktian.md#pv-15), [PV-29](06-Pembuktian.md#pv-29), [Kesimpulan angka 18](07-Kesimpulan.md), [Posita Gugatan angka 2](01-Gugatan.md#posita) | Telah dijawab; sumber PV cocok untuk nomor dan transaksi; batas verifikasi dicatat |
 | KF-006 | Dua SKD Dawuan: pendaftaran Verzet dan pembuktian | [SKD 30 Juli](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [PV-2](06-Pembuktian.md#pv-2), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | Telah dijawab; penyerahan SKD Juli menurut Pelawan; status berkas pengadilan belum diketahui |
+| KF-007 | Konteks audio-visual PV-26 dan PV-27 | [PV-26](06-Pembuktian.md#pv-26), [PV-27](06-Pembuktian.md#pv-27), [AUD-009](Audit-Putusan-Verzet.md#aud-009) | Telah dijelaskan Pelawan; video asli belum diperiksa langsung oleh AI |
 
 <a id="kf-004"></a>
 
@@ -45,6 +46,31 @@ Pelawan menegaskan tidak ada unggahan Kesimpulan Terlawan, unggahan susulan maup
 Pelawan menjelaskan pada 16 Desember 2026 bahwa saat mendaftarkan Verzet pada 3 Agustus 2026 ia menyerahkan **fotokopi KTP beserta SKD Dawuan tanggal 30 Juli 2026**, nomor 474.5/0238/SKD/Des/VII/2026. Surat Juli dibuat untuk administrasi pendaftaran; saat itu belum terpikir menyertakan tahun awal menetap. Untuk tahap pembuktian ia memperbarui surat menjadi PV-2 nomor 474.5/0239/SKD/Des/X/2026 tanggal 14 Oktober 2026, dengan tambahan keterangan sejak 2015. Kedua surat menyebut domisili faktual yang sama, Blok Masjid RT 003 RW 002 Desa Dawuan, dan alamat KTP Setu Kulon. Isi material SKD Juli tercatat pada [File-Bukti](File-Bukti.md#skd-dawuan-verzet-2026-07-30); PV-2 telah diperiksa langsung.
 
 **Status:** jawaban Pelawan telah jelas; tidak ada pertanyaan tambahan. Keterangan penyerahan SKD Juli belum dikonfirmasi dengan berkas resmi pendaftaran atau tanda terima pengadilan; tidak mengasumsikan Majelis telah membaca surat itu. Perbedaan dengan pertimbangan hal. 52–53 dicatat pada [AUD-003](Audit-Putusan-Verzet.md#aud-003). SKD Juli bukan kode PV baru. Batas sumber ini bukan tugas tambahan yang harus diselesaikan sebelum audit dapat berlanjut.
+
+<a id="kf-007"></a>
+
+### KF-007 — Konteks audio-visual PV-26 dan PV-27
+
+**Sumber:** penjelasan langsung Pelawan pada 16 Desember 2026. Uraian dan dialog di bawah berasal dari Pelawan, bukan transkripsi audio atau pemeriksaan video langsung oleh AI. Identitas, lokasi, tindakan dan konteks dibaca sesuai keterangan ini. Status lampiran tangkapan layar tetap seperti tercatat pada masing-masing PV.
+
+**PV-26 — 15 Januari 2020.** Nama rekaman VID20200115125554, durasi 1:01, lokasi rumah sewa Tengah Tani. Tautan tambahan yang diberikan Pelawan: [PV-26](https://photos.app.goo.gl/DMTKtxci5UjNc4RX8); upaya akses 16 Desember 2026 tidak berhasil. Menurut Pelawan, Beti merekam; Pelawan baru mandi, tidak memakai baju dan menggunakan handuk di kepala. Pelawan, Putri dan Apis sedang makan, sedangkan Alip bermain nasi. Putri memberitahukan bahwa Beti sedang merekam. Pelawan bermaksud mengambil HP Beti dan menjelaskan interaksi akhir sebagai bagian candaan, bukan perlakuan kasar.
+
+Dialog menurut Pelawan, termasuk terjemahan dan penjelasan yang diberikannya (ejaan dipertahankan):
+
+- Pelawan: “apa-apaan jeh ya, direkam.. nih plastik” (mengambil sesuatu dari nasi, pada momen tangkapan layar).
+- Beti: “dudu plastik kui ku.. engko tak kirim ke ya, mbok, mahmud, lagi mangan” (menurut terjemahan Pelawan: bukan plastik itu, nanti saya kirim ke mbok/ibu Beti, mahmud lagi makan).
+- Putri: “ayah, di videoin sama ibu yah” (Pelawan tersenyum, Beti tertawa menurut Pelawan).
+- Beti: “asli, kayak mbok-mbok lagi kecapean.. mangan..” (sambil tertawa).
+- Pelawan: “mbok-mbok... mbok batrotin”.
+- Beti: “alip lagi apaaa?”
+- Pelawan: “enak put, kasih ini put. kasih kecap” (Put = Putri, anak pertama).
+- Putri: “enak kan. hmm.. ga percaya je, coba aja”.
+- Pelawan: “sedap rasanya” (menurut Pelawan, Beti memajukan kamera HP ke arah wajahnya, ia kemudian mendorong HP yang dipegang Beti, dan Beti tertawa kecil).
+- Rekaman selesai; menurut Pelawan terdengar suara Apis tetapi ucapannya tidak jelas; Alip bermain nasi.
+
+**PV-27 — 29 November 2020.** Menurut Pelawan, lokasi Zam-Zam Pool Kuningan, Beti merekam, Pelawan menjaga Apis (anak kedua) dan Alip (anak ketiga). Beti tidak terlihat karena merekam, tetapi suaranya terdengar jelas; Putri (anak pertama) tidak terlihat saat direkam karena sedang bermain bersama teman sekolahnya. Album berisi tiga video dan dua foto, sesuai jumlah thumbnail pada lampiran. Pelawan menjelaskan terdapat momen Beti tertawa lepas saat semburan busa kolam pada satu rekaman dan mengobrol santai bersama teman pada rekaman lainnya. Belum ditentukan video mana/durasi mana memuat masing-masing momen. Frasa “Terlawan terlihat asyik merekam” dalam uraian pengajuan dibaca dengan konteks penjelasan ini: Beti menurut Pelawan berada di balik kamera, interaksinya diketahui dari suara/aktivitas merekam, bukan gambar dirinya yang telah diperiksa.
+
+**Status:** klarifikasi telah dijawab; tidak ada pertanyaan tambahan. Jika file asli tersedia, pemeriksaan audio-visual dapat memperjelas konteks; bukan prasyarat audit. Pertimbangan Putusan Verzet hal. 58 sudah mengakui kebersamaan Pelawan dengan anak-anak dan nilai pembuktian PV-26/27 tanpa bantahan. Jangan memperluas pengakuan hakim itu menjadi pengakuan setiap dialog, ekspresi atau tindakan. Pertahankan adegan akhir PV-26 beserta konteks sebelum dan sesudahnya, bukan menghilangkan bagian yang berpotensi ditafsirkan berbeda. Rujuk [AUD-009](Audit-Putusan-Verzet.md#aud-009) dan [AUD-012](Audit-Putusan-Verzet.md#aud-012). Tidak menambah kode PV atau AUD baru.
 
 ## Format entri
 
