@@ -2,7 +2,7 @@
 
 **Fungsi:** sumber pembanding mengenai kejadian persidangan yang dialami atau dicatat Pelawan, khususnya yang disebut, diringkas, atau berkaitan langsung dengan [08-Putusan-Verzet.md](08-Putusan-Verzet.md). Bukan berita acara persidangan (BAS), bukan teks putusan, dan bukan hasil audit hukum.
 
-**Status sumber:** kecuali diberi label lain, keterangan kejadian di bawah berasal dari catatan lama Pelawan. Belum diverifikasi secara independen terhadap BAS, riwayat SIP/e-Court, rekaman, atau dokumen asli. Catatan mentah `Info_Sidang_cerita.md` dan `Info_Sidang_rev.md` (sumber file proyek) digunakan untuk memulihkan detail kejadian yang relevan. Keterangan tambahan 15–16 Desember 2026 berasal dari pengguna dalam percakapan proyek. Catatan berlabel tangkapan layar e-Court bersumber dari dua gambar yang diberikan pengguna dalam percakapan proyek, bukan dari akses langsung ke sistem atau BAS. Gambar asli tidak disalin ke repository; transkripsi pokoknya tersedia pada IS-07 dan IS-08. Rujukan putusan menunjukkan bagian yang perlu diperbandingkan, bukan pembenaran otomatis atas keterangan mana pun. [Arsip catatan sebelum perapihan](https://github.com/cirebonweb/4135/blob/9a28acb41dcdf0bb3248457cad870bc36f2a54bf/Info-Sidang.md).
+**Status sumber:** kecuali diberi label lain, keterangan kejadian di bawah berasal dari catatan lama Pelawan. Belum diverifikasi secara independen terhadap BAS, riwayat SIP/e-Court, rekaman, atau dokumen asli. Catatan mentah `Info_Sidang_cerita.md` dan `Info_Sidang_rev.md` (sumber file proyek) digunakan untuk memulihkan detail kejadian yang relevan. Keterangan tambahan 15–16 Desember 2026 berasal dari pengguna dalam percakapan proyek. Catatan berlabel tangkapan layar e-Court bersumber dari dua gambar yang diberikan pengguna dalam percakapan proyek, bukan dari akses langsung ke sistem atau BAS. Gambar asli tidak disalin ke repository; transkripsi pokoknya tersedia di File-Bukti.md dan dirujuk pada IS-07 dan IS-08. Rujukan putusan menunjukkan bagian yang perlu diperbandingkan, bukan pembenaran otomatis atas keterangan mana pun. [Arsip catatan sebelum perapihan](https://github.com/cirebonweb/4135/blob/9a28acb41dcdf0bb3248457cad870bc36f2a54bf/Info-Sidang.md).
 
 ## Navigasi berdasarkan kejadian
 
@@ -146,15 +146,7 @@ Jangan memperluas jawaban "Iya" menjadi pengakuan mengenai tanggal awal pisah ru
 
 Sidang 11 (e-Court). **Sumber tambahan: tangkapan layar riwayat e-Court agenda kesimpulan tanggal 23 November 2026, diberikan pengguna pada 15 Desember 2026.**
 
-**Catatan sistem yang terlihat:**
-
-- Agenda: kesimpulan, Senin, 23 November 2026 pukul 13.00 WIB; batas unggah yang ditampilkan: pukul 13.00 WIB pada hari tersebut.
-- Alasan ditunda: untuk Musyawarah Majelis.
-- Bagian Dokumen Persidangan menampilkan satu entri, diunggah oleh Pelawan pada pukul 11.27 WIB. Jenis: Kesimpulan; judul: "4135 Kesimpulan Pelawan"; status: "Tidak memerlukan Verifikasi Majelis/Hakim". Tersedia tautan PDF dan Word. Lihat [07-Kesimpulan.md](07-Kesimpulan.md).
-- Tidak terlihat entri unggahan Kesimpulan Terlawan pada tampilan tersebut.
-- Pada Catatan Persidangan terdapat pesan Samsul Komar bertanggal 23 November 2026 pukul 17.31 WIB (setelah batas unggah yang ditampilkan). Kutipan sesuai tampilan:
-
-> Assalamualaikum...... Kami dari TERLAWAN/PENGGUGAT kaitan sidang agenda Kesimpulan, kami tidak bisa menguplod berkas karena ada kendala di ecort trims..
+**Catatan sistem:** batas unggah 13.00 WIB; Kesimpulan Pelawan tercatat diunggah pukul 11.27 WIB; Samsul menyatakan gagal mengunggah melalui Catatan Persidangan pukul 17.31 WIB. Transkripsi tampilan dan kutipan pesan lengkap tersedia pada [bukti e-Court — Kesimpulan 23 November](File-Bukti.md#ecourt-kesimpulan-2026-11-23).
 
 **Keterangan Pelawan:** Samsul tidak mengunggah Kesimpulan. Pelawan juga menegaskan tidak ada unggahan susulan maupun penyampaian melalui jalur lain. Tangkapan layar mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, disertai pesan Samsul sendiri tentang kegagalan unggah.
 
@@ -173,12 +165,7 @@ Sidang 11 (e-Court). **Sumber tambahan: tangkapan layar riwayat e-Court agenda k
 
 **Sumber tambahan: tangkapan layar lanjutan riwayat e-Court, diberikan pengguna pada 15 Desember 2026.**
 
-| Tanggal dan jam yang ditampilkan | Agenda Sidang | Alasan ditunda |
-|---|---|---|
-| 07 Desember 2026, 09.00 WIB | pembacaan Hasil Musyawarah Majelis | persiapan Putusan |
-| 14 Desember 2026, 14.00 WIB | Upload Putusan | Tidak terlihat keterangan alasan ditunda |
-
-Tampilan tersebut juga mencantumkan batas unggah berkas pada tanggal dan jam masing-masing agenda. Ini memperinci catatan lama tentang sidang 12 (akhir November/awal Desember) dan sidang 13 (14 Desember). Nama agenda tidak otomatis membuktikan waktu pelaksanaan musyawarah internal majelis atau jam pengucapan putusan yang sebenarnya.
+Agenda 07 Desember 2026 pukul 09.00 WIB tercatat sebagai pembacaan Hasil Musyawarah Majelis, sedangkan 14 Desember 2026 pukul 14.00 WIB tercatat sebagai Upload Putusan. Lihat [transkripsi tampilan e-Court](File-Bukti.md#ecourt-agenda-2026-12). Nama agenda tidak otomatis membuktikan waktu pelaksanaan musyawarah internal atau jam pengucapan putusan.
 
 **Rujukan putusan:** [penutup putusan hal. 64](08-Putusan-Verzet.md#penutup-putusan) mencatat permusyawaratan, pengucapan dalam sidang terbuka dan penyampaian melalui SIP pada 14 Desember 2026. Untuk isi amar gunakan [Putusan Verzet hal. 63–64](08-Putusan-Verzet.md#mengadili). Pertahankan perbedaan antara agenda yang tampil dalam sistem dan tanggal permusyawaratan yang disebut dalam putusan; BAS belum diperiksa.
 
