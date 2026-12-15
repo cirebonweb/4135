@@ -1,6 +1,6 @@
 <a id="halaman-1"></a>
 
-**Hal : Daftar Alat Bukti Pelawan Verzet (PV)**
+**Hal : Daftar Alat Bukti Pelawan Verzet (PV)**<!-- Catatan dokumentasi: setiap PV-N bersesuaian dengan PL/T-N pada Putusan Verzet. Ringkasan lampiran hanya menunjukkan data yang tersedia; uraian pengajuan adalah keterangan pihak, bukan hasil verifikasi independen. Lembar lanjutan tetap dipertahankan. -->
 
 Sumber, 14 November 2026
 
@@ -102,7 +102,7 @@ Untuk membuktikan dalil Terlawan pada Posita Gugatan Angka 1 mengenai adanya ika
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-1 | Duplikat Kutipan Akta Nikah | Membuktikan Pelawan dan Terlawan melangsungkan pernikahan pada hari Jumat, tanggal 26 November 2010 dengan nomor 566/88/XI/2010. | 1 (satu) lembar cetakan pindai (scan) dari fotokopi legalisir KUA Bawang. |
+| <a id="daftar-pv-1"></a>PV-1 | Duplikat Kutipan Akta Nikah | Membuktikan Pelawan dan Terlawan melangsungkan pernikahan pada hari Jumat, tanggal 26 November 2010 dengan nomor 566/88/XI/2010. | 1 (satu) lembar cetakan pindai (scan) dari fotokopi legalisir KUA Bawang. |
 
 `Halaman 4 dari 72 hal.`
 
@@ -116,7 +116,7 @@ Untuk membuktikan dalil Terlawan pada Posita Gugatan Angka 1 mengenai adanya ika
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pernikahan 26 November 2010; nomor kutipan akta nikah 566/88/XI/2010. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-1) · [Pencatatan PL/T-1](08-Putusan-Verzet.md#bukti-plt-1).
 
 `Halaman 5 dari 72 hal.`
 
@@ -132,9 +132,9 @@ Bukti-bukti ini juga menegaskan bahwa Pelawan tidak bertempat tinggal di alamat 
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-2 | Surat Keterangan Domisili Desa Dawuan | Membuktikan secara administratif bahwa Pelawan berdomisili di Desa Dawuan dengan nomor 474.5/0239/SKD/Des/X/2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-3 | Tagihan Rekening PLN Juli 2015 | Membuktikan historis tempat tinggal Pelawan di Desa Dawuan sejak tahun 2015, berdasarkan ID Pelanggan PLN 533311069777. | 1 (satu) lembar cetakan dokumen elektronik dari email Pelawan. |
-| PV-4 | Tagihan Rekening PLN Mei 2026 | Membuktikan Pelawan masih menetap dan beraktivitas di Desa Dawuan sebelum gugatan didaftarkan, dengan ID Pelanggan PLN 533311069777. | 1 (satu) lembar cetakan dokumen elektronik dari email Pelawan. |
+| <a id="daftar-pv-2"></a>PV-2 | Surat Keterangan Domisili Desa Dawuan | Membuktikan secara administratif bahwa Pelawan berdomisili di Desa Dawuan dengan nomor 474.5/0239/SKD/Des/X/2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-3"></a>PV-3 | Tagihan Rekening PLN Juli 2015 | Membuktikan historis tempat tinggal Pelawan di Desa Dawuan sejak tahun 2015, berdasarkan ID Pelanggan PLN 533311069777. | 1 (satu) lembar cetakan dokumen elektronik dari email Pelawan. |
+| <a id="daftar-pv-4"></a>PV-4 | Tagihan Rekening PLN Mei 2026 | Membuktikan Pelawan masih menetap dan beraktivitas di Desa Dawuan sebelum gugatan didaftarkan, dengan ID Pelanggan PLN 533311069777. | 1 (satu) lembar cetakan dokumen elektronik dari email Pelawan. |
 
 `Halaman 6 dari 72 hal.`
 
@@ -144,7 +144,7 @@ Bukti-bukti ini juga menegaskan bahwa Pelawan tidak bertempat tinggal di alamat 
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-5 | PLN Mobile Cek Padam Sekitar Saya | Membuktikan bahwa titik lokasi ID Pelanggan PLN 533311069777 berada di 7GRC+3GR, Dawuan, Kecamatan Tengah Tani, bukan di Kedawung. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi PLN Mobile. |
+| <a id="daftar-pv-5"></a>PV-5 | PLN Mobile Cek Padam Sekitar Saya | Membuktikan bahwa titik lokasi ID Pelanggan PLN 533311069777 berada di 7GRC+3GR, Dawuan, Kecamatan Tengah Tani, bukan di Kedawung. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi PLN Mobile. |
 
 `Halaman 7 dari 72 hal.`
 
@@ -158,7 +158,7 @@ Bukti-bukti ini juga menegaskan bahwa Pelawan tidak bertempat tinggal di alamat 
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti isi surat (berdasarkan transkripsi yang tersedia):** Surat Keterangan No. 474.5/ 0239 /SKD/Des/ X /2026, Kantor Kuwu Dawuan, tanggal 14 Oktober 2026, An/ Kuwu Dawuan, LUCKY ANDIYANTO. Nama tercantum: MACHMUD. Alamat yang dicantumkan: Blok Curug Rt 002 / Rw 001 Desa Setu Kulon Kecamatan Weru Kabupaten Cirebon. Kutipan inti: “Bahwa nama tersebut di atas Bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap di alamat Blok Masjid Rt 003 / Rw 002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon selama 11 tahun terhitung dari tahun 2015.” [Transkripsi lengkap](File-Bukti.md#pv-2-transkripsi). Status: belum dicocokkan langsung dengan lampiran asli. [Uraian pengajuan](#daftar-pv-2) · [Pencatatan PL/T-2](08-Putusan-Verzet.md#bukti-plt-2).
 
 `Halaman 8 dari 72 hal.`
 
@@ -172,7 +172,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode tagihan Juli 2015; ID pelanggan PLN 533311069777. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-3) · [Pencatatan PL/T-3](08-Putusan-Verzet.md#bukti-plt-3).
 
 `Halaman 9 dari 72 hal.`
 
@@ -186,7 +186,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode tagihan Mei 2026; ID pelanggan PLN 533311069777. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-4) · [Pencatatan PL/T-4](08-Putusan-Verzet.md#bukti-plt-4).
 
 `Halaman 10 dari 72 hal.`
 
@@ -200,7 +200,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** ID pelanggan PLN 533311069777; titik lokasi 7GRC+3GR, Dawuan, Kecamatan Tengah Tani. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-5) · [Pencatatan PL/T-5](08-Putusan-Verzet.md#bukti-plt-5).
 
 `Halaman 11 dari 72 hal.`
 
@@ -218,8 +218,8 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-6 | Amplop Relaas 1 (satu) Panggilan Sidang Pertama | Membuktikan pengiriman Relaas Pertama ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal sidang 06 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2606240111273](https://www.posindonesia.co.id/id/tracking/P2606240111273) dan tanggal transaksi 24 Juni 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-7 | Pelacakan Pos Indonesia Relaas 1 (satu) | Membuktikan nomor resi [P2606240111273](https://www.posindonesia.co.id/id/tracking/P2606240111273), diterima oleh Lutfi pada 25 Juni 2026 pukul 12:58:15 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
+| <a id="daftar-pv-6"></a>PV-6 | Amplop Relaas 1 (satu) Panggilan Sidang Pertama | Membuktikan pengiriman Relaas Pertama ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal sidang 06 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2606240111273](https://www.posindonesia.co.id/id/tracking/P2606240111273) dan tanggal transaksi 24 Juni 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-7"></a>PV-7 | Pelacakan Pos Indonesia Relaas 1 (satu) | Membuktikan nomor resi [P2606240111273](https://www.posindonesia.co.id/id/tracking/P2606240111273), diterima oleh Lutfi pada 25 Juni 2026 pukul 12:58:15 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
 
 `Halaman 12 dari 72 hal.`
 
@@ -229,10 +229,10 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-8 | WhatsApp Relaas 1 (satu) | Membuktikan Pelawan baru mengetahui info panggilan sidang pertama secara tidak langsung pada 25 Juni 2026 pukul 18.56 WIB dari WhatsApp Orang Tua Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
-| PV-9 | Amplop Relaas 2 (dua) Panggilan Sidang Kedua | Membuktikan pengiriman Relaas Kedua ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal sidang 20 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2607070028314](https://www.posindonesia.co.id/id/tracking/P2607070028314) dan tanggal transaksi 07 Juli 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-10 | Pelacakan Pos Indonesia Relaas 2 (dua) | Membuktikan nomor resi [P2607070028314](https://www.posindonesia.co.id/id/tracking/P2607070028314), diterima oleh Lutfi pada 07 Juli 2026 pukul 15:24:23 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
-| PV-11 | WhatsApp Relaas 2 (dua) | Membuktikan Pelawan baru mengetahui info panggilan sidang kedua secara tidak langsung pada 20 Juli 2026 pukul 14.18 WIB, setelah agenda sidang berakhir dari WhatsApp Adik Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-8"></a>PV-8 | WhatsApp Relaas 1 (satu) | Membuktikan Pelawan baru mengetahui info panggilan sidang pertama secara tidak langsung pada 25 Juni 2026 pukul 18.56 WIB dari WhatsApp Orang Tua Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-9"></a>PV-9 | Amplop Relaas 2 (dua) Panggilan Sidang Kedua | Membuktikan pengiriman Relaas Kedua ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal sidang 20 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2607070028314](https://www.posindonesia.co.id/id/tracking/P2607070028314) dan tanggal transaksi 07 Juli 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-10"></a>PV-10 | Pelacakan Pos Indonesia Relaas 2 (dua) | Membuktikan nomor resi [P2607070028314](https://www.posindonesia.co.id/id/tracking/P2607070028314), diterima oleh Lutfi pada 07 Juli 2026 pukul 15:24:23 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
+| <a id="daftar-pv-11"></a>PV-11 | WhatsApp Relaas 2 (dua) | Membuktikan Pelawan baru mengetahui info panggilan sidang kedua secara tidak langsung pada 20 Juli 2026 pukul 14.18 WIB, setelah agenda sidang berakhir dari WhatsApp Adik Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 
 `Halaman 13 dari 72 hal.`
 
@@ -242,9 +242,9 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-12 | Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan | Membuktikan pengiriman Relaas Ketiga ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal putus 20 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2607210107742](https://www.posindonesia.co.id/id/tracking/P2607210107742) dan tanggal transaksi 21 Juli 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-13 | Pelacakan Pos Indonesia Relaas 3 (tiga) | Membuktikan nomor resi [P2607210107742](https://www.posindonesia.co.id/id/tracking/P2607210107742), diterima oleh Mamnun pada 22 Juli 2026 pukul 16:51:58 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
-| PV-14 | WhatsApp Relaas 3 (tiga) | Membuktikan Pelawan baru mengetahui info Pemberitahuan Isi Putusan secara tidak langsung pada 22 Juli 2026 pukul 19.09 WIB, dari WhatsApp Orang Tua Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-12"></a>PV-12 | Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan | Membuktikan pengiriman Relaas Ketiga ke alamat KTP Pelawan, bukan ke alamat faktual Pelawan. Bagian depan amplop mencantumkan tanggal putus 20 Juli 2026, sedangkan bagian belakang amplop mencantumkan nomor resi [P2607210107742](https://www.posindonesia.co.id/id/tracking/P2607210107742) dan tanggal transaksi 21 Juli 2026. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-13"></a>PV-13 | Pelacakan Pos Indonesia Relaas 3 (tiga) | Membuktikan nomor resi [P2607210107742](https://www.posindonesia.co.id/id/tracking/P2607210107742), diterima oleh Mamnun pada 22 Juli 2026 pukul 16:51:58 WIB dengan status DITERIMA ORANG SERUMAH, bukan oleh Pelawan secara pribadi. | 2 (dua) lembar cetakan dokumen elektronik dari laman resmi Pos Indonesia. |
+| <a id="daftar-pv-14"></a>PV-14 | WhatsApp Relaas 3 (tiga) | Membuktikan Pelawan baru mengetahui info Pemberitahuan Isi Putusan secara tidak langsung pada 22 Juli 2026 pukul 19.09 WIB, dari WhatsApp Orang Tua Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 
 `Halaman 14 dari 72 hal.`
 
@@ -258,7 +258,7 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Amplop panggilan sidang pertama: tanggal sidang 06 Juli 2026; resi P2606240111273; tanggal transaksi 24 Juni 2026. Daftar pengajuan menyatakan alamat tujuan adalah alamat KTP Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-6) · [Pencatatan PL/T-6](08-Putusan-Verzet.md#bukti-plt-6).
 
 `Halaman 15 dari 72 hal.`
 
@@ -272,7 +272,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 2 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Resi P2606240111273; diterima Lutfi pada 25 Juni 2026 pukul 12:58:15 WIB; status DITERIMA ORANG SERUMAH. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-7) · [Pencatatan PL/T-7](08-Putusan-Verzet.md#bukti-plt-7).
 
 `Halaman 16 dari 72 hal.`
 
@@ -284,7 +284,7 @@ Lembar 1 dari 2 lembar
 
 Lembar 2 dari 2 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-7](#pv-7) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 17 dari 72 hal.`
 
@@ -298,7 +298,7 @@ Lembar 2 dari 2 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Pemberitahuan WhatsApp dari orang tua Pelawan pada 25 Juni 2026 pukul 18.56 WIB, mengenai panggilan sidang pertama. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-8) · [Pencatatan PL/T-8](08-Putusan-Verzet.md#bukti-plt-8).
 
 `Halaman 18 dari 72 hal.`
 
@@ -312,7 +312,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Amplop panggilan sidang kedua: tanggal sidang 20 Juli 2026; resi P2607070028314; tanggal transaksi 07 Juli 2026. Daftar pengajuan menyatakan alamat tujuan adalah alamat KTP Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-9) · [Pencatatan PL/T-9](08-Putusan-Verzet.md#bukti-plt-9).
 
 `Halaman 19 dari 72 hal.`
 
@@ -326,7 +326,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 2 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Resi P2607070028314; diterima Lutfi pada 07 Juli 2026 pukul 15:24:23 WIB; status DITERIMA ORANG SERUMAH. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-10) · [Pencatatan PL/T-10](08-Putusan-Verzet.md#bukti-plt-10).
 
 `Halaman 20 dari 72 hal.`
 
@@ -338,7 +338,7 @@ Lembar 1 dari 2 lembar
 
 Lembar 2 dari 2 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-10](#pv-10) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 21 dari 72 hal.`
 
@@ -352,7 +352,7 @@ Lembar 2 dari 2 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Pemberitahuan WhatsApp dari adik Pelawan pada 20 Juli 2026 pukul 14.18 WIB, mengenai panggilan sidang kedua. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-11) · [Pencatatan PL/T-11](08-Putusan-Verzet.md#bukti-plt-11).
 
 `Halaman 22 dari 72 hal.`
 
@@ -366,7 +366,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Amplop pemberitahuan isi putusan: tanggal putus 20 Juli 2026; resi P2607210107742; tanggal transaksi 21 Juli 2026. Daftar pengajuan menyatakan alamat tujuan adalah alamat KTP Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-12) · [Pencatatan PL/T-12](08-Putusan-Verzet.md#bukti-plt-12).
 
 `Halaman 23 dari 72 hal.`
 
@@ -380,7 +380,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 2 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Resi P2607210107742; diterima Mamnun pada 22 Juli 2026 pukul 16:51:58 WIB; status DITERIMA ORANG SERUMAH. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-13) · [Pencatatan PL/T-13](08-Putusan-Verzet.md#bukti-plt-13).
 
 `Halaman 24 dari 72 hal.`
 
@@ -392,7 +392,7 @@ Lembar 1 dari 2 lembar
 
 Lembar 2 dari 2 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-13](#pv-13) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 25 dari 72 hal.`
 
@@ -406,7 +406,7 @@ Lembar 2 dari 2 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Pemberitahuan WhatsApp dari orang tua Pelawan pada 22 Juli 2026 pukul 19.09 WIB, mengenai isi putusan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-14) · [Pencatatan PL/T-14](08-Putusan-Verzet.md#bukti-plt-14).
 
 `Halaman 26 dari 72 hal.`
 
@@ -426,7 +426,7 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-15 | CC eBilling Mandiri Hypermart Periode Agustus 2020 | Membuktikan pembayaran tagihan Listrik PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220 pada periode tagihan Agustus 2020. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
+| <a id="daftar-pv-15"></a>PV-15 | CC eBilling Mandiri Hypermart Periode Agustus 2020 | Membuktikan pembayaran tagihan Listrik PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220 pada periode tagihan Agustus 2020. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
 
 `Halaman 27 dari 72 hal.`
 
@@ -436,11 +436,11 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-16 | CC eBilling Mandiri Hypermart Periode Juni 2021 | Membuktikan kontinuitas pembayaran tagihan Listrik PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220 pada periode tagihan Juni 2021. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan |
-| PV-17 | CC eBilling Mandiri Platinum Periode Maret 2022 | Membuktikan kelangsungan pembayaran tagihan XL Pascabayar 08192221220 pada periode tagihan Maret 2022. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
-| PV-18 | CC eBilling Mandiri Platinum Periode Oktober 2023 | Membuktikan Pelawan tetap membayar tagihan XL Pascabayar 08192221220 pada periode tagihan Oktober 2023, yang didalilkan sebagai bulan pisah rumah. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
-| PV-19 | CC eBilling Mandiri Platinum Periode Agustus 2024 | Membuktikan Pelawan masih membayar tagihan XL Pascabayar 08192221220 dan Internet Telkom 0131232130784 pada periode tagihan Agustus 2024. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
-| PV-20 | Shopee 26-03-2020 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: susulezattangsel, <u>Produk</u>: Nestle Dancow Fortigro Instant Cokelat 800gr, <u>No. Pesanan</u>: 200326S33XYNDB. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
+| <a id="daftar-pv-16"></a>PV-16 | CC eBilling Mandiri Hypermart Periode Juni 2021 | Membuktikan kontinuitas pembayaran tagihan Listrik PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220 pada periode tagihan Juni 2021. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan |
+| <a id="daftar-pv-17"></a>PV-17 | CC eBilling Mandiri Platinum Periode Maret 2022 | Membuktikan kelangsungan pembayaran tagihan XL Pascabayar 08192221220 pada periode tagihan Maret 2022. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
+| <a id="daftar-pv-18"></a>PV-18 | CC eBilling Mandiri Platinum Periode Oktober 2023 | Membuktikan Pelawan tetap membayar tagihan XL Pascabayar 08192221220 pada periode tagihan Oktober 2023, yang didalilkan sebagai bulan pisah rumah. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
+| <a id="daftar-pv-19"></a>PV-19 | CC eBilling Mandiri Platinum Periode Agustus 2024 | Membuktikan Pelawan masih membayar tagihan XL Pascabayar 08192221220 dan Internet Telkom 0131232130784 pada periode tagihan Agustus 2024. | 3 (tiga) lembar cetakan dokumen elektronik tagihan kartu kredit dari email Pelawan. |
+| <a id="daftar-pv-20"></a>PV-20 | Shopee 26-03-2020 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: susulezattangsel, <u>Produk</u>: Nestle Dancow Fortigro Instant Cokelat 800gr, <u>No. Pesanan</u>: 200326S33XYNDB. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 
 `Halaman 28 dari 72 hal.`
 
@@ -450,9 +450,9 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-21 | Shopee 07-05-2023 Belanja Popok | Membuktikan transaksi pembelian dan pengiriman popok kepada Terlawan. <u>Penjual</u>: Sweety Official Shop, <u>Produk</u>: Sweety Silver Pants XXL 24 Pcs x 3 Pack, <u>No. Pesanan</u>: 23050739DAK0P9. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
-| PV-22 | Shopee 20-05-2023 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: SGM Official shop, <u>Produk</u>: SGM Eksplor 3+ dengan IronC Susu Bubuk Rasa Vanilla 900GR x 4, <u>No. Pesanan</u>: 2305207JY0G489. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
-| PV-23 | Shopee 25-05-2023 Belanja Smart TV | Membuktikan transaksi pembelian dan pengiriman Smart TV kepada Terlawan. <u>Penjual</u>: TCL Official Shop, <u>Produk</u>: TCL 32 inch Smart LED TV Android 11.0 Frameless HD Google Voice/Netflix/YouTube WiFi/HDMI/USB/Bluetooth Dolby Sound (Model : 32A7), <u>No. Pesanan</u>: 230525MKHXE795. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
+| <a id="daftar-pv-21"></a>PV-21 | Shopee 07-05-2023 Belanja Popok | Membuktikan transaksi pembelian dan pengiriman popok kepada Terlawan. <u>Penjual</u>: Sweety Official Shop, <u>Produk</u>: Sweety Silver Pants XXL 24 Pcs x 3 Pack, <u>No. Pesanan</u>: 23050739DAK0P9. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
+| <a id="daftar-pv-22"></a>PV-22 | Shopee 20-05-2023 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: SGM Official shop, <u>Produk</u>: SGM Eksplor 3+ dengan IronC Susu Bubuk Rasa Vanilla 900GR x 4, <u>No. Pesanan</u>: 2305207JY0G489. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
+| <a id="daftar-pv-23"></a>PV-23 | Shopee 25-05-2023 Belanja Smart TV | Membuktikan transaksi pembelian dan pengiriman Smart TV kepada Terlawan. <u>Penjual</u>: TCL Official Shop, <u>Produk</u>: TCL 32 inch Smart LED TV Android 11.0 Frameless HD Google Voice/Netflix/YouTube WiFi/HDMI/USB/Bluetooth Dolby Sound (Model : 32A7), <u>No. Pesanan</u>: 230525MKHXE795. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 
 `Halaman 29 dari 72 hal.`
 
@@ -462,8 +462,8 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-24 | Shopee 11-06-2023 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: SGM Official shop, <u>Produk</u>: SGM Eksplor 5+ dengan IronC Susu Bubuk Rasa Madu 900GR x 3, <u>No. Pesanan</u>: 2306115JN84T25. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
-| PV-25 | Shopee 30-06-2023 Belanja Vitamin | Membuktikan transaksi pembelian dan pengiriman vitamin kepada Terlawan. <u>Penjual</u>: Tomo Kenko Official Store, <u>Produk</u>: Tomo Kenko Vitamin D3 1000 IU Kemasan Box, <u>No. Pesanan</u>: 230701RGEACXW8. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
+| <a id="daftar-pv-24"></a>PV-24 | Shopee 11-06-2023 Belanja Susu | Membuktikan transaksi pembelian dan pengiriman susu kepada Terlawan. <u>Penjual</u>: SGM Official shop, <u>Produk</u>: SGM Eksplor 5+ dengan IronC Susu Bubuk Rasa Madu 900GR x 3, <u>No. Pesanan</u>: 2306115JN84T25. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
+| <a id="daftar-pv-25"></a>PV-25 | Shopee 30-06-2023 Belanja Vitamin | Membuktikan transaksi pembelian dan pengiriman vitamin kepada Terlawan. <u>Penjual</u>: Tomo Kenko Official Store, <u>Produk</u>: Tomo Kenko Vitamin D3 1000 IU Kemasan Box, <u>No. Pesanan</u>: 230701RGEACXW8. | 1 (satu) lembar cetakan dokumen elektronik gabungan dari tangkapan layar Rincian dan Nota Pesanan aplikasi Shopee. |
 
 `Halaman 30 dari 72 hal.`
 
@@ -477,7 +477,7 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Agustus 2020; tagihan PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-15) · [Pencatatan PL/T-15](08-Putusan-Verzet.md#bukti-plt-15).
 
 `Halaman 31 dari 72 hal.`
 
@@ -489,7 +489,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-15](#pv-15) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 32 dari 72 hal.`
 
@@ -501,7 +501,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-15](#pv-15) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 33 dari 72 hal.`
 
@@ -515,7 +515,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Juni 2021; tagihan PLN 533311069777, Internet Telkom 0131232130784, dan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-16) · [Pencatatan PL/T-16](08-Putusan-Verzet.md#bukti-plt-16).
 
 `Halaman 34 dari 72 hal.`
 
@@ -527,7 +527,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-16](#pv-16) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 35 dari 72 hal.`
 
@@ -539,7 +539,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-16](#pv-16) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 36 dari 72 hal.`
 
@@ -553,7 +553,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Maret 2022; tagihan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-17) · [Pencatatan PL/T-17](08-Putusan-Verzet.md#bukti-plt-17).
 
 `Halaman 37 dari 72 hal.`
 
@@ -565,7 +565,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-17](#pv-17) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 38 dari 72 hal.`
 
@@ -577,7 +577,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-17](#pv-17) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 39 dari 72 hal.`
 
@@ -591,7 +591,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Oktober 2023; tagihan XL Pascabayar 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-18) · [Pencatatan PL/T-18](08-Putusan-Verzet.md#bukti-plt-18).
 
 `Halaman 40 dari 72 hal.`
 
@@ -603,7 +603,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-18](#pv-18) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 41 dari 72 hal.`
 
@@ -615,7 +615,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-18](#pv-18) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 42 dari 72 hal.`
 
@@ -629,7 +629,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Periode Agustus 2024; tagihan XL Pascabayar 08192221220 dan Internet Telkom 0131232130784. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-19) · [Pencatatan PL/T-19](08-Putusan-Verzet.md#bukti-plt-19).
 
 `Halaman 43 dari 72 hal.`
 
@@ -641,7 +641,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-19](#pv-19) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 44 dari 72 hal.`
 
@@ -653,7 +653,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-19](#pv-19) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 45 dari 72 hal.`
 
@@ -667,7 +667,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 26-03-2020; susu Nestle Dancow Fortigro Instant Cokelat 800gr; pesanan 200326S33XYNDB. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-20) · [Pencatatan PL/T-20](08-Putusan-Verzet.md#bukti-plt-20).
 
 `Halaman 46 dari 72 hal.`
 
@@ -681,7 +681,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 07-05-2023; popok Sweety Silver Pants XXL 24 Pcs x 3 Pack; pesanan 23050739DAK0P9. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-21) · [Pencatatan PL/T-21](08-Putusan-Verzet.md#bukti-plt-21).
 
 `Halaman 47 dari 72 hal.`
 
@@ -695,7 +695,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 20-05-2023; susu SGM Eksplor 3+ rasa Vanilla 900GR x 4; pesanan 2305207JY0G489. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-22) · [Pencatatan PL/T-22](08-Putusan-Verzet.md#bukti-plt-22).
 
 `Halaman 48 dari 72 hal.`
 
@@ -709,7 +709,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 25-05-2023; TCL 32 inch Smart LED TV model 32A7; pesanan 230525MKHXE795. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-23) · [Pencatatan PL/T-23](08-Putusan-Verzet.md#bukti-plt-23).
 
 `Halaman 49 dari 72 hal.`
 
@@ -723,7 +723,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 11-06-2023; susu SGM Eksplor 5+ rasa Madu 900GR x 3; pesanan 2306115JN84T25. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-24) · [Pencatatan PL/T-24](08-Putusan-Verzet.md#bukti-plt-24).
 
 `Halaman 50 dari 72 hal.`
 
@@ -737,7 +737,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 30-06-2023; Tomo Kenko Vitamin D3 1000 IU; pesanan 230701RGEACXW8. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-25) · [Pencatatan PL/T-25](08-Putusan-Verzet.md#bukti-plt-25).
 
 `Halaman 51 dari 72 hal.`
 
@@ -753,8 +753,8 @@ Untuk membantah dalil yang bersifat generalisasi tersebut, Pelawan menyajikan bu
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-26 | Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama | Membantah dalil membentak, membuat takut dan sedih, kata-kata kasar, bersikap kasar, serta sering mengucapkan talak. Terekam interaksi santai di meja makan, di mana Terlawan merekam video dan membalas candaan Pelawan dengan tawa lepas. Hal ini membuktikan tidak ada rasa takut atau bentakan dalam interaksi tersebut. | 1 (satu) lembar cetakan dari tangkapan layar produk Google Photos, tautan: [15 Jan 2020](https://photos.app.goo.gl/DhvCp7Lt3Bj9swQ39). |
-| PV-27 | Rekaman Video 29 Nov 2020 Rekreasi Keluarga | Membantah dalil kebiasaan bermain game hingga lupa keluarga. Terekam Pelawan yang sepenuhnya fokus berada di dalam kolam menjaga anak kedua dan ketiga, sementara Terlawan terlihat asyik merekam video, tertawa lepas, dan mengobrol santai dengan temannya di pinggir kolam. | 1 (satu) lembar cetakan dari tangkapan layar produk Google Photos, tautan: [29 Nov 2020](https://photos.app.goo.gl/pFnsjgjQEuqYvAYv8). |
+| <a id="daftar-pv-26"></a>PV-26 | Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama | Membantah dalil membentak, membuat takut dan sedih, kata-kata kasar, bersikap kasar, serta sering mengucapkan talak. Terekam interaksi santai di meja makan, di mana Terlawan merekam video dan membalas candaan Pelawan dengan tawa lepas. Hal ini membuktikan tidak ada rasa takut atau bentakan dalam interaksi tersebut. | 1 (satu) lembar cetakan dari tangkapan layar produk Google Photos, tautan: [15 Jan 2020](https://photos.app.goo.gl/DhvCp7Lt3Bj9swQ39). |
+| <a id="daftar-pv-27"></a>PV-27 | Rekaman Video 29 Nov 2020 Rekreasi Keluarga | Membantah dalil kebiasaan bermain game hingga lupa keluarga. Terekam Pelawan yang sepenuhnya fokus berada di dalam kolam menjaga anak kedua dan ketiga, sementara Terlawan terlihat asyik merekam video, tertawa lepas, dan mengobrol santai dengan temannya di pinggir kolam. | 1 (satu) lembar cetakan dari tangkapan layar produk Google Photos, tautan: [29 Nov 2020](https://photos.app.goo.gl/pFnsjgjQEuqYvAYv8). |
 
 `Halaman 52 dari 72 hal.`
 
@@ -768,7 +768,7 @@ Untuk membantah dalil yang bersifat generalisasi tersebut, Pelawan menyajikan bu
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 15 Jan 2020; menurut uraian pengajuan, video menampilkan interaksi di meja makan, Terlawan merekam dan tertawa saat Pelawan bercanda. [Tautan video yang tercatat](https://photos.app.goo.gl/DhvCp7Lt3Bj9swQ39). Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-26) · [Pencatatan PL/T-26](08-Putusan-Verzet.md#bukti-plt-26).
 
 `Halaman 53 dari 72 hal.`
 
@@ -782,7 +782,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Tanggal pada judul 29 Nov 2020; menurut uraian pengajuan, video menampilkan Pelawan menjaga dua anak di kolam dan Terlawan merekam serta mengobrol. [Tautan video yang tercatat](https://photos.app.goo.gl/pFnsjgjQEuqYvAYv8). Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-27) · [Pencatatan PL/T-27](08-Putusan-Verzet.md#bukti-plt-27).
 
 `Halaman 54 dari 72 hal.`
 
@@ -800,9 +800,9 @@ Fakta bahwa Terlawan masih menjalankan perannya sebagai ibu, termasuk antar-jemp
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-28 | Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda | Membuktikan anak kedua Pelawan dan Terlawan terdaftar dan mengikuti kegiatan pendidikan di TPQ/TKQ Nurul Huda, Dawuan, Tengah Tani. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-29 | Halaman Identitas Murid | Membuktikan identitas anak, nama Pelawan sebagai wali, alamat rumah di Dawuan, serta nomor 08192221220 yang terdaftar sebagai nomor HP Terlawan. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-30 | Halaman Nilai Rapor Semester II (Dua) Juni 2023 | Membuktikan Terlawan masih berada di Cirebon dan menandatangani rapor sebagai Wali Murid pada 24 Juni 2023. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-28"></a>PV-28 | Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda | Membuktikan anak kedua Pelawan dan Terlawan terdaftar dan mengikuti kegiatan pendidikan di TPQ/TKQ Nurul Huda, Dawuan, Tengah Tani. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-29"></a>PV-29 | Halaman Identitas Murid | Membuktikan identitas anak, nama Pelawan sebagai wali, alamat rumah di Dawuan, serta nomor 08192221220 yang terdaftar sebagai nomor HP Terlawan. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-30"></a>PV-30 | Halaman Nilai Rapor Semester II (Dua) Juni 2023 | Membuktikan Terlawan masih berada di Cirebon dan menandatangani rapor sebagai Wali Murid pada 24 Juni 2023. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
 
 `Halaman 55 dari 72 hal.`
 
@@ -812,8 +812,8 @@ Fakta bahwa Terlawan masih menjalankan perannya sebagai ibu, termasuk antar-jemp
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-31 | Halaman Nilai Rapor Semester I (Satu) Desember 2023 | Membuktikan Terlawan masih berada di Cirebon dan menandatangani rapor sebagai Wali Murid pada 30 Desember 2023, serta mencatat anak kedua tidak masuk 7 hari karena sakit dan izin. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
-| PV-32 | Foto Acara TPQ Nurul Huda | Membuktikan Pelawan dan Terlawan berfoto bersama anak kedua pada 24 Februari 2024 di Cirebon. Membantah dalil gugatan yang menyatakan tidak pernah bertemu dan berkumpul sejak Oktober 2023. | 1 (satu) lembar cetakan foto ulang dari bingkai foto fisik TPQ Nurul Huda. |
+| <a id="daftar-pv-31"></a>PV-31 | Halaman Nilai Rapor Semester I (Satu) Desember 2023 | Membuktikan Terlawan masih berada di Cirebon dan menandatangani rapor sebagai Wali Murid pada 30 Desember 2023, serta mencatat anak kedua tidak masuk 7 hari karena sakit dan izin. | 1 (satu) lembar cetakan pindai (scan) dari dokumen asli. |
+| <a id="daftar-pv-32"></a>PV-32 | Foto Acara TPQ Nurul Huda | Membuktikan Pelawan dan Terlawan berfoto bersama anak kedua pada 24 Februari 2024 di Cirebon. Membantah dalil gugatan yang menyatakan tidak pernah bertemu dan berkumpul sejak Oktober 2023. | 1 (satu) lembar cetakan foto ulang dari bingkai foto fisik TPQ Nurul Huda. |
 
 `Halaman 56 dari 72 hal.`
 
@@ -827,7 +827,7 @@ Fakta bahwa Terlawan masih menjalankan perannya sebagai ibu, termasuk antar-jemp
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda, Dawuan, Tengah Tani; terkait pendidikan anak kedua. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-28) · [Pencatatan PL/T-28](08-Putusan-Verzet.md#bukti-plt-28).
 
 `Halaman 57 dari 72 hal.`
 
@@ -841,7 +841,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Halaman identitas murid; menurut daftar pengajuan memuat identitas anak, Pelawan sebagai wali, alamat di Dawuan, dan nomor HP Terlawan 08192221220. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-29) · [Pencatatan PL/T-29](08-Putusan-Verzet.md#bukti-plt-29).
 
 `Halaman 58 dari 72 hal.`
 
@@ -855,7 +855,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Rapor Semester II Juni 2023; menurut daftar pengajuan ditandatangani Terlawan sebagai wali murid pada 24 Juni 2023. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-30) · [Pencatatan PL/T-30](08-Putusan-Verzet.md#bukti-plt-30).
 
 `Halaman 59 dari 72 hal.`
 
@@ -869,7 +869,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Rapor Semester I Desember 2023; menurut daftar pengajuan ditandatangani Terlawan sebagai wali murid pada 30 Desember 2023; tercatat 7 hari tidak masuk karena sakit dan izin. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-31) · [Pencatatan PL/T-31](08-Putusan-Verzet.md#bukti-plt-31).
 
 `Halaman 60 dari 72 hal.`
 
@@ -883,7 +883,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Menurut daftar pengajuan, foto acara TPQ Nurul Huda menampilkan Pelawan, Terlawan dan anak kedua pada 24 Februari 2024 di Cirebon. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-32) · [Pencatatan PL/T-32](08-Putusan-Verzet.md#bukti-plt-32).
 
 `Halaman 61 dari 72 hal.`
 
@@ -905,7 +905,7 @@ Oleh karena itu, seluruh bukti ini harus dinilai secara utuh sebagai satu rangka
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-33 | Dokumentasi Foto Tugu Desa Wonosari | Membuktikan Pelawan benar-benar datang ke Kabupaten Batang pada 5 Mei 2026 untuk menemui keluarga Terlawan. | 1 (satu) lembar cetakan foto dari handphone Pelawan. Merupakan gabungan foto asli (bagian atas) dan hasil perbesaran (bagian bawah) untuk memperjelas tulisan pada tugu desa Wonosari. |
+| <a id="daftar-pv-33"></a>PV-33 | Dokumentasi Foto Tugu Desa Wonosari | Membuktikan Pelawan benar-benar datang ke Kabupaten Batang pada 5 Mei 2026 untuk menemui keluarga Terlawan. | 1 (satu) lembar cetakan foto dari handphone Pelawan. Merupakan gabungan foto asli (bagian atas) dan hasil perbesaran (bagian bawah) untuk memperjelas tulisan pada tugu desa Wonosari. |
 
 `Halaman 62 dari 72 hal.`
 
@@ -915,10 +915,10 @@ Oleh karena itu, seluruh bukti ini harus dinilai secara utuh sebagai satu rangka
 
 | **Kode Bukti** | **Jenis/Nama Bukti** | **Untuk Pembuktian** | **Keterangan** |
 | --- | --- | --- | --- |
-| PV-34 | WhatsApp Komunikasi dengan Terlawan | Membuktikan komunikasi dua arah yang santun dan akrab pada 5 Mei 2026 saat kunjungan. Terlawan mengajak jalan/renang, menelepon, dan memandu perjalanan Pelawan tanpa sikap permusuhan, sementara Pelawan tidak memaksa. | 3 (tiga) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
-| PV-35 | WhatsApp Komunikasi dengan Nuryanti | Membuktikan sambutan hangat dan dukungan Saksi Nuryanti atas silaturahmi Pelawan untuk mempertahankan rumah tangga. Pada 5 Mei 2026 Nuryanti membatalkan pijat dan menawarkan kamar menginap, lalu pada 7 Mei 2026 memberi dukungan moral (*"Slmat brjuang”*). | 3 (tiga) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
-| PV-36 | WhatsApp Riwayat Panggilan Keluarga Terlawan | Membuktikan keaktifan jalinan komunikasi dari Terlawan, Nuryanti, dan Mas Royo (suami Nuryanti) berupa panggilan suara dan video pada 5 Mei 2026. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
-| PV-37 | WhatsApp Komunikasi dengan Mas Royo | Membuktikan bahwa Mas Royo turut serta menunggu dan memantau perjalanan Pelawan. Komunikasi pada 6 Mei 2026 menunjukkan Mas Royo menanyakan kondisi Pelawan yang tersesat. Hal ini membuktikan bahwa pihak keluarga Terlawan masih menjalin komunikasi dan hubungan kekeluargaan yang baik dengan Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-34"></a>PV-34 | WhatsApp Komunikasi dengan Terlawan | Membuktikan komunikasi dua arah yang santun dan akrab pada 5 Mei 2026 saat kunjungan. Terlawan mengajak jalan/renang, menelepon, dan memandu perjalanan Pelawan tanpa sikap permusuhan, sementara Pelawan tidak memaksa. | 3 (tiga) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-35"></a>PV-35 | WhatsApp Komunikasi dengan Nuryanti | Membuktikan sambutan hangat dan dukungan Saksi Nuryanti atas silaturahmi Pelawan untuk mempertahankan rumah tangga. Pada 5 Mei 2026 Nuryanti membatalkan pijat dan menawarkan kamar menginap, lalu pada 7 Mei 2026 memberi dukungan moral (*"Slmat brjuang”*). | 3 (tiga) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-36"></a>PV-36 | WhatsApp Riwayat Panggilan Keluarga Terlawan | Membuktikan keaktifan jalinan komunikasi dari Terlawan, Nuryanti, dan Mas Royo (suami Nuryanti) berupa panggilan suara dan video pada 5 Mei 2026. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
+| <a id="daftar-pv-37"></a>PV-37 | WhatsApp Komunikasi dengan Mas Royo | Membuktikan bahwa Mas Royo turut serta menunggu dan memantau perjalanan Pelawan. Komunikasi pada 6 Mei 2026 menunjukkan Mas Royo menanyakan kondisi Pelawan yang tersesat. Hal ini membuktikan bahwa pihak keluarga Terlawan masih menjalin komunikasi dan hubungan kekeluargaan yang baik dengan Pelawan. | 1 (satu) lembar cetakan dokumen elektronik dari tangkapan layar aplikasi WhatsApp. |
 
 `Halaman 63 dari 72 hal.`
 
@@ -932,7 +932,7 @@ Oleh karena itu, seluruh bukti ini harus dinilai secara utuh sebagai satu rangka
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Foto tugu Desa Wonosari, Kabupaten Batang, terkait kunjungan 5 Mei 2026; daftar pengajuan menyebut gabungan foto asli dan perbesaran tulisan tugu. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-33) · [Pencatatan PL/T-33](08-Putusan-Verzet.md#bukti-plt-33).
 
 `Halaman 64 dari 72 hal.`
 
@@ -946,7 +946,7 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Komunikasi WhatsApp 5 Mei 2026; menurut uraian pengajuan Terlawan mengajak jalan/renang, menelepon, dan memandu perjalanan Pelawan. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-34) · [Pencatatan PL/T-34](08-Putusan-Verzet.md#bukti-plt-34).
 
 `Halaman 65 dari 72 hal.`
 
@@ -958,7 +958,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-34](#pv-34) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 66 dari 72 hal.`
 
@@ -970,7 +970,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-34](#pv-34) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 67 dari 72 hal.`
 
@@ -984,7 +984,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 3 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Komunikasi WhatsApp dengan Nuryanti: 5 Mei 2026, menurut uraian pengajuan membatalkan pijat dan menawarkan kamar menginap; 7 Mei 2026 tercatat ungkapan "Slmat brjuang". Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-35) · [Pencatatan PL/T-35](08-Putusan-Verzet.md#bukti-plt-35).
 
 `Halaman 68 dari 72 hal.`
 
@@ -996,7 +996,7 @@ Lembar 1 dari 3 lembar
 
 Lembar 2 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-35](#pv-35) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 69 dari 72 hal.`
 
@@ -1008,7 +1008,7 @@ Lembar 2 dari 3 lembar
 
 Lembar 3 dari 3 lembar
 
-[Lampiran]
+[Lembar lanjutan PV-35](#pv-35) — isi lampiran asli belum diperiksa; tidak disimpulkan dari lembar lain.
 
 `Halaman 70 dari 72 hal.`
 
@@ -1022,7 +1022,7 @@ Lembar 3 dari 3 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Riwayat panggilan suara dan video pada 5 Mei 2026; daftar pengajuan menyebut Terlawan, Nuryanti dan Mas Royo. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-36) · [Pencatatan PL/T-36](08-Putusan-Verzet.md#bukti-plt-36).
 
 `Halaman 71 dari 72 hal.`
 
@@ -1036,6 +1036,6 @@ Lembar 1 dari 1 lembar
 
 Lembar 1 dari 1 lembar
 
-[Lampiran]
+**Inti keterangan dalam daftar pengajuan (bukan transkripsi lampiran):** Komunikasi WhatsApp 6 Mei 2026; menurut uraian pengajuan Mas Royo menanyakan kondisi Pelawan yang tersesat. Lampiran asli belum diperiksa. [Uraian pengajuan](#daftar-pv-37) · [Pencatatan PL/T-37](08-Putusan-Verzet.md#bukti-plt-37).
 
 `Halaman 72 dari 72 hal.`

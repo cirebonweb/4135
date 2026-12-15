@@ -1,3 +1,9 @@
+# Transkripsi Bukti Pendukung
+
+Catatan dokumentasi: teks berikut merupakan transkripsi yang telah tersedia dalam repository, bukan hasil pemeriksaan langsung terhadap dokumen asli pada tahap ini. Gunakan [inti PV-2](06-Pembuktian.md#pv-2) untuk navigasi rutin; buka transkripsi lengkap hanya bila diperlukan.
+
+<a id="p-1-transkripsi"></a>
+
 ## Domisili Tuk Beti (P-1)
 
 ```text
@@ -36,6 +42,8 @@ An. Kuwu Tuk
 
 DELIA NURUL F
 ```
+
+<a id="pv-2-transkripsi"></a>
 
 ## Domisili Dawuan Saya (PV-2)
 

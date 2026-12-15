@@ -2,7 +2,7 @@
 
 Versi kerja audit Putusan Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (65 halaman). Kutipan Verzet, Replik, Duplik dan bagian amar Verstek yang telah dibandingkan dan dinilai sama substansinya disajikan sebagai rujukan per halaman. Bagian lain, termasuk daftar bukti, pertimbangan hakim dan amar Putusan Verzet, dipertahankan. [Transkripsi lengkap sebelum deduplikasi](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md) tetap dapat diperiksa.
 
-Catatan ini dan rujukan dokumentasi bukan bagian teks resmi putusan. Ejaan/typo, angka, nama, penomoran dan ketidakkonsistenan dalam bagian yang dipertahankan tidak dikoreksi. Variasi non-substantif pada kutipan yang dirujuk tersedia dalam arsip. Gunakan [Indeks-Duplikasi.md](Indeks-Duplikasi.md) untuk pemetaan asal dan tujuan, serta PDF asli apabila diperlukan untuk verifikasi resmi.
+Catatan ini dan rujukan dokumentasi bukan bagian teks resmi putusan. Ejaan/typo, angka, nama, penomoran dan ketidakkonsistenan dalam bagian yang dipertahankan tidak dikoreksi. Variasi non-substantif pada kutipan yang dirujuk tersedia dalam arsip. Gunakan [Indeks-Duplikasi.md](Indeks-Duplikasi.md) untuk pemetaan asal dan tujuan, serta PDF asli apabila diperlukan untuk verifikasi resmi. Pemetaan alat bukti: kode PV-N pada Pembuktian dan PL/T-N pada Putusan Verzet merujuk objek yang bersesuaian, bukan dua bukti berbeda; hyperlink tidak membuktikan kesamaan uraian atau kebenaran isi. Untuk rentang kode, tautan kedua ujung merujuk bukti masing-masing; lihat indeks untuk seluruh anggota rentang.
 
 **Navigasi:** [Indeks halaman, struktur, isu dan bukti](Indeks-Putusan-Verzet.md) · [Duduk perkara](#duduk-perkara) · [Tentang hukumnya](#tentang-hukumnya) · [Dalam eksepsi](#dalam-eksepsi) · [Dalam pokok perkara](#dalam-pokok-perkara) · [Mengadili](#mengadili) · [Biaya perkara](#perincian-biaya-perkara).
 
@@ -451,7 +451,7 @@ tanggal 06 Mei 2026, bukti surat tersebut telah diberi meterai cukup,
 <a id="halaman-36"></a>
 
 telah dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-1);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-1](06-Pembuktian.md#pv-1));
 
 <a id="bukti-plt-2"></a>
 
@@ -461,7 +461,7 @@ Kuwu Dawuan Kecamatan Tengah Tani Kabupaten Cirebon pada
 tanggal 14 Oktober 2026, bukti surat tersebut telah diberi meterai
 cukup, telah dinazegelen dan telah dicocokkan dengan aslinya yang
 ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda
-(PL/T-2);
+([PL/T-2](06-Pembuktian.md#pv-2));
 
 <a id="bukti-plt-3"></a>
 
@@ -469,7 +469,7 @@ ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda
 533311069777, An. RIDWAN MACHFUD beralamat KP Fatahilah RT
 00 RW 00 Kedawung, bukti surat tersebut telah diberi meterai cukup,
 telah dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-3);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-3](06-Pembuktian.md#pv-3));
 
 <a id="bukti-plt-4"></a>
 
@@ -477,7 +477,7 @@ sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-3);
 533311069777, An. RIDWAN MACHFUD beralamat KP Fatahilah RT
 00 RW 00 Kedawung, bukti surat tersebut telah diberi meterai cukup,
 telah dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-4);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-4](06-Pembuktian.md#pv-4));
 
 <a id="bukti-plt-5"></a>
 
@@ -485,21 +485,21 @@ sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-4);
 533311069777, tanpa tanggal, bulna dan tahun, bukti surat tersebut
 telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf
-dan diberi tanda (PL/T-5);
+dan diberi tanda ([PL/T-5](06-Pembuktian.md#pv-5));
 
 <a id="bukti-plt-6"></a>
 
 6\. Fotokopi Amplop Relaas 1 (satu) Panggilan Sidang Pertama, bukti
 surat tersebut telah diberi meterai cukup, telah dinazegelen dan telah
 dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-6);
+Majelis diparaf dan diberi tanda ([PL/T-6](06-Pembuktian.md#pv-6));
 
 <a id="bukti-plt-7"></a>
 
 7\. Print Out Pelacakan Pos Indonesia Relaas 1 (satu) tanggal 25 Juni
 2026, bukti surat tersebut telah diberi meterai cukup, telah dinazegelen
 dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh
-Ketua Majelis diparaf dan diberi tanda (PL/T-7);
+Ketua Majelis diparaf dan diberi tanda ([PL/T-7](06-Pembuktian.md#pv-7));
 
 `Halaman 36 dari 65 hal.`
 
@@ -512,49 +512,49 @@ Ketua Majelis diparaf dan diberi tanda (PL/T-7);
 8\. Screenshot whatsApp Relaas 1 (satu) tanggal 25 Juni 2026, bukti surat
 tersebut telah diberi meterai cukup, telah dinazegelen dan telah
 dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-8);
+Majelis diparaf dan diberi tanda ([PL/T-8](06-Pembuktian.md#pv-8));
 
 <a id="bukti-plt-9"></a>
 
 9\. Fotokopi Amplop Relaas 2 (dua) Panggilan Sidang Kedua, bukti surat
 tersebut telah diberi meterai cukup, telah dinazegelen dan telah
 dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-9);
+Majelis diparaf dan diberi tanda ([PL/T-9](06-Pembuktian.md#pv-9));
 
 <a id="bukti-plt-10"></a>
 
 10\. Print Out Pelacakan Pos Indonesia Relaas 2 (dua) tanggal 07 Juli
 2026, bukti surat tersebut telah diberi meterai cukup, telah dinazegelen
 dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh
-Ketua Majelis diparaf dan diberi tanda (PL/T-10);
+Ketua Majelis diparaf dan diberi tanda ([PL/T-10](06-Pembuktian.md#pv-10));
 
 <a id="bukti-plt-11"></a>
 
 11\. Screenshot whatsApp Relaas 2 (dua) tanggal 20 Juli 2026, bukti surat
 tersebut telah diberi meterai cukup, telah dinazegelen dan telah
 dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-11);
+Majelis diparaf dan diberi tanda ([PL/T-11](06-Pembuktian.md#pv-11));
 
 <a id="bukti-plt-12"></a>
 
 12\. Fotokopi Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan, bukti surat
 tersebut telah diberi meterai cukup, telah dinazegelen dan telah
 dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-12);
+Majelis diparaf dan diberi tanda ([PL/T-12](06-Pembuktian.md#pv-12));
 
 <a id="bukti-plt-13"></a>
 
 13\. Print Out Pelacakan Pos Indonesia Relaas 3 (tiga) tanggal 22 Juli
 2026, bukti surat tersebut telah diberi meterai cukup, telah dinazegelen
 dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh
-Ketua Majelis diparaf dan diberi tanda (PL/T-13);
+Ketua Majelis diparaf dan diberi tanda ([PL/T-13](06-Pembuktian.md#pv-13));
 
 <a id="bukti-plt-14"></a>
 
 14\. Screenshot whatsApp Relaas 3 (tiga) tanggal 22 Juli 2026, bukti surat
 tersebut telah diberi meterai cukup, telah dinazegelen dan telah
 dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-14);
+Majelis diparaf dan diberi tanda ([PL/T-14](06-Pembuktian.md#pv-14));
 
 <a id="bukti-plt-15"></a>
 
@@ -569,7 +569,7 @@ telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 <a id="halaman-38"></a>
 
 dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf
-dan diberi tanda (PL/T-15);
+dan diberi tanda ([PL/T-15](06-Pembuktian.md#pv-15));
 
 <a id="bukti-plt-16"></a>
 
@@ -577,7 +577,7 @@ dan diberi tanda (PL/T-15);
 Mandiri Periode Juni 2021, An. MACHMUD, bukti surat tersebut telah
 diberi meterai cukup, telah dinazegelen dan telah dicocokkan dengan
 aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi
-tanda (PL/T-16);
+tanda ([PL/T-16](06-Pembuktian.md#pv-16));
 
 <a id="bukti-plt-17"></a>
 
@@ -585,7 +585,7 @@ tanda (PL/T-16);
 Mandiri Periode Maret 2022, An. MACHMUD, bukti surat tersebut telah
 diberi meterai cukup, telah dinazegelen dan telah dicocokkan dengan
 aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi
-tanda (PL/T-17);
+tanda ([PL/T-17](06-Pembuktian.md#pv-17));
 
 <a id="bukti-plt-18"></a>
 
@@ -593,7 +593,7 @@ tanda (PL/T-17);
 Mandiri Periode Oktober 2023, An. MACHMUD, bukti surat tersebut
 telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf
-dan diberi tanda (PL/T-18);
+dan diberi tanda ([PL/T-18](06-Pembuktian.md#pv-18));
 
 <a id="bukti-plt-19"></a>
 
@@ -601,21 +601,21 @@ dan diberi tanda (PL/T-18);
 Mandiri Periode Agustus 2024, An. MACHMUD, bukti surat tersebut
 telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf
-dan diberi tanda (PL/T-19);
+dan diberi tanda ([PL/T-19](06-Pembuktian.md#pv-19));
 
 <a id="bukti-plt-20"></a>
 
 20\. Screnshot Shopee Belanja Susu pertanggal 26 Maret 2020, An. BETI,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-20);
+Majelis diparaf dan diberi tanda ([PL/T-20](06-Pembuktian.md#pv-20));
 
 <a id="bukti-plt-21"></a>
 
 21\. Screenshot Shopee Belanja Popok pertanggal 07 Mei 2023, An. BETI,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-21);
+Majelis diparaf dan diberi tanda ([PL/T-21](06-Pembuktian.md#pv-21));
 
 <a id="bukti-plt-22"></a>
 
@@ -629,28 +629,28 @@ bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 <a id="halaman-39"></a>
 
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-22);
+Majelis diparaf dan diberi tanda ([PL/T-22](06-Pembuktian.md#pv-22));
 
 <a id="bukti-plt-23"></a>
 
 23\. Screenshot Shopee Belanja Smart TV pertanggal 25 Mei 2023, An.
 BETI, bukti surat tersebut telah diberi meterai cukup, telah dinazegelen
 dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh
-Ketua Majelis diparaf dan diberi tanda (PL/T-23);
+Ketua Majelis diparaf dan diberi tanda ([PL/T-23](06-Pembuktian.md#pv-23));
 
 <a id="bukti-plt-24"></a>
 
 24\. Screenshot Shopee Belanja Susu pertanggal 11 Juni 2023, An. BETI,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-24);
+Majelis diparaf dan diberi tanda ([PL/T-24](06-Pembuktian.md#pv-24));
 
 <a id="bukti-plt-25"></a>
 
 25\. Screenshot Shopee Belanja Vitamin pertanggal 30 Juni 2023, An. BETI,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-25);
+Majelis diparaf dan diberi tanda ([PL/T-25](06-Pembuktian.md#pv-25));
 
 <a id="bukti-plt-26"></a>
 
@@ -658,7 +658,7 @@ Majelis diparaf dan diberi tanda (PL/T-25);
 anaknya pada tanggal 05 Januari 2020, bukti surat tersebut telah diberi
 meterai cukup, telah dinazegelen dan telah dicocokkan dengan
 aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi
-tanda (PL/T-26);
+tanda ([PL/T-26](06-Pembuktian.md#pv-26));
 
 <a id="bukti-plt-27"></a>
 
@@ -666,21 +666,21 @@ tanda (PL/T-26);
 anak-anaknya pada tanggal 29 November 2020, bukti surat tersebut
 telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf
-dan diberi tanda (PL/T-27);
+dan diberi tanda ([PL/T-27](06-Pembuktian.md#pv-27));
 
 <a id="bukti-plt-28"></a>
 
 28\. Fotokopi Buku Laporan Perkembangan Anak, An. MUHAMMAD
 HAFIDZUL FURQON, bukti surat tersebut telah diberi meterai cukup,
 telah dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-28);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-28](06-Pembuktian.md#pv-28));
 
 <a id="bukti-plt-29"></a>
 
 29\. Fotokopi Buku Identitas Murid, An. MUHAMMAD HAFIDZUL FURQON,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-29);
+Majelis diparaf dan diberi tanda ([PL/T-29](06-Pembuktian.md#pv-29));
 
 `Halaman 39 dari 65 hal.`
 
@@ -694,7 +694,7 @@ Majelis diparaf dan diberi tanda (PL/T-29);
 MUHAMMAD HAFIDZUL FURQON, bukti surat tersebut telah diberi
 meterai cukup, telah dinazegelen dan telah dicocokkan dengan
 aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi
-tanda (PL/T-30);
+tanda ([PL/T-30](06-Pembuktian.md#pv-30));
 
 <a id="bukti-plt-31"></a>
 
@@ -702,42 +702,42 @@ tanda (PL/T-30);
 An. MUHAMMAD HAFIDZUL FURQON, bukti surat tersebut telah diberi
 meterai cukup, telah dinazegelen dan telah dicocokkan dengan
 aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi
-tanda (PL/T-31);
+tanda ([PL/T-31](06-Pembuktian.md#pv-31));
 
 <a id="bukti-plt-32"></a>
 
 32\. Print Out foto acara TPQ Nurul Huda pada tanggal 24 Februari 2024,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-32);
+Majelis diparaf dan diberi tanda ([PL/T-32](06-Pembuktian.md#pv-32));
 
 <a id="bukti-plt-33"></a>
 
 33\. Print Out Dokumentasi foto Tugu Desa Wonosari, bukti surat tersebut
 telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan
 dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf
-dan diberi tanda (PL/T-33);
+dan diberi tanda ([PL/T-33](06-Pembuktian.md#pv-33));
 
 <a id="bukti-plt-34"></a>
 
 34\. Screenshot percakapan whatsApp Pelawan dengan Terlawan tanggal
 05 Mei 2026, bukti surat tersebut telah diberi meterai cukup, telah
 dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-34);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-34](06-Pembuktian.md#pv-34));
 
 <a id="bukti-plt-35"></a>
 
 35\. Screenshot percakapan whatsApp Pelawan dengan Nuryanti tanggal
 05 Mei 2026, bukti surat tersebut telah diberi meterai cukup, telah
 dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-35);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-35](06-Pembuktian.md#pv-35));
 
 <a id="bukti-plt-36"></a>
 
 36\. Screenshot riwayat panggilan keluarga Terlawan tanggal 05 Mei 2026,
 bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan
 telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua
-Majelis diparaf dan diberi tanda (PL/T-36);
+Majelis diparaf dan diberi tanda ([PL/T-36](06-Pembuktian.md#pv-36));
 
 <a id="bukti-plt-37"></a>
 
@@ -751,7 +751,7 @@ Majelis diparaf dan diberi tanda (PL/T-36);
 <a id="halaman-41"></a>
 
 dinazegelen dan telah dicocokkan dengan aslinya yang ternyata
-sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda (PL/T-37);
+sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda ([PL/T-37](06-Pembuktian.md#pv-37));
 
 Bahwa meskipun Pelawan telah diberikan waktu dan kesempatan
 yang cukup untuk mengajukan bukti-bukti lain, namun ternyata Pelawan tidak
@@ -1076,13 +1076,13 @@ Pelawan untuk hadir di persidangan, namun Pelawan tidak memperoleh
 panggilan resmi untuk sidang kedua;
 
 Menimbang, bahwa untuk membuktikan dalil-dalil eksepsi tersebut
-Pelawan/Tergugat asal telah mengajukan bukti surat berupa PL/T-2, PL/T-3,
-PL/T-4, PL/T-5, PL/T-6, PL/T-7, PL/T-8, Pl/T-9, PL/T-10, PL/T-11, PL/T-12,
-PL/T-13 dan PL/T-14;
+Pelawan/Tergugat asal telah mengajukan bukti surat berupa [PL/T-2](06-Pembuktian.md#pv-2), [PL/T-3](06-Pembuktian.md#pv-3),
+[PL/T-4](06-Pembuktian.md#pv-4), [PL/T-5](06-Pembuktian.md#pv-5), [PL/T-6](06-Pembuktian.md#pv-6), [PL/T-7](06-Pembuktian.md#pv-7), [PL/T-8](06-Pembuktian.md#pv-8), [Pl/T-9](06-Pembuktian.md#pv-9), [PL/T-10](06-Pembuktian.md#pv-10), [PL/T-11](06-Pembuktian.md#pv-11), [PL/T-12](06-Pembuktian.md#pv-12),
+[PL/T-13](06-Pembuktian.md#pv-13) dan [PL/T-14](06-Pembuktian.md#pv-14);
 
 <a id="pertimbangan-plt-2"></a>
 
-Menimbang, bahwa surat bukti PL/T-2 (Fotokopi Surat Keterangan)
+Menimbang, bahwa surat bukti [PL/T-2](06-Pembuktian.md#pv-2) (Fotokopi Surat Keterangan)
 An, MACHMUD, merupakan akta dibawah tangan yang membuktikan bahwa
 domisili Pelawan berada di wilayah hukum Pengadilan Agama Sumber.
 Namun bukti tersebut telah dibantah oleh Terlawan dalam kesimpulan
@@ -1093,7 +1093,7 @@ tidak dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-3-4"></a>
 
-Menimbang, bahwa surat bukti PL/T-3 dan PL/T-4 (Print Out Tagihan
+Menimbang, bahwa surat bukti [PL/T-3](06-Pembuktian.md#pv-3) dan [PL/T-4](06-Pembuktian.md#pv-4) (Print Out Tagihan
 PLN), merupakan bukti elektronik, yang membuktikan historis tempat tinggal
 Pelawan di Desa Dawuan sejak Juli 2015 berdasarkan ID Pelanggan PLN,
 sehingga bukti tersebut telah memenuhi syarat formil sebagaimana yang
@@ -1115,7 +1115,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-5"></a>
 
-Menimbang, bahwa surat bukti PL/T-5 (Screenshot Mobile Cek Padam
+Menimbang, bahwa surat bukti [PL/T-5](06-Pembuktian.md#pv-5) (Screenshot Mobile Cek Padam
 Listrik) merupakan bukti elektronik, yang membuktikan titik lokasi berada di
 ID Pelanggan PLN di Daawuan Kecamatan Tengahtani bukan Kedawung,
 sehingga bukti tersebut telah memenuhi syarat formil sebagaimana yang
@@ -1130,7 +1130,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-6-9-12"></a>
 
-Menimbang, bahwa surat bukti PL/T-6, PL/T-9 dan PL/T-12 (Fotokopi
+Menimbang, bahwa surat bukti [PL/T-6](06-Pembuktian.md#pv-6), [PL/T-9](06-Pembuktian.md#pv-9) dan [PL/T-12](06-Pembuktian.md#pv-12) (Fotokopi
 Amplop Relaas Panggilan dan Relaas Pemberitahuan Putusan), merupakan
 akta dibawah tangan yang membuktikan bahwa pengiriman relaas-relaas
 tersebut ke alamat KTP Pelawan. Dan bukti tersebut tidak ada bantahan dari
@@ -1141,7 +1141,7 @@ dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-7-10-13"></a>
 
-Menimbang, bahwa surat bukti PL/T-7, PL/T-10 dan dan PL/T-13
+Menimbang, bahwa surat bukti [PL/T-7](06-Pembuktian.md#pv-7), [PL/T-10](06-Pembuktian.md#pv-10) dan dan [PL/T-13](06-Pembuktian.md#pv-13)
 (Print Out Pelacakan Pos Indonesia), merupakan bukti elektronik, yang
 membuktikan Relaas Panggilan 1 (pertama) dan Relaas Panggilan 2 (dua)
 diterima LUTFI (Adik Pelawan) (DITERIMA ORANG SERUMAH)
@@ -1168,7 +1168,7 @@ dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-8-11-14"></a>
 
-Menimbang, bahwa surat bukti PL/T-8, PL/T-11 dan PL/T-14
+Menimbang, bahwa surat bukti [PL/T-8](06-Pembuktian.md#pv-8), [PL/T-11](06-Pembuktian.md#pv-11) dan [PL/T-14](06-Pembuktian.md#pv-14)
 (Screenshot percakapan WhatsApp Pelawan dengan Ummi dan Upi)
 merupakan bukti elektronik, yang membuktikan Pelawan baru mengetahui
 info sidang pertama dan sidang kedua secara tidak lansung masing-masing
@@ -1249,7 +1249,7 @@ Menimbang, bahwa meskipun Pelawan/Tergugat asal menyatakan
 bahwa alamatnya bukan di Blok Curug RT 002 RW 001 Desa Setu Kulon
 Kecamatan Weru Kabuaten Cirebon, melainkan di Blok Masjid RT 003 RW
 002 Desa Dawuan Kecamatan Tengahtani Kabupaten Cirebon dengan
-melampirkan bukti-bukti surat berupa PL/T-2, PL/T-3, PL/T-4, dan PL/T-5.
+melampirkan bukti-bukti surat berupa [PL/T-2](06-Pembuktian.md#pv-2), [PL/T-3](06-Pembuktian.md#pv-3), [PL/T-4](06-Pembuktian.md#pv-4), dan [PL/T-5](06-Pembuktian.md#pv-5).
 Namun faktanya saat Pelawan/Tergugat asal mengajukan permohonan cerai
 talak ke Pengadilan Agama Sumber pada tanggal 22 Mei 2026 dengan
 Nomor 3436/Pdt.G/2026/PA. Sbr., ternyata Pelawan/Tergugat asal
@@ -1265,7 +1265,7 @@ tersebut tidak dapat dipertimbangkan dan harus dinyatakan ditolak;
 
 <a id="pertimbangan-domisili-lanjutan"></a>
 
-Menimbang, bahwa selain itu juga surat bukti PL/T-2 yang merupakan
+Menimbang, bahwa selain itu juga surat bukti [PL/T-2](06-Pembuktian.md#pv-2) yang merupakan
 Surat Keterangan domisili baru dibuat oleh Pelawan/Tergugat asal pada
 tanggal 14 Oktober 2026 setelah perkara a quo didaftarkan Pelawan/
 Tergugat asal ke Pengadilan Agama Sumber pada tanggal 03 Agustus 2026.
@@ -1273,10 +1273,10 @@ Sementara Pelawan/Tergugat asal saat mendaftarkan permohonan
 perlawanan (verzet) juga melampirkan fotokopi KTP sebagai akta otentik
 yang bermeterai 10.000 dengan stempel pos bertanggal 03 Agustus 2026
 yang berlamat di Blok Curug RT 002 RW 001 Desa Setu Kulon Kecamatan
-Weru Kabuaten Cirebon, bukan melampirkan Surat Keterangan (vide PL/T-2)
+Weru Kabuaten Cirebon, bukan melampirkan Surat Keterangan (vide [PL/T-2](06-Pembuktian.md#pv-2))
 sebagai akta dibawah tangan yang menjadi dasar permohonan verzet ini,
 dan telah dibantah oleh Terlawan/Penggugat asal. Begitu pula bukti-bukti
-surat PL/T-3, PL/T-4, dan PL/T-5 tidak menunjukkan domisili
+surat [PL/T-3](06-Pembuktian.md#pv-3), [PL/T-4](06-Pembuktian.md#pv-4), dan [PL/T-5](06-Pembuktian.md#pv-5) tidak menunjukkan domisili
 Pelawan/Tergugat asal berada di Blok Masjid RT 003 RW 002 Desa Dawuan
 
 `Halaman 52 dari 65 hal.`
@@ -1473,12 +1473,12 @@ tanggal 20 Juli 2026, dan merupakan bagian tak terpisahkan dari
 pertimbangan ini;
 
 Menimbang, bahwa Pelawan/Tergugat asal untuk menguatkan
-dalil-dalil bantahannya telah mengajukan bukti-bukti surat PL/T-1, dan
-PL/T-15 s/d PL/T-37;
+dalil-dalil bantahannya telah mengajukan bukti-bukti surat [PL/T-1](06-Pembuktian.md#pv-1), dan
+[PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-37](06-Pembuktian.md#pv-37);
 
 <a id="pertimbangan-plt-1"></a>
 
-Menimbang, bahwa surat bukti PL/T-1 (Fotokopi Duplikat Kutipan Akta
+Menimbang, bahwa surat bukti [PL/T-1](06-Pembuktian.md#pv-1) (Fotokopi Duplikat Kutipan Akta
 Nikah), merupakan akta otentik, yang membuktikan hubungan hukum antara
 Pelawan dengan Terlawan adalah pasangan suami istri yang menikah pada
 tanggal 26 November 2010. Dan surat bukti tersebut telah diakui oleh
@@ -1488,7 +1488,7 @@ mengikat, sesuai Pasal 165 HIR juncto Pasal 1870 KUH Perdata;
 
 <a id="pertimbangan-plt-15-19"></a>
 
-Menimbang, bahwa surat bukti PL/T-15 s/d PL/T-19 (Print Out e-Billing
+Menimbang, bahwa surat bukti [PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-19](06-Pembuktian.md#pv-19) (Print Out e-Billing
 Mandiri Hypermart), merupakan bukti elektronik, yang membuktikan
 pembayaran PLN, pembayaran tagihan XL pascabayar, yang dibayarkan
 secara berkala oleh Pelawan/Tergugat asal, dan bukan merupakan nafkah
@@ -1512,7 +1512,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-20-25"></a>
 
-Menimbang, bahwa surat bukti PL/T-20 s/d PL/T-25 (Screenshot
+Menimbang, bahwa surat bukti [PL/T-20](06-Pembuktian.md#pv-20) s/d [PL/T-25](06-Pembuktian.md#pv-25) (Screenshot
 shopee), merupakan bukti elektronik, yang membuktikan belanja keperluan
 keluarga, seperti susu, popok, vitamin dan smart TV, hanya bagian kecil dari
 nafkah dan tidak menggambarkan nafkah secara utuh, sehingga bukti
@@ -1528,7 +1528,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-26-27"></a>
 
-Menimbang, bahwa bukti video PL/T-26 dan PL/T-27 (Rekaman
+Menimbang, bahwa bukti video [PL/T-26](06-Pembuktian.md#pv-26) dan [PL/T-27](06-Pembuktian.md#pv-27) (Rekaman
 video), merupakan bukti elektronik, yang membuktikan kebersamaan
 Pelawan dengan anak-anak di rumah (05 Januari 2020) dan di kolam renang
 (29 November 2020), sehingga bukti tersebut telah memenuhi syarat formil
@@ -1544,7 +1544,7 @@ dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-28-32"></a>
 
-Menimbang, bahwa surat bukti PL/T-28 s/d PL/T-32 (Fotokopi Prestasi
+Menimbang, bahwa surat bukti [PL/T-28](06-Pembuktian.md#pv-28) s/d [PL/T-32](06-Pembuktian.md#pv-32) (Fotokopi Prestasi
 Anak), merupakan akta dibawah tangan, yang membuktikan prestasi anak
 yang bernama Muhammad Hafidzul Furqon, bukti tersebut tidak ditanggapi
 
@@ -1561,7 +1561,7 @@ Perdata;
 
 <a id="pertimbangan-plt-33-37"></a>
 
-Menimbang, bahwa surat bukti PL/T-33 s/d PL/T-37 (Screenshot foto,
+Menimbang, bahwa surat bukti [PL/T-33](06-Pembuktian.md#pv-33) s/d [PL/T-37](06-Pembuktian.md#pv-37) (Screenshot foto,
 percakapan whatsApp dan telpon), merupakan bukti elektronik, yang
 membuktikan komunikasi Pelawan dengan keluarga Termohon melalui
 whatsApp dan telepon, sehingga bukti tersebut telah memenuhi syarat formil
@@ -1584,7 +1584,7 @@ ternyata Pelawan/Tergugat asal tidak bisa menghadirkannya;
 Menimbang, bahwa meskipun Pelawan/Tergugat asal dalam
 perlawanan (verzet) nya yang merupakan jawaban atas gugatan cerai
 Terlawan/Penggugat asal telah membantah, namun karena bukti-bukti surat
-yang diajukan berupa PL/T-15 s/d PL/T-37 tersebut secara keseleruhan tidak
+yang diajukan berupa [PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-37](06-Pembuktian.md#pv-37) tersebut secara keseleruhan tidak
 menggambarkan pemberian nafkah oleh Pelawan/Tergugat asal kepada
 Terlawan/Penggugat asal, sehingga tidak terbukti bahwa Pelawan/Tergugat
 asal telah memenuhi kebutuhan nafkah Terlawan/Penggugat asal secara
