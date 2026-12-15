@@ -1,3 +1,11 @@
+# Catatan dokumentasi (bukan teks resmi putusan)
+
+Versi kerja audit. Kutipan gugatan dengan substansi sama disajikan sebagai rujukan per bagian; tanggal surat, tanggal pendaftaran, keterangan persidangan, bukti, pertimbangan hukum dan amar tidak disederhanakan. Perbedaan tipografis pada kutipan dapat diperiksa dalam [transkripsi lengkap sebelum deduplikasi](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md).
+
+[Indeks deduplikasi](Indeks-Duplikasi.md) · [Pertimbangan hukum](#pertimbangan-hukum) · [Amar](#mengadili).
+
+---
+
 <a id="halaman-1"></a>
 
 ## PUTUSAN
@@ -28,17 +36,15 @@ Setelah mendengar keterangan Penggugat di persidangan;
 
 Setelah memeriksa bukti-bukti dan saksi-saksi di muka persidangan;
 
+<a id="duduk-perkara"></a>
+
 DUDUK PERKARA
 
 Bahwa, Penggugat dalam gugatannya tertanggal 22 Juni 2026 telah mengajukan Cerai Gugat yang telah terdaftar di Kepaniteraan Pengadilan Agama Sumber dibawah Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 22 Juni 2026, telah mengajukan hal-hal sebagai berikut :
 
-1\. Bahwa pada hari Jum'at, tanggal 26 bulan November tahun 2010 Penggugat dengan Tergugat telah melangsungkan pernikahan dan telah tercatat di KUA Kecamatan Bawang, Kab. Batang, Propinsi Jawa Tengah berdasarkan Buku Nikah, dengan Kutipan Akta Nikah No.566/88/XI/2010;
-2\. Bahwa setelah menikah Penggugat dengan Tergugat Terakhir bertempat tinggal dirumah Kontrakan yang beralamat di Blok Masjid, Desa Tengahtani, Kecamatan Tengahtani, Kabupaten Cirebon;
-3\. Bahwa pada awalnya pernikahan antara Penggugat dengan Tergugat hidup rukun dan harmonis sebagaimana layaknya suami isteri;
-4\. Bahwa dari pernikahan antara Penggugat dengan Tergugat sudah melakukan hubungan suami istri (Ba'daduhul), dan sudah dikaruniai 3 (tiga) Orang anak bernama YULIA PUTRI RAMADHANI, Jenis Kelamin Perempuan, yang sekarang beusia 15 (lima belas) Tahun, MUHAMMAD HAFIZULFURQN, Jenis Kelamin laki- laki, yang sekarang telah berusia 10 (sepuluh) tahun, dan MUHAMMAD ALIF. Jenis Kelamin laki-laki, yang sekarang telah berusia 8 (delapan) tahun dan ketiga anak tersebut bertempat tinggal bersama Penggugat;
-5\. Bahwa pada bulan Agustus tahun 2019 Penggugat dengan Tergugat mulai kurang harmonis didalam menjalani rumah tangganya dan sering terjadi Pertengkaran/Perselisihan disebabkan :
+<a id="kutipan-gugatan"></a>
 
-a\) Bahwa sebab Faktor Ekonomi yang mana Tergugat jarang menafkahi Penggugat, dan Tergugat jika dapat uang yang ada bukannya buat kebutuhan rumah tangga, akan tetapi malah buat kepentingannya sendiri, dan Penggugat pun sudah menasehati Tergugat, akan tetapi yang ada Tergugat jika dinasehati Oleh Penggugat, Tergugat selalu tidak terima dan ujung ujungnya selalu bertengkar dan membentak-bentak Penggugat, sehingga selalu membuat rasa takut, dan sedih hati Penggugat;
+> **Rujukan dokumentasi — Posita 1–5 huruf a:** [01-Gugatan.md, hal. 2](01-Gugatan.md#halaman-2) (baris 39–49). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L35-L41).
 
 `Halaman 2 dari 12 hal.`
 
@@ -46,16 +52,7 @@ a\) Bahwa sebab Faktor Ekonomi yang mana Tergugat jarang menafkahi Penggugat, da
 
 <a id="halaman-3"></a>
 
-b\) Bahwa Tergugat setiap bertengkar dengan Penggugat. Tergugat sering sekali menelontarkan kata-kata kasar, bahkan terkadang bersikap kasar;
-
-c\) Bahwa Tergugat sering sekali menghabiskan waktunya untuk main game Online, sampai lupa waktu untuk keluarga, dan Penggugatpun sering sekali menasehatin Tergugat agar berhenti kebiasaan main game, akan tetapi yang ada nasehat Penggugat tidak didengar, dan ujung-ujungnya selalu bertengkar;
-
-d\) Bahwa Tergugat pun Jika bertengkar dengan Penggugat, Tergugat sering sekali mengatakan Talak kepada Penggugat, sehingga membuat Penggugat sakit hati;
-
-6\. Bahwa atas sikap Tergugat yang tidak merubah prilakunya kepada Penggugat, tepatnya pada bulan Oktober tahun 2023, Penggugat memutuskan pisah rumah dengan Tergugat, dan Penggugat memutuskan untuk pulang ke rumah Orang Tua Penggugat yang beralamat di Blok Wonosari, RT. 006, RW. 003, Desa Wonosari, Kecamatan Bawang, Kabupaten Batang, yang artinya sejak bulan Oktober tahun 2023 antara Penggugat dengan Tergugat sudah 2 (dua) tahun, 7 (tujuh) bulan lamanya pisah rumah;
-7\. Bahwa upaya Mendamaikan antara Penggugat dengan Tergugat yang dilakukan oleh Keluarga sudah dilakukan akan tetapi tidak bisa tercapai;
-8\. Bahwa sudah cukup kiranya alasan Penggugat untuk mengajukan gugatan Cerai ini dan telah memenuhi ketentuan pasal 19 huruf (f), Peraturan Pemerintah Nomor 9 Tahun 1975 yang pada pokoknya menyebutkan "Perceraian dapat terjadi karena antara Suami dan Istri terus menerus terjadi Perselisihan dan Pertengkaran dan tidak ada harapan akan hidup rukun lagi dalam rumah tangga. dan telah memenuhi syarat komulatif sebagai mana diatur di dalam SEMA Nomor 3 tahun 2023;
-9\. Bahwa perkawinan antara Penggugat dengan Tergugat sesuai dengan tujuan Perkawinan adalah untuk membina keluarga yang bahagia, Sakinah, Mawadah Warokhmah, Berdasarkan Ketuhanan Yang Maha Esa, dalam hal ini tidak terwujud.
+> **Rujukan dokumentasi — Posita 5 huruf b–d dan 6–9:** [01-Gugatan.md, hal. 2–3](01-Gugatan.md#halaman-2) (baris 51–67). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L49-L58).
 
 `Halaman 3 dari 12 hal.`
 
@@ -63,17 +60,11 @@ d\) Bahwa Tergugat pun Jika bertengkar dengan Penggugat, Tergugat sering sekali 
 
 <a id="halaman-4"></a>
 
-10\. Bahwa Penggugat sanggup membayar biaya yang timbul atas gugatan cerai yang diajukan Oleh Penggugat.
+> **Rujukan dokumentasi — Posita 10:** [01-Gugatan.md, hal. 3](01-Gugatan.md#halaman-3) (baris 69–69). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L66).
 
-Berdasarkan uraian di atas Kami Mohon kepada Ketua Pengadilan Agama Sumber Cq. Majelis Hakim yang memeriksa dan mengadili perkara ini agar dapat kiranya memberikan putusan yang amarnya adalah sebagai berikut :
+<a id="kutipan-petitum"></a>
 
-1\. Mengabulkan Gugatan Penggugat;
-2\. Menjatuhkan Talak Satu Bain Sughro Tergugat (MACHMUD bin MAMNUN) terhadap Penggugat (BATROTIN binti MUHYIDIN):
-3\. Menetapkan biaya Perkara menurut hukum.
-
-Atau 
-
-Apabila Majelis Hakim berpendapat lain, Mohon putusan yang seadil-adilnya.
+> **Rujukan dokumentasi — Petitum primer dan subsider:** [01-Gugatan.md, hal. 3–4](01-Gugatan.md#halaman-3) (baris 71–87). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L68-L76).
 
 Bahwa, Penggugat telah memberikan kuasa khusus kepada **SAMSUL KOMAR, S.H.**, Advokat pada Kantor Advokat **"B.N.S & PARTNER'S"** berdasarkan Surat Kuasa Khusus tertanggal 17 Juni 2026 dan telah terdaftar di Kepaniteraan Pengadilan Agama Sumber dengan Nomor 3221/Reg.K/VI/2026;
 
@@ -91,10 +82,14 @@ Bahwa karena dalam perkara ini diajukan secara *e-court* sesuai surat persetujua
 
 Bahwa, selanjutnya pemeriksaan perkara ini dimulai dengan membacakan surat gugatan Penggugat yang maksud dan isinya tetap dipertahankan oleh Penggugat;
 
+<a id="alat-bukti"></a>
+
 Bahwa, untuk membuktikan dalil gugatannyanya, Penggugat telah mengajukan alat bukti surat berupa :
 
 1\. Fotokopi Surat Keterangan Domisili Sementara Nomor : 400.10.2.2/286/SKDS/Des-2026, atas nama Penggugat (BATROTIN BINTI MUHYIDIN), yang dikeluarkan oleh Kuwu Tuk Kecamatan Kedawung Kabupaten Cirebon pada tanggal 18 Juni 2026, bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda P-1;
 2\. Fotokopi Kutipan Akta Nikah Nomor 566/88/XI/2010 Tanggal 26 November 2010, yang dikeluarkan oleh KUA Kecamatan Bawang Kabupaten Batang Provinsi Jawa Tengah, bukti surat tersebut telah diberi meterai cukup, telah dinazegelen dan telah dicocokkan dengan aslinya yang ternyata sesuai, lalu oleh Ketua Majelis diparaf dan diberi tanda P-2;
+
+<a id="saksi"></a>
 
 Bahwa, di samping itu, Penggugat juga telah mengajukan alat bukti saksi yaitu :
 
@@ -137,6 +132,8 @@ Bahwa, terhadap keterangan saksi tersebut Penggugat membenarkannya;
 Bahwa, dalam kesimpulannya Penggugat mengatakan tidak akan mengajukan suatu apapun dan memohon kepada Majelis Hakim agar menjatuhkan putusannya;
 
 Bahwa, untuk mempersingkat uraian pertimbangan ini ditunjuk hal-hal sebagaimana tercantum dalam berita acara persidangan perkara ini;
+
+<a id="pertimbangan-hukum"></a>
 
 PERTIMBANGAN HUKUM
 
@@ -214,6 +211,8 @@ Menimbang, bahwa perkara ini termasuk bidang perkawinan, oleh karenanya berdasar
 
 Mengingat segala peraturan perundang-undangan yang berlaku serta ketentuan hukum syara' yang berkaitan dengan perkara ini;
 
+<a id="mengadili"></a>
+
 MENGADILI
 1\. Menyatakan Tergugat yang telah dipanggil secara resmi dan patut untuk menghadap sidang, tidak hadir;
 2\. Mengabulkan gugatan Penggugat dengan verstek;
@@ -246,6 +245,8 @@ Panitera Pengganti
 ttd
 **Hj. LATIFAH, S.H., M.H.**
 
+<a id="perincian-biaya-perkara"></a>
+
 Perincian Biaya Perkara :
 1\. Biaya Pendaftaran : Rp. 30.000,00
 2\. Biaya Proses : Rp. 100.000,00
@@ -264,19 +265,5 @@ Dicatat disini:
 
 ---
 
-**Inisial:**
-- Beti = BATROTIN BINTI MUHYIDIN atau Terlawan atau Penggugat asal;
-- Samsul = kuasa hukum Beti;
-- Saya = MACHMUD BIN MAMNUN atau Tergugat (digugat cerai oleh Beti) atau Pelawan (Verzet);
-- Mba Nur = Nuryanti Binti Muhyidin atau kakak Beti atau Saksi-1;
-- Akla = Tabahul Akla bin Muhyidin atau adik ke-2 Beti atau Saksi-2.
-
-**Catatan :**
-- Dalil Gugatan pakai Putusan Verstek saja, karena isinya sama persis termasuk petitum dari Halaman 1 s.d. 4;
-- Penulisan Blok wonosari RT.08 RW.04 Desa wonosari tidak lengkap, seharusnya ada Kecamatan Bawang, Kabupaten Batang;
-- Penulisan Muhyinin salah, yang benar Muhyidin;
-- Penulisan Posita Gugatan Angka 2 Desa Tengahtani salah, yang benar adalah Desa Dawuan;
-- Penulisan Kecamatan Tengahtani atau Tengah Tani adalah sama;
-- P-1 (Fotokopi Surat Keterangan Domisili) dan P-2 (Fotokopi Kutipan Akta Nikah) hanya dibubuhi meterai tempel, tanpa disertai cap nazegelen (legalisasi) dari Kantor Pos;
-- Dasar hukum gugatan : pasal 19 huruf (f) Peraturan Pemerintah Nomor 9 Tahun 1975, SEMA Nomor 3 tahun 2023;
+Catatan tambahan di luar teks putusan pada versi sebelumnya dipindahkan ke [Klarifikasi-Fakta.md — Catatan lama Putusan Verstek](Klarifikasi-Fakta.md#catatan-lama-verstek).
 - Dasar hukum putusan : Pasal 19 huruf (b) Peraturan Pemerintah Nomor 9 tahun 1975 jo. Pasal 116 huruf (b) Kompilasi Hukum Islam.

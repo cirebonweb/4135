@@ -1,8 +1,8 @@
 # Catatan dokumentasi (bukan bagian dari teks resmi putusan)
 
-Transkripsi lengkap dari `putusan verzet.pdf`, Putusan Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (65 halaman). Ejaan, angka, penomoran yang berulang, kekeliruan ketik, ketidakkonsistenan, dan kutipan dokumen para pihak dipertahankan sebagaimana teks sumber. Tidak dilakukan koreksi redaksi atau penyelarasan dengan dokumen pembanding.
+Versi kerja audit Putusan Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (65 halaman). Kutipan Verzet, Replik, Duplik dan bagian amar Verstek yang telah dibandingkan dan dinilai sama substansinya disajikan sebagai rujukan per halaman. Bagian lain, termasuk daftar bukti, pertimbangan hakim dan amar Putusan Verzet, dipertahankan. [Transkripsi lengkap sebelum deduplikasi](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md) tetap dapat diperiksa.
 
-Penyesuaian hanya pada spasi, pemisahan paragraf, format Markdown, standardisasi footer halaman, anchor dan navigasi. Tata letak visual, QR dan tanda tangan elektronik tidak direproduksi. Gunakan Markdown ini sebagai rujukan utama analisis dan audit rutin; PDF asli tetap merupakan sumber otoritatif untuk verifikasi apabila diperlukan dan tersedia, tetapi tidak perlu dibaca ulang untuk setiap analisis. Catatan ini bukan bagian dari putusan.
+Catatan ini dan rujukan dokumentasi bukan bagian teks resmi putusan. Ejaan/typo, angka, nama, penomoran dan ketidakkonsistenan dalam bagian yang dipertahankan tidak dikoreksi. Variasi non-substantif pada kutipan yang dirujuk tersedia dalam arsip. Gunakan [Indeks-Duplikasi.md](Indeks-Duplikasi.md) untuk pemetaan asal dan tujuan, serta PDF asli apabila diperlukan untuk verifikasi resmi.
 
 **Navigasi:** [Indeks halaman, struktur, isu dan bukti](Indeks-Putusan-Verzet.md) · [Duduk perkara](#duduk-perkara) · [Tentang hukumnya](#tentang-hukumnya) · [Dalam eksepsi](#dalam-eksepsi) · [Dalam pokok perkara](#dalam-pokok-perkara) · [Mengadili](#mengadili) · [Biaya perkara](#perincian-biaya-perkara).
 
@@ -76,29 +76,7 @@ hal-hal sebagai berikut :
 
 <a id="kutipan-verzet"></a>
 
-I\. KEDUDUKAN HUKUM DAN TENGGANG WAKTU PERLAWANAN
-(VERZET)
-
-1\. Bahwa dalam perkara Nomor 4135/Pdt.G/2026/PA.Sbr telah
-dijatuhkan Putusan Verstek oleh Pengadilan Agama Sumber pada
-tanggal 20 Juli 2026;
-
-2\. Bahwa berdasarkan ketentuan Pasal 129 HIR juncto Pasal 153 RBg,
-Pelawan berhak mengajukan Perlawanan (Verzet) terhadap Putusan
-Verstek tersebut dalam tenggang waktu yang ditentukan oleh
-peraturan perundang-undangan;
-
-3\. Bahwa Perlawanan (Verzet) ini diajukan masih dalam tenggang
-waktu sebagaimana ditentukan oleh ketentuan hukum yang berlaku;
-
-4\. Bahwa oleh karena itu, Perlawanan (Verzet) ini telah memenuhi
-syarat formil untuk diperiksa dan diputus oleh Majelis Hakim;
-
-II\. ALASAN DIAJUKANNYA PERLAWANAN (VERZET)
-
-5\. Bahwa pada tahun 2015 sampai dengan saat ini, Pelawan bertempat
-tinggal di Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan
-Tengahtani, Kabupaten Cirebon. Sedangkan alamat di Blok Curug
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 2](03-Verzet.md#halaman-2) (baris 39–53). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L79-L101).
 
 `Halaman 2 dari 65 hal.`
 
@@ -106,40 +84,7 @@ Tengahtani, Kabupaten Cirebon. Sedangkan alamat di Blok Curug
 
 <a id="halaman-3"></a>
 
-RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru, Kabupaten
-Cirebon merupakan tempat tinggal orang tua Pelawan sekaligus
-alamat administrasi sebagaimana tercantum dalam Kartu Tanda
-Penduduk Pelawan;
-
-6\. Bahwa sebelum perkara a quo didaftarkan, Terlawan mengetahui
-tempat tinggal faktual Pelawan di Desa Dawuan, Kecamatan
-Tengahtani, Kabupaten Cirebon;
-
-7\. Bahwa dalam Gugatan, Terlawan mencantumkan alamat di Blok
-Curug RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru,
-Kabupaten Cirebon sebagai alamat Pelawan, sehingga Surat
-Panggilan (Relaas) persidangan dikirimkan ke alamat tersebut dan
-bukan ke tempat tinggal faktual Pelawan;
-
-8\. Bahwa Surat Panggilan (Relaas) sidang pertama baru diambil
-Pelawan di alamat orang tua Pelawan beberapa hari menjelang
-jadwal persidangan pertama. Setelah itu Pelawan berada dalam
-kondisi kurang sehat sehingga tidak dapat menghadiri persidangan
-pertama;
-
-9\. Bahwa karena Pelawan tidak memperoleh pemberitahuan mengenai
-Surat Panggilan (Relaas) sidang kedua, Pelawan kemudian
-melakukan pengecekan informasi perkara melalui Sistem Informasi
-Penelusuran Perkara (SIPP) Pengadilan Agama Sumber dan
-mengetahui bahwa persidangan dijadwalkan pada tanggal 20 Juli
-2026;
-
-10\. Bahwa pada tanggal 20 Juli 2026 sekitar pukul 09.00 WIB Pelawan
-datang secara langsung ke Pengadilan Agama Sumber dengan
-maksud mengikuti persidangan perkara a quo, yang selanjutnya;
-
-- Pelawan menyerahkan nomor perkara kepada petugas pelayanan
-untuk memperoleh informasi mengenai proses persidangan;
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 2–3](03-Verzet.md#halaman-2) (baris 53–71). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L109-L142).
 
 `Halaman 3 dari 65 hal.`
 
@@ -147,44 +92,7 @@ untuk memperoleh informasi mengenai proses persidangan;
 
 <a id="halaman-4"></a>
 
-- Setelah mengetahui nomor antrean pelayanan telah terlewati,
-Pelawan menyampaikan hal tersebut kepada petugas dan
-kemudian diminta untuk menunggu panggilan berikutnya;
-
-- Setelah menunggu cukup lama, Pelawan menuju bagian
-Informasi/Pengaduan Pengadilan Agama Sumber dan
-memperoleh informasi bahwa perkara a quo telah diputus secara
-verstek pada tanggal 20 Juli 2026;
-
-11\. Bahwa berdasarkan keadaan tersebut di atas, Pelawan mengajukan
-Perlawanan (Verzet) agar perkara a quo diperiksa kembali secara
-kontradiktor sehingga Pelawan memperoleh kesempatan untuk
-mengajukan jawaban, alat bukti, saksi, serta menggunakan hak-hak
-Pelawan sesuai ketentuan hukum acara yang berlaku;
-
-III\. JAWABAN ATAS DALIL GUGATAN TERLAWAN
-
-12\. Bahwa Pelawan dengan ini membantah seluruh dalil Terlawan,
-kecuali terhadap hal-hal yang secara tegas diakui oleh Pelawan
-dalam Perlawanan (Verzet) ini;
-
-13\. Terhadap Posita Gugatan angka 1, angka 2, dan angka 3
-
-- Bahwa Pelawan tidak membantah dalil Terlawan mengenai
-adanya perkawinan yang sah antara Pelawan dengan Terlawan
-serta telah dikaruniai 3 (tiga) orang anak;
-
-14\. Terhadap Posita Gugatan angka 4
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan bahwa pada bulan Agustus tahun 2019 Terlawan
-dengan Pelawan mulai kurang harmonis didalam menjalani rumah
-tangganya dan sering terjadi Pertengkaran/Perselisihan;
-
-- Bahwa oleh karena itu, dalil Terlawan pada kepala Posita Gugatan
-angka 4 adalah tidak benar;
-
-15\. Terhadap Posita Gugatan angka 4 huruf (a)
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 3–4](03-Verzet.md#halaman-3) (baris 73–101). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L150-L187).
 
 `Halaman 4 dari 65 hal.`
 
@@ -192,42 +100,7 @@ angka 4 adalah tidak benar;
 
 <a id="halaman-5"></a>
 
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan sebab Faktor Ekonomi yang mana Pelawan jarang
-menafkahi Terlawan, dan Pelawan jika dapat uang yang ada
-bukannya buat kebutuhan rumah tangga, akan tetapi malah buat
-kepentingannya sendiri;
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan Terlawan pun sudah menasehati Pelawan, akan
-tetapi yang ada Pelawan jika dinasehati oleh Terlawan, Terlawan
-selalu tidak terima dan ujung-ujungnya selalu bertengkar dan
-membentak-bentak Terlawan, sehingga selalu membuat rasa
-takut, dan sedih hati Terlawan;
-
-- Bahwa faktanya, Pelawan tidak mengabaikan kewajiban
-memberikan nafkah dan memenuhi kebutuhan rumah tangga
-sebagaimana didalilkan oleh Terlawan;
-
-- Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka
-4 huruf (a) adalah tidak benar;
-
-16\. Terhadap Posita Gugatan angka 4 huruf (b)
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan Pelawan setiap bertengkar dengan Terlawan,
-Pelawan sering sekali menelontarkan kata-kata kasar, bahkan
-terkadang bersikap kasar;
-
-- Bahwa dalil Terlawan yang menggambarkan Pelawan sebagai
-pihak yang dalam setiap pertengkaran sering sekali
-menelontarkan kata-kata kasar maupun bersikap kasar tidak
-sesuai dengan keadaan yang sebenarnya;
-
-- Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka
-4 huruf (b) adalah tidak benar;
-
-17\. Terhadap Posita Gugatan angka 4 huruf (c)
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 4–5](03-Verzet.md#halaman-4) (baris 103–125). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L195-L230).
 
 `Halaman 5 dari 65 hal.`
 
@@ -235,45 +108,7 @@ sesuai dengan keadaan yang sebenarnya;
 
 <a id="halaman-6"></a>
 
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan Pelawan sering sekali menghabiskan waktunya untuk
-main game online, sampai lupa waktu untuk keluarga;
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan Terlawanpun sering sekali menasehatin Pelawan
-agar berhenti kebiasaan main game, akan tetapi yang ada
-nasehat Terlawan tidak didengar, dan ujung-ujungnya selalu
-bertengkar;
-
-- Bahwa faktanya, Pelawan tidak mengabaikan kepentingan
-keluarga sebagaimana didalilkan oleh Terlawan;
-
-- Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka
-4 huruf (c) adalah tidak benar;
-
-18\. Terhadap Posita Gugatan angka 4 huruf (d)
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan Pelawan pun Jika bertengkar dengan Terlawan,
-Pelawan sering sekali mengatakan Talak kepada Terlawan,
-sehingga membuat Terlawan sakit hati;
-
-- Bahwa dalil Terlawan yang menyatakan Pelawan sering sekali
-mengatakan talak adalah tidak benar, dan ikatan perkawinan
-antara Pelawan dan Terlawan secara hukum masih utuh;
-
-- Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka
-4 huruf (d) adalah tidak benar;
-
-19\. Terhadap Posita Gugatan angka 5
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan yang
-menyatakan atas sikap Pelawan yang tidak merubah prilakunya
-kepada Terlawan, tepatnya pada bulan Oktober tahun 2023,
-Terlawan memutuskan pisah rumah dengan Pelawan, dan
-Terlawan memutuskan untuk pulang ke rumah Orang Tua
-Terlawan yang beralamat di Blok Wonosari, RT. 006, RW. 003,
-Desa Wonosari, Kecamatan Bawang, Kabupaten Batang, yang
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 5–6](03-Verzet.md#halaman-5) (baris 127–151). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L238-L276).
 
 `Halaman 6 dari 65 hal.`
 
@@ -281,45 +116,7 @@ Desa Wonosari, Kecamatan Bawang, Kabupaten Batang, yang
 
 <a id="halaman-7"></a>
 
-artinya sejak bulan Oktober tahun 2023 antara Terlawan dengan
-Pelawan sudah 2 (dua) tahun, 7 (tujuh) bulan lamanya pisah
-rumah;
-
-- Bahwa faktanya, keadaan tidak tinggal serumah antara Pelawan
-dan Terlawan bukan disebabkan oleh perilaku Pelawan
-sebagaimana didalilkan oleh Terlawan;
-
-- Bahwa Terlawan tidak pulang dan bertempat tinggal di rumah
-orang tuanya di Kabupaten Batang sebagaimana didalilkan dalam
-Gugatan;
-
-- Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka
-5 adalah tidak benar;
-
-20\. Terhadap Posita Gugatan angka 6
-
-- Bahwa Pelawan tidak membantah telah adanya upaya keluarga
-untuk mendamaikan antara Terlawan dengan Pelawan;
-
-- Bahwa namun demikian, tidak benar apabila Terlawan
-menyatakan upaya tersebut tidak bisa tercapai, karena Pelawan
-tetap bersedia mempertahankan rumah tangga;
-
-- Bahwa oleh karena itu, dalil Terlawan pada Posita Gugatan angka
-6 adalah tidak benar sepanjang menyatakan upaya perdamaian
-tersebut tidak bisa tercapai;
-
-21\. Terhadap Posita Gugatan angka 7
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan pada
-Posita Gugatan angka 7, karena dalil tersebut semata-mata
-merupakan kesimpulan hukum yang didasarkan pada Posita
-Gugatan angka 4, angka 5, dan angka 6 yang seluruhnya telah
-dibantah oleh Pelawan. Oleh karena itu, dalil Terlawan yang
-menyatakan telah terpenuhi alasan perceraian sebagaimana
-dimaksud dalam Pasal 19 huruf (f) PP Nomor 9 Tahun 1975 serta
-syarat kumulatif sebagaimana diatur dalam SEMA Nomor 3 Tahun
-2023 adalah tidak benar;
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 6–7](03-Verzet.md#halaman-6) (baris 151–175). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L284-L322).
 
 `Halaman 7 dari 65 hal.`
 
@@ -327,45 +124,7 @@ syarat kumulatif sebagaimana diatur dalam SEMA Nomor 3 Tahun
 
 <a id="halaman-8"></a>
 
-22\. Terhadap Posita Gugatan angka 8
-
-- Bahwa Pelawan membantah dengan tegas dalil Terlawan pada
-Posita Gugatan angka 8, karena tujuan perkawinan antara
-Pelawan dan Terlawan masih dapat diupayakan untuk
-diwujudkan, sehingga dalil Terlawan yang menyatakan tujuan
-perkawinan tidak terwujud adalah tidak benar;
-
-Berdasarkan seluruh alasan Perlawanan (Verzet) dan bantahan
-terhadap dalil-dalil gugatan sebagaimana telah diuraikan di atas, Pelawan
-memohon kepada Ketua Pengadilan Agama Sumber cq. Majelis Hakim yang
-memeriksa dan mengadili perkara ini agar berkenan menjatuhkan putusan
-sebagai berikut:
-
-### PETITUM
-
-**PRIMER :**
-
-1\. Menerima dan mengabulkan Perlawanan (Verzet) Pelawan untuk
-seluruhnya;
-
-2\. Menyatakan Pelawan sebagai Pelawan yang benar;
-
-3\. Menyatakan bahwa Perlawanan Pelawan terhadap Putusan Verstek
-Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 adalah tepat dan
-beralasan;
-
-4\. Membatalkan Putusan Verstek Pengadilan Agama Sumber Nomor
-4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026;
-
-5\. Menolak Gugatan Terlawan untuk seluruhnya;
-
-6\. Menghukum Terlawan untuk membayar biaya perkara sesuai ketentuan
-hukum yang berlaku.
-
-**SUBSIDAIR :**
-
-Apabila Majelis Hakim berpendapat lain, mohon putusan yang seadil-adilnya
-(ex aequo et bono).
+> **Rujukan dokumentasi — Kutipan Verzet:** [03-Verzet.md, hal. 7–8](03-Verzet.md#halaman-7) (baris 177–209). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L330-L368).
 
 Bahwa, pada hari sidang yang telah ditetapkan, Pelawan/Tergugat
 asal telah datang menghadap di persidangan, sedangkan Terlawan/
@@ -394,16 +153,12 @@ amarnya berbunyi sebagai berikut :
 
 <a id="kutipan-amar-verstek"></a>
 
-1\. Menyatakan Tergugat yang telah dipanggil secara resmi dan patut untuk
-menghadap sidang, tidak hadir;
-
-2\. Mengabulkan gugatan Penggugat dengan verstek;
+> **Rujukan dokumentasi — Kutipan amar Verstek angka 1–2:** [02-Putusan-Verstek.md, hal. 11](02-Putusan-Verstek.md#mengadili) (baris 217–218). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L397-L400).
 
 3\. Menjatuhkan talak satu ba'in sughra Tergugat (MAHMUD BIN MAMNUN)
 terhadap Penggugat (BATROTIN BINTI MUHYIDIN);
 
-4\. Membebankan kepada Penggugat untuk membayar biaya perkara
-sejumlah Rp. 210.000,00 ( dua ratus sepuluh ribu rupiah);
+> **Rujukan dokumentasi — Kutipan amar Verstek angka 4:** [02-Putusan-Verstek.md, hal. 11](02-Putusan-Verstek.md#mengadili) (baris 220–220). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L405-L406).
 
 Bahwa, disamping itu telah dibacakan pula relaas Pemberitahuan
 Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr., kepada pihak Pelawan/
@@ -461,10 +216,7 @@ berikut :
 
 <a id="kutipan-replik"></a>
 
-1\. Bahwa Terlawan/Penggugat Menolak seluruh dalil – dalil Verzet dari
-Pelawan, kecuali atas hal-hal yang secara tegas dan bulat diakui
-kebenarannya oleh Terlawan/Penggugat dan tetap berpegang teguh
-pada gugatan yang telah diajukan Terlawan/Penggugat tertanggal 12
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 1](04-Replik.md#halaman-1) (baris 25–25). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L464-L467).
 
 `Halaman 10 dari 65 hal.`
 
@@ -472,41 +224,7 @@ pada gugatan yang telah diajukan Terlawan/Penggugat tertanggal 12
 
 <a id="halaman-11"></a>
 
-Juni 2026, serta Putusan Verstek Pengadilan Agama Sumber, dalam
-Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr tertanggal 20 Juli 2026;
-
-2\. Bahwa dalam Poin 1, 2, 3, 4, yang diajukan oleh Pelawan/Tergugat,
-Terlawan/Penggugat tidak akan menanggapi alasan Pelawan/Tergugat
-tersebut karena merupakan syarat Tenggang waktu untuk diajukannaya
-Verzet dalam perkara A quo;
-
-3\. Bahwa pada angka romawi II, poin 5 Pelawan/Tergugat mendalilkan
-
-Bahwa pada tahun 2015 sampai dengan saat ini, Pelawan bertempat
-tinggal di Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan
-Tengahtani, Kabupaten Cirebon, dan Pelawan mendalilkan alamat di
-Blok Curug RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru,
-Kabupaten Cirebon merupakan tempat tinggal orang tua Pelawan
-sekaligus alamat administrasi sebagaimana tercantum dalam Kartu
-Tanda Penduduk Pelawan, dan dalam poin 6 Pelawan/Tergugat juga
-mendalilkan bahwa sebelum perkara a quo didaftarkan,
-Terlawan/Penggugat mengetahui tempat tinggal faktual
-Pelawan/Tergugat di Desa Dawuan, Kecamatan Tengahtani, Kabupaten
-Cirebon, dan poin 7 Pelawan/Tergugat juga mendalilkan Bahwa dalam
-Gugatan, Terlawan/Pengugat mencantumkan alamat di Blok Curug
-RT.002 RW.001, Desa Setu Kulon, Kecamatan Weru, Kabupaten
-Cirebon sebagai alamat Pelawan, sehingga Surat Panggilan (Relaas)
-persidangan dikirimkan ke alamat tersebut dan bukan ke tempat tinggal
-faktual Pelawan, dan tanggapan dalam poin nomor 5,6,7, dari
-Pelawan/Tergugat, menurut Terlawan/Penggugat itu hanyalah
-alasan Pelawan/Tergugat sangat mengada - ada dan patut untuk di
-kesampingkan, karena Terlawan/Pengugat dalam Gugatannya sudah
-benar mencantumkan alamat Pelawan/ Tergugat yaitu berkediaman di
-Blok Curug, RT. 002, RW. 001, Desa Setu Kulon, Kecamatan Weru,
-Kabupaten Cirebon dan buktinya relaas telah sampai kepada
-Pelawan/Tergugat, yang artinya relaas sudah sampai kepada orang yang
-tepat yaitu Pelawan/Tergugat, dan Pelawan/Tergugat pun sebelum
-Terlawan/Penggugat mengajukan gugatan, Pelawan/Tergugat pada
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 1–2](04-Replik.md#halaman-1) (baris 25–37). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L475-L509).
 
 `Halaman 11 dari 65 hal.`
 
@@ -514,40 +232,7 @@ Terlawan/Penggugat mengajukan gugatan, Pelawan/Tergugat pada
 
 <a id="halaman-12"></a>
 
-tanggal 22 Mei tahu 2026 pernah mengajukan Permohonan Cerai
-Talak pada Pengadilan Agama Sumber dengan nomor Perkara
-3436/Pdt.G/2026/PA.Sbr, dan di dalam permohonannya
-Pelawan/Tergugat identitas Pelawan/Tergugat berkediaman di Blok
-Curug, RT. 002, RW. 001, Desa Setu Kulon, Kecamatan Weru,
-Kabupaten Cirebon, bukan alamat Blok Masjid RT.003 RW.002, Desa
-Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon, jadi menurut
-hemat Terlawan/Penggugat, Pelawan/Tergugat pada poin 5 yang
-mengatakan sejak tahun 2015 sampai dengan saat ini,
-Pelawan/Tergugat bertempat tinggal di Blok Masjid RT.003 RW.002,
-Desa Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon adalah
-merupakan suatu kebohongan belaka, dan hanya untuk mempersulit
-Terlawan/Penggugat untuk mendapatkan hak dan keadilan, maka oleh
-karenanya poin angka romawi II nomor 5,6,7 yang diajukan oleh
-Pelawan/Tergugat haruslah ditolak;
-
-4\. Bahwa pada angka romawi II poin 8, Pelawan/Tergugat mendalilkan
-bahwa Surat Panggilan (Relaas) sidang pertama baru diambil Pelawan di
-alamat orang tua Pelawan beberapa hari menjelang jadwal persidangan
-pertama, Setelah itu Pelawan berada dalam kondisi kurang sehat
-sehingga tidak dapat menghadiri persidangan pertama, dan menurut
-hemat Terlawan/Penggugat alasan Pelawan/Tergugat haruslah ditolak,
-karena menrut Terlawan/Pengugat bahwa Pelawan/Tergugat telah jelas
-– jelas mengetahui serta menerima relaas sebelum adanya jadwal
-sidang, akan tetapi Pelawan/Tergugat tidak hadir di persidangan yang
-terlah ditentukan, dan Pelawan/Tergugat tidak hadir dengan alasan
-kurang sehat, tetapi tidak ada pemberitahuan secara resmi dari
-Pelawan/Tergugat, jadi menurut hemat Terlawan/Penggugat alasan
-Pelawan/ Tergugat pada poin 8 adalah mengada – ada, jadi haruslah
-untuk ditolak;
-
-5\. Bahwa pada angka romawi II poin 9, Pelawan/Tergugat mendalilkan
-bahwa Pelawan tidak memperoleh pemberitahuan mengenai Surat
-Panggilan (Relaas) sidang kedua, Pelawan kemudian melakukan
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 2–3](04-Replik.md#halaman-2) (baris 37–49). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L517-L550).
 
 `Halaman 12 dari 65 hal.`
 
@@ -555,40 +240,7 @@ Panggilan (Relaas) sidang kedua, Pelawan kemudian melakukan
 
 <a id="halaman-13"></a>
 
-pengecekan informasi perkara melalui Sistem Informasi Penelusuran
-Perkara (SIPP) Pengadilan Agama Sumber dan mengetahui bahwa
-persidangan dijadwalkan pada tanggal 20 Juli 2026 dan atas dalil
-pelawan/Tergugat, Terlawan/Penggugat beranggapan bahwa
-Pelawan/Tergugat telah mengetahui akan adanya sidang berikutnya
-yaitu tangga 20 Juli 2026, jadi menurut hemat Terlawan/Penggugat, tidak
-ada alasan lagi bagi Pelawan/Tergugat untuk tidak mengadiri sidang
-berikutnya;
-
-6\. Bahwa pada angka romawi II poin 10, Pelawan/Tergugat mendalilkan
-bahwa Bahwa pada tanggal 20 Juli 2026 sekitar pukul 09.00 WIB
-Pelawan datang secara langsung ke Pengadilan Agama Sumber dengan
-maksud mengikuti persidangan perkara a quo, yang selanjutnya;
-
-- Pelawan menyerahkan nomor perkara kepada petugas pelayanan
-untuk memperoleh informasi mengenai proses persidangan;
-
-- Setelah mengetahui nomor antrean pelayanan telah terlewati,
-Pelawan menyampaikan hal tersebut kepada petugas dan kemudian
-diminta untuk menunggu panggilan berikutnya;
-
-- Setelah menunggu cukup lama, Pelawan menuju bagian
-Informasi/Pengaduan Pengadilan Agama Sumber dan memperoleh
-informasi bahwa perkara a quo telah diputus secara verstek pada
-tanggal 20 Juli 2026 dan menurut hemat Terlawan alasan
-Pelawan/Tergugat haruslah di tolak karena tidak sesuai dengan fakta
-yang sebenarnya, karena fakta yang sebenarnya, sebelum
-Persidangan di mulai Terlawan/Penggugat bersama dengan Saksi
-NURYANTI dan TABAKHUL AKLA telah melihat Pelawan/Tergugat
-sudah berada di ruang tunggu antrian sidang, pikir
-Terlawan/Penggugat, Pelawan/Tergugat akan hadir di persidangan,
-akan tetapi pas waktu persidangan di mulai Pelawan/Tergugat tidak
-masuk di Persidangana dan di panggil melalui (pengeras suara) oleh
-panitera sampai 2(dua) kali, tetap saja Pelawan/Tergugat, tidak masuk
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 3–4](04-Replik.md#halaman-3) (baris 49–63). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L558-L591).
 
 `Halaman 13 dari 65 hal.`
 
@@ -596,39 +248,7 @@ panitera sampai 2(dua) kali, tetap saja Pelawan/Tergugat, tidak masuk
 
 <a id="halaman-14"></a>
 
-di acara sidang, jadi menurut Terlawan alasan Pelawan/Tergugat
-pada poin 10 haruslah ditolak;
-
-Bahwa atas Verzet yang diajukan oleh Pelawan/Tergugat sangatlah tidak
-beralasan hukum, dan Pelawan/ tergugat sudah dipanggil secara patut
-oleh Pengadilan akan tetapi hadir dan dengan ketidakhadirannya
-Pelawan/ Tergugat di persidangan, maka secara hukum dianggap
-Pelawan/ Tergugat tidak menggunakan haknya untuk membela diri,
-memberikan keterangan, atau mengajukan keberatan, jadi sudah tepat
-apabila yang Mulia Majelis Hakim menjatuhkan putusan Verstek dalam
-Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr, sebagaimana diatur di dalam
-Ketentuan Utama Pasal 125 HIR (Jika tergugat tidak hadir dan tidak
-mengirim wakil atau kuasa hukum pada hari sidang yang ditentukan,
-gugatan dapat dikabulkan tanpa kehadiran tergugat)
-
-7\. Bahwa pada romawi III Tentang Jawaban atas Dalil gugatan
-Terlawan/Penggugat poin 12,13 dari Pelawan/Tergugat,
-Terlawan/Penggugat tidak menaggapi karena telah benar – benar diakui
-akan kebenaranya oleh Pelawan/Tergugat
-
-8\. Bahwa pada romawi III poin 14 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah dengan tegas dalil Posita Gugatan angka 4
-Terlawan yang menyatakan bahwa pada bulan Agustus tahun 2019
-Terlawan dengan Pelawan mulai kurang harmonis didalam menjalani
-rumah tangganya dan sering terjadi Pertengkaran/Perselisihan Bahwa
-oleh karena itu, dalil Terlawan pada kepala Posita Gugatan angka 4
-adalah tidak benar, dan tanggapan Terlawan /Pengugat mungkin yang di
-maksud Pelawan/Tergugat adalah posita poin 5 didalam gugatan
-Terlawan/Penguggat, dan menurut Terlawan/Pengugat dalil
-Pelawan/Tergugat haruslah ditolak, karena Pelawan/Tergugat tidak
-menguraikan dengan jelas atas bantahanya, dan menurut
-Terlawan/penggugat pada posita 5 gugatan Terlawan/Pengugat sudah
-sesuai dengan fakta yang sebenarnya;
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 4–5](04-Replik.md#halaman-4) (baris 63–77). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L599-L631).
 
 `Halaman 14 dari 65 hal.`
 
@@ -636,39 +256,7 @@ sesuai dengan fakta yang sebenarnya;
 
 <a id="halaman-15"></a>
 
-9\. Bahwa pada romawi III poin 15 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah gugatan angka 4 huruf (a), gugatan
-Terlawan/Penggugat, dan mungkin yang dimksud Pelawan/Tergugat
-adalah poin 5 huruf (a) gugatan Terlawan/Penggugat, pada intinya
-Pelawan/Tergugat mendalilkan tidak mengabaikan kewajiban
-memebrikan nafkah dan kebutuhan rumah tangga, dan menurut
-Terlawan/Penggugat itu adalah tidak benar karena fakta yang
-sebenarnya Pelawan/Tergugat jarang menafkahi Terlawan/Penggugat,
-dan jika memberi uangpun Terlawan selalu bilang untuk anak yang
-merupakan tanggungjawan Pelawan/Tergugat, dan pemberiannya pun
-jauh dari kebutuhan anak – anak, maka alasan Pelawan pada poin 15
-haruslah ditolak;
-
-10\. Bahwa pada romawi III poin 16 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah poin 5 huruf (b) gugatan Terlawan/Penggugat yang
-pada intinya Pelawan/Tergugat mendalilkan setiap bertengkar tidak
-pernah mengelontarkan kata – kata kasar, dan atas dalil tersebut
-Terlawan/Penggugat berangapan bahwa Pelawan/Tergugat secara tidak
-langsung telah mengakui sering adanya pertengkaran didalam rumah
-tangga antara Pelawan dengan Terlawan, dan fakta yang sebenarnya
-Pelawan/Tergugat setiap bertengkar dengan Terlawan/Penggugat,
-Pelawan/Tergugat sering sekali menelontarkan kata – kata kasar,
-bahkan terkadang bersikap kasar terhadap Terlawan/Penggugat;
-
-11\. Bahwa pada romawi III poin 17 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah poin 5 huruf (c) akan tetapi tanpa menguraikan
-alasan – alasan atas bantahannya, jadi menurut hemat
-Terlawan/Penggugat bantahan dari Pelawan haruslah ditolak, karena
-gugatan pada poin 5 huruf (c) dari Terlawan/Penggugat sudah sesuai
-dengan fakta yang sebenarnya;
-
-12\. Bahwa pada romawi III poin 18 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah poin 5 huruf (d) akan tetapi tanpa menguraikan
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 5–6](04-Replik.md#halaman-5) (baris 79–91). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L639-L671).
 
 `Halaman 15 dari 65 hal.`
 
@@ -676,39 +264,7 @@ Pelawan membantah poin 5 huruf (d) akan tetapi tanpa menguraikan
 
 <a id="halaman-16"></a>
 
-alasan – alasan atas bantahannya, jadi menurut hemat
-Terlawan/Penggugat bantahan dari Pelawan haruslah ditolak, karena
-gugatan pada poin 5 huruf (d) dari Terlawan/Penggugat sudah sesuai
-dengan fakta yang sebenarnya;
-
-13\. Bahwa pada romawi III poin 19 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah dengan tegas dalil Terlawan/Penggugat yang
-menyatakan atas sikap Pelawan yang tidak merubah prilakunya kepada
-Terlawan, tepatnya pada bulan Oktober tahun 2023, Terlawan
-memutuskan pisah rumah dengan Pelawan, dan Terlawan memutuskan
-untuk pulang ke rumah Orang Tua Terlawan yang beralamat di Blok
-Wonosari, RT. 006, RW. 003, Desa Wonosari, Kecamatan Bawang,
-Kabupaten Batang, yang artinya sejak bulan Oktober tahun 2023 antara
-Terlawan dengan Pelawan sudah 2 (dua) tahun, 7 (tujuh) bulan lamanya
-pisah rumah; dan Pelawan mendalilkan Bahwa faktanya, keadaan tidak
-tinggal serumah antara Pelawan dan Terlawan bukan disebabkan oleh
-perilaku Pelawan sebagaimana didalilkan oleh Terlawan Bahwa
-Terlawan tidak pulang dan bertempat tinggal di rumah orang tuanya di
-Kabupaten Batang sebagaimana didalilkan dalam Gugatan, dan atas
-dalil tersebut menurut Terlawan/Penggugat, Pelawan/Tergugat secara
-tidak langsung telah mebenarkan gugatan pada posita poin 6
-Terlawan/Penggugat, yang artinya antara Pelawan/ Tergugat dengan
-Terlawan/Penggugat sudah pisah rumah dan Pelawan/Tergugat juga
-tidak membantah bahwa antara Pelawan/ Tergugat dengan
-Terlawan/Penggugat sudah 2 (dua) tahun, 7 (tujuh) bulan lamamnya
-pisah rumah yang artinya gugatan Terlawan/Penggugat sudah telah
-memenuhi syarat komulatif sebagai mana diatur di dalam SEMA Nomor
-3 tahun 2023;
-
-14\. Bahwa pada romawi III poin 20 Pelawan/Tergugat mendalilkan bahwa
-Pelawan Bahwa Pelawan tidak membantah telah adanya upaya keluarga
-untuk mendamaikan antara Terlawan dengan Pelawan dan
-Pelawan/Tergugat mendalilkan tidak benar apabila
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 6–7](04-Replik.md#halaman-6) (baris 91–103). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L679-L711).
 
 `Halaman 16 dari 65 hal.`
 
@@ -716,39 +272,7 @@ Pelawan/Tergugat mendalilkan tidak benar apabila
 
 <a id="halaman-17"></a>
 
-Terlawan/Penggugat menyatakan upaya tersebut tidak bisa tercapai,
-karena Pelawan/Tergugat tetap bersedia mempertahankan rumah
-tangga, dan tanggapan Terlawan/Penggugat atas poin 20
-Pelawan/Tergugat, menurut Terlawan/Penggugat bahwa
-Terlawan/Penggugat atas poin tersebut sepaham denagn
-Pelawan/Tergugat, yang sudah ada upaya Mendamaikan antara
-Terlawan/Penggugat dengan Pelawan/Tergugat yang dilakukan oleh
-Keluarga sudah dilakukan akan tetapi tidak bisa tercapai, maka dari itu
-Terlawan/Penggugat mengajukan gugatan cerai pada Pengadilan
-Agama Sumber;
-
-15\. Bahwa pada romawi III poin 21 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah dengan tegas dalil Terlawan pada Posita Gugatan
-angka 7, karena dalil tersebut semata-mata merupakan kesimpulan
-hukum yang didasarkan pada Posita Gugatan angka 4, angka 5, dan
-angka 6 yang seluruhnya telah dibantah oleh Pelawan dan atas dalil
-tersebut menurut Terlawan/Penggugat, Pelawan/Tergugat pada poin 21
-tidak menguraikan alasan – alasan atas bantahannya, jadi menurut
-hemat Terlawan/Penggugat atas bantahan dari Pelawan haruslah
-ditolak, karena gugatan pada posita poin 1 sampai dengan poin 10
-yang diajukan oleh Terlawan/Penggugat sudah sesuai dengan fakta
-yang sebenarnya;
-
-16\. Bahwa pada romawi III poin 22 Pelawan/Tergugat mendalilkan bahwa
-Pelawan membantah dengan tegas dalil Terlawan pada Posita Gugatan
-angka 8, karena tujuan perkawinan antara Pelawan/Tergugat dan
-Terlawan/Pengugat masih dapat diupayakan untuk diwujudkan, dan
-tanggapan Terlawan/Penggugat atas poin 22 Pelawan/Tergugat,
-menurut Terlawan/Penggugat, rumah tangga antara Pelawan/Tergugat
-dengan Terlawan/Pengugat sangat sulit untuk dipertahankan mengingat
-dahulu Terlawan/Penggugat sudah beberapa kali memberikan
-kesempatan kepada Pelawan/Tergugat untuk berubah, akan tetapi
-nasehat Terlawan/Pengugat selalu di abaikan oleh Pelawan/Tergugat
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 7–8](04-Replik.md#halaman-7) (baris 103–115). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L719-L751).
 
 `Halaman 17 dari 65 hal.`
 
@@ -756,40 +280,7 @@ nasehat Terlawan/Pengugat selalu di abaikan oleh Pelawan/Tergugat
 
 <a id="halaman-18"></a>
 
-dan rumah tangga antara Pelawan/Tergugat dengan Terlawan/Pengugat
-yang ada selalu berselisih, sedangakn tujuan Perkawinan adalah untuk
-membina keluarga yang bahagia, Sakinah, Mawadah Warokhmah,
-Berdasarkan Ketuhanan Yang Maha Esa, yang dalam hal ini tidak
-terwujud, jadi tidak ada harapan lagi bagi Terlawan/Penggugat untuk
-rukun kembali dengan Pelawan/Tergugat, dan jika rumah tangga antara
-Pelawan/Tergugat dengan Terlawan/Pengugat dipertahankan, yang
-ada hanya akan menimbulakan ke mudlaratan bagi kedua belah Pihak.
-
-Berdasarkan hal – hal tersebut di atas, maka Terlawan/Penggugat
-Memohon Kepada yang Mulia Majelis Hakim yang memeriksa dan mengadili
-dalam perkara A quo ini kiranya berkenan menjatuhkan putusan, dengan
-amar putusan sebagai berikut :
-
-1\. Menerima Replik dari Terlawan/Penggugat untuk seluruhnya;
-
-2\. Menolak perlawanan (verzet) dari Pelawan/Tergugat untuk seluruhnya;
-
-3\. Menyatakan Pelawan/Tergugat adalah Pelawan yang tidak mempunyai
-iktikad baik atau Pelawan yang tidak benar;
-
-4\. Menguatkan Putusan Verstek Pengadilan Agama Sumber, dalam
-Perkara Nomor: 4135/Pdt.G/2026/Pa.Sbr, tertanggal 20 Juli 2026;
-
-5\. Menyatakan Putusan Verstek tersebut di atas sah dan berharga, dan
-mempunyai Kekuatan Hukum Tetap (inkracht van gewijsde);
-
-6\. Menghukum Pelawan untuk membayar seluruh biaya perkara yang
-timbul dalam perkara ini.
-
-Atau
-Apabila yang Mulia Majelis Hakim yang memeriksa dan mengadili
-Perkara ini berpendapat lain, Mohon putusan yang seadil- adilnya (ex
-aequo et bono).
+> **Rujukan dokumentasi — Kutipan Replik:** [04-Replik.md, hal. 8–9](04-Replik.md#halaman-8) (baris 115–141). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L759-L792).
 
 Bahwa, terhadap jawaban/replik Terlawan dalam perkara asal
 tersebut, Pelawan telah mengajukan duplik secara tertulis bertanggal
@@ -805,42 +296,7 @@ berikut :
 
 <a id="kutipan-duplik"></a>
 
-I\. DALAM EKSEPSI TENTANG ALAMAT FAKTUAL PELAWAN PADA
-SAAT PERKARA DIDAFTARKAN
-
-A\. Fakta Alamat Pelawan
-
-1\. Bahwa Pelawan menolak dengan tegas seluruh dalil-dalil Replik
-Terlawan, khususnya dalil pada poin 3 yang menyatakan bahwa
-Pelawan bertempat tinggal di Blok Curug RT.002 RW.001, Desa
-Setu Kulon, Kecamatan Weru, Kabupaten Cirebon, karena dalil
-tersebut tidak benar dan mengada-ada;
-
-2\. Bahwa alamat faktual Pelawan pada saat perkara a quo
-didaftarkan oleh Terlawan pada tanggal 21/22 Juni 2026 adalah
-Blok Masjid RT.003 RW.002, Desa Dawuan, Kecamatan
-Tengahtani, Kabupaten Cirebon, dan fakta ini sudah benar;
-
-3\. Bahwa alamat Blok Curug RT.002 RW.001, Desa Setu Kulon,
-Kecamatan Weru, Kabupaten Cirebon adalah alamat administrasi
-(KTP) dan rumah orang tua Pelawan, bukan tempat tinggal faktual
-Pelawan, sebagaimana ditegaskan dalam Verzet angka 5 yang
-tidak dibantah secara substantif oleh Terlawan;
-
-4\. Bahwa Pelawan tidak pernah tinggal dan menetap di alamat KTP
-tersebut sejak menikah dengan Terlawan, sehingga dalil Terlawan
-yang menyatakan bahwa relaas telah sampai kepada orang yang
-tepat adalah dalil yang menyesatkan dan haruslah
-dikesampingkan;
-
-5\. Bahwa Terlawan mengetahui alamat faktual Pelawan, karena
-Terlawan pernah tinggal bersama Pelawan di Blok Masjid, Desa
-Dawuan, Kecamatan Tengahtani, Kabupaten Cirebon, dan hal ini
-justru diakui sendiri oleh Terlawan dalam gugatan angka 2 yang
-menyebutkan, Bahwa setelah menikah Penggugat dengan
-Tergugat Terakhir bertempat tinggal dirumah Kontrakan yang
-beralamat di Blok Masjid, Desa Tengahtani, Kecamatan
-Tengahtani, Kabupaten Cirebon, meskipun terdapat kekeliruan
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 2](05-Duplik.md#halaman-2) (baris 35–47). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L808-L843).
 
 `Halaman 19 dari 65 hal.`
 
@@ -848,43 +304,7 @@ Tengahtani, Kabupaten Cirebon, meskipun terdapat kekeliruan
 
 <a id="halaman-20"></a>
 
-penulisan nama desa yang benar adalah Desa Dawuan, bukan
-Desa Tengahtani, namun dalil tersebut membuktikan secara telak
-bahwa Terlawan mengetahui Pelawan tinggal di Kecamatan
-Tengahtani;
-
-6\. Bahwa pengetahuan Terlawan atas alamat faktual Pelawan juga
-terbukti dari adanya komunikasi antara Terlawan dengan Pelawan
-di wilayah Desa Dawuan, Kecamatan Tengahtani, sehingga tidak
-ada alasan sedikitpun bagi Terlawan untuk berdalih tidak
-mengetahui alamat faktual Pelawan;
-
-7\. Bahwa dengan demikian, dalil Terlawan dalam Replik poin 3 yang
-menyatakan bahwa alamat Pelawan adalah Blok Curug dan relaas
-telah sampai kepada orang yang tepat adalah merupakan suatu
-kebohongan belaka, dan hanya untuk mempersulit Pelawan untuk
-mendapatkan hak dan keadilan, maka oleh karenanya dalil
-Terlawan tersebut haruslah ditolak untuk seluruhnya atau
-setidak-tidaknya dinyatakan tidak dapat diterima;
-
-B\. Relaas Dikirim Ke Alamat Yang Salah
-
-8\. Bahwa dalam perkara a quo, Terlawan mencantumkan alamat
-Pelawan di Blok Curug RT.002 RW.001, Desa Setu Kulon,
-Kecamatan Weru, Kabupaten Cirebon, bukan di alamat faktual
-Pelawan, dan akibatnya seluruh Surat Panggilan (Relaas) dalam
-perkara a quo dikirimkan ke alamat tersebut, bukan ke alamat
-faktual Pelawan;
-
-9\. Bahwa adapun relaas-relaas tersebut adalah:
-
-a\) Relaas 1 dengan nomor resi P2606240111273 untuk sidang
-tanggal 06 Juli 2026, diterima oleh Lutfi (adik Pelawan) pada
-tanggal 25 Juni 2026, dengan keterangan DITERIMA
-ORANG SERUMAH;
-
-b\) Relaas 2 dengan nomor resi P2607070028314 untuk sidang
-tanggal 20 Juli 2026, diterima oleh Lutfi (adik Pelawan) pada
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 2–3](05-Duplik.md#halaman-2) (baris 47–69). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L851-L887).
 
 `Halaman 20 dari 65 hal.`
 
@@ -892,42 +312,7 @@ tanggal 20 Juli 2026, diterima oleh Lutfi (adik Pelawan) pada
 
 <a id="halaman-21"></a>
 
-tanggal 07 Juli 2026, dengan keterangan DITERIMA ORANG
-SERUMAH;
-
-c\) Relaas 3 dengan nomor resi P2607210107742 untuk
-pemberitahuan isi putusan, diterima oleh Mamnun (orang tua
-Pelawan) pada tanggal 22 Juli 2026, dengan keterangan
-DITERIMA ORANG SERUMAH;
-
-10\. Bahwa seluruh relaas tersebut tidak pernah diterima secara
-pribadi oleh Pelawan, dan Pelawan hanya mengetahui adanya
-Relaas 1 setelah orang tua Pelawan memberitahukan melalui
-WhatsApp pada tanggal 25 Juni 2026 pukul 18.56 WIB,
-sedangkan Relaas 2 baru diketahui Pelawan pada tanggal 20
-Juli 2026 pukul 14.18 WIB setelah sidang kedua selesai, dan
-Relaas 3 baru diketahui Pelawan pada tanggal 22 Juli 2026
-pukul 19.09 WIB melalui WhatsApp orang tua Pelawan;
-
-11\. Bahwa frasa DITERIMA ORANG SERUMAH dalam pelacakan
-Pos Indonesia tidak dapat diartikan sebagai diterima oleh
-Pelawan, karena Pelawan tidak tinggal serumah dengan orang
-tua dan adik Pelawan, sehingga dalil Terlawan yang menyatakan
-relaas telah sampai kepada orang yang tepat adalah dalil yang
-mengada-ada dan haruslah ditolak;
-
-C\. Tanggapan Atas Dalil Terlawan Tentang Permohonan Cerai
-Talak Nomor 3436/Pdt.G/2026/Pa.Sbr
-
-12\. Bahwa Terlawan dalam Replik poin 3 mendalilkan bahwa
-Pelawan pada tanggal 22 Mei 2026 pernah mengajukan
-Permohonan Cerai Talak pada Pengadilan Agama Sumber
-dengan Nomor Perkara 3436/Pdt.G/2026/PA.Sbr, dan dalam
-permohonan tersebut Pelawan mencantumkan alamat di Blok
-Curug;
-
-13\. Bahwa dalil Terlawan tersebut tidak dapat dijadikan alasan untuk
-membenarkan pengiriman relaas ke alamat yang salah, karena
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 3–4](05-Duplik.md#halaman-3) (baris 69–89). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L895-L930).
 
 `Halaman 21 dari 65 hal.`
 
@@ -935,39 +320,7 @@ membenarkan pengiriman relaas ke alamat yang salah, karena
 
 <a id="halaman-22"></a>
 
-alamat yang tercantum dalam Permohonan Cerai Talak tersebut
-adalah alamat administrasi (KTP), bukan alamat faktual
-Pelawan, dan penggunaan alamat administrasi dalam suatu
-pendaftaran perkara tidak mengubah fakta bahwa alamat faktual
-Pelawan adalah di Desa Dawuan, Kecamatan Tengahtani;
-
-14\. Bahwa yang menjadi ukuran dalam penentuan alamat untuk
-pengiriman relaas adalah alamat faktual, bukan alamat
-administrasi, terlebih lagi Terlawan sendiri mengetahui alamat
-faktual Pelawan sebagaimana diuraikan dalam angka 5 dan 6 di
-atas, sehingga seharusnya Terlawan mencantumkan alamat
-faktual tersebut dalam gugatannya, dan justru dengan
-mencantumkan alamat administrasi padahal mengetahui alamat
-faktual Pelawan, Terlawan telah bertindak dengan iktikad tidak
-baik yang mengakibatkan Pelawan tidak menerima panggilan
-secara resmi dan patut;
-
-15\. Bahwa perlu Pelawan tegaskan, Permohonan Cerai Talak
-Nomor 3436/Pdt.G/2026/PA.Sbr diajukan Pelawan pada tanggal
-22 Mei 2026, yaitu SETELAH Terlawan terlebih dahulu
-mengajukan Gugatan Cerai Gugat Nomor
-623/Pdt.G/2026/PA.Btg yang didaftarkan pada tanggal 23 April
-2026 di Pengadilan Agama Batang, sehingga tidak benar apabila
-Terlawan menggambarkan seolah-olah Pelawan yang lebih
-dahulu menginginkan perceraian;
-
-16\. Bahwa Permohonan Cerai Talak Nomor
-3436/Pdt.G/2026/PA.Sbr tersebut telah DICABUT oleh Pelawan
-pada sidang tanggal 09 Juni 2026, dan dengan dicabutnya
-Permohonan Cerai Talak tersebut, maka perkara tersebut telah
-selesai dan tidak dapat dijadikan dasar atau alasan apapun oleh
-Terlawan untuk menjustifikasi tindakannya mengirim relaas ke
-alamat yang salah dalam perkara a quo;
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 4–5](05-Duplik.md#halaman-4) (baris 89–101). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L938-L970).
 
 `Halaman 22 dari 65 hal.`
 
@@ -975,40 +328,7 @@ alamat yang salah dalam perkara a quo;
 
 <a id="halaman-23"></a>
 
-17\. Bahwa Pelawan tidak pernah menginginkan perceraian, dan
-justru telah berupaya mempertahankan rumah tangga
-sebagaimana telah Pelawan uraikan dalam Verzet angka 20,
-sehingga dalil Terlawan yang berusaha membangun narasi
-bahwa Pelawan menginginkan perceraian adalah dalil yang
-menyesatkan dan haruslah ditolak;
-
-D\. Tanggapan Atas Dalil Terlawan Bahwa Relaas Sudah Sampai
-Kepada Orang Yang Tepat
-
-18\. Bahwa Terlawan dalam Replik poin 3 mendalilkan bahwa relaas
-telah sampai kepada orang yang tepat, yaitu Pelawan, namun
-dalil Terlawan tersebut tidak benar, karena Relaas 1 dan Relaas
-2 diterima oleh Lutfi (adik Pelawan), bukan oleh Pelawan sendiri,
-dan Relaas 3 diterima oleh Mamnun (orang tua Pelawan), bukan
-oleh Pelawan sendiri;
-
-19\. Bahwa keterangan tracking DITERIMA ORANG SERUMAH
-justru membuktikan bahwa relaas tidak diterima oleh Pelawan
-secara pribadi, dan Pelawan tidak pernah menerima, melihat,
-atau mendengar secara langsung mengenai adanya
-relaas-relaas tersebut, kecuali setelah diberitahu oleh orang tua
-atau adik Pelawan, maka oleh karenanya dalil Terlawan tersebut
-haruslah ditolak untuk seluruhnya;
-
-E\. Tanggapan Atas Dalil Terlawan Tentang Kehadiran Pelawan Di
-Pengadilan Pada Tanggal 20 Juli 2026
-
-20\. Bahwa Terlawan dalam Replik poin 6 mendalilkan bahwa
-sebelum persidangan dimulai, Terlawan bersama Saksi
-NURYANTI dan TABAKHUL AKLA telah melihat Pelawan sudah
-berada di ruang tunggu antrian sidang, akan tetapi pada saat
-persidangan dimulai Pelawan tidak masuk ke persidangan, dan
-dalil Terlawan tersebut justru membuktikan iktikad baik Pelawan
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 5–6](05-Duplik.md#halaman-5) (baris 103–121). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L978-L1011).
 
 `Halaman 23 dari 65 hal.`
 
@@ -1016,43 +336,7 @@ dalil Terlawan tersebut justru membuktikan iktikad baik Pelawan
 
 <a id="halaman-24"></a>
 
-untuk hadir di persidangan, namun Pelawan tidak memperoleh
-panggilan resmi untuk sidang kedua;
-
-21\. Bahwa adapun kronologi kehadiran Pelawan pada tanggal 20
-Juli 2026 adalah sebagai berikut:
-
-a\) Pelawan datang ke Pengadilan Agama Sumber sekitar pukul
-09.00 WIB dengan maksud mengikuti persidangan;
-
-b\) Pelawan menyerahkan nomor perkara kepada petugas
-pelayanan untuk memperoleh informasi mengenai proses
-persidangan;
-
-c\) Petugas mencetak nomor antrian pelayanan bagi Pelawan;
-
-d\) Setelah nomor antrian Pelawan terlewati, Pelawan
-menyampaikan hal tersebut kepada petugas dan
-menanyakan apakah persidangan masih berlangsung atau
-telah selesai;
-
-e\) Petugas kemudian membawa nomor antrian dan nomor
-perkara Pelawan ke Ruang Sidang Nomor 4 untuk
-melakukan konfirmasi;
-
-f\) Beberapa saat kemudian petugas kembali dan
-menyampaikan bahwa sedang dilakukan pencatatan
-identitas para saksi, serta meminta Pelawan menunggu
-panggilan berikutnya;
-
-g\) Pelawan menunggu di lorong depan pintu masuk Ruang
-Sidang Nomor 4 agar panggilan pengeras suara terdengar
-jelas;
-
-h\) Setelah menunggu, Pelawan melihat Terlawan keluar dari
-Ruang Sidang Nomor 4 bersama kuasa hukumnya dan dua
-orang saksi, dan Pelawan sempat berjabat tangan serta
-berinteraksi dengan saksi NURYANTI;
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 6–7](05-Duplik.md#halaman-6) (baris 121–145). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1019-L1055).
 
 `Halaman 24 dari 65 hal.`
 
@@ -1060,44 +344,7 @@ berinteraksi dengan saksi NURYANTI;
 
 <a id="halaman-25"></a>
 
-i\) Berdasarkan arahan petugas dan keadaan tersebut,
-Pelawan beranggapan persidangan masih akan berlanjut
-dan Pelawan tetap menunggu sesuai arahan;
-
-j\) Setelah menunggu cukup lama dan tidak memperoleh
-panggilan, Pelawan mencari kejelasan melalui Pos Bantuan
-Hukum (Posbakum) dan bagian Informasi/Pengaduan
-Pengadilan Agama Sumber;
-
-k\) Melalui bagian Informasi/Pengaduan tersebut, Pelawan
-memperoleh informasi bahwa perkara a quo telah diputus
-secara verstek pada tanggal 20 Juli 2026;
-
-22\. Bahwa dengan demikian, dalil Terlawan yang menyatakan
-Pelawan dengan sengaja tidak masuk ke persidangan adalah
-tidak benar dan merupakan tidak berdasar atas hukum dan tidak
-sesuai dengan fakta yang sebenarnya, karena Pelawan justru
-hadir dan menunggu sesuai arahan petugas Pengadilan Agama
-Sumber, sehingga dalil Terlawan tersebut haruslah ditolak untuk
-seluruhnya;
-
-F\. Akibat Hukum
-
-23\. Bahwa berdasarkan Pasal 125 HIR, syarat untuk menjatuhkan
-putusan verstek adalah Tergugat telah dipanggil secara resmi
-dan patut, tetapi tidak hadir;
-
-24\. Bahwa panggilan dianggap resmi dan patut apabila:
-
-a\) Ditujukan ke alamat yang benar (alamat faktual Tergugat);
-
-b\) Diterima oleh Tergugat sendiri atau orang yang berwenang
-di tempat tinggalnya;
-
-c\) Dilakukan sesuai dengan tenggang waktu yang cukup;
-
-25\. Bahwa dalam perkara a quo, panggilan tidak ditujukan ke alamat
-faktual Pelawan, melainkan ke alamat administrasi (KTP) yang
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 7–8](05-Duplik.md#halaman-7) (baris 147–173). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1063-L1100).
 
 `Halaman 25 dari 65 hal.`
 
@@ -1105,40 +352,7 @@ faktual Pelawan, melainkan ke alamat administrasi (KTP) yang
 
 <a id="halaman-26"></a>
 
-bukan tempat tinggal faktual Pelawan, dan dengan demikian
-panggilan dalam perkara a quo tidak memenuhi syarat resmi dan
-patut sebagaimana dimaksud dalam Pasal 125 HIR;
-
-26\. Bahwa oleh karena panggilan tidak resmi dan patut, maka
-Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli
-2026 cacat hukum dan harus dibatalkan, dan dengan
-dibatalkannya Putusan Verstek tersebut, perkara a quo harus
-diperiksa kembali secara kontradiktor dengan menghadirkan
-Pelawan untuk memberikan jawaban, mengajukan alat bukti, dan
-menggunakan hak-haknya sesuai ketentuan hukum acara yang
-berlaku;
-
-II\. DALAM POKOK PERKARA
-
-A\. Tanggapan Atas Replik Poin 4 (Relaas Sidang Pertama)
-
-1\. Bahwa Terlawan dalam Replik poin 4 mendalilkan bahwa
-Pelawan telah jelas-jelas mengetahui serta menerima relaas
-sebelum adanya jadwal sidang, akan tetapi Pelawan tidak hadir
-di persidangan, dan dalil Terlawan tersebut adalah tidak benar
-karena Pelawan tidak pernah menerima relaas secara pribadi,
-dan relaas sidang pertama baru diambil Pelawan di alamat orang
-tua Pelawan beberapa hari menjelang jadwal persidangan
-pertama, setelah itu Pelawan berada dalam kondisi kurang sehat
-sehingga tidak dapat menghadiri persidangan pertama;
-
-2\. Bahwa kondisi kurang sehat Pelawan pada saat itu adalah fakta
-yang benar dan bukan alasan yang dibuat-buat, dan justru
-Terlawan dengan dalilnya tersebut sengaja mengalihkan
-perhatian dari pokok permasalahan yang sebenarnya, padahal
-yang perlu diperhatikan dalam perkara ini adalah perihal alamat,
-yaitu bahwa relaas tidak pernah dikirimkan dan diterima secara
-resmi dan patut oleh Pelawan di alamat faktualnya, sehingga
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 8](05-Duplik.md#halaman-8) (baris 173–185). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1108-L1141).
 
 `Halaman 26 dari 65 hal.`
 
@@ -1146,42 +360,7 @@ resmi dan patut oleh Pelawan di alamat faktualnya, sehingga
 
 <a id="halaman-27"></a>
 
-dalil Terlawan yang menyatakan alasan Pelawan mengada-ada
-adalah dalil yang tidak berdasar dan haruslah ditolak;
-
-B\. Tanggapan Atas Replik Poin 5 (Relaas Sidang Kedua)
-
-3\. Bahwa Terlawan dalam Replik poin 5 mendalilkan bahwa
-Pelawan telah mengetahui akan adanya sidang berikutnya yaitu
-tanggal 20 Juli 2026, dan menurut Terlawan tidak ada alasan lagi
-bagi Pelawan untuk tidak menghadiri sidang berikutnya, namun
-dalil Terlawan tersebut adalah dalil yang keliru dan
-menyesatkan, karena mengetahui jadwal sidang melalui SIPP
-tidak sama dengan menerima panggilan resmi secara patut
-sebagaimana disyaratkan oleh hukum acara;
-
-4\. Bahwa justru dengan tidak diterimanya Relaas 2 secara pribadi
-oleh Pelawan, telah terbukti bahwa panggilan sidang kedua tidak
-dilakukan secara resmi dan patut, dan Terlawan tidak dapat
-menggunakan dalil mengetahui jadwal sidang untuk menutupi
-cacatnya panggilan tersebut, maka oleh karenanya dalil
-Terlawan dalam Replik poin 5 haruslah ditolak untuk seluruhnya;
-
-C\. Tanggapan Atas Replik Poin 6 (Kehadiran Di Persidangan)
-
-5\. Bahwa Terlawan dalam Replik poin 6 mendalilkan bahwa
-Pelawan sudah dipanggil secara patut oleh Pengadilan akan
-tetapi tidak hadir, dan dengan ketidakhadirannya Pelawan di
-persidangan maka secara hukum dianggap Pelawan tidak
-menggunakan haknya untuk membela diri, namun dalil Terlawan
-tersebut adalah dalil yang sangat keliru dan haruslah ditolak,
-karena faktanya Pelawan HADIR di Pengadilan Agama Sumber
-pada tanggal 20 Juli 2026 dan menunggu sesuai arahan
-petugas, sebagaimana telah Pelawan uraikan dalam bagian
-eksepsi di atas;
-
-6\. Bahwa dalil Terlawan yang menyatakan Pelawan tidak hadir
-adalah merupakan suatu kebohongan belaka, dan hanya untuk
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 8–9](05-Duplik.md#halaman-8) (baris 185–205). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1149-L1184).
 
 `Halaman 27 dari 65 hal.`
 
@@ -1189,42 +368,7 @@ adalah merupakan suatu kebohongan belaka, dan hanya untuk
 
 <a id="halaman-28"></a>
 
-mempertahankan putusan verstek yang secara nyata-nyata
-cacat hukum, maka oleh karenanya dalil Terlawan tersebut
-haruslah ditolak untuk seluruhnya atau setidak-tidaknya
-dinyatakan tidak dapat diterima;
-
-D\. Tanggapan Atas Replik Poin 7 (Pengakuan Dalil Gugatan)
-
-7\. Bahwa Terlawan dalam Replik poin 7 menyatakan tidak
-menanggapi poin 12 dan 13 Verzet karena telah diakui
-kebenarannya oleh Pelawan, dan Pelawan tidak keberatan atas
-sikap Terlawan tersebut, namun perlu Pelawan tegaskan bahwa
-pengakuan Pelawan terbatas pada hal-hal yang secara tegas
-diakui, bukan pada dalil-dalil lain yang tidak disebutkan;
-
-E\. Tanggapan Atas Replik Poin 8 (Posita Gugatan Angka 5)
-
-8\. Bahwa Terlawan dalam Replik poin 8 mendalilkan bahwa
-Pelawan tidak menguraikan dengan jelas atas bantahannya
-terhadap posita gugatan angka 5, dan dalil Terlawan tersebut
-adalah tidak benar karena Pelawan telah menguraikan
-bantahannya secara jelas dalam Verzet angka 14, dan lebih dari
-itu, dalil Terlawan yang menyatakan rumah tangga mulai kurang
-harmonis pada bulan Agustus 2019 adalah dalil yang tidak
-sesuai dengan fakta yang sebenarnya, karena pada periode
-tersebut rumah tangga Pelawan dan Terlawan masih berjalan
-harmonis dan tidak terjadi pertengkaran sebagaimana didalilkan
-Terlawan, sehingga dalil Terlawan tersebut haruslah ditolak;
-
-F\. Tanggapan Atas Replik Poin 9 (Posita Gugatan Angka 5 Huruf a)
-
-9\. Bahwa Terlawan dalam Replik poin 9 mendalilkan bahwa
-Pelawan jarang menafkahi Terlawan, dan jika memberi uang pun
-selalu bilang untuk anak serta pemberiannya jauh dari kebutuhan
-anak-anak, namun dalil Terlawan tersebut adalah tidak benar
-karena Pelawan tidak mengabaikan kewajiban memberikan
-nafkah dan memenuhi kebutuhan rumah tangga sebagaimana
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 9–10](05-Duplik.md#halaman-9) (baris 205–225). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1192-L1227).
 
 `Halaman 28 dari 65 hal.`
 
@@ -1232,40 +376,7 @@ nafkah dan memenuhi kebutuhan rumah tangga sebagaimana
 
 <a id="halaman-29"></a>
 
-didalilkan oleh Terlawan, sehingga dalil Terlawan tersebut
-haruslah ditolak;
-
-G\. Tanggapan Atas Replik Poin 10 (Posita Gugatan Angka 5 Huruf
-
-b\)
-
-10\. Bahwa Terlawan dalam Replik poin 10 mendalilkan bahwa
-Pelawan setiap bertengkar dengan Terlawan sering melontarkan
-kata-kata kasar, bahkan terkadang bersikap kasar terhadap
-Terlawan, dan Terlawan juga mendalilkan bahwa Pelawan
-secara tidak langsung telah mengakui sering adanya
-pertengkaran dalam rumah tangga, namun dalil Terlawan
-tersebut adalah dalil yang keliru dan menyesatkan, karena:
-
-a\) Bahwa dalil Terlawan yang menyatakan Pelawan sering
-sekali melontarkan kata-kata kasar dan "terkadang" bersikap
-kasar adalah dalil yang kabur dan tidak jelas (obscuur libel),
-karena tidak diuraikan secara spesifik mengenai waktu,
-tempat, bentuk perbuatan, maupun konteks terjadinya
-perbuatan yang didalilkan, sehingga dalil tersebut tidak dapat
-diuji kebenarannya;
-
-b\) Bahwa bantahan tegas Pelawan terhadap dalil Terlawan
-tidak dapat ditafsirkan sebagai pengakuan, karena bantahan
-tegas dan pengakuan adalah dua hal yang saling
-bertentangan secara hukum, dan justru dengan bantahan
-tersebut Pelawan telah menolak seluruh dalil Terlawan yang
-tidak berdasar;
-
-c\) Bahwa dalil Terlawan yang menyatakan fakta yang
-sebenarnya adalah dalil yang bersifat asumsi dan bukan
-fakta yang terbukti, karena Terlawan tidak menguraikan
-secara spesifik kapan, di mana, dan dalam konteks apa
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 10–11](05-Duplik.md#halaman-10) (baris 225–241). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1235-L1268).
 
 `Halaman 29 dari 65 hal.`
 
@@ -1273,44 +384,7 @@ secara spesifik kapan, di mana, dan dalam konteks apa
 
 <a id="halaman-30"></a>
 
-perbuatan yang didalilkan terjadi, sehingga dalil tersebut
-tidak dapat dijadikan dasar untuk menilai kebenaran;
-
-11\. Bahwa oleh karena seluruh dalil Terlawan dalam Replik poin 10
-tidak berdasar, maka dalil Terlawan tersebut haruslah ditolak
-untuk seluruhnya atau setidak-tidaknya dinyatakan tidak dapat
-diterima;
-
-H\. Tanggapan Atas Replik Poin 11 (Posita Gugatan Angka 5 Huruf
-
-c\)
-
-12\. Bahwa Terlawan dalam Replik poin 11 mendalilkan bahwa
-bantahan Pelawan terhadap posita gugatan angka 5 huruf (c)
-tidak menguraikan alasan-alasan, dan dalil Terlawan tersebut
-tidak benar karena Pelawan telah menguraikan bantahannya
-dalam Verzet angka 17, dan lebih dari itu, Pelawan tidak pernah
-mengabaikan kepentingan keluarga sebagaimana didalilkan
-Terlawan, sehingga dalil Terlawan tersebut haruslah ditolak;
-
-I\. Tanggapan Atas Replik Poin 12 (Posita Gugatan Angka 5 Huruf
-
-d\)
-
-13\. Bahwa Terlawan dalam Replik poin 12 mendalilkan bahwa
-bantahan Pelawan terhadap posita gugatan angka 5 huruf (d)
-tidak menguraikan alasan-alasan, dan dalil Terlawan tersebut
-tidak benar karena Pelawan telah menguraikan bantahannya
-dalam Verzet angka 18, dan lebih dari itu, dalil Terlawan yang
-menyatakan Pelawan sering sekali mengucapkan talak setiap
-kali bertengkar adalah dalil yang berlebihan dan tidak sesuai
-dengan fakta yang sebenarnya, karena selama kurun waktu
-yang didalilkan dalam gugatan, yaitu dari bulan Agustus 2019
-sampai dengan bulan Oktober 2023, Pelawan tidak pernah
-mengucapkan talak kepada Terlawan, sehingga dalil Terlawan
-tersebut haruslah ditolak;
-
-J\. Tanggapan Atas Replik Poin 13 (Posita Gugatan Angka 6)
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 11–12](05-Duplik.md#halaman-11) (baris 241–261). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1276-L1313).
 
 `Halaman 30 dari 65 hal.`
 
@@ -1318,40 +392,7 @@ J\. Tanggapan Atas Replik Poin 13 (Posita Gugatan Angka 6)
 
 <a id="halaman-31"></a>
 
-14\. Bahwa Terlawan dalam Replik poin 13 mendalilkan bahwa
-Pelawan secara tidak langsung telah membenarkan gugatan
-pada posita poin 6, dan dalil Terlawan tersebut adalah dalil yang
-menyesatkan dan merupakan pembalikan logika yang keliru,
-karena:
-
-a\) Bahwa yang dibantah oleh Pelawan dalam Verzet angka 19
-adalah dalil Terlawan yang menyatakan bahwa Terlawan
-pulang dan bertempat tinggal di rumah Orang Tuanya di
-Kabupaten Batang, bukan keberadaan pisah rumah itu
-sendiri, sehingga tidak benar apabila Terlawan menafsirkan
-bantahan tegas Pelawan sebagai pembenaran;
-
-b\) Bahwa Pelawan juga menemukan kontradiksi internal dalam
-gugatan Terlawan sendiri, di mana pada bagian identitas
-Penggugat, Terlawan mendalilkan tempat tinggalnya di Blok
-Pancuran, RT.01 RW.01, Desa Tuk, Kecamatan Kedawung,
-Kabupaten Cirebon, akan tetapi pada posita angka 6,
-Terlawan mendalilkan telah pulang dan bertempat tinggal di
-rumah orang tuanya di Blok Wonosari, Desa Wonosari,
-Kecamatan Bawang, Kabupaten Batang, sehingga terdapat
-kontradiksi yang nyata antara identitas Terlawan dengan dalil
-posita gugatannya sendiri, dan oleh karena itu dalil Terlawan
-mengenai tanggal dan tempat pisah rumah adalah dalil yang
-tidak dapat dipercaya dan haruslah dikesampingkan;
-
-c\) Bahwa selain itu, Terlawan sebelumnya pernah mengajukan
-gugatan cerai pada Pengadilan Agama Batang dengan
-Nomor Perkara 623/Pdt.G/2026/PA.Btg, akan tetapi
-kemudian dicabut, dan selanjutnya Terlawan mengajukan
-gugatan cerai pada Pengadilan Agama Sumber dalam
-perkara a quo, dan perpindahan forum tersebut justru
-menunjukkan bahwa Terlawan sendiri mengakui bahwa
-domisilinya berada di wilayah hukum Pengadilan Agama
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 12–13](05-Duplik.md#halaman-12) (baris 263–277). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1321-L1354).
 
 `Halaman 31 dari 65 hal.`
 
@@ -1359,41 +400,7 @@ domisilinya berada di wilayah hukum Pengadilan Agama
 
 <a id="halaman-32"></a>
 
-Sumber, bukan di wilayah hukum Pengadilan Agama
-Batang, sehingga dalil Terlawan yang menyatakan telah
-bertempat tinggal di Kabupaten Batang sejak bulan Oktober
-tahun 2023 adalah dalil yang tidak konsisten dan haruslah
-ditolak;
-
-15\. Bahwa dengan demikian, dalil Terlawan pada Replik poin 13
-yang menyatakan bahwa gugatan Terlawan telah memenuhi
-syarat kumulatif sebagaimana diatur dalam SEMA Nomor 3
-Tahun 2023 adalah dalil yang tidak berdasar dan tidak dapat
-dipertanggungjawabkan, karena syarat kumulatif tersebut hanya
-dapat dinilai setelah seluruh dalil posita gugatan dibuktikan
-secara sah dan meyakinkan, dan oleh karenanya dalil Terlawan
-tersebut haruslah ditolak untuk seluruhnya;
-
-K\. Tanggapan Atas Replik Poin 14 (Posita Gugatan Angka 7)
-
-16\. Bahwa Terlawan dalam Replik poin 14 mendalilkan bahwa
-Terlawan sepaham dengan Pelawan bahwa sudah ada upaya
-mendamaikan yang dilakukan keluarga akan tetapi tidak bisa
-tercapai, dan justru dalil sepaham tersebut merupakan
-pengakuan Terlawan bahwa upaya perdamaian memang pernah
-dilakukan, namun Pelawan menolak dengan tegas dalil Terlawan
-yang menyatakan upaya perdamaian tersebut tidak bisa
-tercapai, karena yang sebenarnya terjadi adalah Terlawan yang
-menolak upaya perdamaian tersebut, sedangkan Pelawan justru
-secara aktif mengupayakan perdamaian;
-
-17\. Bahwa adapun bentuk-bentuk upaya perdamaian yang telah
-Pelawan lakukan dan/atau yang telah terjadi adalah sebagai
-berikut:
-
-a\) Bahwa Pelawan pernah melakukan kunjungan ke rumah
-Orang Tua Terlawan dan ke rumah NURYANTI di Desa
-Wonosari, Kecamatan Bawang, Kabupaten Batang, dalam
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 13–14](05-Duplik.md#halaman-13) (baris 277–295). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1362-L1396).
 
 `Halaman 32 dari 65 hal.`
 
@@ -1401,40 +408,7 @@ Wonosari, Kecamatan Bawang, Kabupaten Batang, dalam
 
 <a id="halaman-33"></a>
 
-rangka upaya mempertahankan rumah tangga dan meminta
-bantuan keluarga Terlawan untuk mendamaikan Pelawan
-dengan Terlawan, dan pada saat kunjungan tersebut
-Terlawan mengetahui adanya kunjungan Pelawan tersebut;
-
-b\) Bahwa keluarga Terlawan belum pernah melakukan upaya
-mediasi yang sesungguhnya, dalam arti mempertemukan
-Pelawan dan Terlawan untuk duduk bersama dan
-bermusyawarah menyelesaikan permasalahan rumah
-tangga, melainkan hanya memberikan nasihat secara satu
-arah, yaitu pada suatu waktu menasihati Pelawan dan pada
-waktu lain menasihati Terlawan, sehingga tidak dapat
-dikatakan sebagai upaya perdamaian yang
-sungguh-sungguh;
-
-c\) Bahwa yang secara aktif mengupayakan perdamaian hanya
-NURYANTI binti Muhyidin, namun usaha NURYANTI sendiri
-tidak membuahkan hasil dalam menasihati Terlawan,
-sehingga justru menunjukkan bahwa Terlawan-lah yang
-menolak upaya perdamaian tersebut, bukan Pelawan;
-
-18\. Bahwa dengan demikian, dalil Terlawan dalam Replik poin 14
-yang menyatakan bahwa upaya perdamaian tidak bisa tercapai
-adalah tidak benar sepanjang menyangkut kesediaan Pelawan,
-dan justru dalil sepaham tersebut haruslah dibaca sebagai
-pengakuan Terlawan bahwa upaya perdamaian memang pernah
-dilakukan, namun Terlawan sendiri yang menolak untuk duduk
-bersama dan bermusyawarah, sehingga dengan demikian unsur
-tidak ada harapan untuk hidup rukun kembali sebagaimana
-disyaratkan dalam SEMA Nomor 3 Tahun 2023 tidak terpenuhi,
-dan oleh karenanya dalil Terlawan tersebut haruslah ditolak
-untuk seluruhnya;
-
-L\. Tanggapan Atas Replik Poin 15 (Posita Gugatan Angka 8)
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 14–15](05-Duplik.md#halaman-14) (baris 295–311). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1404-L1437).
 
 `Halaman 33 dari 65 hal.`
 
@@ -1442,42 +416,7 @@ L\. Tanggapan Atas Replik Poin 15 (Posita Gugatan Angka 8)
 
 <a id="halaman-34"></a>
 
-19\. Bahwa Terlawan dalam Replik poin 15 mendalilkan bahwa
-bantahan Pelawan terhadap posita gugatan angka 8 tidak
-menguraikan alasan-alasan, dan dalil Terlawan tersebut tidak
-benar karena Pelawan telah menguraikan bantahannya dalam
-Verzet angka 21, dan lebih dari itu, syarat kumulatif
-sebagaimana diatur dalam SEMA Nomor 3 Tahun 2023 tidak
-terpenuhi, karena perselisihan yang terjadi antara Pelawan dan
-Terlawan tidak bersifat terus menerus sebagaimana disyaratkan,
-melainkan hanya bersifat sporadis dan baru timbul sebagai
-akibat dari perkara-perkara lain yang terjadi antara Pelawan dan
-Terlawan pada tahun 2026, sehingga rentang waktu tersebut
-tidak cukup untuk menyimpulkan bahwa rumah tangga tidak
-dapat lagi dipertahankan, maka oleh karenanya dalil Terlawan
-tersebut haruslah ditolak;
-
-M\. Tanggapan Atas Replik Poin 16 (Posita Gugatan Angka 9)
-
-20\. Bahwa Terlawan dalam Replik poin 16 mendalilkan bahwa
-rumah tangga antara Pelawan dengan Terlawan sangat sulit
-untuk dipertahankan, dan dalil Terlawan tersebut adalah dalil
-yang bersifat kesimpulan hukum (conclusie van recht) yang tidak
-dapat berdiri sendiri, karena sepenuhnya bergantung pada
-dalil-dalil sebelumnya yang telah dibantah oleh Pelawan,
-sehingga dengan tidak terbuktinya dalil-dalil sebelumnya, maka
-dalil pada angka 9 ini juga harus dinyatakan tidak terbukti, dan
-oleh karenanya dalil Terlawan tersebut haruslah ditolak;
-
-III\. PETITUM
-
-Berdasarkan seluruh uraian di atas, Pelawan memohon kepada Majelis
-Hakim Pengadilan Agama Sumber yang memeriksa dan mengadili perkara
-ini, berkenan memutuskan sebagai berikut:
-
-**PRIMER:**
-
-1\. Menerima dan mengabulkan seluruh Duplik Pelawan;
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 15–16](05-Duplik.md#halaman-15) (baris 313–333). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1445-L1480).
 
 `Halaman 34 dari 65 hal.`
 
@@ -1485,32 +424,7 @@ ini, berkenan memutuskan sebagai berikut:
 
 <a id="halaman-35"></a>
 
-2\. Menerima dan mengabulkan Eksepsi Pelawan untuk seluruhnya;
-
-3\. Menyatakan panggilan (relaas) dalam perkara Nomor
-4135/Pdt.G/2026/PA.Sbr tidak resmi dan tidak patut;
-
-4\. Menyatakan Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20
-Juli 2026 cacat hukum dan tidak sah, serta membatalkannya;
-
-5\. Memerintahkan perkara a quo untuk diperiksa kembali secara
-kontradiktor;
-
-6\. Menerima perlawanan (Verzet) Pelawan untuk seluruhnya;
-
-7\. Menyatakan Pelawan adalah Pelawan yang benar dan beriktikad baik;
-
-8\. Menolak Gugatan Cerai Terlawan (semula Penggugat) untuk seluruhnya,
-atau setidak-tidaknya menyatakan Gugatan Terlawan tidak dapat diterima
-(niet ontvankelijk verklaard);
-
-9\. Menghukum Terlawan untuk membayar seluruh biaya perkara yang
-timbul dalam perkara ini;
-
-**SUBSIDAIR:**
-
-Apabila Majelis Hakim Pengadilan Agama Sumber berpendapat lain, mohon
-putusan yang seadil-adilnya (ex aequo et bono);
+> **Rujukan dokumentasi — Kutipan Duplik:** [05-Duplik.md, hal. 16](05-Duplik.md#halaman-16) (baris 335–353). Substansi sama; [kutipan lengkap dalam arsip](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md#L1488-L1513).
 
 Bahwa selanjutnya untuk membuktikan dalil-dalil gugatan cerai
 tersebut, Terlawan/Penggugat asal di persidangan menyatakan telah

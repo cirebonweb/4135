@@ -1,0 +1,37 @@
+# Klarifikasi Fakta
+
+**Status:** register kerja — belum merupakan hasil audit hukum. Keterangan pengguna harus dipisahkan dari dalil, alat bukti, fakta yang dinilai hakim, dan interpretasi AI. Keterangan tambahan tidak otomatis menjadi fakta persidangan yang terbukti. Jangan mengisi jawaban dari asumsi.
+
+## Register klarifikasi
+
+| ID | Topik | Rujukan | Status |
+|---|---|---|---|
+| KF-001 | Tanggal surat gugatan dan pendaftaran (18/22/12 Juni 2026) | [Gugatan](01-Gugatan.md#halaman-1), [Verstek](02-Putusan-Verstek.md#halaman-2), [Replik](04-Replik.md#pokok-replik) | Belum diklarifikasi |
+| KF-002 | Variasi tanggal, jam, dan kode bukti | [Catatan integritas indeks putusan](Indeks-Putusan-Verzet.md) | Perlu pemeriksaan sumber apabila relevan |
+| KF-003 | Perbedaan penulisan nama dalam kutipan amar Verstek | [Amar Verstek](02-Putusan-Verstek.md#mengadili), [kutipan dalam Putusan Verzet](08-Putusan-Verzet.md#kutipan-amar-verstek) | Belum diverifikasi terhadap PDF |
+
+## Format entri
+
+Gunakan ID KF-NNN yang tetap. Catat pertanyaan spesifik, dokumen/halaman rujukan, jawaban pengguna (tanggal dan sumber), bukti pendukung, status verifikasi, kaitan AUD/ARG. Status: belum diklarifikasi / telah dijawab / perlu bukti / terverifikasi / tidak relevan. Jangan memulai tanya jawab substantif sebelum perapihan dinyatakan cukup.
+
+<a id="catatan-lama-verstek"></a>
+
+## Catatan lama dari Putusan Verstek
+
+Salinan catatan tambahan yang sebelumnya berada setelah footer halaman 12. Bukan teks resmi putusan; asal-usul dan kebenaran setiap catatan belum diverifikasi pada tahap perapihan. Instruksi lama untuk menggunakan Putusan Verstek saja sebagai sumber gugatan tidak berlaku dalam alur baru. [Sumber arsip catatan lengkap](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L267-L281).
+
+**Inisial:**
+- Beti = BATROTIN BINTI MUHYIDIN atau Terlawan atau Penggugat asal;
+- Samsul = kuasa hukum Beti;
+- Saya = MACHMUD BIN MAMNUN atau Tergugat (digugat cerai oleh Beti) atau Pelawan (Verzet);
+- Mba Nur = Nuryanti Binti Muhyidin atau kakak Beti atau Saksi-1;
+- Akla = Tabahul Akla bin Muhyidin atau adik ke-2 Beti atau Saksi-2.
+
+**Catatan :**
+- Dalil Gugatan pakai Putusan Verstek saja, karena isinya sama persis termasuk petitum dari Halaman 1 s.d. 4;
+- Penulisan Blok wonosari RT.08 RW.04 Desa wonosari tidak lengkap, seharusnya ada Kecamatan Bawang, Kabupaten Batang;
+- Penulisan Muhyinin salah, yang benar Muhyidin;
+- Penulisan Posita Gugatan Angka 2 Desa Tengahtani salah, yang benar adalah Desa Dawuan;
+- Penulisan Kecamatan Tengahtani atau Tengah Tani adalah sama;
+- P-1 (Fotokopi Surat Keterangan Domisili) dan P-2 (Fotokopi Kutipan Akta Nikah) hanya dibubuhi meterai tempel, tanpa disertai cap nazegelen (legalisasi) dari Kantor Pos;
+- Dasar hukum gugatan : pasal 19 huruf (f) Peraturan Pemerintah Nomor 9 Tahun 1975, SEMA Nomor 3 tahun 2023;

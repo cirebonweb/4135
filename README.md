@@ -1,28 +1,44 @@
 # 4135
 
-Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr. Repository ini berisi transkripsi Markdown untuk navigasi, analisis, dan audit; PDF sumber tetap menjadi dokumen otoritatif.
+Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit terfokus. **Tahap aktif: perapihan dokumentasi; belum memulai audit substantif atau penyusunan Memori Banding.** Pengguna menentukan kapan dokumentasi dianggap cukup.
 
 ## Dokumen perkara
 
-| No. | Dokumen |
-|---:|---|
-| 1 | [Gugatan](01-Gugatan.md) |
-| 2 | [Putusan Verstek](02-Putusan-Verstek.md) |
-| 3 | [Verzet](03-Verzet.md) |
-| 4 | [Replik](04-Replik.md) |
-| 5 | [Duplik](05-Duplik.md) |
-| 6 | [Pembuktian](06-Pembuktian.md) |
-| 7 | [Kesimpulan](07-Kesimpulan.md) |
-| 8 | [Putusan Verzet](08-Putusan-Verzet.md) |
+| No. | Dokumen | Fungsi |
+|---:|---|---|
+| 1 | [01-Gugatan.md](01-Gugatan.md) | Gugatan sumber |
+| 2 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | Putusan awal (versi rujukan) |
+| 3 | [03-Verzet.md](03-Verzet.md) | Dalil perlawanan |
+| 4 | [04-Replik.md](04-Replik.md) | Tanggapan |
+| 5 | [05-Duplik.md](05-Duplik.md) | Bantahan lanjutan |
+| 6 | [06-Pembuktian.md](06-Pembuktian.md) | Alat bukti |
+| 7 | [07-Kesimpulan.md](07-Kesimpulan.md) | Kesimpulan Pelawan |
+| 8 | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | Pusat audit (versi rujukan) |
 
-## Navigasi dan dokumen pendukung
+## Navigasi dan informasi pendukung
 
-- [Indeks Putusan Verzet](Indeks-Putusan-Verzet.md): struktur, isu, 65 anchor halaman, rentang baris, dan pemetaan PV ↔ PL/T.
-- [Info-Sidang.md](Info-Sidang.md): kronologi dan informasi tenggat banding yang sebelumnya juga tercantum dalam ringkasan putusan.
-- [File-Bukti.md](File-Bukti.md): dokumen bukti pendukung.
+- [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
+- [Indeks-Duplikasi.md](Indeks-Duplikasi.md): pemetaan kutipan ekuivalen, lokasi sumber dan arsip.
+- [Info-Sidang.md](Info-Sidang.md): kronologi dan tenggat banding; keterangan tambahan harus diperiksa statusnya.
+- [File-Bukti.md](File-Bukti.md): bukti pendukung.
+- [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md): register pertanyaan dan jawaban pengguna; bukan otomatis fakta persidangan yang terbukti.
 
-## Cara membaca untuk manusia dan AI
+## Alur kerja dan sumber utama per tahap
 
-Untuk Putusan Verzet, mulai dari indeks, pilih topik atau bukti, lalu ambil rentang baris yang relevan pada `08-Putusan-Verzet.md`. Gunakan `#halaman-N` untuk merujuk halaman PDF dan anchor semantik untuk paragraf atau bagian. Tautan anchor membantu navigasi, tetapi akses parsial AI bergantung pada kemampuan alat pembacaan.
+| Tahap | Titik awal |
+|---|---|
+| Perapihan | README, indeks, dokumen sumber |
+| Audit | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) |
+| Klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
+| Seleksi dan validasi | [Kerangka-Memori-Banding.md](Kerangka-Memori-Banding.md) |
+| Naskah akhir | Kerangka yang telah divalidasi; `Memori-Banding.md` baru dibuat setelah persetujuan |
 
-Kutip sumber dokumen dan halaman; bedakan antara dalil para pihak, kutipan yang dicatat dalam putusan, pertimbangan hakim, dan amar. Pertahankan typo, penomoran asli (termasuk penomoran literal seperti `1\.`), serta ketidakkonsistenan. Jangan mengganti kutipan putusan dengan dokumen asal karena keduanya dapat berbeda. Periksa PDF asli bila terdapat keraguan. Jika transkripsi berubah, perbarui indeks rentang baris secara bersamaan.
+## Aturan fokus AI
+
+Mulai dari dokumen utama sesuai tahap. Baca indeks untuk memilih isu, gunakan anchor dan rentang baris, kemudian buka dokumen pembanding hanya bila relevan. Jangan mengulang pembacaan dalil yang telah dirujuk atau memperlakukannya sebagai bukti tambahan. Kutipan ekuivalen dalam Putusan Verstek dan Putusan Verzet disajikan melalui rujukan; perbedaan material, keterangan unik, bukti, pertimbangan hakim dan amar tetap dipertahankan. Bedakan dalil, bukti, fakta yang dinilai hakim, keterangan pengguna, pertimbangan, dan interpretasi AI. Jangan otomatis menganggap salah satu pihak atau hakim benar. Jika informasi ambigu berpengaruh pada analisis, catat KF dan ajukan klarifikasi pada tahap yang sesuai. Jangan mengasumsikan jawaban.
+
+Setiap temuan diberi AUD tetap dan rujukan dokumen/halaman; argumentasi terpilih diberi ARG dalam kerangka. Simpan temuan yang tidak terpilih di audit, bukan di naskah. Validasi dasar hukum dan yurisprudensi sebelum menetapkan prioritas. Jangan memulai audit atau penyusunan sebelum tahap perapihan dinyatakan cukup.
+
+## Integritas dan arsip
+
+Versi aktif 02 dan 08 adalah versi kerja audit, bukan transkripsi verbatim. [Arsip lengkap pra-deduplikasi](https://github.com/cirebonweb/4135/tree/arsip-transkripsi-lengkap) pada [commit tetap `0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5`](https://github.com/cirebonweb/4135/commit/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5) mempertahankan teks lama. PDF asli tetap sumber otoritatif untuk verifikasi hukum bila tersedia; tidak diperlukan untuk pembacaan rutin. Anchor halaman dan penomoran asli dipertahankan; bila teks berubah, perbarui indeks rentang baris dan identitas blob bersamaan. Jangan melakukan koreksi diam-diam terhadap typo/perbedaan material.

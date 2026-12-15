@@ -30,6 +30,8 @@ Bahwa Pelawan telah menerima dan mempelajari Replik Terlawan tertanggal 07 Oktob
 
 <a id="halaman-2"></a>
 
+<a id="dalam-eksepsi"></a>
+
 ## **I. DALAM EKSEPSI TENTANG ALAMAT FAKTUAL PELAWAN PADA SAAT PERKARA DIDAFTARKAN**
 
 ### **A. Fakta Alamat Pelawan**
@@ -53,6 +55,8 @@ Bahwa Pelawan telah menerima dan mempelajari Replik Terlawan tertanggal 07 Oktob
 6\. Bahwa pengetahuan Terlawan atas alamat faktual Pelawan juga terbukti dari adanya komunikasi antara Terlawan dengan Pelawan di wilayah Desa Dawuan, Kecamatan Tengahtani, sehingga tidak ada alasan sedikitpun bagi Terlawan untuk berdalih tidak mengetahui alamat faktual Pelawan;
 
 7\. Bahwa dengan demikian, dalil Terlawan dalam Replik poin 3 yang menyatakan bahwa alamat Pelawan adalah Blok Curug dan relaas telah sampai kepada orang yang tepat adalah merupakan suatu kebohongan belaka, dan hanya untuk mempersulit Pelawan untuk mendapatkan hak dan keadilan, maka oleh karenanya dalil Terlawan tersebut haruslah ditolak untuk seluruhnya atau setidak-tidaknya dinyatakan tidak dapat diterima;
+
+<a id="relaas"></a>
 
 ### **B. Relaas Dikirim Ke Alamat Yang Salah**
 
@@ -169,6 +173,8 @@ c\) Dilakukan sesuai dengan tenggang waktu yang cukup;
 25\. Bahwa dalam perkara a quo, panggilan tidak ditujukan ke alamat faktual Pelawan, melainkan ke alamat administrasi (KTP) yang bukan tempat tinggal faktual Pelawan, dan dengan demikian panggilan dalam perkara a quo tidak memenuhi syarat resmi dan patut sebagaimana dimaksud dalam Pasal 125 HIR;
 
 26\. Bahwa oleh karena panggilan tidak resmi dan patut, maka Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 cacat hukum dan harus dibatalkan, dan dengan dibatalkannya Putusan Verstek tersebut, perkara a quo harus diperiksa kembali secara kontradiktor dengan menghadirkan Pelawan untuk memberikan jawaban, mengajukan alat bukti, dan menggunakan hak-haknya sesuai ketentuan hukum acara yang berlaku;
+
+<a id="dalam-pokok-perkara"></a>
 
 ## **II. DALAM POKOK PERKARA**
 
@@ -309,6 +315,8 @@ disyaratkan dalam SEMA Nomor 3 Tahun 2023 tidak terpenuhi, dan oleh karenanya da
 ### **M. Tanggapan Atas Replik Poin 16 (Posita Gugatan Angka 9)**
 
 20\. Bahwa Terlawan dalam Replik poin 16 mendalilkan bahwa rumah tangga antara Pelawan dengan Terlawan sangat sulit untuk dipertahankan, dan dalil Terlawan tersebut adalah dalil yang bersifat kesimpulan hukum (conclusie van recht) yang tidak dapat berdiri sendiri, karena sepenuhnya bergantung pada dalil-dalil sebelumnya yang telah dibantah oleh Pelawan, sehingga dengan tidak terbuktinya dalil-dalil sebelumnya, maka dalil pada angka 9 ini juga harus dinyatakan tidak terbukti, dan oleh karenanya dalil Terlawan tersebut haruslah ditolak;
+
+<a id="petitum"></a>
 
 ## **III. PETITUM**
 

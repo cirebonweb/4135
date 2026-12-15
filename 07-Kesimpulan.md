@@ -24,6 +24,8 @@ Melawan
 
 Dengan ini Pelawan menyampaikan kesimpulan berdasarkan seluruh fakta persidangan dan alat bukti PV-1 sampai dengan PV-37, sebagai berikut :
 
+<a id="pendahuluan"></a>
+
 ## **I. PENDAHULUAN**
 
 1\. Bahwa Pelawan adalah prinsipal mandiri tanpa Advokat yang telah mengikuti seluruh tahapan persidangan Verzet secara aktif dan beriktikad baik, serta mengajukan 37 (tiga puluh tujuh) alat bukti surat dan elektronik (PV-1 s.d. PV-37) yang telah diperiksa dalam persidangan;
@@ -39,6 +41,8 @@ Dengan ini Pelawan menyampaikan kesimpulan berdasarkan seluruh fakta persidangan
 dari Pelawan tidak serta-merta menggugurkan nilai pembuktian PV-1 s.d. PV-37, melainkan nilai pembuktiannya diuji bersama alat bukti lain yang telah diajukan. Terlebih lagi, berdasarkan Pasal 163 HIR *jo.* Pasal 22 ayat (2) PP Nomor 9 Tahun 1975, kewajiban utama menghadirkan saksi untuk membuktikan alasan perceraian berada pada Terlawan selaku Penggugat asal, bukan dibebankan kepada Pelawan;
 
 3\. Bahwa Pelawan tetap pada seluruh dalil-dalil Pelawan sebagaimana termuat dalam Verzet dan Duplik, yang berlaku pula dalam Kesimpulan ini. Kesimpulan ini disusun agar Pelawan memperoleh hak untuk didengar secara seimbang (*audi et alteram partem*), dengan kesadaran penuh bahwa penilaian pembuktian merupakan kewenangan Majelis Hakim;
+
+<a id="cacat-formil"></a>
 
 ## **II. CACAT FORMIL : RELAAS TIDAK MEMENUHI UNSUR PATUT**
 
@@ -72,6 +76,8 @@ kependudukan, dan tidak menghapus fakta hukum bahwa sejak tahun 2015 Pelawan men
 
 Nomor 1 Tahun 2023, Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr cacat formil dan haruslah dibatalkan;
 
+<a id="cacat-materiil"></a>
+
 ## **III. CACAT MATERIIL : BENTURAN ALAT BUKTI DAN KUALIFIKASI PASAL**
 
 ### **A. Penerapan Dasar Hukum dan Kewajiban Pertimbangan yang Utuh**
@@ -94,6 +100,8 @@ Nomor 400.10.2.2/286/SKDS/Des-2026 tanggal 18 Juni 2026 dari Kuwu Tuk) justru me
 
 14\. Bahwa secara logika hukum, Terlawan tidak mungkin menetap di Kabupaten Batang hingga akhir tahun 2025 sekaligus berdomisili di Kabupaten Cirebon sejak tahun 2024. Majelis Hakim dalam Putusan Verstek halaman 9 telah menilai bukti surat P-1 memiliki kekuatan pembuktian yang sempurna dan mengikat. Konsekuensinya : **apabila bukti surat P-1 dianggap benar**, maka keterangan kedua saksi di bawah sumpah mengenai keberadaan Terlawan di Batang selama dua tahun lebih sejak Oktober 2023 adalah tidak benar; sebaliknya, **apabila keterangan kedua saksi dianggap benar**, maka bukti surat P-1 tidak mencerminkan fakta sebenarnya. Merujuk pada Pasal 172 HIR *jo.* Pasal 1908 KUH Perdata mengenai penilaian persesuaian antar-alat bukti, kontradiksi antara bukti surat P-1 dan keterangan kedua saksi Terlawan mengakibatkan dalil alasan perceraian Pasal 19 huruf (b) PP Nomor 9 Tahun 1975 *jo.* Pasal 116 huruf (b) KHI tidak terbukti secara sah dan meyakinkan, sehingga gugatan Terlawan haruslah ditolak;
 
+<a id="saksi-terlawan"></a>
+
 ## **IV. KUALITAS SAKSI TERLAWAN TIDAK MEMENUHI SYARAT MATERIIL**
 
 15\. Bahwa meskipun Pasal 76 ayat (1) UU Nomor 7 Tahun 1989 *jo.* Pasal 22 ayat (2) PP Nomor 9 Tahun 1975 *jo.* Pasal 134 KHI mengharuskan didengarnya keluarga atau orang dekat dalam perkara perceraian karena perselisihan, keterangan mereka tetap wajib diuji secara materiil. Berdasarkan Pasal 171 ayat (1) dan ayat (2) HIR *jo.* Pasal 1907 KUH Perdata, saksi wajib menerangkan apa yang ia lihat, dengar, dan alami sendiri beserta alasan pengetahuannya (*ratio sciendi*). Faktanya, kedua saksi Terlawan berdomisili di Kabupaten Batang, sedangkan Pelawan dan Terlawan berdomisili di Kabupaten Cirebon. Karena terpisah jarak lintas provinsi, kedua saksi tidak memiliki akses pengetahuan langsung atas kehidupan rumah tangga di Cirebon sejak Agustus 2019. Keterangan kedua saksi yang identik tersebut semata-mata bersumber dari cerita sepihak
@@ -113,6 +121,8 @@ Terlawan (*testimonium de auditu*) dan merupakan kesimpulan belaka (*ratio concl
 - Kesaksian bahwa Pelawan tidak pernah lagi datang menemui Terlawan terbantahkan oleh PV-33 s.d. PV-37, yang membuktikan Pelawan datang bersilaturahmi ke Batang pada 5–6 Mei 2026 serta menjalin komunikasi hangat dengan Saksi Nuryanti sendiri dan keluarganya hingga 7 Mei 2026;
 
 Oleh karena itu, berdasarkan Pasal 172 HIR *jo.* Pasal 1908 KUH Perdata, keterangan kedua saksi tersebut tidak memiliki nilai pembuktian dan haruslah dikesampingkan;
+
+<a id="bantahan-pokok-perkara"></a>
 
 ## **V. BANTAHAN POKOK PERKARA**
 
@@ -141,6 +151,8 @@ Oleh karena itu, berdasarkan Pasal 172 HIR *jo.* Pasal 1908 KUH Perdata, keteran
 perselisihan terus-menerus sebagaimana disyaratkan SEMA Nomor 3 Tahun 2023;
 
 - Bahwa sebaliknya, PV-33 s.d. PV-37 justru membuktikan iktikad baik Pelawan yang secara aktif bersilaturahmi ke Batang pada 5–6 Mei 2026, serta berkomunikasi santun dengan Terlawan dan keluarganya pada 5–7 Mei 2026, yang mendapat sambutan hangat dari keluarga Terlawan. Fakta ini membuktikan bahwa hubungan kekeluargaan masih terjaga baik dan upaya damai masih mungkin dilakukan, sehingga unsur “tidak ada harapan rukun” sebagaimana disyaratkan Pasal 19 huruf (f) PP No. 9 Tahun 1975 *jo.* Pasal 116 huruf (f) KHI *jo.* SEMA Nomor 3 Tahun 2023 Rumusan Hukum Kamar Agama Angka 1 tentang Hukum Perkawinan tidak terpenuhi;
+
+<a id="kesimpulan-permohonan"></a>
 
 ## **VI. KESIMPULAN DAN PERMOHONAN**
 

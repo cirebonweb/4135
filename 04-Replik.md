@@ -20,6 +20,8 @@ Yang bertanda tangan di bawah ini Kami,
 
 SAMSUL KOMAR, S.H., adalah Advokat Pada Kantor Advokat “ B.N.S. & PARTNER’S”, yang beralamat kantor di Perum BUKEPIN II Blok C 3, No. 16, Kepongpongan, Talun - Cirebon 45171, yang dalam hal ini bertindak untuk dan atas nama Klien Kami BATROTIN binti MUHYIDIN, NIK : 3325054111850001, Tempat/Tgl.Lahir : Batang, 01 – 11 - 1985, Jenis Kelamin Perempuan, Agama Islam, Pendidikan Terakhir SD, Pekerjaan Mengurus rumah tangga, Tempat tinggal di Blok Pancuran, RT.01 RW.01, Desa Tuk, Kecamatan Kedawung, Kabupaten Cirebon, dalam hal ini menggunakan domisili elektronik dengan alamat email <u>batrotin10@gmail.com</u>, Bersamaan dengan ini perkenankanlah Terlawan yang dahulu kedudukannya sebagai Penggugat untuk mengajukan Replik atas Verzet tertanggal 20 Juli dari Pelawan yang dahulu kedudukannya sebagai Tergugat, adalah sebagai berikut :
 
+<a id="pokok-replik"></a>
+
 1\. Bahwa Terlawan/Penggugat Menolak seluruh dalil-dalil Verzet dari Pelawan, kecuali atas hal-hal yang secara tegas dan bulat diakui kebenarannya oleh Terlawan/Penggugat dan tetap berpegang teguh pada gugatan yang telah diajukan Terlawan/Penggugat tertanggal 12 Juni 2026, serta Putusan Verstek
 
 `Halaman 1 dari 9 hal.`
@@ -113,6 +115,8 @@ tersebut menurut Terlawan/Penggugat, Pelawan/Tergugat secara tidak langsung tela
 tujuan perkawinan antara Pelawan/Tergugat dan Terlawan/Penggugat masih dapat diupayakan untuk diwujudkan, dan tanggapan Terlawan/Penggugat atas poin 22 Pelawan/Tergugat, menurut Terlawan/Penggugat, rumah tangga antara Pelawan/Tergugat dengan Terlawan/Penggugat sangat sulit untuk dipertahankan mengingat dahulu Terlawan/Penggugat sudah beberapa kali memberikan kesempatan kepada Pelawan/Tergugat untuk berubah, akan tetapi nasihat Terlawan/Penggugat selalu diabaikan oleh Pelawan/Tergugat dan rumah tangga antara Pelawan/Tergugat dengan Terlawan/Penggugat yang ada selalu berselisih, sedangkan tujuan Perkawinan adalah untuk membina keluarga yang bahagia, Sakinah, Mawaddah Warahmah, Berdasarkan Ketuhanan Yang Maha Esa, yang dalam hal ini tidak terwujud, jadi tidak ada harapan lagi bagi Terlawan/Penggugat untuk rukun kembali dengan Pelawan/Tergugat, dan jika rumah tangga antara Pelawan/Tergugat dengan Terlawan/Penggugat dipertahankan, yang ada hanya akan menimbulkan kemudaratan bagi kedua belah Pihak.
 
 Berdasarkan hal-hal tersebut di atas, maka Terlawan/Penggugat Memohon Kepada yang Mulia Majelis Hakim yang memeriksa dan mengadili dalam perkara A quo ini kiranya berkenan menjatuhkan putusan, dengan amar putusan sebagai berikut :
+
+<a id="petitum"></a>
 
 1\. Menerima Replik dari Terlawan/Penggugat untuk seluruhnya;
 

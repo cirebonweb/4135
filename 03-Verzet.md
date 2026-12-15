@@ -34,6 +34,8 @@ Dengan ini Pelawan mengajukan Perlawanan (Verzet) terhadap Putusan Verstek Penga
 
 Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 
+<a id="kedudukan-hukum"></a>
+
 ## **I. KEDUDUKAN HUKUM DAN TENGGANG WAKTU PERLAWANAN (VERZET)**
 
 1\. Bahwa dalam perkara Nomor 4135/Pdt.G/2026/PA.Sbr telah dijatuhkan Putusan Verstek oleh Pengadilan Agama Sumber pada tanggal 20 Juli 2026;
@@ -43,6 +45,8 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 3\. Bahwa Perlawanan (Verzet) ini diajukan masih dalam tenggang waktu sebagaimana ditentukan oleh ketentuan hukum yang berlaku;
 
 4\. Bahwa oleh karena itu, Perlawanan (Verzet) ini telah memenuhi syarat formil untuk diperiksa dan diputus oleh Majelis Hakim;
+
+<a id="alasan-verzet"></a>
 
 ## **II. ALASAN DIAJUKANNYA PERLAWANAN (VERZET)**
 
@@ -77,6 +81,8 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 ---
 
 <a id="halaman-4"></a>
+
+<a id="jawaban-gugatan"></a>
 
 ## **III. JAWABAN ATAS DALIL GUGATAN TERLAWAN**
 
@@ -173,6 +179,8 @@ Adapun alasan-alasan Perlawanan (Verzet) ini adalah sebagai berikut:
 - Bahwa Pelawan membantah dengan tegas dalil Terlawan pada Posita Gugatan angka 8, karena tujuan perkawinan antara Pelawan dan Terlawan masih dapat diupayakan untuk diwujudkan, sehingga dalil Terlawan yang menyatakan tujuan perkawinan tidak terwujud adalah tidak benar;
 
 Berdasarkan seluruh alasan Perlawanan (Verzet) dan bantahan terhadap dalil-dalil gugatan sebagaimana telah diuraikan di atas, Pelawan memohon kepada Ketua Pengadilan Agama Sumber cq. Majelis Hakim yang memeriksa dan mengadili perkara ini agar berkenan menjatuhkan putusan sebagai berikut:
+
+<a id="petitum"></a>
 
 ## **PETITUM**
 

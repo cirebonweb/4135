@@ -12,6 +12,8 @@ Pada Pengadilan Agama Sumber
 
 di Sumber
 
+<a id="daftar-alat-bukti"></a>
+
 ## Daftar Alat Bukti
 
 - [A. Pembuktian Ikatan Perkawinan (Posita Angka 1)](#halaman-4) — 4
@@ -108,6 +110,8 @@ Untuk membuktikan dalil Terlawan pada Posita Gugatan Angka 1 mengenai adanya ika
 
 <a id="halaman-5"></a>
 
+<a id="pv-1"></a>
+
 ### **PV-1 Duplikat Kutipan Akta Nikah**
 
 Lembar 1 dari 1 lembar
@@ -148,6 +152,8 @@ Bukti-bukti ini juga menegaskan bahwa Pelawan tidak bertempat tinggal di alamat 
 
 <a id="halaman-8"></a>
 
+<a id="pv-2"></a>
+
 ### **PV-2 Surat Keterangan Domisili Desa Dawuan**
 
 Lembar 1 dari 1 lembar
@@ -159,6 +165,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-9"></a>
+
+<a id="pv-3"></a>
 
 ### **PV-3 Tagihan Rekening PLN Juli 2015**
 
@@ -172,6 +180,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-10"></a>
 
+<a id="pv-4"></a>
+
 ### **PV-4 Tagihan Rekening PLN Mei 2026**
 
 Lembar 1 dari 1 lembar
@@ -183,6 +193,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-11"></a>
+
+<a id="pv-5"></a>
 
 ### **PV-5 PLN Mobile Cek Padam Sekitar Saya**
 
@@ -240,6 +252,8 @@ Berdasarkan hasil pelacakan Pos Indonesia dengan status DITERIMA ORANG SERUMAH, 
 
 <a id="halaman-15"></a>
 
+<a id="pv-6"></a>
+
 ### **PV-6 Amplop Relaas 1 (satu) Panggilan Sidang Pertama**
 
 Lembar 1 dari 1 lembar
@@ -251,6 +265,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-16"></a>
+
+<a id="pv-7"></a>
 
 ### **PV-7 Pelacakan Pos Indonesia Relaas 1 (satu)**
 
@@ -276,6 +292,8 @@ Lembar 2 dari 2 lembar
 
 <a id="halaman-18"></a>
 
+<a id="pv-8"></a>
+
 ### **PV-8 WhatsApp Relaas 1 (satu)**
 
 Lembar 1 dari 1 lembar
@@ -288,6 +306,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-19"></a>
 
+<a id="pv-9"></a>
+
 ### **PV-9 Amplop Relaas 2 (dua) Panggilan Sidang Kedua**
 
 Lembar 1 dari 1 lembar
@@ -299,6 +319,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-20"></a>
+
+<a id="pv-10"></a>
 
 ### **PV-10 Pelacakan Pos Indonesia Relaas 2 (dua)**
 
@@ -324,6 +346,8 @@ Lembar 2 dari 2 lembar
 
 <a id="halaman-22"></a>
 
+<a id="pv-11"></a>
+
 ### **PV-11 WhatsApp Relaas 2 (dua)**
 
 Lembar 1 dari 1 lembar
@@ -336,6 +360,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-23"></a>
 
+<a id="pv-12"></a>
+
 ### **PV-12 Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan**
 
 Lembar 1 dari 1 lembar
@@ -347,6 +373,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-24"></a>
+
+<a id="pv-13"></a>
 
 ### **PV-13 Pelacakan Pos Indonesia Relaas 3 (tiga)**
 
@@ -371,6 +399,8 @@ Lembar 2 dari 2 lembar
 ---
 
 <a id="halaman-26"></a>
+
+<a id="pv-14"></a>
 
 ### **PV-14 WhatsApp Relaas 3 (tiga)**
 
@@ -441,6 +471,8 @@ Selain itu, bukti Rincian Pesanan Shopee pada PV-20 sampai dengan PV-25 membukti
 
 <a id="halaman-31"></a>
 
+<a id="pv-15"></a>
+
 ### **PV-15 CC eBilling Mandiri Hypermart Periode Agustus 2020**
 
 Lembar 1 dari 3 lembar
@@ -476,6 +508,8 @@ Lembar 3 dari 3 lembar
 ---
 
 <a id="halaman-34"></a>
+
+<a id="pv-16"></a>
 
 ### **PV-16 CC eBilling Mandiri Hypermart Periode Juni 2021**
 
@@ -513,6 +547,8 @@ Lembar 3 dari 3 lembar
 
 <a id="halaman-37"></a>
 
+<a id="pv-17"></a>
+
 ### **PV-17 CC eBilling Mandiri Platinum Periode Maret 2022**
 
 Lembar 1 dari 3 lembar
@@ -548,6 +584,8 @@ Lembar 3 dari 3 lembar
 ---
 
 <a id="halaman-40"></a>
+
+<a id="pv-18"></a>
 
 ### **PV-18 CC eBilling Mandiri Platinum Periode Oktober 2023**
 
@@ -585,6 +623,8 @@ Lembar 3 dari 3 lembar
 
 <a id="halaman-43"></a>
 
+<a id="pv-19"></a>
+
 ### **PV-19 CC eBilling Mandiri Platinum Periode Agustus 2024**
 
 Lembar 1 dari 3 lembar
@@ -621,6 +661,8 @@ Lembar 3 dari 3 lembar
 
 <a id="halaman-46"></a>
 
+<a id="pv-20"></a>
+
 ### **PV-20 Shopee 26-03-2020 Belanja Susu**
 
 Lembar 1 dari 1 lembar
@@ -632,6 +674,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-47"></a>
+
+<a id="pv-21"></a>
 
 ### **PV-21 Shopee 07-05-2023 Belanja Popok**
 
@@ -645,6 +689,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-48"></a>
 
+<a id="pv-22"></a>
+
 ### **PV-22 Shopee 20-05-2023 Belanja Susu**
 
 Lembar 1 dari 1 lembar
@@ -656,6 +702,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-49"></a>
+
+<a id="pv-23"></a>
 
 ### **PV-23 Shopee 25-05-2023 Belanja Smart TV**
 
@@ -669,6 +717,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-50"></a>
 
+<a id="pv-24"></a>
+
 ### **PV-24 Shopee 11-06-2023 Belanja Susu**
 
 Lembar 1 dari 1 lembar
@@ -680,6 +730,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-51"></a>
+
+<a id="pv-25"></a>
 
 ### **PV-25 Shopee 30-06-2023 Belanja Vitamin**
 
@@ -710,6 +762,8 @@ Untuk membantah dalil yang bersifat generalisasi tersebut, Pelawan menyajikan bu
 
 <a id="halaman-53"></a>
 
+<a id="pv-26"></a>
+
 ### **PV-26 Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama**
 
 Lembar 1 dari 1 lembar
@@ -721,6 +775,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-54"></a>
+
+<a id="pv-27"></a>
 
 ### **PV-27 Rekaman Video 29 Nov 2020 Rekreasi Keluarga**
 
@@ -765,6 +821,8 @@ Fakta bahwa Terlawan masih menjalankan perannya sebagai ibu, termasuk antar-jemp
 
 <a id="halaman-57"></a>
 
+<a id="pv-28"></a>
+
 ### **PV-28 Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda**
 
 Lembar 1 dari 1 lembar
@@ -776,6 +834,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-58"></a>
+
+<a id="pv-29"></a>
 
 ### **PV-29 Halaman Identitas Murid**
 
@@ -789,6 +849,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-59"></a>
 
+<a id="pv-30"></a>
+
 ### **PV-30 Halaman Nilai Rapor Semester II (Dua) Juni 2023**
 
 Lembar 1 dari 1 lembar
@@ -801,6 +863,8 @@ Lembar 1 dari 1 lembar
 
 <a id="halaman-60"></a>
 
+<a id="pv-31"></a>
+
 ### **PV-31 Halaman Nilai Rapor Semester I (Satu) Desember 2023**
 
 Lembar 1 dari 1 lembar
@@ -812,6 +876,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-61"></a>
+
+<a id="pv-32"></a>
 
 ### **PV-32 Foto Acara TPQ Nurul Huda**
 
@@ -860,6 +926,8 @@ Oleh karena itu, seluruh bukti ini harus dinilai secara utuh sebagai satu rangka
 
 <a id="halaman-64"></a>
 
+<a id="pv-33"></a>
+
 ### **PV-33 Dokumentasi Foto Tugu Desa Wonosari**
 
 Lembar 1 dari 1 lembar
@@ -871,6 +939,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-65"></a>
+
+<a id="pv-34"></a>
 
 ### **PV-34 WhatsApp Komunikasi dengan Terlawan**
 
@@ -908,6 +978,8 @@ Lembar 3 dari 3 lembar
 
 <a id="halaman-68"></a>
 
+<a id="pv-35"></a>
+
 ### **PV-35 WhatsApp Komunikasi dengan Nuryanti**
 
 Lembar 1 dari 3 lembar
@@ -944,6 +1016,8 @@ Lembar 3 dari 3 lembar
 
 <a id="halaman-71"></a>
 
+<a id="pv-36"></a>
+
 ### **PV-36 WhatsApp Riwayat Panggilan Keluarga Terlawan**
 
 Lembar 1 dari 1 lembar
@@ -955,6 +1029,8 @@ Lembar 1 dari 1 lembar
 ---
 
 <a id="halaman-72"></a>
+
+<a id="pv-37"></a>
 
 ### **PV-37 WhatsApp Komunikasi dengan Mas Royo**
 

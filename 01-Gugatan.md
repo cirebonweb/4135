@@ -34,6 +34,8 @@ Adapun yang menjadi dasar dan alasan diajukanya gugatan perceraian ini adalah se
 
 <a id="halaman-2"></a>
 
+<a id="posita"></a>
+
 1\. Bahwa pada hari Jum’at, tanggal 26 bulan November tahun 2010 Penggugat dengan Tergugat telah melangsungkan pernikahan dan telah tercatat di KUA Kecamatan Bawang, Kab. Batang, Propinsi Jawa Tengah berdasarkan Buku Nikah, dengan Kutipan Akta Nikah No.566/88/XI/2010;
 
 2\. Bahwa setelah menikah Penggugat dengan Tergugat Terakhir bertempat tinggal dirumah Kontrakan yang beralamat di Blok Masjid, Desa Tengahtani, Kecamatan Tengahtani, Kabupaten Cirebon;
@@ -67,6 +69,8 @@ d\) Bahwa Tergugat pun Jika bertengkar dengan Penggugat, Tergugat sering sekali 
 10\. Bahwa Penggugat sanggup membayar biaya yang timbul atas gugatan cerai yang diajukan Oleh Penggugat.
 
 Berdasarkan uraian di atas Kami Mohon kepada Ketua Pengadilan Agama Sumber Cq. Majelis Hakim yang memeriksa dan mengadili perkara ini agar dapat kiranya memberikan putusan yang amarnya adalah sebagai berikut :
+
+<a id="petitum"></a>
 
 1\. Mengabulkan Gugatan Penggugat;
 
