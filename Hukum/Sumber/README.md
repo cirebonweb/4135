@@ -1,0 +1,58 @@
+# Arsip sumber hukum
+
+Arsip pendukung Bank Hukum 4135, bukan bacaan rutin. Cukup catat rujukan resmi yang dapat ditelusuri dan petikan terverifikasi bila diperlukan. Penyimpanan PDF/naskah lokal dan tautan langsung PDF bersifat opsional; pertahankan sumber yang sudah dicatat.
+
+Catat identitas sumber, penerbit/pengadilan, versi/tanggal, rujukan resmi dan lokasi ketentuan yang diperlukan; tanggal akses dan rincian tambahan cukup pada catatan validasi. Bedakan salinan asli, transkripsi dan ringkasan. Jangan mengganti versi historis secara diam-diam. Untuk HIR atau terjemahan historis, identifikasi edisi dan bahasa sumber.
+
+Rujuk arsip dari [catatan validasi](../Validasi.md) dan [Bank Hukum](../../Bank-Hukum.md). Buka hanya untuk verifikasi khusus, kebutuhan kutipan yang belum tersedia atau evaluasi pengguna.
+
+## Rujukan langsung dan petikan
+
+Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konteks masing-masing tercantum dalam [register validasi](../Validasi.md#register-validasi). Tautan ke penerbit atau penyedia resmi, tanpa salinan biner atau hash lokal.
+
+- [HIR (RIB)](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf) — JDIH MA, edisi Indonesia 27 halaman, riwayat S. 1926-559 dan S. 1941-44 pada hlm. 1. Rujukan halaman PDF. Bukan kutipan naskah Belanda.
+- [UU 7/1989](https://pta-bandung.go.id/images/Pengelolaan_Kepaniteraan/UU__7-1989_Peradilan_Agama.pdf) — PTA Bandung, Peradilan Agama beserta penjelasan.
+- [UU 3/2006](https://www.peraturan.go.id/files/uu3-2006.pdf) — Ditjen PP, perubahan pertama UU Peradilan Agama.
+- [UU 50/2009](https://pa-ambon.go.id/images/e-dokumen/Pedoman_Lainnya/8%20UU_NO_50_2009.PDF) — PA Ambon, perubahan kedua UU Peradilan Agama.
+- [UU 48/2009](https://jdih.kemenkeu.go.id/api/download/fulltext/2009/48TAHUN2009UU.htm) — JDIH Kemenkeu, Kekuasaan Kehakiman.
+- [KUHPerdata](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen) — JDIH MA, edisi bahasa Indonesia, Buku IV sebagai pembanding teks pembuktian.
+- [PP 9/1975](https://peraturan.bpk.go.id/Download/58020/PP%20NO%209%20TH%201975.pdf) — JDIH BPK, pelaksanaan UU Perkawinan beserta penjelasan.
+- [Kompilasi MA](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf) — Kepaniteraan MA, kompilasi rumusan pleno kamar sampai 2025, edisi 2026. Cari berdasarkan kamar, tahun dan nomor butir. Pedoman peradilan, bukan salinan putusan.
+- [UU 1/1974](https://www.peraturan.go.id/files/uu0011974.pdf) — Ditjen PP, Perkawinan dan penjelasan Pasal 39 hlm. 35–36.
+- [UU 16/2019](https://jatim.kemenag.go.id/file/file/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019/UNDANG-UNDANG%20NOMOR%2016%20TAHUN%202019.pdf) — Kemenag Jawa Timur, perubahan UU Perkawinan.
+- [SEMA 3/2023](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-3-tahun-2023/download/dokumen) — JDIH MA, hlm. 2 dan 5–6, Kamar Agama C.1.
+- [MK 38/PUU-IX/2011](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Putusan%2038%20PUU%202011_TELAH%20BACA.pdf) — MK, putusan 27 Maret 2012, pertimbangan mayoritas hlm. 43–44, amar hlm. 45.
+- [HIR Pasal 390](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/KOLONIAL_HERZIEN_INLANDSCH_REGLEMENT.pdf) — JDIH MA, edisi panjang HIR bahasa Indonesia dengan penjelasan. Bedakan teks ayat dari komentar.
+- [PERMA 7/2022](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022-1/download/dokumen) — JDIH MA, perubahan PERMA 1/2019, Pasal 17 dan 20.
+- [SK KMA 363/KMA/SK/XII/2022](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SK%20KMA%20NOMOR%20363%20/KMA/SK/XII/2022/1671614998_2022skkma363.pdf) — JDIH MA, 20 Desember 2022, diktum Kedua–Keempat hlm. 2–3.
+- [SEMA 1/2023](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SEMA%20NOMOR%201%20TAHUN%202023/1688530325_2023sema001.pdf) — JDIH MA, pedoman surat tercatat, hlm. 1–5.
+- [SK KMA 159/KMA/SK.HK2/VIII/2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-159kmaskhk2viil2026/download/dokumen) — JDIH MA, diktum Kesatu–Kelima hlm. 3–4, berlaku 19 Agustus 2026.
+- [Buku II PA 2026](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10) — Lampiran Peradilan Agama, JDIH MA, 336 halaman PDF. Angka dalam uraian memakai halaman tercetak.
+- [SEMA 3/2015](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_03_2015.pdf) — JDIH MA, Kamar Agama C.3 dan C.7.
+- [UU 20/1947](https://peraturan.bpk.go.id/Download/14072/UU%20Nomor%2020%20Tahun%201947.pdf) — JDIH BPK, peradilan ulangan Jawa dan Madura, Pasal 7, 8, 11, 15.
+- [UU 11/2008](https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf) — JDIH BPK, UU ITE, Pasal 6–7.
+- [UU 19/2016](https://peraturan.bpk.go.id/Download/26676/UU%20Nomor%20%2019%20Tahun%202016.pdf) — JDIH BPK, perubahan pertama UU ITE, Pasal I angka 1–2.
+- [UU 1/2024](https://peraturan.go.id/files/uu-no-1-tahun-2024.pdf) — Ditjen PP, perubahan kedua UU ITE, Pasal I angka 1 dan penjelasan, Pasal II.
+- [MK 20/PUU-XIV/2016](https://www.mkri.id/public/content/persidangan/putusan/20_PUU-XIV_2016.pdf) — MK, 7 September 2016, bagian [3.8]–[3.9] dan amar 1.1–1.2 hlm. 97–98.
+- [Rv](https://kepaniteraan.mahkamahagung.go.id/images/peraturan/undang-undang/rv_reglement%20op%20de%20rechtvordering.pdf) — Kepaniteraan MA, Reglemen Acara Perdata bahasa Indonesia hlm. 51, Pasal 271–272.
+- [PERMA 1/2016](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2016/download) — JDIH MA, Prosedur Mediasi di Pengadilan, Pasal 4, 7, 25, 27, 30–31.
+- [PP 5/2019](https://peraturan.bpk.go.id/Download/91626/PP%20Nomor%205%20Tahun%202019.pdf) — JDIH BPK, lampiran tarif Peradilan Agama angka 24, hlm. 10 lampiran.
+- [SEMA 6/1994](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/file/SEMA_1994_06.pdf) — JDIH MA, Surat Kuasa Khusus, 14 Oktober 1994.
+- [UU 18/2003](https://peraturan.bpk.go.id/Download/31133/UU%20Nomor%2018%20Tahun%202003.pdf) — JDIH BPK, Advokat, Pasal 30.
+- [MK 227/PUU-XXIII/2025](https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_13652_1768793472.pdf) — MK, 19 Januari 2026, konklusi dan amar hlm. 26–27.
+- [PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html) — Direktori Putusan MA, 15 Mei 2024, teks terindeks bagian pertimbangan HIR 171–172 dan amar. Lihat [batas pemeriksaan](../Validasi.md#hk-026).
+
+### Kompilasi Hukum Islam
+
+- [Inpres 1/1991](https://peraturan.bpk.go.id/Download/352679/Inpres%20Nomor%201%20Tahun%201991.pdf) — Presiden RI, 10 Juni 1991, konsiderans b dan diktum Pertama–Kedua, JDIH BPK.
+- [KHI Buku I](https://upload.wikimedia.org/wikipedia/commons/4/48/KHI_id.pdf#page=6) — edisi Kementerian Agama RI 2018 pada peladen Wikimedia. Hlm. 4, 41–44, 56–57, 63–64, 127 dan lampiran KMA 154/1991. Bandingkan [salinan pemerintah daerah](https://kelurahan-pilangbango.madiunkota.go.id/wp-content/uploads/2022/02/Kompilasi-Hukum-Islam.pdf). Lihat [pemeriksaan sumber](../Validasi.md#sumber-khi).
+
+### Surat pemerintah desa
+
+- [Permendagri 2/2017](https://peraturan.bpk.go.id/Download/102257/PERMENDAGRI%20Nomor%202%20Tahun%202017.pdf) — Mendagri, Standar Pelayanan Minimal Desa, Pasal 5 c, 7(2), 9–10.
+- [Perbup Cirebon 201/2023](https://peraturan.bpk.go.id/Download/368172/2023pb3209201.pdf) — Bupati Cirebon, Tata Naskah Dinas di Lingkungan Pemerintah Desa, 28 Desember 2023. Pasal 16, 23–26, 53–55, lampiran surat keterangan dan singkatan jabatan. [Catatan pengundangan](../Validasi.md#hk-018).
+
+### Penyampaian dan praktik peradilan
+
+- [PERMA 1/2019](https://peraturan.bpk.go.id/Download/257625/PERMA_01_2019.pdf#page=10) — MA, Pasal 18 tentang domisili elektronik. Baca bersama PERMA 7/2022 Pasal 1 angka 13, 17 dan 20.
+- [PA Probolinggo 43/Pdt.G/2025/PA.Prob](https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2025/2025PA353343-Pdt.G-2025-PA.Prob.pdf#page=8) — JDIH MA, cerai talak, 20 Februari 2025, pertimbangan hlm. 8 dan amar hlm. 15. [Perbedaan konteks](../Validasi.md#hk-010).
