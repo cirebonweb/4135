@@ -56,3 +56,9 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 
 - [PERMA 1/2019 · detail](https://jdih.mahkamahagung.go.id/legal-product/perma-nomor-1-tahun-2019/detail) ([naskah](https://peraturan.bpk.go.id/Download/257625/PERMA_01_2019.pdf#page=10)) — MA, Pasal 18 tentang domisili elektronik. Baca bersama PERMA 7/2022 Pasal 1 angka 13, 17 dan 20.
 - [PA Probolinggo 43/Pdt.G/2025/PA.Prob](https://jdih.mahkamahagung.go.id/storage/uploads/putusan/2025/2025PA353343-Pdt.G-2025-PA.Prob.pdf#page=8) — JDIH MA, cerai talak, 20 Februari 2025, pertimbangan hlm. 8 dan amar hlm. 15. [Perbedaan konteks](../Validasi.md#hk-010).
+
+### Validasi rujukan mediasi (17 Desember 2026)
+
+- [KUHPerdata · detail MA](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/detail), [naskah hlm. PDF 236](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen#page=236), [238](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen#page=238) — Buku III, Pasal 1320, 1337–1338. Anomali metadata tanggal/tahun tidak dipakai sebagai riwayat BW. [Validasi HK-022](../Validasi.md#hk-022).
+- [PERMA 1/2016 · detail BPK](https://peraturan.bpk.go.id/Details/209641/perma-no-1-tahun-2016) ([naskah MA](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/PERMA%20NOMOR%201%20TAHUN%202016/1638486693_PERMA_MEDIASI_PENGADILAN_WEB.pdf#page=20)) — hlm. 20–21 dan 23–24, Pasal 25, 27, 30–31.
+- [PERMA 3/2022 · detail BPK](https://peraturan.bpk.go.id/Details/217289/perma-no-3-tahun-2022) ([naskah](https://peraturan.bpk.go.id/Download/211652/Perma%20Nomor%203%20Tahun%202022.pdf#page=14)) — mediasi elektronik, Pasal 24–26, hlm. 14–15. Berlaku 30 Mei 2022; mempertahankan PERMA 1/2016 sepanjang tidak diatur lain. Relevansi kondisional.

@@ -400,7 +400,9 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Batas.** Ringkasan putusan tidak membuktikan ada atau tidaknya seluruh klausul. Periksa naskah bertanda tangan, laporan mediator dan riwayat perubahan jika tersedia. Terpisah dari [AUD-015](#aud-015) mengenai identitas. Tidak menyimpulkan kesepakatan tidak sah, otomatis melampaui petitum atau perlu dibatalkan. Belum ada penetapan dampak terhadap amar cerai.
 
-**Status:** HK-021/023 siap pakai, HK-022 terbatas. [KF-008](Klarifikasi-Fakta.md#kf-008) untuk teks kesepakatan dan identitas saja. Tidak ada dasar dari selisih redaksi ini untuk mengusulkan pergantian pengasuh.
+**Pembaruan hukum 17 Desember 2026:** [HK-022 r2](Bank-Hukum.md#hk-022) dan [validasi](Hukum/Validasi.md#hk-022) mencocokkan BW 1337–1338 serta Pasal 25(2) PERMA 1/2016 pada hlm. 61–62. Redaksi substantif BW sesuai, berlaku dalam cakupan norma umum perjanjian; lengkapi dengan BW 1320 dan 1338 alinea (3). Daya ikat saja tidak menjelaskan pengecualian prosedural; permintaan bersama tetap harus diperhitungkan bersama Pasal 25, 27, 30–31 dan HK-023. PERMA 3/2022 tidak mencabut PERMA 1/2016 dan hanya relevan khusus mediasi elektronik bila terbukti. Akibat terhadap amar belum ditetapkan; tidak otomatis batal atau ultra petita.
+
+**Status:** HK-021/023 siap pakai, HK-022 terbatas r2. [KF-008](Klarifikasi-Fakta.md#kf-008) untuk teks kesepakatan dan identitas saja. Tidak ada dasar dari selisih redaksi ini untuk mengusulkan pergantian pengasuh.
 
 <a id="aud-020"></a>
 
