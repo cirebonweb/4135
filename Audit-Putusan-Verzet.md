@@ -429,7 +429,7 @@ Peta dokumentasi 16 Desember 2026, berdasarkan perbandingan Verzet, Duplik, Pemb
 
 ## Format pemeriksaan
 
-Setiap AUD-NNN memuat isu, dokumen dan halaman sumber, fakta yang diklaim masing-masing pihak, alat bukti dan status verifikasinya, pertimbangan hakim beserta rujukan, hasil perbandingan, alternatif penjelasan, keterbatasan, kaitan KF-NNN, serta dasar hukum yang telah diverifikasi. Pisahkan observasi, inferensi, dugaan, dan kesimpulan. Catat ketidaksesuaian dan persoalan material meskipun belum diketahui penempatannya dalam Memori Banding. Temuan tidak otomatis menjadi argumentasi banding; hubungkan temuan yang saling terkait dan jelaskan dampak potensial terhadap pertimbangan atau amar. Seleksi dan keputusan penempatan dilakukan di [09-Kerangka.md](09-Kerangka.md), termasuk risiko jika suatu temuan tidak disinggung. Jangan menghapus temuan hanya karena tidak dipilih.
+Setiap AUD-NNN memuat isu, dokumen dan halaman sumber, fakta yang diklaim masing-masing pihak, alat bukti dan status verifikasinya, pertimbangan hakim beserta rujukan, hasil perbandingan, alternatif penjelasan, keterbatasan, kaitan KF-NNN, dasar hukum yang telah diverifikasi dan dampak potensial terhadap pertimbangan atau amar. Pisahkan observasi, inferensi, dugaan, dan kesimpulan; hubungkan temuan yang saling terkait. Pencatatan menyeluruh dan seleksi ARG mengikuti [AGENTS.md](AGENTS.md#alur-pemeriksaan-sumber-dan-pencatatan) dan [09-Kerangka.md](09-Kerangka.md); jangan menghapus temuan hanya karena tidak dipilih.
 
 ## Kandidat isu (bukan temuan)
 

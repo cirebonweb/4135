@@ -148,14 +148,14 @@ Sidang 11 (e-Court). **Sumber tambahan: tangkapan layar riwayat e-Court agenda k
 
 **Catatan sistem:** batas unggah 13.00 WIB; Kesimpulan Pelawan tercatat diunggah pukul 11.27 WIB; Samsul menyatakan gagal mengunggah melalui Catatan Persidangan pukul 17.31 WIB. Transkripsi tampilan dan kutipan pesan lengkap tersedia pada [bukti e-Court — Kesimpulan 23 November](File-Bukti.md#ecourt-kesimpulan-2026-11-23).
 
-**Keterangan Pelawan:** Samsul tidak mengunggah Kesimpulan. Pelawan juga menegaskan tidak ada unggahan susulan maupun penyampaian melalui jalur lain. Tangkapan layar mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, disertai pesan Samsul sendiri tentang kegagalan unggah.
+**Keterangan Pelawan:** lihat jawaban lengkap dan batas verifikasi pada [KF-004](Klarifikasi-Fakta.md#kf-004). Tangkapan layar mendukung keterangan mengenai tidak adanya unggahan Terlawan dalam riwayat yang ditampilkan, bukan verifikasi seluruh jalur penyampaian.
 
 **Pencatatan dalam Putusan Verzet:**
 
 - [Hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan): "Bahwa begitu pula Terlawan telah menyampaikan kesimpulan tertulis bertanggal 23 November 2026 yang diunggah (diupload) ke Sistim Informasi Pengadilan pada sidang elitigasi tanggal 23 November 2026;"
 - [Hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2): majelis merujuk bantahan Terlawan dalam "kesimpulan halaman 6" mengenai frasa "bukan penduduk desa kami (Dawuan)" pada PL/T-2 dan menyatakan bukti tidak dapat dipertimbangkan lebih lanjut.
 
-**Status sumber:** ketidaksesuaian antara catatan e-Court beserta pesan Samsul dan pernyataan unggahan tanggal 23 November 2026 dalam putusan telah terdokumentasi. Klarifikasi Pelawan mengenai unggahan susulan dan jalur lain telah dijawab; tidak ada bukti yang tersedia tentang keduanya. Pada tahap audit, fokus pemeriksaan adalah dasar pencatatan unggahan pada hal. 41, sumber Kesimpulan halaman 6 yang digunakan dalam penilaian PL/T-2 pada hal. 48, dan konsekuensi hukumnya. Lihat [KF-004](Klarifikasi-Fakta.md#kf-004).
+**Status sumber:** ketidaksesuaian antara catatan e-Court beserta pesan Samsul dan pernyataan unggahan tanggal 23 November 2026 dalam putusan telah terdokumentasi. Status klarifikasi, batas bukti dan fokus pemeriksaan lanjutan (hal. 41 dan 48) berada pada [KF-004](Klarifikasi-Fakta.md#kf-004).
 
 **Catatan logis untuk audit (bukan fakta kejadian baru):** sekalipun Kesimpulan Terlawan diserahkan secara fisik atau digital langsung kepada Majelis tanpa diunggah ke SIP, cara tersebut tetap tidak sesuai dengan pernyataan spesifik pada hal. 41 bahwa Kesimpulan diunggah melalui SIP pada 23 November 2026. Rujukan isi Kesimpulan halaman 6 pada hal. 48 menunjukkan bahwa dokumen tersebut disebut sebagai dasar pertimbangan terhadap PL/T-2, tetapi bukan bukti bahwa unggahan terjadi. Apabila penyerahan di luar SIP kelak didukung bukti, periksa prosedur penerimaan, akses Pelawan terhadap dokumen dan akibat penggunaannya dalam pertimbangan. Jangan menganggap penyerahan di luar SIP benar-benar terjadi tanpa bukti; tidak perlu membuka kembali klarifikasi KF-004 hanya karena skenario hipotetis ini.
 

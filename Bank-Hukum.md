@@ -6,11 +6,7 @@
 
 ## Cara menggunakan
 
-- Mulai dari isu pertimbangan/amar Putusan Verzet dan AUD terkait. Gunakan kaidah HK yang sudah tervalidasi dan tersedia dalam konteks/AUD/ARG secara langsung sesuai cakupannya. Jika belum tersedia, ambil hanya entri terkait dari indeks ini; jangan membaca seluruh Bank Hukum secara rutin.
-- Catatan pemeriksaan di [Hukum/Validasi.md](Hukum/Validasi.md) dan [arsip sumber](Hukum/Sumber/README.md) dibuka hanya untuk kebutuhan khusus: kutipan yang belum tersedia, konflik/perubahan hukum material, keraguan yang berdasar, koreksi, atau evaluasi pengguna.
-- Pergantian sesi, model atau spesialis bukan alasan mengulang validasi. Status siap pakai tidak meniadakan kewajiban menilai penerapan hukum terhadap fakta dan bukti. Menjelang finalisasi Banding, tindak lanjuti hanya perkembangan atau koreksi hukum material atas rujukan yang dipakai.
-- GPT Hukum meneliti, memvalidasi, mengoreksi, melengkapi dan memperkuat dasar hukum; semua spesialis boleh menambah/memperbarui HK dengan standar yang sama, tanpa meminta izin spesialis lain. Riset tidak menghambat audit yang bisa berjalan mandiri.
-- Jangan membatasi riset pada pasal yang sudah dikutip dokumen 01–08. Cari norma khusus, pelengkap, konsekuensi, pengecualian, yurisprudensi dan dasar tandingan yang material. Prioritas bukan jumlah referensi, melainkan kekuatan dan relevansi.
+Ikuti [pedoman Bank Hukum dalam AGENTS.md](AGENTS.md#bank-hukum-dan-integritas-sumber) untuk kewenangan spesialis, fokus riset, penggunaan kaidah yang telah tersedia, batas validasi ulang dan penanganan koreksi. Mulai dari isu pertimbangan/amar Putusan Verzet dan AUD terkait; jika HK belum tersedia dalam konteks, ambil hanya entri terkait dari indeks berikut. [Catatan validasi](Hukum/Validasi.md) dan [arsip sumber](Hukum/Sumber/README.md) bukan bacaan rutin.
 
 ## Profil dan cakupan penelitian
 
@@ -394,8 +390,5 @@ Format ringkas entri (template, bukan hasil riset):
 
 ## Penanganan temuan dan koreksi
 
-- Substansi dokumen 01–08 tetap. Kesalahan pasal/interpretasi dalam dokumen asli tidak boleh dikoreksi diam-diam; catat temuan material di Audit-Putusan-Verzet.md (lokasi sumber, HK, perbedaan, akibat/risiko). Kesalahan transkripsi yang terbukti dari asli dapat dipulihkan secara terlacak; perubahan format/deduplikasi boleh sepanjang substansi, konteks dan rujukan terjaga.
-- Dasar hukum tambahan atau lebih tepat, baik pendukung maupun kontra, dicatat sebagai HK dan dihubungkan ke AUD yang relevan. Gunakan AUD yang sudah ada jika satu isu; tambah AUD hanya bila temuan material benar-benar berbeda. Jangan mengubah observasi audit menjadi keputusan seleksi.
-- Dalam rancangan, koreksi dan penguatan hukum dapat dilakukan oleh spesialis berwenang pada tahap yang diizinkan; GPT Banding menetapkan penempatan/seleksi di 09-Kerangka.md dan menyusun 10-Banding.md hanya setelah validasi pengguna. Perubahan material atas strategi yang telah disetujui perlu validasi kembali.
-- Jika HK yang pernah siap pakai ternyata keliru/berubah, segera tandai status, simpan alasan dan versi, identifikasi rujukan AUD/ARG terdampak dan perbaiki/beri catatan pada dokumen dinamis sesuai kewenangan. Jangan biarkan kaidah lama dipakai tanpa peringatan.
+Ikuti [AGENTS.md — Bank Hukum dan integritas sumber](AGENTS.md#bank-hukum-dan-integritas-sumber) untuk koreksi HK dan penanganan AUD/ARG terdampak. Pertahankan rekaman perkara 01–08; gunakan status dan format entri di atas serta [standar validasi](Hukum/Validasi.md#standar-validasi). Seleksi ARG dan naskah akhir tetap mengikuti tahap yang diizinkan.
 
