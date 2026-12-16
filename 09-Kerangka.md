@@ -4,7 +4,7 @@
 
 ## 1. Tujuan dan sasaran banding
 
-Belum ditetapkan.
+Belum ditetapkan. Rumuskan sasaran hukum utama dan alternatif, bagian amar yang dipersoalkan atau hendak dipertahankan, batas strategi serta konsekuensi hukum yang dimohonkan; uji kelayakan hukumnya dan validasikan bersama pengguna. Bedakan sasaran hukum dari tujuan penyusunan Memori Banding.
 
 ## 2. Ruang lingkup keberatan
 
@@ -20,11 +20,11 @@ Diisi setelah verifikasi pada [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md)
 
 ## 5. Matriks argumentasi
 
-| ID | Isu / argumentasi | AUD/KF dan rujukan | Bobot dan dasar | Risiko jika disinggung / tidak disinggung | Penempatan | Status |
-|---|---|---|---|---|---|---|
-| — | Belum ada argumentasi terpilih | — | — | — | — | Belum ditetapkan |
+| ID | Isu / argumentasi | AUD/KF/HK dan rujukan | Bobot dan dasar | Risiko jika disinggung / tidak disinggung | Sasaran / amar / akibat hukum | Penempatan | Status |
+|---|---|---|---|---|---|---|---|
+| — | Belum ada argumentasi terpilih | — | — | — | — | — | Belum ditetapkan |
 
-Evaluasi materialitas terhadap pertimbangan dan amar, kekuatan bukti, dasar hukum yang terverifikasi, konsistensi, risiko bantahan, konsekuensi apabila keberatan tidak disampaikan, dan hubungan antartemuan. Bedakan risiko strategis dari akibat hukum yang benar-benar didukung aturan atau yurisprudensi. Tentukan penempatan: utama, pendukung (termasuk penggabungan ke argumentasi lain), penegasan singkat, cadangan/perlu verifikasi, atau tidak digunakan. Prioritaskan argumentasi berbobot; tidak perlu membuat ARG tersendiri bagi setiap AUD. Catat alasan pemilihan dan arah konsekuensi hukum yang dimohonkan.
+Evaluasi materialitas terhadap pertimbangan dan amar, kekuatan bukti, dasar hukum yang terverifikasi, konsistensi, risiko bantahan, konsekuensi apabila keberatan tidak disampaikan, dan hubungan antartemuan. Bedakan risiko strategis dari akibat hukum yang benar-benar didukung aturan atau yurisprudensi. Tentukan penempatan: utama, pendukung (termasuk penggabungan ke argumentasi lain), penegasan singkat, pertahanan internal (uji kelemahan/respons, bukan materi naskah), cadangan/perlu verifikasi, atau tidak digunakan. Prioritaskan argumentasi berbobot; tidak perlu membuat ARG tersendiri bagi setiap AUD. Catat alasan pemilihan dan arah konsekuensi hukum yang dimohonkan. Uji ARG terhadap fakta/bukti, hukum, ARG lain, potensi bantahan, amar dan sasaran banding. Periksa efek kumulatif beberapa temuan dan pertentangan antar-ARG; argumentasi yang kuat sendiri belum tentu mendukung strategi keseluruhan. Gunakan hasil audit/validasi yang sudah tersedia; lakukan pemeriksaan tambahan hanya jika diperlukan untuk keputusan material.
 
 ## 6. Argumentasi utama, pendukung dan penegasan singkat
 
@@ -44,7 +44,7 @@ Rujuk register KF; jangan mengulang pertanyaan yang sudah dijawab atau mengisi c
 
 ## 10. Cakupan temuan dan temuan tidak digunakan
 
-Pastikan setiap AUD material telah memperoleh keputusan penempatan, baik digunakan, digabung, disinggung singkat, dicadangkan, maupun tidak digunakan. Catat ID AUD yang tidak digunakan beserta alasan dan evaluasi risiko pengabaiannya; detail temuan tetap berada di register audit, tidak disalin ulang ke kerangka. Tinjau kembali hanya bila ada bukti atau perkembangan material.
+Pastikan setiap AUD material telah memperoleh keputusan penempatan, baik digunakan, digabung, disinggung singkat, dipertahankan sebagai catatan internal, dicadangkan, maupun tidak digunakan. Catat ID AUD yang tidak digunakan beserta alasan dan evaluasi risiko pengabaiannya; detail temuan tetap berada di register audit, tidak disalin ulang ke kerangka. Tinjau kembali hanya bila ada bukti atau perkembangan material.
 
 ## 11. Sistematika naskah
 
@@ -60,4 +60,19 @@ Belum ditetapkan.
 
 ## 14. Catatan keputusan penyusunan
 
-Tidak ada keputusan argumentasi. Audit Formil dan Materiil telah diizinkan. Validasi kerangka, cakupan keberatan material, dan kesesuaian permohonan sebelum membuat `10-Banding.md`.
+Tidak ada keputusan argumentasi. Audit Formil dan Materiil telah diizinkan. Persetujuan atas metode dokumentasi bukan persetujuan atas ARG, sasaran hukum atau naskah.
+
+<a id="standar-kesiapan-kerangka"></a>
+
+### Standar kesiapan kerangka
+
+Sebelum meminta validasi kerangka, pastikan:
+
+- Sasaran hukum utama/alternatif dan batas strategi telah dirumuskan dan diuji.
+- Setiap AUD material mempunyai keputusan penempatan dan alasan seleksi, termasuk risiko jika tidak digunakan; detail tetap di audit.
+- ARG utama, pendukung dan penegasan singkat telah ditentukan; setiap ARG yang akan masuk naskah memiliki inti keberatan, lokasi pertimbangan yang diuji, fakta/bukti, dasar hukum sesuai cakupan HK, hubungan antarbukti dan akibat hukum yang dimohonkan.
+- Potensi bantahan, kelemahan, kontradiksi antar-ARG dan efek kumulatif telah diuji; tidak ada kontradiksi material yang dibiarkan tanpa penanganan.
+- Keterbatasan sumber, KF/HK terbuka dan ARG cadangan telah dievaluasi dampaknya; ketidakpastian nonmaterial atau isu yang tidak digunakan tidak menghalangi penyelesaian.
+- Sistematika, cakupan keberatan dan permohonan konsisten dengan sasaran; pengguna telah memvalidasi kerangka sebelum naskah dibuat.
+
+Setelah validasi, catat tanggal, versi/commit kerangka yang disetujui dan keputusan strategisnya. Gunakan kerangka tersebut sebagai acuan `10-Banding.md`; catatan pertahanan internal, cadangan dan temuan tidak digunakan tidak otomatis menjadi bagian naskah. Penyusunan boleh merujuk sumber untuk ketepatan kutipan dan elaborasi, tanpa mengulang audit/riset/seleksi. Jika muncul kesalahan material, bukti baru, perkembangan hukum atau kontradiksi yang terlewat, buka kembali hanya bagian terdampak sesuai [AGENTS.md](AGENTS.md#argumentasi); catat alasan dan minta validasi ulang untuk perubahan strategi material.
