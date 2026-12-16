@@ -22,6 +22,7 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 ## Navigasi dan informasi pendukung
 
 - [AGENTS.md](AGENTS.md): pedoman berpikir, peran dan cara kerja GPT.
+- [CONTRIBUTING.md](CONTRIBUTING.md): kumpulan prompt pembuka GPT dan referensi model/lingkungan untuk pengguna; bukan bacaan rutin GPT.
 - [Bank-Hukum.md](Bank-Hukum.md): kaidah hukum siap pakai, diakses selektif bila belum tersedia dalam konteks; [catatan validasi](Hukum/Validasi.md) dan [arsip sumber](Hukum/Sumber/README.md) hanya untuk evaluasi/verifikasi khusus, bukan bacaan rutin.
 
 - [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
