@@ -8,18 +8,20 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 **Objek utama audit: [08-Putusan-Verzet.md](08-Putusan-Verzet.md).** Audit berangkat dari pertimbangan dan amar Putusan Verzet. Dokumen 01–07 merupakan sumber pembanding dan pendukung yang ditelusuri sesuai isu, bukan rangkaian bacaan wajib dari awal hingga akhir. Prioritas ini menentukan fokus pemeriksaan, bukan anggapan bahwa isi putusan selalu benar.
 
-| No. | Dokumen | Fungsi |
-|---:|---|---|
-| 1 | [01-Gugatan.md](01-Gugatan.md) | Gugatan sumber |
-| 2 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | Putusan terdahulu — sumber pembanding dan riwayat perkara |
-| 3 | [03-Verzet.md](03-Verzet.md) | Dalil perlawanan |
-| 4 | [04-Replik.md](04-Replik.md) | Tanggapan |
-| 5 | [05-Duplik.md](05-Duplik.md) | Bantahan lanjutan |
-| 6 | [06-Pembuktian.md](06-Pembuktian.md) | Alat bukti |
-| 7 | [07-Kesimpulan.md](07-Kesimpulan.md) | Kesimpulan Pelawan |
-| 8 | **[08-Putusan-Verzet.md](08-Putusan-Verzet.md)** | **Dokumen utama dan objek audit; pertimbangan serta amar** |
-| 9 | [09-Kerangka.md](09-Kerangka.md) | Kerangka internal: seleksi, bobot dan penempatan argumentasi |
-| 10 | `10-Banding.md` | Naskah Memori Banding; dibuat setelah validasi kerangka |
+| No. | Dokumen | Pihak asal | Fungsi |
+|---:|---|---|---|
+| 1 | [01-Gugatan.md](01-Gugatan.md) | Samsul — kuasa Terlawan/Penggugat | Gugatan sumber |
+| 2 | [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | Majelis Hakim | Putusan terdahulu — sumber pembanding dan riwayat perkara |
+| 3 | [03-Verzet.md](03-Verzet.md) | Machmud — Pelawan/Tergugat | Dalil perlawanan |
+| 4 | [04-Replik.md](04-Replik.md) | Samsul — kuasa Terlawan/Penggugat | Tanggapan |
+| 5 | [05-Duplik.md](05-Duplik.md) | Machmud — Pelawan/Tergugat | Bantahan lanjutan |
+| 6 | [06-Pembuktian.md](06-Pembuktian.md) | Machmud — Pelawan/Tergugat | Alat bukti |
+| 7 | [07-Kesimpulan.md](07-Kesimpulan.md) | Machmud — Pelawan/Tergugat | Kesimpulan Pelawan |
+| 8 | **[08-Putusan-Verzet.md](08-Putusan-Verzet.md)** | Majelis Hakim | **Dokumen utama dan objek audit; pertimbangan serta amar** |
+| 9 | [09-Kerangka.md](09-Kerangka.md) | Internal proyek | Kerangka internal: seleksi, bobot dan penempatan argumentasi |
+| 10 | `10-Banding.md` | Internal proyek (rancangan) | Naskah Memori Banding; dibuat setelah validasi kerangka |
+
+Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum Terlawan (semula Penggugat). Pihak asal menunjukkan pihak yang menyusun, mengajukan atau menerbitkan dokumen, bukan otomatis sumber setiap pernyataan atau penerbit setiap alat bukti di dalamnya. Dokumen 09–10 merupakan dokumen kerja internal proyek.
 
 ## Navigasi dan informasi pendukung
 
