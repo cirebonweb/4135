@@ -2,11 +2,37 @@
 
 **Validasi bertahap sejak 16 Desember 2026 WIB.** Dokumen bukti riset dan evaluasi, bukan bacaan rutin. Ringkasan operasional berada di [Bank-Hukum.md](../Bank-Hukum.md).
 
+## Tahapan penelitian
+
+Tahap 1 (prioritas) — Inventarisasi dan validasi rujukan yang telah digunakan dalam 01–08 oleh para pihak dan Majelis; cakup AUD terkait. Periksa seluruh rujukan yang teridentifikasi, bukan hanya yang mendukung Pelawan. Kelompokkan penggunaan yang ekuivalen, pertahankan lokasi masing-masing yang material. Bedakan inventaris awal dari penyelesaian pemeriksaan. Tahap selesai secara operasional bila cakupan sumber telah diperiksa, tiap rujukan memiliki hasil yang dapat ditelusuri, termasuk pengecualian/ketidaktersediaan sumber beserta upaya, alternatif dan risiko. Jangan menganggap semua rujukan tervalidasi jika masih terbatas.
+
+Tahap 2 — Pelengkapan dan penguatan: dasar hukum baru, ketentuan khusus, pengecualian, yurisprudensi dan dasar kontra yang material terhadap Putusan Verzet. Temuan tahap 2 yang telah ada/terjadi saat tahap 1 tetap dipertahankan; tidak perlu ulang riset atau menghambat AUD. Spesialis lain boleh mengajukan temuan atau memvalidasi HK secara mandiri sesuai standar. 
+
+Status 17 Desember 2026 (penataan dokumentasi, bukan validasi baru): tahap 1 prioritas; inventaris awal tersedia, 26 HK (16 siap pakai, 10 terbatas) telah tercatat 16 Desember. Ketuntasan per rujukan 01–08 belum dinyatakan. Sebagian penguatan tahap 2 sudah tersedia (misalnya HK-026); tidak perlu diulang. [Titik lanjut](#progres-dan-titik-lanjut).
+
+Prioritas awal: beban pembuktian; alamat faktual dan pemanggilan/relaas melalui surat tercatat; Verstek/Verzet dan Banding; penilaian alat bukti dan kesaksian termasuk elektronik; unsur alasan perceraian; kecukupan pertimbangan hakim; hadhanah dan isu amar lain jika material. Daftar ini arah riset, bukan penetapan kaidah atau pembatasan penelitian.
+
+## Register pemeriksaan rujukan asli
+
+Gunakan lokasi dokumen/halaman/anchor, identitas rujukan sebagaimana tercatat, hasil pemeriksaan (dapat lebih dari satu), dasar terkoreksi/pelengkap (HK), dan dampak material/AUD. Kategori: sesuai dalam cakupan; kurang lengkap; berubah (uji pasal dan waktu, bukan otomatis salah); tidak berlaku pada periode relevan; keliru rujukan; keliru penerapan; belum terverifikasi; penerapan faktual belum dapat disimpulkan. Kategori ini berbeda dari status kesiapan HK. Jangan mengubah 01–08. Catat koreksi material pada AUD terkait untuk digunakan oleh GPT Banding di 09-Kerangka, kemudian 10-Banding setelah kerangka divalidasi.
+
+Pemetaan awal dari catatan yang sudah tersedia (bukan pemeriksaan baru atau register lengkap). Lengkapi secara selektif dari inventaris di bawah dan catatan per HK; jangan ulang validasi norma yang telah dilakukan.
+
+| Lokasi rujukan | Rujukan asli/isu | Hasil tercatat dan tindak lanjut | HK/AUD |
+|---|---|---|---|
+| 07 angka 2 | HIR 173 untuk bukti elektronik | Keliru jika digunakan sebagai dasar langsung keabsahan bukti elektronik; gunakan norma persangkaan dan UU ITE sesuai lingkup masing-masing. | [HK-002](../Bank-Hukum.md#hk-002), [HK-019](../Bank-Hukum.md#hk-019) |
+| 03 angka 2 | RBg 153 | Tidak diperlukan sebagai dasar kumulatif di PA Sumber; utamakan HIR dan aturan khusus PA. | [Lingkup bersama](#register-validasi), [HK-015](../Bank-Hukum.md#hk-015) |
+| 02 dan 08 hlm. 10, 55–56 | SK KMA 129/KMA/SK/VI/2019 (transkripsi) | Koreksi rujukan normatif: SK 363 menyebut VIII/2019 dan mencabutnya; PDF asli perkara belum dicocokkan. | [HK-012](../Bank-Hukum.md#hk-012), [AUD-005](../Audit-Putusan-Verzet.md#aud-005), [AUD-006](../Audit-Putusan-Verzet.md#aud-006) |
+| 07 angka 16 | MA 547 K/Sip/1971 | Naskah dan ratio belum terverifikasi; gunakan norma saksi yang sudah diperiksa, jangan atribusikan ratio. | [HK-003](../Bank-Hukum.md#hk-003), [AUD-013](../Audit-Putusan-Verzet.md#aud-013) |
+| 08 sekitar hlm. 50–51 | MA 935 K/Sip/1985 | Naskah asli belum terverifikasi; HIR 136 tersedia. | [HK-014](../Bank-Hukum.md#hk-014) |
+| 08 hlm. 54 | MA 938/K/Pdt./1986 | Naskah asli belum terverifikasi; Buku II PA tersedia dalam cakupan waktunya. | [HK-015](../Bank-Hukum.md#hk-015) |
+| 08 hlm. 48–50, 57–59 | UU ITE Pasal 1 dan 5 | Pasal 1 angka, bukan ayat pada transkripsi; periksa perubahan Pasal 5/penjelasan, perolehan dan bobot bukti terpisah. | [HK-019](../Bank-Hukum.md#hk-019) |
+
 ## Standar validasi
 
 Untuk setiap HK, periksa dan catat secara proporsional:
 
-1. Identitas dan otoritas sumber: naskah resmi dari JDIH lembaga penerbit, JDIH BPK, peraturan.go.id, Direktori Putusan MA, MK, atau sumber primer lain yang dapat dipertanggungjawabkan. Tautkan dokumen langsung, bukan hanya beranda atau hasil pencarian.
+1. Identitas dan otoritas sumber: naskah resmi dari JDIH lembaga penerbit, JDIH BPK, peraturan.go.id, Direktori Putusan MA, MK, atau sumber primer lain yang dapat dipertanggungjawabkan. Utamakan tautan langsung halaman detail resmi; jika belum tersedia, gunakan naskah resmi yang dapat ditelusuri. Tautan PDF/naskah dan arsip lokal opsional, pemeriksaan naskah otoritatif wajib. Jangan menebak URL atau mengganti sumber yang telah diperiksa tanpa jejak.
 2. Akurasi: cocokkan nomor, tahun, pasal/ayat/huruf, redaksi dan konteks dengan naskah; bedakan kutipan, parafrasa dan interpretasi. Untuk yurisprudensi periksa salinan putusan, pertimbangan yang relevan dan halaman; bedakan kaidah yang ditarik dari pendapat pihak, amar dan fakta kasus.
 3. Keberlakuan: telusuri perubahan, pencabutan, penggantian, putusan pengujian, ketentuan peralihan, pedoman terbaru dan versi yang berlaku pada waktu tindakan yang diuji serta waktu banding bila relevan. Jangan menganggap peraturan berlaku hanya karena ditemukan di situs resmi.
 4. Yurisdiksi dan kedudukan: PA Sumber/Jawa Barat, Peradilan Agama, cerai gugat, Verstek/Verzet/Banding sesuai isu. Utamakan HIR sebagai orientasi hukum acara umum Jawa dan Madura; verifikasi dasar penerapannya dan ketentuan khusus Peradilan Agama. Bedakan UU, peraturan, pedoman, yurisprudensi dan doktrin; RBg bukan dasar otomatis. Prioritaskan putusan MA dan praktik PTA Bandung yang benar-benar relevan, bukan sekadar kesamaan wilayah.
@@ -345,3 +371,37 @@ Pasal 25(2) memakai “penggugat mengubah gugatan”. Buku II mengulangnya dan m
 [PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html), 15 Mei 2024. Teks terindeks Direktori Putusan MA pada kolom *Amar Lainnya* memuat uraian perkara sampai amar. Identitas cocok dengan tautan [AUD-013](../Audit-Putusan-Verzet.md#aud-013). Telusuri bagian pertimbangan PTA sesudah rumusan Kamar Agama SEMA 3/2023, alinea yang menerapkan Pasal 171 dan 172 HIR dan alinea berikutnya mengenai 17 Agustus 2023. Bedakan dari dalil dalam memori. PTA menilai dua saksi yang diajukan penggugat, bukti lain dan jawaban mengenai hubungan menjelang pisah yang tidak dibantah. Gugatan diajukan September 2023. Jadi kekurangan uraian saksi hanya satu bagian dari penalaran.
 
 Periksa pula alinea tentang gugatan aksesori dan alinea sesudahnya tentang keberatan yang tercakup dalam pertimbangan. Amar I–II dan mengadili sendiri angka 1 membedakan penerimaan banding dari tidak diterimanya gugatan. Asal PA Cikarang 3152/Pdt.G/2023/PA.Ckr, 22 Januari 2024. Akses langsung dibatasi sehingga halaman salinan belum dicocokkan. Pencarian kedua nomor belum mengonfirmasi kasasi atau inkracht. Jangan menyebutnya yurisprudensi tetap atau mengatribusikan kepadanya kaidah MA 547 K/Sip/1971. Untuk [AUD-018](../Audit-Putusan-Verzet.md#aud-018) periksa alasan yang diberikan dan bukti pembanding, tanpa mengasumsikan isi BAS.
+
+## Progres dan titik lanjut
+
+[Lompat ke titik lanjut setelah HK-025](#titik-lanjut-setelah-hk-025) · [Putusan yang belum terverifikasi](#putusan-yang-harus-dilacak)
+
+Inventaris per 16 Desember 2026 dari [versi kerja](https://github.com/cirebonweb/4135/tree/45eeb286cdf37f4187b63586ef600b7a488d57f0). Penelusuran rujukan eksplisit 01–08 dan AUD-001–018, termasuk kutipan yang dinavigasi ke dokumen asal. Angka setelah nama peraturan menunjuk pasal kecuali dinyatakan lain. **Daftar ini bukan pengesahan rujukan.** Yang belum dipetakan ke HK tetap **Belum tervalidasi**.
+
+| Kelompok | Lokasi dan rujukan yang perlu dicocokkan | Pertanyaan pengendali |
+|---|---|---|
+| Pembuktian dan saksi | 07 angka 2, 15–19, 08 hlm. 56–60, AUD-012/013/018. HIR 163–164, 169, 171–173, KUHPerdata 1865–1866, 1907–1908, PP 9/1975 Pasal 22, UU 7/1989 Pasal 76, KHI 134 | Siapa mendalilkan fakta apa, apa sumber pengetahuan saksi, apa yang tersisa sesudah bukti tandingan dinilai? |
+| Dasar putusan | 08 hlm. 57, 59–60, 63, AUD-013/018. HIR 184, UU 48/2009 Pasal 50 dan 53 | Apakah rujukan ke Verstek menjawab bantahan material baru? |
+| Alasan cerai dan nafkah | 01 posita 8, 02 hlm. 10–11 dan catatan dasar putusan, 04–05 tanggapan atas pisah rumah, 06 bagian PV-33–37, 07 angka 12–akhir, 08 hlm. 56–60, AUD-007–013/017. UU 1/1974 Pasal 1, 34, 39, PP 9/1975 Pasal 19 b/f, 21–22, KHI 3, 80, 116 b/f, 133–134, SEMA 3/2023, Al-Muhadzab II hlm. 82 (doktrin) | Pisahkan meninggalkan pasangan, perselisihan dan kemampuan menafkahi. Periksa syarat dan pengecualian masing-masing. |
+| Verstek, Verzet dan eksepsi | 02, 03 angka 2, 04–05, 07 angka 3–12, 08 hlm. 41–42, 51–55, 63. HIR 125, 128–129, 136, RBg 153, Rv 271–272 (pencabutan perkara lain) | Pisahkan tenggang, cara pemeriksaan, kompetensi dan akibat pencabutan. |
+| Alamat, panggilan, acara elektronik | 02, 04–05, 07 angka 3–10, 08 hlm. 10, 48–56, AUD-001–006. UU 7/1989 Pasal 73, HIR 125 dan 390, SEMA 1/2023 angka 3, 6 b, 7, PERMA 1/2019 jo. 7/2022, SK KMA 129/KMA/SK/VI/2019 dan 363/KMA/SK/XII/2022 | Bedakan forum, alamat tujuan, penerima, penolakan dokumentasi, panggilan dan pemberitahuan putusan. Periksa hubungan kedua SK. |
+| Surat dan elektronik | 02 hlm. 9, 07 angka 2, 08 hlm. 48–50, 57–59, AUD-001–014. HIR 165, KUHPerdata 1870, 1875, 1880, UU ITE 11/2008 jo. 19/2016 dan 1/2024 Pasal 1 dan 5 | Bedakan klasifikasi akta, pengakuan, daya ikat terhadap pihak ketiga, penerimaan dan bobot bukti digital. |
+| Kuasa, perdamaian, anak dan biaya | 02, 08 hlm. 42, 55–56, 60–64, AUD-015. HIR 123, 130, UU 18/2003 Pasal 30, SEMA 6/1994, UU 7/1989 Pasal 82, 89, PERMA 1/2016 Pasal 4, 7, 25(2), KUHPerdata 1337–1338, SEMA 1/2017 (ditulis poin 1.4) | Uji rujukan mediasi sebagian, daya ikat kesepakatan, akses anak dan dasar pembebanan biaya kepada Pelawan secara terpisah. |
+
+### Putusan yang harus dilacak
+
+| Sebutan sumber | Penggunaan | Status salinan dan batas |
+|---|---|---|
+| MA 547 K/Sip/1971, 15 Maret 1972 | 07 angka 16, AUD-013/018, de auditu | [Artikel MA](https://marinews.mahkamahagung.go.id/artikel/kedudukan-hukum-testimonium-de-auditu-dalam-perkara-perdata-0iQ) merujuk kompilasi M. Ali Boediarto, *Hukum Acara Perdata Masa Setengah Abad*. Salinan dan ratio belum diverifikasi. Jangan pakai untuk penolakan otomatis. |
+| MA 935 K/Sip/1985, 30 September 1986 | 08 sekitar hlm. 50–51, eksepsi nonkompetensi | [PN Sanana 1/Pdt.G/2024/PN Snn hlm. 23](https://jdih.mpr.go.id/lampiran/lihat?id=485#page=23) menyebut nomor melalui buku Yahya Harahap hlm. 428 dalam konteks RBg. Belum diperoleh putusan MA asli, termasuk lewat variasi K/Pdt. Gunakan HIR 136 pada [HK-014](../Bank-Hukum.md#hk-014). |
+| MA 938/K/Pdt./1986, 30 Juli 1987 | 08 hlm. 54, lingkup perlawanan | [PA Wangi-Wangi](https://www.pa-wangiwangi.go.id/web/kepaniteraan/prosedur-berperkara/prosedur-verzet-perlawanan.html) memuat ringkasan prosedur dengan nomor itu. Salinan MA belum teridentifikasi. Gunakan [HK-015](../Bank-Hukum.md#hk-015) sebagai pedoman langsung untuk pemeriksaan kembali, tanpa menisbatkan rumusannya pada putusan ini. |
+| [PTA Bandung 104/Pdt.G/2024/PTA.Bdg](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaef126c28f9fcf88232313033353232.html), 15 Mei 2024 | AUD-013/018, pengetahuan saksi | [HK-026](../Bank-Hukum.md#hk-026) menguraikan pertimbangan, amar dan fakta pembeda. Halaman dan riwayat upaya hukum lanjutan belum terkonfirmasi. |
+
+### Titik lanjut setelah HK-025
+
+1. **Salinan putusan.** Prioritaskan naskah asli 547 K/Sip/1971. Untuk HK-026 cari hanya salinan bernomor halaman atau putusan lanjutan jika diperlukan. Nomor 935 dan 938 masih perlu sumber asli bila hendak diatribusikan. Untuk substansi tersedia [HK-014](../Bank-Hukum.md#hk-014) dan [HK-015](../Bank-Hukum.md#hk-015). Untuk tiga nomor MA, penelusuran nomor baru menemukan rujukan turunan.
+2. **KHI.** Edisi Kemenag dan kedudukan pedoman sudah diperiksa untuk HK-004, 007–010. Jangan mengulang kecuali ditemukan perbedaan edisi yang material. Doktrin Al-Muhadzab belum dicocokkan dengan edisi asli.
+3. **Pertanyaan terbatas.** Uji hubungan PP 26 dengan jalur penerima serumah dan akibatnya sesudah Verzet. Lanjutkan HK-018–020 hanya untuk titik yang belum terjawab, terutama perolehan rekaman. Pada HK-018 aturan umum dan lokal sudah dipetakan. Telusuri hanya dasar khusus kepala dusun, naskah pengundangan yang lengkap atau perubahan material. Untuk HK-022 dan HK-024 lihat [AUD-019](../Audit-Putusan-Verzet.md#aud-019) dan [AUD-020](../Audit-Putusan-Verzet.md#aud-020). HK-025 tidak memerlukan audit individual tanpa indikasi material.
+4. **Waktu.** Periksa [HK-017](../Bank-Hukum.md#hk-017) dan [IS-08](../Info-Sidang.md#is-08) terhadap akta pernyataan serta SIP. Tenggat memori dihitung dari pernyataan banding. Sebelum finalisasi periksa hanya perubahan material atas rujukan yang digunakan, termasuk pemberlakuan rumusan pleno 2026 bila tersedia.
+
+**Jejak pekerjaan 16 Desember 2026.** Inventaris awal → HK-001–006 pembuktian → HK-007–009 alasan cerai → HK-010–014 acara → HK-015–017 Buku II dan banding, termasuk revisi HK-004/008/010/013 → HK-018–020 bukti dan pencabutan → HK-021–025 mediasi, pengasuhan, biaya dan kuasa → HK-026 pembanding PTA Bandung → KHI Buku I pada HK-004 dan HK-007–010 → HK-018 r2 tata naskah desa → HK-010 r4 saluran penyampaian dan praktik pembanding. Lihat [riwayat berkas](https://github.com/cirebonweb/4135/commits/main/Bank-Hukum.md).

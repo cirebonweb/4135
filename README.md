@@ -25,7 +25,7 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 
 - [AGENTS.md](AGENTS.md): pedoman berpikir, peran dan cara kerja GPT.
 - [CONTRIBUTING.md](CONTRIBUTING.md): kumpulan prompt pembuka GPT dan referensi model/lingkungan untuk pengguna; bukan bacaan rutin GPT.
-- [Bank-Hukum.md](Bank-Hukum.md): kaidah hukum siap pakai, diakses selektif bila belum tersedia dalam konteks; [catatan validasi](Hukum/Validasi.md) dan [arsip sumber](Hukum/Sumber/README.md) hanya untuk evaluasi/verifikasi khusus, bukan bacaan rutin.
+- [Bank-Hukum.md](Bank-Hukum.md): referensi operasional GPT Spesialis, kaidah hukum tervalidasi, identitas hukum dan tautan resmi; akses selektif tanpa validasi ulang rutin. GPT Hukum melanjutkan [tahapan, inventaris, hasil pemeriksaan dan titik lanjut](Hukum/Validasi.md#tahapan-penelitian); [arsip sumber](Hukum/Sumber/README.md) untuk verifikasi khusus.
 
 - [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
 - [Indeks-Duplikasi.md](Indeks-Duplikasi.md): pemetaan kutipan ekuivalen, lokasi sumber dan arsip.
@@ -38,7 +38,7 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit 
 | Tahap | Titik awal |
 |---|---|
 | Audit | [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md) untuk navigasi → [08-Putusan-Verzet.md](08-Putusan-Verzet.md) sebagai objek utama → dokumen pembanding sesuai isu → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) sebagai register temuan |
-| Riset hukum pendukung (paralel audit) | Indeks/pertimbangan Putusan Verzet dan AUD terkait → [Bank-Hukum.md](Bank-Hukum.md) → riset sumber otoritatif bila diperlukan → catat HK dan kaitkan temuan material pada audit |
+| Riset hukum pendukung (paralel audit) | GPT Hukum: [Tahap 1](Hukum/Validasi.md#tahapan-penelitian) validasi rujukan 01–08 → Tahap 2 penguatan dasar hukum/yurisprudensi relevan; lanjutkan dari [titik riset](Hukum/Validasi.md#progres-dan-titik-lanjut) → [Bank-Hukum.md](Bank-Hukum.md) dan AUD terkait. Spesialis lain langsung gunakan HK sesuai cakupan. |
 | Klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
 | Seleksi dan validasi | [09-Kerangka.md](09-Kerangka.md): uji bobot, risiko dan penempatan argumentasi |
 | Naskah akhir | Kerangka yang telah divalidasi; `10-Banding.md` baru dibuat setelah persetujuan |
