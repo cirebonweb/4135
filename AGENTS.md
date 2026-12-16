@@ -63,6 +63,16 @@ Baca README.md dan ambil konteks repository sesuai kebutuhan. Gunakan AUD, KF, H
 
 Periksa versi terbaru sebelum mengubah dokumen bersama. Jangan menimpa pekerjaan GPT lain.
 
+## Kesinambungan pekerjaan dan integritas commit
+
+Kerjakan satu kesatuan isu material pada satu waktu; segera simpan dan commit hasil yang telah diperiksa tanpa menunggu semua agenda selesai. Catat hasil, status (selesai, masih diteliti atau menunggu klarifikasi), keterbatasan dan titik lanjut pada dokumen kerja terkait. Pergantian model, percakapan atau sesi bukan alasan mengulang pekerjaan yang telah selesai.
+
+Sebelum memperbarui dokumen bersama, periksa versi terbaru dan identitas blob atau commit. Pada salinan lokal, fetch dan periksa status/divergensi; integrasikan perubahan remote secara aman sebelum publikasi. Jika dokumen berubah selama pekerjaan berlangsung, baca kembali bagian terdampak dan terapkan perubahan secara terfokus pada versi terbaru. Jangan menimpa perubahan pihak lain, menggunakan force push atau merusak ID/anchor dan rujukan silang. Jika konflik substantif tidak dapat diselesaikan berdasarkan sumber, hentikan publikasi bagian tersebut dan laporkan.
+
+Utamakan kesatuan commit yang utuh dan konsisten antarberkas. Jika pembaruan terkait belum dapat diselesaikan sekaligus, catat status sementara serta tindak lanjutnya. Verifikasi commit dan publikasi ke branch kerja yang diizinkan; jangan menyatakan pekerjaan tersimpan di GitHub jika masih lokal. Efisiensi konteks dan kuota tidak boleh menurunkan kedalaman analisis, integritas bukti atau standar validasi hukum.
+
+## Prioritas koordinasi
+
 Utamakan penyelesaian Memori Banding, bukan administrasi organisasi GPT.
 
 Bekerjalah secara mandiri dalam tahap yang telah diizinkan pengguna.
