@@ -19,6 +19,8 @@ Ringkasan lintas AUD untuk koordinasi Formil, Materiil dan Banding. Periksa saat
 | MA 935 K/Sip/1985 jo. HIR 136, [08 hlm. 51](08-Putusan-Verzet.md#halaman-51) | Majelis memeriksa eksepsi nonkompetensi bersama pokok. HIR 136 mendukung waktu pemeriksaan, bukan tenggang umum pengajuan eksepsi atau keabsahan relaas. Uji substansi keberatan panggilan terpisah. | Variasi K/Sip dan K/Pdt belum terkonfirmasi; jangan menyamakan nomor atau mengutip ratio. Kebenaran norma HIR tidak bergantung pada nomor MA. | [AUD-005](#aud-005), [AUD-006](#aud-006), [HK-014](Bank-Hukum.md#hk-014), [HK-010](Bank-Hukum.md#hk-010)–[013](Bank-Hukum.md#hk-013) |
 | MA 938 K/Pdt/1986, [08 hlm. 54](08-Putusan-Verzet.md#halaman-54) dan [56–60](08-Putusan-Verzet.md#halaman-56) | HIR 125/129 dan Buku II PA (12) f–i menopang pemeriksaan ulang; alasan absen semata berbeda dari legalitas relaas. Majelis mencatat bantahan pokok dan penilaian bukti; uji kecukupan respons atas bantahan material. | MA 938 belum tervalidasi. Jangan klaim pemeriksaan sama sekali tidak dilakukan, Verstek otomatis batal, atau relaas otomatis sah. Buku II 2026 berlaku 19 Agustus 2026, tidak surut pada panggilan/Verstek sebelumnya. | [AUD-005](#aud-005), [AUD-006](#aud-006), [AUD-012](#aud-012), [AUD-013](#aud-013), [AUD-018](#aud-018), [HK-015](Bank-Hukum.md#hk-015) |
 | Al-Muhadzab II/82, [02 hlm. 10–11](02-Putusan-Verstek.md#halaman-10); [08 hlm. 57](08-Putusan-Verzet.md#halaman-57), [60](08-Putusan-Verzet.md#halaman-60) | Edisi pembanding berbeda isi; putusan PA lain menisbatkan kalimat serupa pada Ghayatul Maram. Uji apakah pertimbangan maslahat/ketidaksukaan mengisi unsur yang belum dijelaskan dalam alasan cerai b/f. Verzet mengadopsi pertimbangan Verstek, tidak mengulang nama kitab secara eksplisit. | Atribusi/edisi sumber belum tervalidasi; jangan mengganti nama kitab berdasarkan dugaan. Doktrin pelengkap bukan pengganti pembuktian unsur. Kehendak bercerai/rukun sepihak tidak otomatis menentukan hasil; salah kutip bukan otomatis batal. | [AUD-017](#aud-017), [AUD-018](#aud-018), [HK-008](Bank-Hukum.md#hk-008), [HK-007](Bank-Hukum.md#hk-007), [HK-009](Bank-Hukum.md#hk-009) |
+| HIR 165 jo. BW 1870/1875/1880, [02 hlm. 9](02-Putusan-Verstek.md#halaman-9), [08 hlm. 48–50](08-Putusan-Verzet.md#halaman-48), [57–59](08-Putusan-Verzet.md#halaman-57) | Uji konsistensi perlakuan surat domisili P-1/PV-2, amplop, surat sekolah, akta nikah dan bukti elektronik. 165 khusus autentik, 1875 setara secara bersyarat; 1880 batas terhadap pihak ketiga dan waktu, bukan alasan umum menolak surat karena sanggahan. | Tidak menyamakan bentuk, pejabat, tanda tangan atau isi. Tidak dibantah bukan otomatis semua inferensi benar; UU ITE tidak memberi kekuatan sempurna otomatis. Asli/BAS/perolehan dan klasifikasi konkret masih terbatas. | [AUD-001](#aud-001), [AUD-004](#aud-004), [AUD-005](#aud-005), [AUD-010](#aud-010), [AUD-012](#aud-012), [HK-018](Bank-Hukum.md#hk-018), [HK-019](Bank-Hukum.md#hk-019) |
+| HIR 163/164/173 jo. BW 1865/1866/1915/1922, [07 angka 2, 17–18, 20](07-Kesimpulan.md#bantahan-pokok-perkara), [08 hlm. 59–60](08-Putusan-Verzet.md#halaman-59) | Beban menurut fakta masing-masing pihak; inferensi pembayaran tunai perlu fakta dasar, bukan dugaan otomatis. Persangkaan bukan dasar langsung penerimaan bukti elektronik. Uji inferensi Majelis dari ketiadaan saksi dan tujuan tiap bukti. | BW 1922 PDF JDIH MA cacat redaksi; gunakan HIR 173 dan cek versi Kemenkeu. Tidak membuktikan seluruh nafkah atau seluruh alasan cerai hanya dari ketiadaan saksi/bukti. | [AUD-007](#aud-007), [AUD-012](#aud-012), [AUD-013](#aud-013), [HK-001](Bank-Hukum.md#hk-001), [HK-002](Bank-Hukum.md#hk-002), [HK-009](Bank-Hukum.md#hk-009) |
 
 **Kontrol menjelang finalisasi (bukan temuan cacat putusan):** periksa perkembangan hukum material yang sudah ditandai pada [validasi HK-008](Hukum/Validasi.md#hk-008) tentang pengujian Pasal 50(1) UU 48/2009; permohonan pengujian bukan perubahan norma. Gunakan [HK-005](Bank-Hukum.md#hk-005) untuk kewajiban memberi alasan dan dasar hukum tepat. Penelusuran daring sumber asli tiga MA dan kutipan kitab sudah dicatat dengan keterbatasan; jangan mengulang pencarian umum tanpa petunjuk baru. Pisahkan kekeliruan sumber, kekurangan penerapan dan akibat terhadap amar. Penilaian dapat mendukung maupun membatasi posisi Pembanding. Seleksi/penempatan ARG tetap pada [09-Kerangka.md](09-Kerangka.md).
 
@@ -54,6 +56,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-001"></a>
 
 ### AUD-001 — Formil — penafsiran surat domisili
+
+**Kontrol pembuktian 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018) menegaskan 1880 tidak memuat larangan umum menilai surat pihak lain. Bandingkan alasan penerapan 1875 terhadap P-1 dengan 1880 terhadap PV-2, termasuk subjek, bentuk, pengakuan dan tanggal; jangan menganggap kedua surat identik secara formal atau menyimpulkan PV-2 otomatis autentik. Uji isi bersama bukti lokasi lain.
 
 **Kewenangan penerbit dan penandatangan.** [HK-018 r2](Bank-Hukum.md#hk-018) · Terbatas. Pasal 23–26 Perbup Cirebon 201/2023 tidak mencantumkan kepala dusun sebagai penandatangan surat keterangan atas nama kuwu. Pada [PV-2](06-Pembuktian.md#pv-2) dasar kewenangan itu perlu ditelusuri. Pada [P-1](02-Putusan-Verstek.md#halaman-5) identitas penerbit dalam putusan belum menggantikan pemeriksaan penandatangan. Jangan mengandaikan keduanya setara secara formal. Keterbatasan ini tidak menghapus kebutuhan menilai isi dan bukti alamat lainnya.
 
@@ -107,6 +111,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-004 — Formil — inkonsistensi penilaian PLN dan lokasi pelanggan
 
+**Kontrol pembuktian 17 Desember.** [HK-019 r2](Bank-Hukum.md#hk-019) membedakan penerimaan ITE dari kekuatan pembuktian menurut 165/1875 dan inferensi lokasi. Nilai yang telah diakui dalam putusan tidak otomatis menetapkan domisili faktual, tetapi harus diuji konsistensi alasan selanjutnya.
+
 **Koreksi rujukan.** [HK-018](Bank-Hukum.md#hk-018) dan [HK-019](Bank-Hukum.md#hk-019) membedakan akta autentik, tulisan yang diakui dan bukti elektronik. [Verzet hlm. 48–49](08-Putusan-Verzet.md#pertimbangan-plt-3-4) menggabungkan HIR 165 dengan Pasal 1875 KUHPerdata. Tidak adanya bantahan saja belum menjelaskan klasifikasi atau fakta lokasi yang terbukti. Rujukan definisi UU ITE yang tepat adalah Pasal 1 angka 1 dan 4. Lihat juga AUD-005/012.
 
 **Posisi dan sumber:** PLN historis dan peta menunjukkan Dawuan. [PV-3](06-Pembuktian.md#pv-3), [PV-4](06-Pembuktian.md#pv-4), [PV-5](06-Pembuktian.md#pv-5), [PV-15–16](06-Pembuktian.md#pv-15), [KF-005](Klarifikasi-Fakta.md#kf-005). **Pertimbangan:** [Hal. 48–49](08-Putusan-Verzet.md#pertimbangan-plt-3-4), [PV-5](08-Putusan-Verzet.md#pertimbangan-plt-5), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan).
@@ -122,6 +128,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-005"></a>
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
+
+**Kontrol pembuktian 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018)/[HK-019 r2](Bank-Hukum.md#hk-019): amplop PL/T-6/9/12 dan data tracking PL/T-7/10/13 bukan otomatis akta autentik atau bukti konklusif kepatutan pemanggilan. Bedakan bukti alamat tujuan/penerima dari syarat serumah/prosedur.
 
 **Pembanding prosedur.** [HK-010 r4](Bank-Hukum.md#hk-010) · Terbatas. PA Probolinggo 43/Pdt.G/2025/PA.Prob menerima penyampaian kepada orang serumah. Dalam perkara itu tidak diuji keberatan Verzet tentang alamat atau dokumentasi. Untuk perkara ini pisahkan pembuktian panggilan dari pemberitahuan putusan dan dari kecukupan pemeriksaan kembali menurut [HK-015](Bank-Hukum.md#hk-015).
 
@@ -158,6 +166,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-007"></a>
 
 ### AUD-007 — Materiil — manfaat langsung pembayaran kebutuhan rumah tangga
+
+**Kontrol persangkaan 17 Desember.** [HK-002 r2](Bank-Hukum.md#hk-002): 07 angka 18 mengandalkan kebiasaan nafkah tunai dan sampel pembayaran. HIR 173 jo. BW 1915/1922 mensyaratkan fakta dasar yang relevan dan persesuaian; kebiasaan tidak otomatis membuktikan pembayaran tertentu atau kecukupan seluruh periode. Redaksi 1922 PDF JDIH MA berbeda dari versi Kemenkeu; gunakan HIR langsung.
 
 **Posisi dan sumber:** PLN, IndiHome dan nomor pribadi Beti dibayar berkala; nomor pribadi Machmud dipisahkan. [PV-15–19](06-Pembuktian.md#pv-15), [bagian D](06-Pembuktian.md#halaman-27), [Kesimpulan angka 18](07-Kesimpulan.md#halaman-7), [KF-005](Klarifikasi-Fakta.md#kf-005). **Pertimbangan:** [Hal. 57–58](08-Putusan-Verzet.md#pertimbangan-plt-15-19).
 
@@ -233,6 +243,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-012 — Materiil — penolakan kolektif 23 bukti berdasarkan nafkah
 
+**Kontrol klasifikasi 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018)/[HK-019 r2](Bank-Hukum.md#hk-019): ITE 5–7 dasar penerimaan bersyarat, bukan kekuatan sempurna otomatis. 165/1875 perlu dasar penyetaraan. Uji penilaian tiap kelompok 15–19, 20–25, 26–27, 28–32 (surat sekolah), 33–37 terhadap fungsi pembuktian; pengakuan atau tidak adanya bantahan tidak otomatis berarti semua fakta terbukti. Kekurangan klasifikasi tidak otomatis menggugurkan bukti pihak Pelawan atau membenarkan penolakan kolektif.
+
 **Surat dan hasil cetak.** [HK-018](Bank-Hukum.md#hk-018) dan [HK-019](Bank-Hukum.md#hk-019) membatasi dasar yang dipakai pada hlm. 57–59. Bedakan sifat dokumen dari klaim kekuatan sempurna serta dari tujuan pengajuannya.
 
 **Hukum tervalidasi.** [HK-001](Bank-Hukum.md#hk-001) dan [HK-005](Bank-Hukum.md#hk-005) memisahkan beban tiap fakta dari alasan penilaian bukti. Periksa apakah alasan mengenai nafkah juga menjawab tujuan PV-26–37. Klasifikasi bukti digital masih terbatas.
@@ -250,6 +262,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-013"></a>
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
+
+**Kontrol beban 17 Desember.** [HK-001](Bank-Hukum.md#hk-001), [HK-002 r2](Bank-Hukum.md#hk-002): HIR 163/BW 1865 membedakan pembuktian unsur gugatan dari fakta afirmatif bantahan; 169 tidak mewajibkan dua saksi tiap pihak; inferensi ketidaksungguhan perlu fakta dasar dan persesuaian menurut 173. Tidak meniadakan syarat khusus perceraian.
 
 **Batas iktikad baik.** [HK-021](Bank-Hukum.md#hk-021) membedakan lingkup penilaian mediator dari inferensi hakim tentang kesungguhan rukun pada pembuktian.
 
