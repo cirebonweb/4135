@@ -85,22 +85,29 @@ Peran dokumentasi dan diskusi umum bersifat fleksibel. Kerjakan permintaan pengg
 
 ## Referensi lingkungan dan model
 
-**Referensi operasional pengguna, diperiksa 16 Desember 2026.** Bukan ketentuan wajib, bukan hasil benchmark hukum perkara 4135, dan bukan instruksi yang harus dibaca GPT setiap sesi. Pilih model yang tersedia di akun dan aplikasi; sesuaikan dengan materialitas, kompleksitas dan kuota.
+**Referensi operasional pengguna, disesuaikan 16 Desember 2026.** Bukan ketentuan wajib, bukan hasil benchmark hukum perkara 4135, dan bukan instruksi yang harus dibaca GPT setiap sesi. Pilih model yang tersedia di akun dan aplikasi; sesuaikan dengan materialitas, kompleksitas dan kuota.
 
 - **GPT Chat / ChatGPT Web:** percakapan melalui chatgpt.com, termasuk fasilitas riset dan Work bila tersedia. Istilah ini tidak terbatas pada mode resmi ChatGPT Work.
 - **GPT Lokal:** AI yang bekerja pada repository komputer pengguna, misalnya Codex melalui VS Code atau terminal. Eksekusi lokal tidak otomatis berarti inferensi model berjalan offline; model dapat tetap menggunakan layanan cloud.
 
-| Peran/pekerjaan | Lingkungan prioritas | Model dan penalaran awal | Eskalasi selektif |
+| Peran/pekerjaan | Lingkungan prioritas | Model dan penalaran awal | Alternatif atau eskalasi selektif |
 |---|---|---|---|
-| Hukum | ChatGPT Web | GPT-6.2 Sol (GPT-6.2 di Chat), High; Medium untuk penelusuran awal | GPT-6.3 Astra Medium; High hanya untuk persoalan sulit bila tersedia |
-| Formil | GPT Lokal | GPT-6.2 Sol High | GPT-6.3 Astra Medium untuk konflik hukum acara material |
-| Materiil | GPT Lokal | GPT-6.2 Sol High | GPT-6.3 Astra Medium untuk konflik fakta/bukti kompleks |
-| Banding | GPT Lokal | GPT-6.2 Sol High | ChatGPT Web: Sol High atau Astra Medium untuk uji strategi dan naskah akhir; Astra High bila perlu dan tersedia |
-| Dokumentasi | GPT Lokal; ChatGPT Web untuk koordinasi | GPT-6.2 Sol Medium; Chat Instant untuk diskusi ringan | Sol High untuk merge atau konflik substansi yang kompleks |
+| Hukum | GPT Lokal | GPT-6.2 High; Medium untuk penelusuran awal | GPT Chat bila fasilitas riset diperlukan; Astra Medium/High bila tersedia dan material |
+| Formil | GPT Lokal | GPT-6.2 High | GPT Chat atau Astra Medium untuk konflik hukum acara material |
+| Materiil | GPT Lokal | GPT-6.2 High | GPT Chat atau Astra Medium untuk konflik fakta/bukti kompleks |
+| Banding | GPT Lokal | GPT-6.2 High | GPT Chat untuk uji strategi dan naskah; Astra Medium/High bila tersedia dan material |
+| Dokumentasi teknis | GPT Lokal | GPT-6.2 Medium | High untuk merge atau konflik substansi yang kompleks; GPT Chat sesuai kebutuhan |
+| Dokumentasi strategis, konsultasi dan koordinasi | GPT Chat | GPT-6.2 Medium | High untuk persoalan kompleks; GPT Lokal bila perlu eksekusi teknis |
+| GPT umum / diskusi ringan | GPT Chat | GPT-6.2 Instant | Medium apabila memerlukan penalaran lebih mendalam |
+| Evaluasi independen | GPT Chat | GPT-6.2 High | Astra Medium/High untuk pengujian sulit apabila tersedia |
 
 Gunakan Standard jika tersedia. Naikkan penalaran berdasarkan kebutuhan nyata, bukan sekadar karena model lebih baru. Untuk pekerjaan teknis rutin yang mudah diverifikasi, Medium atau model ringan dapat mencukupi. Jangan menurunkan standar audit, ketepatan sumber atau integritas bukti demi efisiensi.
 
-Prioritaskan penelitian eksternal oleh GPT Hukum di ChatGPT Web; spesialis lain memanfaatkan HK yang sudah tervalidasi. GPT Lokal tetap boleh mengakses internet, melakukan riset, mengoreksi atau memperkuat hukum secara mandiri apabila material. Gunakan Bank Hukum untuk berbagi hasil, bukan untuk membatasi kemampuan berpikir. Pemilihan platform tidak mengubah kewenangan spesialis dalam AGENTS.md.
+GPT Lokal merupakan lingkungan utama pekerjaan spesialis yang berkelanjutan, termasuk GPT Hukum. GPT Chat diprioritaskan untuk percakapan umum, konsultasi, koordinasi dan evaluasi independen, serta dapat digunakan oleh spesialis sesuai kebutuhan. Pemilihan ini mempertimbangkan kontrol atas lingkungan kerja, akses langsung ke repository dan kesinambungan setelah limit atau hilangnya riwayat percakapan; bukan pembatasan platform.
+
+Prioritaskan penelitian eksternal oleh GPT Hukum, baik melalui GPT Lokal maupun GPT Chat. Spesialis lain memanfaatkan HK yang sudah tervalidasi. GPT Lokal tetap boleh mengakses internet, melakukan riset, mengoreksi atau memperkuat hukum secara mandiri apabila material. Gunakan Bank Hukum untuk berbagi hasil, bukan untuk membatasi kemampuan berpikir. Pemilihan platform tidak mengubah kewenangan spesialis dalam AGENTS.md.
+
+Jadikan repository sebagai pusat hasil dan titik lanjut pekerjaan, bukan riwayat percakapan. Setelah limit atau pergantian sesi, lanjutkan dari dokumentasi terakhir yang tersimpan. Jangan mengandalkan sesi lokal atau riwayat chat sebagai satu-satunya penyimpanan hasil.
 
 Perhatikan bahwa kuota ChatGPT dan Codex dapat tergabung pada akun Plus, tergantung pemberlakuan sistem penggunaan. Periksa Settings > Usage dan pilihan model aktual. Penggunaan Astra High secara terus-menerus bukan default proyek. Tidak ada jaminan pergantian model mengatasi limit. Simpan hasil per kesatuan isu agar sesi baru dapat melanjutkan pekerjaan.
 
