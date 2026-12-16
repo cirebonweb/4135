@@ -82,3 +82,11 @@ Tidak ada salinan primer MA 547 yang diperoleh; jangan mengisi tautan detail/PDF
 - [Yurisprudensi Indonesia 5, katalog resmi PA Buntok](https://perpustakaan.pa-buntok.go.id/index.php?id=70&keywords=&p=show_detail) — MA, Jakarta, 1992, 198 halaman, no. panggil 347 MAG Y; tidak ada lampiran digital. Isi belum diperiksa. [Validasi HK-014 r2](../Validasi.md#hk-014).
 
 Naskah target belum ditemukan; tidak ada tautan detail/PDF MA 935 yang tervalidasi.
+
+### Kontrol MA 938/K/Pdt./1986 (17 Desember 2026)
+
+- [HIR · detail](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/detail) ([PDF hlm. 4](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=4), [5](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=5)) — Pasal 125/129, teks dan tampilan halaman diperiksa.
+- [SK KMA 159/2026 · detail](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-159kmaskhk2viil2026/detail) ([Buku II PA hlm. 882–884](https://jdih.mahkamahagung.go.id/index.php/legal-product/download-lampiran/10#page=284)) — teks dan tampilan butir (12) f–i dan n–o diperiksa. Pedoman berlaku 19 Agustus 2026; batas temporal pada HK-015.
+- [PA Wangi-Wangi](https://www.pa-wangiwangi.go.id/web/kepaniteraan/prosedur-berperkara/prosedur-verzet-perlawanan.html) dan [PA Kraksaan](https://www.pa-kraksaan.go.id/layanan-hukum/prosedur-verzet) — publikasi prosedur resmi, rujukan turunan MA 938; bukan putusan. Petunjuk pustaka dan sumber nonresmi pada [validasi HK-015 r2](../Validasi.md#hk-015).
+
+Naskah asli MA 938 belum diperoleh; tautan detail/PDF target tidak dibuat berdasarkan perkiraan.

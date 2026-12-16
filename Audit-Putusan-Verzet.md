@@ -127,7 +127,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan
 
-**Pedoman yang berlaku saat putusan Verzet.** [HK-015](Bank-Hukum.md#hk-015) mengonfirmasi batas keberatan yang hanya menjelaskan ketidakhadiran sekaligus kewajiban pemeriksaan kembali. Rujukan ini berdiri sendiri dari nomor MA 938. Contoh amar penolakan membolehkan format mempertahankan Verstek. Untuk biaya lihat [AUD-020](#aud-020).
+**Pedoman yang berlaku saat putusan Verzet.** [HK-015 r2](Bank-Hukum.md#hk-015) mengonfirmasi Buku II PA 2026 (12) f–i: batas keberatan yang hanya menjelaskan ketidakhadiran sekaligus kewajiban pemeriksaan kembali. Rujukan ini berdiri sendiri dari nomor MA 938, yang tetap belum tervalidasi meskipun ringkasan PA Wangi-Wangi/PA Kraksaan searah. HIR 125(1) tetap mensyaratkan panggilan sah; jangan menyamakan alasan absen dengan legalitas relaas. 08 hlm. 56 secara eksplisit mencatat jawaban pokok, sehingga jangan menganggap Verzet hanya soal ketidakhadiran. Contoh amar penolakan membolehkan format mempertahankan Verstek. Untuk biaya lihat [AUD-020](#aud-020).
 
 **Koreksi dasar hukum dalam transkripsi aktif.** [HK-006](Bank-Hukum.md#hk-006) dan [HK-012](Bank-Hukum.md#hk-012) membedakan izin melanjutkan sidang elektronik dari pembuktian panggilan. [Verstek](02-Putusan-Verstek.md) menyebut dianggap setuju. PERMA 20(6) langsung mensyaratkan panggilan sah dan patut. Nomor SK 129 dalam 02 serta [08 hlm. 10](08-Putusan-Verzet.md#halaman-10) dan [56](08-Putusan-Verzet.md#halaman-56) ditulis VI/2019 dan disebut diubah. Diktum Ketiga SK 363 mencabut SK 129/KMA/SK/VIII/2019. Perbedaan itu sendiri belum membuktikan cacat panggilan.
 
@@ -239,7 +239,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Batas iktikad baik.** [HK-021](Bank-Hukum.md#hk-021) membedakan lingkup penilaian mediator dari inferensi hakim tentang kesungguhan rukun pada pembuktian.
 
-**Pemeriksaan kembali.** [HK-015](Bank-Hukum.md#hk-015) dan [HK-016](Bank-Hukum.md#hk-016) menghubungkan kewajiban memeriksa kembali dengan satu berkas banding. Verzet hlm. 57 dan 59–60 perlu dibaca bersama. Rujukan lama tidak otomatis cukup atau cacat. Untuk KHI 134 dan perbedaan kategori syiqaq lihat [HK-004](Bank-Hukum.md#hk-004) r3.
+**Pemeriksaan kembali.** [HK-015 r2](Bank-Hukum.md#hk-015) dan [HK-016](Bank-Hukum.md#hk-016) menghubungkan kewajiban memeriksa kembali dengan satu berkas banding. 08 hlm. 56 mengakui bantahan pokok Romawi III angka 12–22, hlm. 57–60 memuat penilaian. HIR 129(3) dan Buku II PA (12) f–i mendukung pemeriksaan ulang, tanpa memerlukan atribusi MA 938 yang belum terverifikasi; uji kecukupan alasan atas bantahan, bukan klaim tidak ada pemeriksaan sama sekali. Verzet hlm. 57 dan 59–60 perlu dibaca bersama. Rujukan lama tidak otomatis cukup atau cacat. Untuk KHI 134 dan perbedaan kategori syiqaq lihat [HK-004](Bank-Hukum.md#hk-004) r3.
 
 **Posisi dan sumber:** Pelawan mengajukan bukti surat/elektronik tanpa saksi; Terlawan mendalilkan alasan perceraian. [PV-15–37](06-Pembuktian.md#halaman-27), [Kesimpulan angka 1–2](07-Kesimpulan.md#pendahuluan), [PV-33–37](06-Pembuktian.md#halaman-62). **Pertimbangan:** [Hal. 56–57](08-Putusan-Verzet.md#halaman-56), [hal. 59–60](08-Putusan-Verzet.md#halaman-60).
 
@@ -335,7 +335,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
 
-**Tahap pemeriksaan.** [HK-015](Bank-Hukum.md#hk-015) menjelaskan pemeriksaan kembali, [HK-016](Bank-Hukum.md#hk-016) menjelaskan penyatuan berkas dan kewenangan tingkat banding. Batas administrasi pada [HK-017](Bank-Hukum.md#hk-017) berbeda dari tanggal putusan dan tidak menetapkan tenggat individual.
+**Tahap pemeriksaan.** [HK-015 r2](Bank-Hukum.md#hk-015) menjelaskan pemeriksaan kembali berdasarkan HIR 129(3) dan Buku II PA (12) f–i, mandiri dari MA 938 yang belum tervalidasi. Hlm. 54 dan 56–60 perlu dibaca bersama; adanya pemeriksaan tidak menyelesaikan uji kecukupan alasan material. Tidak ada kewajiban otomatis mengulang setiap tindakan/saksi. [HK-016](Bank-Hukum.md#hk-016) menjelaskan penyatuan berkas dan kewenangan tingkat banding. Batas administrasi pada [HK-017](Bank-Hukum.md#hk-017) berbeda dari tanggal putusan dan tidak menetapkan tenggat individual.
 
 **Hukum tervalidasi.** [HK-005](Bank-Hukum.md#hk-005) memberikan dasar khusus Peradilan Agama. Hubungkan [HK-001](Bank-Hukum.md#hk-001), [HK-003](Bank-Hukum.md#hk-003), [HK-004](Bank-Hukum.md#hk-004) dan [HK-006](Bank-Hukum.md#hk-006) dengan tabel di bawah. Periksa juga [Verzet hlm. 63](08-Putusan-Verzet.md#halaman-63) yang mengesampingkan hal lain secara umum. Uji apakah gabungan alasannya menjawab benturan bukti yang dapat mengubah unsur, tanpa menyimpulkan hakim mengabaikan dokumen.
 
