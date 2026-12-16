@@ -19,6 +19,9 @@ Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT
 Lakukan audit dan riset hukum acara serta prosedur terhadap Putusan Verzet. Catat seluruh temuan material pada Audit-Putusan-Verzet.md dan klarifikasi yang diperlukan pada Klarifikasi-Fakta.md.
 
 Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
+
+Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md.
+Fokus pilihan pada keberatan prosedural, AUD/KF terkait dan tindak lanjut pemeriksaan hukum acara.
 ```
 
 ### GPT Materiil
@@ -32,6 +35,9 @@ Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT
 Lakukan audit dan riset substansi perkara, fakta, kesaksian, alat bukti serta pertimbangan hukum dalam Putusan Verzet. Catat seluruh temuan material pada Audit-Putusan-Verzet.md dan klarifikasi yang diperlukan pada Klarifikasi-Fakta.md.
 
 Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
+
+Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md.
+Fokus pilihan pada fakta, kelompok bukti, kontradiksi dan AUD/KF yang material.
 ```
 
 ### GPT Banding
@@ -47,6 +53,9 @@ Uji, seleksi, kelompokkan dan kembangkan temuan audit menjadi argumentasi hukum 
 Kelola strategi dan argumentasi dalam 09-Kerangka.md. Susun 10-Banding.md setelah kerangka divalidasi pengguna.
 
 Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan perkembangan hasil audit. Commit hasil secara bertahap.
+
+Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md.
+Fokus pilihan pada sasaran, pengujian/seleksi ARG, risiko, kesiapan kerangka atau penyusunan naskah sesuai tahap; jangan mendahului validasi pengguna.
 ```
 
 ### GPT Hukum
@@ -66,6 +75,9 @@ Kelola Bank-Hukum.md sebagai referensi operasional GPT Spesialis (kaidah, identi
 Hasilkan kaidah hukum tervalidasi yang siap digunakan oleh seluruh GPT Spesialis. Dokumentasikan progres, keterbatasan dan titik lanjut penelitian.
 
 Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit setiap kesatuan penelitian secara bertahap.
+
+Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md.
+Fokus pilihan pada kelompok rujukan yang belum diperiksa, status HK, implikasi AUD dan titik lanjut tahap penelitian.
 ```
 
 ### GPT Dokumentasi
