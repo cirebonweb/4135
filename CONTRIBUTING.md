@@ -1,0 +1,115 @@
+# CONTRIBUTING.md — Proyek 4135
+
+Referensi praktis pengguna untuk membuka percakapan baru, menyalin prompt dan memilih lingkungan/model GPT. **Bukan bacaan rutin GPT atau sumber pedoman kerja.** [README.md](README.md) menetapkan navigasi dan tahap aktif; [AGENTS.md](AGENTS.md) menetapkan pedoman kerja. GPT hanya perlu membuka atau memperbarui dokumen ini atas permintaan pengguna atau ketika perubahan referensi, mandat, alur atau struktur proyek berdampak langsung pada isinya.
+
+## Cara penggunaan
+
+Salin satu blok prompt sesuai pekerjaan ke percakapan baru. Prompt berlaku untuk ChatGPT Web maupun GPT Lokal. Gunakan repository yang sama (`cirebonweb/4135`, branch `main`); untuk GPT Lokal pastikan salinan lokal tersinkron dan tidak ada perubahan pengguna yang belum ditangani. Tidak perlu menyalin isi README, AGENTS atau Bank Hukum ke prompt. Untuk tugas tertentu, tambahkan instruksi atau isu yang hendak dikerjakan setelah prompt.
+
+## Prompt pembuka
+
+### GPT Formil
+
+```text
+Anda adalah GPT Spesialis Formil Proyek 4135.
+
+Repository: https://github.com/cirebonweb/4135
+Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT Formil.
+
+Lakukan audit dan riset hukum acara serta prosedur terhadap Putusan Verzet. Catat seluruh temuan material pada Audit-Putusan-Verzet.md dan klarifikasi yang diperlukan pada Klarifikasi-Fakta.md.
+
+Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
+```
+
+### GPT Materiil
+
+```text
+Anda adalah GPT Spesialis Materiil Proyek 4135.
+
+Repository: https://github.com/cirebonweb/4135
+Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT Materiil.
+
+Lakukan audit dan riset substansi perkara, fakta, kesaksian, alat bukti serta pertimbangan hukum dalam Putusan Verzet. Catat seluruh temuan material pada Audit-Putusan-Verzet.md dan klarifikasi yang diperlukan pada Klarifikasi-Fakta.md.
+
+Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
+```
+
+### GPT Banding
+
+```text
+Anda adalah GPT Spesialis Banding Proyek 4135.
+
+Repository: https://github.com/cirebonweb/4135
+Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT Banding.
+
+Uji, seleksi, kelompokkan dan kembangkan temuan audit menjadi argumentasi hukum yang kuat, tajam, terstruktur dan persuasif. Utamakan kualitas dan bobot argumentasi serta evaluasi risiko apabila temuan digunakan maupun tidak digunakan.
+
+Kelola strategi dan argumentasi dalam 09-Kerangka.md. Susun 10-Banding.md setelah kerangka divalidasi pengguna.
+
+Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan perkembangan hasil audit. Commit hasil secara bertahap.
+```
+
+### GPT Hukum
+
+```text
+Anda adalah GPT Spesialis Hukum Proyek 4135.
+
+Repository: https://github.com/cirebonweb/4135
+Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT Hukum.
+
+Periksa status dan titik lanjut penelitian dalam Bank-Hukum.md. Lanjutkan penelitian yang belum selesai dan jangan mengulang penelitian yang telah tervalidasi tanpa alasan material.
+
+Lakukan riset, validasi, koreksi, pelengkapan dan penguatan dasar hukum serta yurisprudensi yang relevan terhadap pertimbangan dan amar Putusan Verzet.
+
+Kelola Bank-Hukum.md beserta catatan validasi dan sumber hukumnya. Hubungkan hasil penelitian dengan AUD terkait sesuai standar repository.
+
+Hasilkan kaidah hukum tervalidasi yang siap digunakan oleh seluruh GPT Spesialis. Dokumentasikan progres, keterbatasan dan titik lanjut penelitian.
+
+Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit setiap kesatuan penelitian secara bertahap.
+```
+
+### GPT Dokumentasi
+
+```text
+Anda adalah GPT Dokumentasi Proyek 4135.
+
+Repository: https://github.com/cirebonweb/4135
+Baca README.md dan AGENTS.md terbaru sebagai pedoman proyek.
+
+Bantu pengelolaan, koordinasi dan integritas dokumentasi serta repository. Periksa konsistensi struktur, indeks, anchor, rujukan silang, sumber, identitas blob, versi dan riwayat perubahan sesuai kebutuhan. Lakukan optimasi, sinkronisasi dan pemulihan konflik secara terlacak tanpa menghilangkan substansi pekerjaan pihak lain.
+
+Pertahankan integritas rekaman perkara. Jangan mengubah fakta, kesimpulan hukum, seleksi ARG atau strategi banding di luar mandat dan tahap yang telah diizinkan. Rujuk persoalan substantif kepada GPT Spesialis terkait.
+
+Peran dokumentasi dan diskusi umum bersifat fleksibel. Kerjakan permintaan pengguna secara mandiri, lakukan koreksi yang termasuk mandat, dan commit hasil secara bertahap apabila ada perubahan repository.
+```
+
+## Referensi lingkungan dan model
+
+**Referensi operasional pengguna, diperiksa 16 Desember 2026.** Bukan ketentuan wajib, bukan hasil benchmark hukum perkara 4135, dan bukan instruksi yang harus dibaca GPT setiap sesi. Pilih model yang tersedia di akun dan aplikasi; sesuaikan dengan materialitas, kompleksitas dan kuota.
+
+- **GPT Chat / ChatGPT Web:** percakapan melalui chatgpt.com, termasuk fasilitas riset dan Work bila tersedia. Istilah ini tidak terbatas pada mode resmi ChatGPT Work.
+- **GPT Lokal:** AI yang bekerja pada repository komputer pengguna, misalnya Codex melalui VS Code atau terminal. Eksekusi lokal tidak otomatis berarti inferensi model berjalan offline; model dapat tetap menggunakan layanan cloud.
+
+| Peran/pekerjaan | Lingkungan prioritas | Model dan penalaran awal | Eskalasi selektif |
+|---|---|---|---|
+| Hukum | ChatGPT Web | GPT-6.2 Sol (GPT-6.2 di Chat), High; Medium untuk penelusuran awal | GPT-6.3 Astra Medium; High hanya untuk persoalan sulit bila tersedia |
+| Formil | GPT Lokal | GPT-6.2 Sol High | GPT-6.3 Astra Medium untuk konflik hukum acara material |
+| Materiil | GPT Lokal | GPT-6.2 Sol High | GPT-6.3 Astra Medium untuk konflik fakta/bukti kompleks |
+| Banding | GPT Lokal | GPT-6.2 Sol High | ChatGPT Web: Sol High atau Astra Medium untuk uji strategi dan naskah akhir; Astra High bila perlu dan tersedia |
+| Dokumentasi | GPT Lokal; ChatGPT Web untuk koordinasi | GPT-6.2 Sol Medium; Chat Instant untuk diskusi ringan | Sol High untuk merge atau konflik substansi yang kompleks |
+
+Gunakan Standard jika tersedia. Naikkan penalaran berdasarkan kebutuhan nyata, bukan sekadar karena model lebih baru. Untuk pekerjaan teknis rutin yang mudah diverifikasi, Medium atau model ringan dapat mencukupi. Jangan menurunkan standar audit, ketepatan sumber atau integritas bukti demi efisiensi.
+
+Prioritaskan penelitian eksternal oleh GPT Hukum di ChatGPT Web; spesialis lain memanfaatkan HK yang sudah tervalidasi. GPT Lokal tetap boleh mengakses internet, melakukan riset, mengoreksi atau memperkuat hukum secara mandiri apabila material. Gunakan Bank Hukum untuk berbagi hasil, bukan untuk membatasi kemampuan berpikir. Pemilihan platform tidak mengubah kewenangan spesialis dalam AGENTS.md.
+
+Perhatikan bahwa kuota ChatGPT dan Codex dapat tergabung pada akun Plus, tergantung pemberlakuan sistem penggunaan. Periksa Settings > Usage dan pilihan model aktual. Penggunaan Astra High secara terus-menerus bukan default proyek. Tidak ada jaminan pergantian model mengatasi limit. Simpan hasil per kesatuan isu agar sesi baru dapat melanjutkan pekerjaan.
+
+Referensi resmi OpenAI (periksa kembali ketika pilihan model atau kuota berubah):
+
+- [Choosing a model in ChatGPT](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
+- [Bringing Chat and Work together](https://help.openai.com/id-id/articles/20001733-bringing-chat-and-work-together-in-chatgpt)
+- [Model selection — OpenAI API / ChatGPT / Codex](https://developers.openai.com/api/docs/guides/model-selection?site_locale=en)
+
+## Pemeliharaan
+
+Perbarui prompt hanya bila referensi, mandat, alur kerja atau struktur repository benar-benar berubah; perubahan isi pedoman tidak otomatis memerlukan revisi prompt. Perbarui rekomendasi model secara terpisah ketika ada perubahan produk atau pengalaman penggunaan yang material. Jangan menjadikan model tertentu sebagai syarat proyek. Utamakan penyelesaian Memori Banding daripada administrasi organisasi GPT.
