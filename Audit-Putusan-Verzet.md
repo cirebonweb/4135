@@ -90,6 +90,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-003 — Formil — waktu penerbitan surat dan alamat KTP
 
+**Kontrol pengakuan 3436 (17 Desember 2026).** [HK-018 r4](Bank-Hukum.md#hk-018), [HK-001](Bank-Hukum.md#hk-001), [HK-020 r2](Bank-Hukum.md#hk-020): HIR 163–164, 174–176/BW 1923–1928 membedakan dalil Replik angka 3, pengakuan pencantuman alamat KTP dalam Duplik C 13/Kesimpulan 6, dan inferensi kediaman faktual. 02 hlm. 5 dan 08 hlm. 57 hanya mencatat P-1/P-2 sebagai surat Terlawan; permohonan 3436 tidak tercatat sebagai surat tersendiri, tetapi BAS/berkas asli belum diperiksa. Fakta pencantuman dapat dibuktikan melalui pengakuan terbatas tanpa surat tambahan. Hlm. 52 menyebut penjelasan administratif dan hlm. 52–53 menilai bukti tandingan: uji kecukupan alasan mengapa kualifikasi ditolak dan inferensi aktual saat relaas, bukan mengklaim penjelasan tidak pernah dibaca atau dokumen pasti tidak diperiksa. Pelawan tetap harus membuktikan dalil afirmatif Dawuan; kegagalannya tidak otomatis membuktikan Setu Kulon. KTP/alamat lama dapat menjadi indikasi kontra, bukan konklusif. Tidak menetapkan pelanggaran HIR 176 final.
+
 **Dua surat Dawuan.** [HK-018 r2](Bank-Hukum.md#hk-018) membedakan data dasar layanan, penandatangan dan masa tinggal yang diterangkan. Jangan menisbatkan jabatan pada PV-2 kepada penandatangan surat Juli hanya karena namanya sama. Penerimaan dokumen pendaftaran adalah pertanyaan tersendiri.
 
 **Pencabutan (kontrol 17 Desember 2026).** [HK-020 r2](Bank-Hukum.md#hk-020) membatasi [Kesimpulan angka 6](07-Kesimpulan.md#halaman-2): Rv 271–272 menopang berakhirnya proses jika pencabutan dikabulkan, bukan penghapusan seluruh informasi historis. Pedoman 2013 dan praktik PA 2024 mendukung kaidah sebelum/sesudah jawaban pada Juni; Buku II 2026 tidak surut. Hlm. 52–53 mengandalkan alamat permohonan lama dan KTP, bukan menyatakan Pasal 271–272 sebagai dasar. Uji apakah pencantuman alamat KTP sama dengan pengakuan kediaman faktual saat relaas (bukan otomatis), dan apakah bukti tandingan dinilai memadai. Tidak menganggap penggunaan KTP pasti hanya syarat administratif, atau semua informasi perkara lama harus dikesampingkan. Penetapan/permohonan asli, tahap jawaban dan persetujuan belum diperiksa. Fokus pada fakta kediaman dan aturan pemanggilan, bukan membuka ulang perkara lama.
@@ -129,6 +131,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-005"></a>
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
+
+**Kontrol cakupan pengakuan 3436 (17 Desember 2026).** [HK-018 r4](Bank-Hukum.md#hk-018) dan [AUD-003](#aud-003): pengakuan pemakaian alamat KTP tidak mencakup fakta tinggal serumah dengan penerima relaas. Uji syarat setiap pengiriman menurut HK-010–012 secara terpisah; penolakan klaim Dawuan tidak otomatis membuktikan serumah atau kepatuhan prosedur. Tidak menyatakan permohonan 3436 pasti tidak diperiksa hanya karena tidak tercatat dalam daftar surat Terlawan.
 
 **Kontrol pembuktian 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018)/[HK-019 r2](Bank-Hukum.md#hk-019): amplop PL/T-6/9/12 dan data tracking PL/T-7/10/13 bukan otomatis akta autentik atau bukti konklusif kepatutan pemanggilan. Bedakan bukti alamat tujuan/penerima dari syarat serumah/prosedur.
 
@@ -367,6 +371,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Rujukan metodologis (17 Desember 2026).** Untuk isu berbeda mengenai pengakuan alamat 3436 di hlm. 52–53, lihat [AUD-003](#aud-003), [AUD-005](#aud-005), [HK-018 r4](Bank-Hukum.md#hk-018), HK-001/005/020. Bedakan dalil, pengakuan terbatas, bukti surat dan inferensi; uji kecukupan alasan tanpa menyimpulkan Majelis tidak membaca/memeriksa sumber yang BAS-nya belum diperiksa. Tidak memperluas objek utama AUD-018 (kesaksian) atau menetapkan pengelompokan ARG.
 
 **Batas keberatan 07 angka 14–16.** [HK-003](Bank-Hukum.md#hk-003) membedakan dua pertanyaan: bagaimana saksi mengetahui peristiwa, dan apakah keterangannya sesuai dengan bukti lain. Untuk [pertimbangan PL/T-28–32](08-Putusan-Verzet.md#pertimbangan-plt-28-32), bedakan bantahan atas tanggal pisah dari bukti kembali hidup bersama. Untuk kunjungan, bedakan bantahan atas pernyataan *tidak pernah datang* dari bukti rukun kembali. Yang perlu dijawab ialah apakah alasan Majelis cukup untuk mempertahankan fakta yang dipakai dalam amar setelah batas masing-masing bukti diperhatikan; bukan apakah semua keterangan kedua saksi harus gugur.
 
