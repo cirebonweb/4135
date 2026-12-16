@@ -2,6 +2,8 @@
 
 Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit terfokus. **Tahap aktif: audit substantif Formil dan Materiil, serta riset hukum pendukung oleh GPT Hukum.** Dokumentasi telah dinyatakan cukup untuk audit; pemeriksaan lampiran dan perbaikan sumber dapat dilanjutkan sesuai kebutuhan. Penyusunan naskah Memori Banding mengikuti validasi kerangka oleh pengguna.
 
+**Tujuan proyek:** menghasilkan Memori Banding perkara 4135 yang kuat, tajam, terstruktur, persuasif dan dapat dipertanggungjawabkan berdasarkan fakta, bukti dan hukum.
+
 ## Dokumen perkara
 
 **Objek utama audit: [08-Putusan-Verzet.md](08-Putusan-Verzet.md).** Audit berangkat dari pertimbangan dan amar Putusan Verzet. Dokumen 01–07 merupakan sumber pembanding dan pendukung yang ditelusuri sesuai isu, bukan rangkaian bacaan wajib dari awal hingga akhir. Prioritas ini menentukan fokus pemeriksaan, bukan anggapan bahwa isi putusan selalu benar.
