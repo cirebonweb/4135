@@ -73,3 +73,12 @@ Sumber berikut hanya membuktikan perbedaan atribusi, bukan naskah MA 547. Lihat 
 - [Katalog USU](https://sipus.usu.ac.id/opac2.2/indexing/Y.html) — petunjuk pustaka Yurisprudensi Jawa Barat tahun 1969–1972 Buku I, belum membaca isi. Rujukan nonresmi lain hanya dicatat pada validasi.
 
 Tidak ada salinan primer MA 547 yang diperoleh; jangan mengisi tautan detail/PDF target dengan tebakan.
+
+### Kontrol MA 935 K/Sip/1985 (17 Desember 2026)
+
+- [HIR · detail](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/detail) ([naskah hlm. 6–7](https://jdih.mahkamahagung.go.id/legal-product/herzien-inlandsch-reglement-hir/download/1926uu00-.pdf#page=6)) — Pasal 133–136; teks dan tampilan diperiksa. Pasal 136 dasar langsung, tidak perlu mengandalkan MA 935.
+- [PN Purworejo 50/Pdt.G/2019/PN Pwr hlm. 96](https://jdih.mahkamahagung.go.id/download-file-satker/putusan-pengadilan-negeri-purworejo-nomor-50pdtg2019pn-pwr#page=96) — JDIH MA, pertimbangan eksepsi, halaman visual diperiksa. [PTA Jakarta 136/Pdt.G/2020/PTA.JK hlm. 10](https://ditbinganis.badilag.net/ekonomisyariah/dokumen_putusan/1005.pdf#page=10) — Badilag, teks pertimbangan eksepsi terakses; tangkapan halaman gagal. Keduanya mengutip K/Sip; bukan salinan putusan target.
+- [Tesis UI Jeanne Tahapari S, 2005](https://lib.ui.ac.id/detail?id=20268408&lokasi=lokal) — abstrak mengaitkan K/Pdt dengan sewa beli; [reproduksi Pedoman Acara Perdata hlm. cetak 47](https://fliphtml5.com/lbvnk/eljl/Pedoman_Acara_Perdata/55/) — platform pihak ketiga, mengaitkan K/Pdt dengan putusan serta-merta. Petunjuk identitas/atribusi, bukan sumber primer MA 935.
+- [Yurisprudensi Indonesia 5, katalog resmi PA Buntok](https://perpustakaan.pa-buntok.go.id/index.php?id=70&keywords=&p=show_detail) — MA, Jakarta, 1992, 198 halaman, no. panggil 347 MAG Y; tidak ada lampiran digital. Isi belum diperiksa. [Validasi HK-014 r2](../Validasi.md#hk-014).
+
+Naskah target belum ditemukan; tidak ada tautan detail/PDF MA 935 yang tervalidasi.
