@@ -62,3 +62,14 @@ Akses 16 Desember 2026 WIB oleh GPT Hukum. Nomor pasal, kutipan pendek dan konte
 - [KUHPerdata · detail MA](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/detail), [naskah hlm. PDF 236](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen#page=236), [238](https://jdih.mahkamahagung.go.id/legal-product/kitab-undang-undang-hukum-perdata/download/dokumen#page=238) — Buku III, Pasal 1320, 1337–1338. Anomali metadata tanggal/tahun tidak dipakai sebagai riwayat BW. [Validasi HK-022](../Validasi.md#hk-022).
 - [PERMA 1/2016 · detail BPK](https://peraturan.bpk.go.id/Details/209641/perma-no-1-tahun-2016) ([naskah MA](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/PERMA%20NOMOR%201%20TAHUN%202016/1638486693_PERMA_MEDIASI_PENGADILAN_WEB.pdf#page=20)) — hlm. 20–21 dan 23–24, Pasal 25, 27, 30–31.
 - [PERMA 3/2022 · detail BPK](https://peraturan.bpk.go.id/Details/217289/perma-no-3-tahun-2022) ([naskah](https://peraturan.bpk.go.id/Download/211652/Perma%20Nomor%203%20Tahun%202022.pdf#page=14)) — mediasi elektronik, Pasal 24–26, hlm. 14–15. Berlaku 30 Mei 2022; mempertahankan PERMA 1/2016 sepanjang tidak diatur lain. Relevansi kondisional.
+
+### Kontrol MA 547 K/Sip/1971 (17 Desember 2026)
+
+Sumber berikut hanya membuktikan perbedaan atribusi, bukan naskah MA 547. Lihat [validasi HK-003 r2](../Validasi.md#hk-003).
+
+- [MARINews, Adji Prakoso, 26 Mei 2025](https://marinews.mahkamahagung.go.id/artikel/kedudukan-hukum-testimonium-de-auditu-dalam-perkara-perdata-0iQ) · [JDIH MA](https://jdih.mahkamahagung.go.id/index.php/tulisan-hukum-detail/kedudukan-hukum-testimonium-de-auditu-dalam-perkara-perdata-0iQ) — satu tulisan hukum, atribusi de auditu dan petunjuk kompilasi Ali Boediarto.
+- [PN Sumber 54/Pdt.G/2025/PN Sbr hlm. 35](https://jdih.cirebonkab.go.id/storage/app/uploads/public/sal/ina/n_p/salinan_putusan_54_pdt_g_2025_pn_sbr.pdf#page=35) · [PN Sumber 33/Pdt.G/2025/PN Sbr hlm. 154](https://jdih.cirebonkab.go.id/download/8781#page=154) — salinan putusan lain pada JDIH Kabupaten Cirebon; halaman visual diperiksa, atribusi pembuktian negatif dan syarat gugatan.
+- [PA 0295/Pdt.G/2017/PA.CN hlm. 57](https://ditbinganis.badilag.net/ekonomisyariah/dokumen_putusan/1182.pdf#page=57) — teks terakses, tampilan visual gagal; atribusi beban pembuktian negatif.
+- [Katalog USU](https://sipus.usu.ac.id/opac2.2/indexing/Y.html) — petunjuk pustaka Yurisprudensi Jawa Barat tahun 1969–1972 Buku I, belum membaca isi. Rujukan nonresmi lain hanya dicatat pada validasi.
+
+Tidak ada salinan primer MA 547 yang diperoleh; jangan mengisi tautan detail/PDF target dengan tebakan.
