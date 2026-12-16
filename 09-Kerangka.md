@@ -52,7 +52,7 @@ Belum divalidasi.
 
 ## 12. Dasar hukum dan yurisprudensi
 
-Belum diverifikasi.
+Belum diverifikasi. Untuk setiap ARG terpilih, gunakan rujukan HK/sumber tervalidasi sesuai cakupan, dengan identitas dan lokasi ketentuan yang tepat. Jika menggunakan kombinasi dasar hukum, catat fungsi dan hubungan rujukan yang material serta kaitannya dengan fakta, bukti dan akibat hukum; uji pengecualian dan dasar kontra. Ikuti [standar validasi](Hukum/Validasi.md#standar-validasi); jangan memakai rujukan yang belum tervalidasi sebagai landasan afirmatif. Pilih dasar alternatif yang sah atau batasi klaim bila sumber tidak memadai. Sebelum finalisasi naskah, cocokkan rujukan aktual dengan kerangka dan hasil validasi, tanpa mengulang penelitian yang telah selesai kecuali terdapat perbedaan material.
 
 ## 13. Rancangan permohonan banding
 

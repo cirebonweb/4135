@@ -1,10 +1,25 @@
 # Arsip sumber hukum
 
-Arsip pendukung Bank Hukum 4135, bukan bacaan rutin. Utamakan tautan halaman detail resmi produk hukum/putusan apabila tersedia; gunakan naskah resmi sebagai alternatif. Cukup catat rujukan yang dapat ditelusuri dan petikan terverifikasi bila diperlukan; jangan menebak tautan. Identitas dan riwayat perubahan yang material tersedia dalam Bank Hukum, catatan pemeriksaan dalam Validasi. Penyimpanan PDF/naskah lokal dan tautan langsung PDF bersifat opsional; pertahankan sumber yang sudah dicatat.
+Arsip pendukung Bank Hukum 4135, bukan bacaan rutin. Utamakan tautan halaman detail resmi produk hukum/putusan apabila tersedia; gunakan naskah resmi sebagai alternatif. Cukup catat rujukan yang dapat ditelusuri dan petikan terverifikasi bila diperlukan; jangan menebak tautan. Identitas dan riwayat perubahan yang material tersedia dalam Bank Hukum, catatan pemeriksaan dalam Validasi. Penyimpanan naskah lengkap PDF dan/atau transkripsi Markdown bersifat opsional; pertahankan sumber yang sudah dicatat.
 
 Catat identitas sumber, penerbit/pengadilan, versi/tanggal, rujukan resmi dan lokasi ketentuan yang diperlukan; tanggal akses dan rincian tambahan cukup pada catatan validasi. Bedakan salinan asli, transkripsi dan ringkasan. Jangan mengganti versi historis secara diam-diam. Untuk HIR atau terjemahan historis, identifikasi edisi dan bahasa sumber.
 
 Rujuk arsip dari [catatan validasi](../Validasi.md) dan [Bank Hukum](../../Bank-Hukum.md). Buka hanya untuk verifikasi khusus, kebutuhan kutipan yang belum tersedia atau evaluasi pengguna.
+
+## Pemilihan dan integritas arsip
+
+Tujuan arsip adalah ketepatan rujukan hukum dan kemudahan verifikasi ulang, bukan kelengkapan koleksi. Pilih bentuk paling ringan yang mencukupi penelitian:
+
+- Normal: tautan resmi, identitas/versi, halaman atau ketentuan relevan dan kaidah tervalidasi sudah cukup jika sumber mudah diperoleh dan konteks memadai.
+- PDF asli: simpan jika sumber sulit diperoleh kembali, edisi perlu dipertahankan atau pemeriksaan tampilan/keaslian diperlukan.
+- Markdown: transkripsikan bagian relevan atau naskah lengkap jika penelusuran banyak ketentuan, kombinasi hukum atau penggunaan berulang memberi manfaat material. Nyatakan cakupan (lengkap/parsial); jangan menyajikan ringkasan sebagai transkripsi.
+- PDF dan Markdown: gunakan keduanya apabila kebutuhan penelusuran teks dan pelestarian sumber asli sama-sama material.
+
+Gunakan folder ini dan katalog yang ada; buat subfolder hanya bila volume memerlukannya. Sebelum menyimpan, periksa apakah sumber/edisi yang sama sudah tersedia dan dapat dibaca oleh GPT. Jangan mengarsipkan massal, mengulang pengunduhan atau menghambat audit untuk membangun koleksi. Simpan salinan hanya jika akses dan penyimpanannya diizinkan.
+
+Untuk file yang benar-benar disimpan, catat penerbit, identitas/edisi, URL resmi, tanggal akses/pengambilan WIB, path relatif, cakupan, keterbatasan dan identitas blob Git atau SHA-256 yang benar-benar dihitung (utamakan SHA-256 PDF bila tersedia). Pertahankan byte PDF asli; jangan menimpa versi historis. Untuk transkripsi, pertahankan nomor pasal/ayat/huruf/angka, urutan, judul, penjelasan/lampiran yang dicakup, rujukan halaman dan penanda bagian yang tidak terbaca atau dikecualikan. Jangan mengoreksi redaksi diam-diam. Bedakan OCR/ekstraksi dari naskah resmi dan cocokkan bagian yang dipakai dengan naskah otoritatif, termasuk tampilan halaman jika ekstraksi meragukan; jangan mengklaim seluruh transkripsi telah diperiksa jika hanya sebagian. Catat status pemeriksaan dan sumber asli; jangan mengarang hash, halaman atau isi.
+
+Arsip tidak menetapkan keberlakuan hukum atau status siap pakai seluruh ketentuannya. Gunakan arsip sebelum mencari ulang naskah yang sama bila tersedia dan sesuai edisi; periksa perubahan/keberlakuan serta konteks baru sesuai [standar validasi](../Validasi.md#standar-validasi). Jika kemampuan membaca/menyimpan PDF melalui repository belum memadai, gunakan tautan resmi atau penyimpanan sah yang dapat diakses pemilik dengan rujukan terlacak. Konversi/pengarsipan yang diperlukan dan tidak efisien dilakukan di Chat dapat didelegasikan melalui [serah terima GPT Work](../../CONTRIBUTING.md#serah-terima-gpt-work); pemilik tetap memeriksa hasil sebelum dipakai. Tidak perlu handoff hanya karena PDF tersedia.
 
 ## Rujukan langsung dan petikan
 

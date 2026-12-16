@@ -141,7 +141,7 @@ Referensi resmi OpenAI (periksa kembali ketika pilihan model atau kuota berubah)
 
 ## Serah terima GPT Work
 
-Serah terima hanya untuk kebutuhan eksekusi yang jelas, bukan pekerjaan rutin yang masih dapat diselesaikan GPT Chat. GPT Spesialis pemilik tugas mengidentifikasi kendala, menilai jalur yang belum dicoba, menawarkan pilihan dalam panel bila relevan dan mencatat tugas berstatus Siap setelah persetujuan pengguna. Jangan menjadikan keterbatasan sumber sebagai tugas Work tanpa jalur alternatif yang layak. Tidak perlu register atau prompt khusus per tugas.
+Serah terima hanya untuk kebutuhan eksekusi yang jelas, bukan pekerjaan rutin yang masih dapat diselesaikan GPT Chat. GPT Spesialis pemilik tugas mengidentifikasi kendala, menilai jalur yang belum dicoba, menawarkan pilihan dalam panel bila relevan dan mencatat tugas berstatus Siap setelah persetujuan pengguna. Jangan menjadikan keterbatasan sumber sebagai tugas Work tanpa jalur alternatif yang layak. Tidak perlu register atau prompt khusus per tugas. Pengarsipan PDF atau konversi Markdown hanya didelegasikan bila material dan sesuai [standar arsip](Hukum/Sumber/README.md#pemilihan-dan-integritas-arsip); tentukan cakupan, sumber, format, keterlacakan halaman dan keluaran yang diminta. Hasil konversi belum merupakan validasi hukum.
 
 ### Lokasi pencarian dan pencatatan
 
@@ -150,7 +150,7 @@ GPT Work memeriksa penanda literal `HANDOFF-WORK` pada versi main terbaru dari d
 | Jenis tugas | Dokumen tempat mencatat |
 |---|---|
 | Penelusuran sumber hukum | [Hukum/Validasi.md](Hukum/Validasi.md) |
-| Perolehan/arsip sumber | [Hukum/Sumber/README.md](Hukum/Sumber/README.md) |
+| Perolehan/arsip atau konversi sumber hukum yang diperlukan | [Hukum/Sumber/README.md](Hukum/Sumber/README.md) |
 | Pemeriksaan/pengolahan lampiran | [File-Bukti.md](File-Bukti.md) |
 | Eksekusi pendukung audit | [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) |
 | Perolehan bahan klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |

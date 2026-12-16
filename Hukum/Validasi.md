@@ -44,12 +44,13 @@ Pemetaan awal dari catatan yang sudah tersedia (bukan pemeriksaan baru atau regi
 
 Untuk setiap HK, periksa dan catat secara proporsional:
 
-1. Identitas dan otoritas sumber: naskah resmi dari JDIH lembaga penerbit, JDIH BPK, peraturan.go.id, Direktori Putusan MA, MK, atau sumber primer lain yang dapat dipertanggungjawabkan. Utamakan tautan langsung halaman detail resmi; jika belum tersedia, gunakan naskah resmi yang dapat ditelusuri. Tautan PDF/naskah dan arsip lokal opsional, pemeriksaan naskah otoritatif wajib. Jangan menebak URL atau mengganti sumber yang telah diperiksa tanpa jejak.
+1. Identitas dan otoritas sumber: naskah resmi dari JDIH lembaga penerbit, JDIH BPK, peraturan.go.id, Direktori Putusan MA, MK, atau sumber primer lain yang dapat dipertanggungjawabkan. Utamakan tautan langsung halaman detail resmi; jika belum tersedia, gunakan naskah resmi yang dapat ditelusuri. Penyimpanan PDF/transkripsi Markdown opsional sesuai [standar arsip](Sumber/README.md#pemilihan-dan-integritas-arsip), pemeriksaan naskah otoritatif wajib. Jangan menebak URL atau mengganti sumber yang telah diperiksa tanpa jejak.
 2. Akurasi: cocokkan nomor, tahun, pasal/ayat/huruf, redaksi dan konteks dengan naskah; bedakan kutipan, parafrasa dan interpretasi. Untuk yurisprudensi periksa salinan putusan, pertimbangan yang relevan dan halaman; bedakan kaidah yang ditarik dari pendapat pihak, amar dan fakta kasus.
 3. Keberlakuan: telusuri perubahan, pencabutan, penggantian, putusan pengujian, ketentuan peralihan, pedoman terbaru dan versi yang berlaku pada waktu tindakan yang diuji serta waktu banding bila relevan. Jangan menganggap peraturan berlaku hanya karena ditemukan di situs resmi.
 4. Yurisdiksi dan kedudukan: PA Sumber/Jawa Barat, Peradilan Agama, cerai gugat, Verstek/Verzet/Banding sesuai isu. Utamakan HIR sebagai orientasi hukum acara umum Jawa dan Madura; verifikasi dasar penerapannya dan ketentuan khusus Peradilan Agama. Bedakan UU, peraturan, pedoman, yurisprudensi dan doktrin; RBg bukan dasar otomatis. Prioritaskan putusan MA dan praktik PTA Bandung yang benar-benar relevan, bukan sekadar kesamaan wilayah.
-5. Kaidah: identifikasi unsur, syarat, pengecualian, hubungan dengan ketentuan lain, konsekuensi, interpretasi tandingan material dan batas analogi. Validitas teks tidak otomatis membuktikan interpretasi.
+5. Kaidah dan konteks: identifikasi unsur, syarat, pengecualian, definisi, ketentuan terkait termasuk bagian sebelum/sesudah atau lampiran yang material, konsekuensi, interpretasi tandingan dan batas analogi. Validitas teks tidak otomatis membuktikan interpretasi. Baca naskah selengkap yang diperlukan, bukan hanya cuplikan hasil pencarian.
 6. Relevansi: hubungkan dengan isu/pertimbangan/amar atau AUD; bedakan relevansi norma dari kesimpulan penerapannya pada fakta. Teliti dasar pendukung dan kontra secara objektif.
+7. Kombinasi dasar hukum: untuk setiap rangkaian norma material yang digunakan bersama, uji fungsi tiap rujukan (dasar langsung, aturan khusus/pelengkap, pembanding, pengecualian atau kontra), hubungan hierarki, waktu berlaku dan lingkup penerapan, serta apakah kesimpulan benar-benar didukung secara bersama. Uji apakah satu dasar yang tidak tepat mengubah kesimpulan atau dapat diganti dengan dasar yang telah tervalidasi. Jangan menganggap `jo.` menetapkan hubungan normatif dengan sendirinya. Catat hasil pada lokasi penggunaan/register/HK/AUD yang relevan, tanpa register baru atau duplikasi. Status siap pakai masing-masing HK tidak otomatis memvalidasi kombinasi baru.
 
 Status siap pakai hanya untuk cakupan yang benar-benar diperiksa; sumber yang tidak dapat diakses, konflik belum selesai, atau keberlakuan belum jelas harus diberi status terbatas/belum tervalidasi. Tidak mengarang sumber, tanggal, nomor atau hasil pemeriksaan. Artikel resmi maupun doktrin dapat membantu interpretasi tetapi bukan pengganti norma/putusan primer.
 
@@ -61,7 +62,7 @@ Gunakan anchor stabil `hk-NNN` yang sama dengan Bank Hukum; versi/revisi harus d
 - Identitas sumber, tautan langsung, versi, halaman/pasal dan kutipan relevan; tautan arsip bila diperlukan.
 - Bukti pemeriksaan keberlakuan dan periode yang dicakup.
 - Yurisdiksi, kedudukan hukum, hubungan aturan khusus/umum.
-- Kaidah, pengecualian, dasar interpretasi, putusan tandingan bila material.
+- Kaidah, pengecualian, dasar interpretasi, fungsi dan hubungan antar-rujukan bila dipakai bersama, putusan tandingan bila material.
 - Isu/AUD terkait, keterbatasan dan status per cakupan.
 - Alasan perubahan status/revisi dan HK/AUD/ARG yang terdampak bila ditemukan koreksi.
 
