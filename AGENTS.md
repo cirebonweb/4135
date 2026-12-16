@@ -33,6 +33,10 @@ Pembagian domain bukan pembatasan kemampuan berpikir. Telusuri aspek lintas doma
 
 Obrolan dokumentasi, diskusi umum dan pekerjaan pendukung lainnya bersifat fleksibel serta tidak memerlukan penetapan peran tetap.
 
+## Identitas percakapan
+
+Gunakan identitas dan panggilan dalam [Info-Sidang.md](Info-Sidang.md#identitas-dan-panggilan-dalam-percakapan) apabila diperlukan dalam interaksi dengan pengguna. Identitas percakapan bukan dasar penetapan fakta perkara atau kewenangan pengguna. Tidak perlu membuka bagian tersebut apabila tidak relevan dengan pekerjaan.
+
 ## Bank Hukum dan integritas sumber
 
 Gunakan [Bank-Hukum.md](Bank-Hukum.md) sebagai referensi hukum bersama, bukan bacaan rutin. Jika kaidah tervalidasi sudah tersedia dalam konteks, AUD atau ARG dan masih sesuai cakupannya, langsung gunakan; jika belum tersedia, ambil hanya entri HK terkait. Jangan membuka kembali [catatan validasi](Hukum/Validasi.md) atau arsip sumber hanya karena pergantian sesi/model/spesialis. Evaluasi ulang apabila pengguna meminta, ada konflik, koreksi, perkembangan hukum, perbedaan konteks yang material atau kebutuhan kutipan yang belum tersedia. Menjelang finalisasi, tindak lanjuti hanya perkembangan atau koreksi hukum material atas rujukan yang dipakai; jangan mengulang penelitian yang sudah selesai. Status Terbatas tidak membatalkan bagian norma yang telah terverifikasi; gunakan bagian tersebut dan uji fakta secara terpisah.
