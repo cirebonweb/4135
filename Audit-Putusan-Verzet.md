@@ -90,6 +90,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-003 — Formil — waktu penerbitan surat dan alamat KTP
 
+**Bukti tambahan banding (17 Desember 2026, informasi pengguna; belum bukti persidangan).** [HK-016 r2](Bank-Hukum.md#hk-016)/[HK-017 r2](Bank-Hukum.md#hk-017): tagihan IndiHome April–September 2026 berpotensi menguatkan identitas pelanggan dan alamat Dawuan (lihat AUD-004/KF-005); surat pengantar RT 14 Oktober 2026 mendukung proses PV-2 menurut pengguna, redaksinya ambigu dan belum diperiksa. Uji utuh sebelum seleksi, tidak otomatis membuktikan riwayat sejak 2015 atau kewenangan penandatangan. KF-006 SKD Juli diperiksa melalui inzage jika tercatat dalam berkas; bedakan kelengkapan rekaman dengan bukti baru. Ajukan dokumen baru formal dengan salinan kepada lawan dan mohon pemeriksaan tambahan bila perlu; jangan beri kode PV atau anggap lampiran memori telah diperiksa. ARG belum ditentukan.
+
 **Kontrol pengakuan 3436 (17 Desember 2026).** [HK-018 r4](Bank-Hukum.md#hk-018), [HK-001](Bank-Hukum.md#hk-001), [HK-020 r2](Bank-Hukum.md#hk-020): HIR 163–164, 174–176/BW 1923–1928 membedakan dalil Replik angka 3, pengakuan pencantuman alamat KTP dalam Duplik C 13/Kesimpulan 6, dan inferensi kediaman faktual. 02 hlm. 5 dan 08 hlm. 57 hanya mencatat P-1/P-2 sebagai surat Terlawan; permohonan 3436 tidak tercatat sebagai surat tersendiri, tetapi BAS/berkas asli belum diperiksa. Fakta pencantuman dapat dibuktikan melalui pengakuan terbatas tanpa surat tambahan. Hlm. 52 menyebut penjelasan administratif dan hlm. 52–53 menilai bukti tandingan: uji kecukupan alasan mengapa kualifikasi ditolak dan inferensi aktual saat relaas, bukan mengklaim penjelasan tidak pernah dibaca atau dokumen pasti tidak diperiksa. Pelawan tetap harus membuktikan dalil afirmatif Dawuan; kegagalannya tidak otomatis membuktikan Setu Kulon. KTP/alamat lama dapat menjadi indikasi kontra, bukan konklusif. Tidak menetapkan pelanggaran HIR 176 final.
 
 **Dua surat Dawuan.** [HK-018 r2](Bank-Hukum.md#hk-018) membedakan data dasar layanan, penandatangan dan masa tinggal yang diterangkan. Jangan menisbatkan jabatan pada PV-2 kepada penandatangan surat Juli hanya karena namanya sama. Penerimaan dokumen pendaftaran adalah pertanyaan tersendiri.
@@ -114,6 +116,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-004 — Formil — inkonsistensi penilaian PLN dan lokasi pelanggan
 
+**Kandidat penguatan banding (17 Desember 2026; belum diperiksa/diterima).** Pengguna menyebut tagihan IndiHome April–September 2026 atas nama Pelawan, alamat Dawuan, nomor bersesuaian PV-15/16; KF-005 mencatat 0131232130784 pada PV-15/16/19. Uji keenam dokumen asli, lokasi instalasi vs korespondensi, periode/tanggal, nomor dan perubahan layanan, pembayaran jika diklaim. Potensi mengisi rentang Juni–Juli dan menjawab perbedaan nama pelanggan PLN; tidak konklusif tinggal fisik atau sejak 2015. Pertahankan argumen PV lama mandiri; jalur formal [HK-016 r2](Bank-Hukum.md#hk-016)/[HK-017 r2](Bank-Hukum.md#hk-017). Tidak menetapkan ARG.
+
 **Kontrol pembuktian 17 Desember.** [HK-019 r2](Bank-Hukum.md#hk-019) membedakan penerimaan ITE dari kekuatan pembuktian menurut 165/1875 dan inferensi lokasi. Nilai yang telah diakui dalam putusan tidak otomatis menetapkan domisili faktual, tetapi harus diuji konsistensi alasan selanjutnya.
 
 **Koreksi rujukan.** [HK-018](Bank-Hukum.md#hk-018) dan [HK-019](Bank-Hukum.md#hk-019) membedakan akta autentik, tulisan yang diakui dan bukti elektronik. [Verzet hlm. 48–49](08-Putusan-Verzet.md#pertimbangan-plt-3-4) menggabungkan HIR 165 dengan Pasal 1875 KUHPerdata. Tidak adanya bantahan saja belum menjelaskan klasifikasi atau fakta lokasi yang terbukti. Rujukan definisi UU ITE yang tepat adalah Pasal 1 angka 1 dan 4. Lihat juga AUD-005/012.
@@ -131,6 +135,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-005"></a>
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
+
+**Batas bukti tambahan (17 Desember 2026).** Tagihan IndiHome yang dilaporkan pengguna (AUD-004/KF-005) berpotensi mendukung kediaman Dawuan pada masa relaas; belum diperiksa/diterima. Bahkan bila terbukti lokasi instalasi, tidak otomatis membuktikan status serumah setiap penerima atau cacat prosedur. Uji terpisah syarat HK-010–012 dan tetap gunakan bukti relaas yang sudah ada. Jalur pengajuan [HK-016/017 r2](Bank-Hukum.md#hk-016); tidak menentukan ARG.
 
 **Kontrol cakupan pengakuan 3436 (17 Desember 2026).** [HK-018 r4](Bank-Hukum.md#hk-018) dan [AUD-003](#aud-003): pengakuan pemakaian alamat KTP tidak mencakup fakta tinggal serumah dengan penerima relaas. Uji syarat setiap pengiriman menurut HK-010–012 secara terpisah; penolakan klaim Dawuan tidak otomatis membuktikan serumah atau kepatuhan prosedur. Tidak menyatakan permohonan 3436 pasti tidak diperiksa hanya karena tidak tercatat dalam daftar surat Terlawan.
 
@@ -450,6 +456,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-020"></a>
 
 ### AUD-020 — Formil — dasar pembebanan dan komponen biaya Verzet
+
+**Prioritas pengguna 17 Desember 2026:** penelitian lanjutan biaya ditunda/tidak diprioritaskan karena sasaran utama pembatalan putusan PA Sumber. Temuan terdahulu dipertahankan; tidak dianggap tuntas, tidak membuat agenda aktif baru kecuali ada dampak material atau arahan pengguna.
 
 **Sumber dan observasi.** [Hlm. 63](08-Putusan-Verzet.md#halaman-63) mengaitkan Pasal 89(1) UU PA dengan kepentingan Pelawan. [Amar angka 6](08-Putusan-Verzet.md#halaman-64) membebankan Rp90.000. [Hlm. 65](08-Putusan-Verzet.md#perincian-biaya-perkara) memuat Rp10.000 PNBP pendaftaran. Penjumlahan lima komponen sesuai total.
 
