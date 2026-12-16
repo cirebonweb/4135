@@ -84,6 +84,8 @@ Baca README.md dan ambil konteks repository sesuai kebutuhan. Gunakan AUD, KF, H
 
 Periksa versi terbaru sebelum mengubah dokumen bersama. Jangan menimpa pekerjaan GPT lain.
 
+ChatGPT merupakan lingkungan utama pekerjaan substantif. Jika kendala eksekusi material dapat dibantu GPT Work, tawarkan serah terima khusus kepada pengguna dan setelah disetujui catat pada dokumen kerja terkait mengikuti [prosedur serah terima GPT Work](CONTRIBUTING.md#serah-terima-gpt-work). Work hanya menjalankan entri Siap; jika tidak ada, laporkan tanpa membuka tugas baru. Pemilik GPT tetap bertanggung jawab meninjau hasil, validasi substantif, pencatatan dan keputusan sesuai mandat. Work bukan spesialis tambahan atau prasyarat audit. Buka referensi CONTRIBUTING hanya saat serah terima diperlukan.
+
 ## Kesinambungan pekerjaan dan integritas commit
 
 Kerjakan satu kesatuan isu material pada satu waktu; segera simpan dan commit hasil yang telah diperiksa tanpa menunggu semua agenda selesai. Catat hasil, status (selesai, masih diteliti atau menunggu klarifikasi), keterbatasan dan titik lanjut pada dokumen kerja terkait. Pergantian model, percakapan atau sesi bukan alasan mengulang pekerjaan yang telah selesai.
