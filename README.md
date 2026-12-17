@@ -6,7 +6,7 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 ## Tahap aktif
 
-Audit, riset hukum dan evaluasi independen selesai secara operasional. Fokus pada penyelesaian dan validasi [09-Kerangka.md](09-Kerangka.md#inti-hasil), kemudian penyusunan `10-Banding.md` setelah persetujuan pengguna.
+Audit, riset hukum dan evaluasi independen selesai secara operasional. Pengguna telah memberikan validasi akhir atas keseluruhan [09-Kerangka.md](09-Kerangka.md#inti-hasil) versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md) pada 17 Desember 2026 WIB, termasuk ARG-05 dan arah amar 5. Tahap berikutnya adalah penyusunan `10-Banding.md` setelah pengguna memberikan izin terpisah.
 
 Gunakan hasil yang telah teruji. Pemeriksaan tambahan hanya dilakukan apabila material.
 
