@@ -136,6 +136,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
 
+**Tinjauan Work (17 Desember 2026).** HK-014/015 r3: MA 935/938 tetap Belum tervalidasi; gunakan HIR 136 dan 125/129/Buku II PA sesuai fungsi, bukan nomor MA untuk menetapkan sahnya relaas. [Hasil](Hukum/Validasi.md#handoff-work-hk-003-014-015-01).
+
 **Batas bukti tambahan (17 Desember 2026).** Kontrak/faktur IndiHome dan rekening PLN tambahan telah diperiksa secara digital, belum diajukan/diterima sebagai bukti (AUD-004, KF-005, [File-Bukti](File-Bukti.md#indihome-faktur-2026)). Mendukung hubungan layanan Dawuan pada masa relaas, bukan bukti langsung tinggal serumah dengan penerima atau cacat prosedur. Uji terpisah HK-010–012 dan tetap gunakan PV-6–14; jalur pengajuan [HK-016/017 r2](Bank-Hukum.md#hk-016). Tidak menentukan ARG.
 
 **Kontrol cakupan pengakuan 3436 (17 Desember 2026).** [HK-018 r4](Bank-Hukum.md#hk-018) dan [AUD-003](#aud-003): pengakuan pemakaian alamat KTP tidak mencakup fakta tinggal serumah dengan penerima relaas. Uji syarat setiap pengiriman menurut HK-010–012 secara terpisah; penolakan klaim Dawuan tidak otomatis membuktikan serumah atau kepatuhan prosedur. Tidak menyatakan permohonan 3436 pasti tidak diperiksa hanya karena tidak tercatat dalam daftar surat Terlawan.
@@ -159,6 +161,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-006"></a>
 
 ### AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan
+
+**Tinjauan Work (17 Desember 2026).** HK-014/015 r3: salinan MA 935/938 belum diperoleh; kesimpulan normatif tidak berubah, indeks negatif bukan bukti putusan tidak ada. [Hasil](Hukum/Validasi.md#handoff-work-hk-003-014-015-01).
 
 **Pedoman yang berlaku saat putusan Verzet.** [HK-015 r2](Bank-Hukum.md#hk-015) mengonfirmasi Buku II PA 2026 (12) f–i: batas keberatan yang hanya menjelaskan ketidakhadiran sekaligus kewajiban pemeriksaan kembali. Rujukan ini berdiri sendiri dari nomor MA 938, yang tetap belum tervalidasi meskipun ringkasan PA Wangi-Wangi/PA Kraksaan searah. HIR 125(1) tetap mensyaratkan panggilan sah; jangan menyamakan alasan absen dengan legalitas relaas. 08 hlm. 56 secara eksplisit mencatat jawaban pokok, sehingga jangan menganggap Verzet hanya soal ketidakhadiran. Contoh amar penolakan membolehkan format mempertahankan Verstek. Untuk biaya lihat [AUD-020](#aud-020).
 
@@ -274,6 +278,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
 
+**Tinjauan Work (17 Desember 2026).** HK-003/015 r3: MA 547/938 belum tervalidasi. Gunakan HIR 171–173, 125/129 dan Buku II PA; hindari kaidah mutlak de auditu atau pembatasan Verzet tanpa konteks primer. [Hasil](Hukum/Validasi.md#handoff-work-hk-003-014-015-01).
+
 **Kontrol beban 17 Desember.** [HK-001](Bank-Hukum.md#hk-001), [HK-002 r2](Bank-Hukum.md#hk-002): HIR 163/BW 1865 membedakan pembuktian unsur gugatan dari fakta afirmatif bantahan; 169 tidak mewajibkan dua saksi tiap pihak; inferensi ketidaksungguhan perlu fakta dasar dan persesuaian menurut 173. Tidak meniadakan syarat khusus perceraian.
 
 **Batas iktikad baik.** [HK-021](Bank-Hukum.md#hk-021) membedakan lingkup penilaian mediator dari inferensi hakim tentang kesungguhan rukun pada pembuktian.
@@ -340,6 +346,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Tinjauan Work (17 Desember 2026).** HK-008 r5: pindaian Columbia/NYU cetak 82/PDF 88 menurut Work membahas lafaz kiasan/niat, target tidak ditemukan pada 81–83 atau 69–80 yang diperiksa. Edisi hakim belum diketahui, akses visual Chat gagal. Ketidakcocokan memperkuat kontrol atribusi, bukan bukti seluruh edisi salah atau Ghayatul Maram pasti sumbernya. Karena 02 mengadopsi dalil dan menerapkan b, uji unsur b/f dan bukti tanpa doktrin belum terverifikasi. Tidak otomatis batal. [Hasil](Hukum/Validasi.md#handoff-work-hk-008-01).
+
 **Kontrol doktrin (17 Desember 2026).** [HK-008 r4](Bank-Hukum.md#hk-008) dan [validasi](Hukum/Validasi.md#hk-008) menguji Al-Muhadzab II/82 pada 02 hlm. 10–11. Identitas kitab al-Syirazi teridentifikasi, tetapi edisi dan sumber kutipan belum terverifikasi; teks edisi pembanding II/82 membahas pinjaman, dan PA Tolitoli/PA Probolinggo menisbatkan kalimat serupa pada Ghayatul Maram. Jangan mengganti nama kitab tanpa bukti primer. Terjemahan umum searah, namun doktrin tidak menggantikan unsur b/f atau pembuktian nafkah. Tidak otomatis membatalkan putusan; uji materialitas alasan lain. 08 mengadopsi pertimbangan Verstek, tidak menyebut kitab secara eksplisit.
 
 **Pedoman PA 2026.** [HK-004](Bank-Hukum.md#hk-004) dan [HK-008](Bank-Hukum.md#hk-008) r2 membedakan alasan huruf f dari syiqaq. Rujukan Pasal 76 pada hlm. 56–57 perlu diuji fungsinya. Jika hanya pelengkap mengenai pendengaran keluarga, belum tentu ada perubahan alasan. Jika mengalihkan kategori perkara, bandingkan Buku II hlm. 819–820. Untuk pemeriksaan berkas lihat [HK-016](Bank-Hukum.md#hk-016).
@@ -377,6 +385,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Tinjauan Work (17 Desember 2026).** HK-003/015 r3, HK-008 r5: MA 547/938 tetap belum tervalidasi; kontrol visual satu edisi kitab memperkuat ketidakcocokan lokasi kutipan, bukan atribusi alternatif. Gunakan HK-005/007/008 dan HIR 171–173; uji kecukupan adopsi alasan lama terhadap bantahan dan unsur cerai tanpa doktrin belum terverifikasi. Fokus kesaksian tetap. [Hasil](Hukum/Validasi.md#handoff-work-hk-008-01).
 
 **Rujukan metodologis (17 Desember 2026).** Untuk isu berbeda mengenai pengakuan alamat 3436 di hlm. 52–53, lihat [AUD-003](#aud-003), [AUD-005](#aud-005), [HK-018 r4](Bank-Hukum.md#hk-018), HK-001/005/020. Bedakan dalil, pengakuan terbatas, bukti surat dan inferensi; uji kecukupan alasan tanpa menyimpulkan Majelis tidak membaca/memeriksa sumber yang BAS-nya belum diperiksa. Tidak memperluas objek utama AUD-018 (kesaksian) atau menetapkan pengelompokan ARG.
 
