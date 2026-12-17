@@ -1,6 +1,6 @@
 # Audit Putusan Verzet
 
-**Status: aktif — temuan perbandingan pembuktian tercatat; audit Formil dan Materiil berlanjut.** Register seluruh temuan audit Formil dan Materiil, termasuk temuan yang belum pasti, tidak terpilih atau akhirnya tidak digunakan; bukan naskah Memori Banding. Nilai temuan berdasarkan bukti dan dasar hukum yang relevan.
+**Status: audit Formil dan Materiil selesai secara operasional per 17 Desember 2026 WIB dalam cakupan sumber yang tersedia; register tetap aktif untuk pemeriksaan tambahan yang material.** Lihat [penyelesaian Formil](#penyelesaian-operasional-audit-formil--17-desember-2026-wib) dan [penyelesaian Materiil](#penyelesaian-operasional-audit-materiil--17-desember-2026-wib). Tahap aktif proyek tetap mengikuti [README.md](README.md). Register seluruh temuan audit Formil dan Materiil, termasuk temuan yang belum pasti, tidak terpilih atau akhirnya tidak digunakan; bukan naskah Memori Banding. Nilai temuan berdasarkan bukti dan dasar hukum yang relevan.
 
 ## Sumber kerja
 
