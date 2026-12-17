@@ -9,6 +9,11 @@ Dokumentasi bukti pihak lawan dan bukti pendukung lain yang tidak termasuk bunde
 | [e-Court — Agenda 7 dan 14 Desember 2026](#ecourt-agenda-2026-12) | Tangkapan layar dari Pelawan; [IS-08](Info-Sidang.md#is-08) |
 | [SKD Dawuan — administrasi Verzet 30 Juli 2026](#skd-dawuan-verzet-2026-07-30) | Transkripsi dan keterangan Pelawan 16 Desember 2026; [KF-006](Klarifikasi-Fakta.md#kf-006), [AUD-003](Audit-Putusan-Verzet.md#aud-003) |
 
+| [IndiHome — kontrak perubahan paket 26 November 2024](#indihome-kontrak-2024-11-26) | PDF 5 halaman diperiksa; [KF-005](Klarifikasi-Fakta.md#kf-005), [AUD-004](Audit-Putusan-Verzet.md#aud-004) |
+| [IndiHome — faktur April–September 2026](#indihome-faktur-2026) | 6 PDF/12 halaman diperiksa; KF-005, AUD-004/005 |
+| [PLN — rekening Juni–Agustus 2026](#pln-rekening-2026-06-08) | 3 PDF/3 halaman diperiksa; KF-005, AUD-004/005 |
+| [Pengantar RT Dawuan — 14 Oktober 2026](#pengantar-rt-dawuan-2026-10-14) | Gambar diperiksa, keterangan Pelawan; KF-006, AUD-003 |
+
 <a id="p-1-transkripsi"></a>
 
 ## Domisili Tuk Beti (P-1)
@@ -106,3 +111,72 @@ Batas unggah berkas ditampilkan pada tanggal dan jam masing-masing agenda.
 ## Rujukan lama — PV-2
 
 PV-2 dikelola pada [06-Pembuktian.md#pv-2](06-Pembuktian.md#pv-2). Transkripsi lengkap sebelumnya tetap tersedia dalam [arsip Git pada commit tetap](https://github.com/cirebonweb/4135/blob/d5a7d6ac4d3f4a106709fe3448b2966228b07c13/File-Bukti.md#pv-2-transkripsi). Anchor ini dipertahankan sebagai rujukan pengalihan agar tautan lama tidak putus.
+
+
+## Pemeriksaan dokumen tambahan domisili — 17 Desember 2026 WIB
+
+GPT Dokumentasi, berdasarkan file digital yang diunggah Pelawan dan konfirmasi langsung pada sesi ini. Seluruh 10 PDF (20 halaman) dan satu gambar pengantar diperiksa pada cakupan material di bawah; SHA-256 dihitung dari byte file unggahan. Nama file dan hash dicatat agar salinan dapat dicocokkan kembali dengan file yang dipegang Pelawan; tidak ada file biner yang diunggah ke repo, tidak ada tautan penyimpanan permanen yang diklaim. NIK, foto KTP, alamat email penerima dan data pribadi yang tidak diperlukan tidak disalin ulang. Ini pemeriksaan isi digital, bukan autentikasi oleh penerbit, pemeriksaan fisik, penetapan fakta terbukti atau pengajuan alat bukti resmi. Dokumen tambahan tidak termasuk PV-1–37; jangan menyisipkannya ke 06 atau memberi kode PV baru. Keputusan penggunaan banding pada GPT Banding sesuai HK-016/017 dan tahap yang disetujui.
+
+<a id="indihome-kontrak-2024-11-26"></a>
+
+### Kontrak perubahan paket layanan IndiHome — 26 November 2024
+
+**File:** `Indihome 2024-11 November Ganti Paket.pdf` (5 halaman). **SHA-256:** `9a1882acd0fc9129f60e5c36e556f6d5e8b70979b1866e1656203717fc606966`.
+
+- Hlm. 1: IndiHome by Telkomsel, GraPARI Mitra/GraPARI Sumber; jenis permohonan perubahan layanan, tanggal 26 November 2024, nomor kontrak K.TEL1566/20241126/MOk42411261238073016648a0/2024. Nama pelanggan MACHMUD, alamat pelanggan Desa DAWUAN, tipe identitas KTP; nomor layanan 131232130784, atas nama MACHMUD, **Alamat Instalasi: Desa DAWUAN**. Tidak tercantum blok/RT/RW pada alamat instalasi. Paket lama Rp252.600 + sewa ONT Rp20.000 = Rp272.600; paket baru R 1P - Internet 10 Mbps Rp150.000 + Sewa ONT Dualband Basic Rp20.000 = Rp170.000, belum PPN.
+- Hlm. 2: ketentuan tambahan layanan. Hlm. 3: pernyataan pelanggan dengan kotak persetujuan tercentang, tanggal 26 November 2024 dan nama MACHMUD; tidak tampak tanda tangan basah. Hlm. 4: lampiran gambar KTP dengan alamat Setu Kulon; bagian surat kuasa/identitas penerima kuasa kosong. Hlm. 5: halaman lampiran tanpa isi material.
+- Dalam dokumen yang sama, alamat pelanggan/instalasi Dawuan dibedakan dari alamat KTP Setu Kulon. Kontrak merupakan perubahan paket layanan yang sudah berlangganan, bukan bukti tanggal pemasangan awal; tidak menetapkan tanggal awal tinggal atau keberadaan fisik pada tanggal tertentu.
+- **Konfirmasi Pelawan:** PDF berasal dari email CS Telkomsel (no-reply@telkomsel.com), 27 November 2024 pukul 14.14, subjek “Perubahan Layanan IndiHome Berhasil”. Instalasi berada di rumah kontrakan yang sama dengan lokasi PLN pada PV-3/4/5. Email asli/header dan autentikasi penerbit belum diperiksa. Kesamaan lokasi rinci adalah keterangan Pelawan, bukan rincian RT/RW yang tercetak dalam kontrak.
+- **Persesuaian:** nomor Telkom 0131232130784 pada [PV-15](06-Pembuktian.md#pv-15), [PV-16](06-Pembuktian.md#pv-16) dan [PV-19](06-Pembuktian.md#pv-19) bersesuaian dengan 131232130784 (satu nol di depan). PV-19 memuat transaksi Telkom 5 Agustus 2024, sehingga hubungan dokumen tidak hanya terbatas pada masa sebelum pisah rumah yang didalilkan. Lihat [KF-005](Klarifikasi-Fakta.md#kf-005), [AUD-004](Audit-Putusan-Verzet.md#aud-004). Tidak menyimpulkan status pembayaran atau domisili pada setiap tanggal hanya dari identitas layanan.
+
+<a id="indihome-faktur-2026"></a>
+
+### Faktur IndiHome April–September 2026
+
+**Sumber:** 6 PDF, masing-masing 2 halaman. Menurut Pelawan diperoleh dari aplikasi Android MyTelkomsel; file lama adalah arsip unduhan terdahulu karena menurut pengalamannya aplikasi hanya menampilkan tiga bulan terakhir. Menurut Pelawan tidak ada perpindahan instalasi atau perubahan pelanggan sejak kontrak November 2024 hingga September 2026. Ini keterangan pengguna, bukan hasil akses akun MyTelkomsel atau riwayat teknis penyedia.
+
+Hlm. 1 setiap faktur: Informasi Biaya Penggunaan HALO dan IndiHome (Telkomsel One), MACHMUD, alamat Desa DAWUAN, No. 019, Kecamatan TENGAH TANI, Kabupaten Cirebon 45153, nomor akun 689342830, nomor IndiHome 131232130784; NIK bersesuaian dengan kontrak, kolom nomor HALO kosong. Hlm. 2: ringkasan paket, R 1P - Internet 10 Mbps Rp150.000 dan Sewa ONT Dualband Basic Rp20.000, total paket Rp170.000. Identitas, nomor, alamat dan paket konsisten. Tambahan label teknis FBB/Device pada sebagian faktur tidak mengubah nomor/paket/nominal tersebut. Alamat faktur bukan kolom instalasi; hubungkan dengan kontrak 2024 dan konfirmasi Pelawan.
+
+| File PDF | Tanggal faktur / nomor invoice | Periode pembayaran 2026 | Tagihan berjalan | SHA-256 |
+|---|---|---|---:|---|
+| Indihome 2026-04 April.pdf | 30 Apr / 001966280129 | 1–20 Mei | Rp194.250 | `57b724aeddf9d52c22e5dc656462858e88dd0f2101caa8b1c5122d2b8a886534` |
+| Indihome 2026-05 Mei.pdf | 31 Mei / 001993546838 | 1–20 Jun | Rp194.250 | `6ac75bdc4006be3d3179c3a4604e7b9efc8cd3a09abbda73d94f226f52d99ec1` |
+| Indihome 2026-06 Juni.pdf | 30 Jun / 002015657933 | 1–20 Jul | Rp194.250 | `040cfb99321d30a7e36c2ac243ecdc8baefa220b18da7e4f8587efa0215dde43` |
+| Indihome 2026-07 Juli.pdf | 31 Jul / 002041741049 | 1–20 Agu | Rp194.250 | `6cd29303bcc5a6b2a6bd216d9e84a8b86bbe83e6e148ca4e500e1776973c64d4` |
+| Indihome 2026-08 Agustus.pdf | 31 Agu / 002069766818 | 1–20 Sep | Rp194.250 | `fda9f83453602242cb9024ccd0ca940dd51cdb77f8c9bb7b80c5c3ffb39969b6` |
+| Indihome 2026-09 September.pdf | 30 Sep / 002096662501 | 1–20 Okt | Rp197.025 | `18ac02a02ee68acd9390df370f3f31d020c7262cf52b9796350c31b6f22102e0` |
+
+Total tagihan berjalan enam faktur Rp1.168.275. Hlm. 1: seluruhnya mencatat tagihan sebelumnya Rp194.250, pembayaran Rp194.250, koreksi Rp0, sisa tagihan sebelumnya Rp0. Tagihan April–Agustus bersesuaian dengan pembayaran yang tercatat pada faktur berikutnya; pembayaran tagihan September tidak terkonfirmasi dalam enam faktur ini. Jangan menjumlahkan tagihan berjalan dan pembayaran sebelumnya sebagai pengeluaran tambahan. Tidak tercantum tanggal transaksi pembayaran/identitas pembayar. April–Agustus: administrasi Rp5.000, subtotal kena pajak Rp175.000, DPP Rp160.416, PPN Rp19.250; September: administrasi Rp7.500, subtotal Rp177.500, DPP Rp162.708, PPN Rp19.525. Perubahan nominal September berasal dari administrasi dan pajak, bukan perubahan paket utama.
+
+**Materialitas dan batas:** tanggal faktur 30 April, 31 Mei, 30 Juni, 31 Juli, 31 Agustus, 30 September mencakup sebelum/sesudah perkara 3436, gugatan, relaas dan Verzet; periode pembayaran berbeda dari bulan faktur. Penagihan berkesinambungan dan saldo sebelumnya lunas tidak membuktikan penggunaan harian atau keberadaan fisik. Kontrak instalasi 2024, bukti Telkom PV-15/16/19 dan penjelasan pengguna saling melengkapi, tetapi dokumen baru tidak diperiksa oleh Majelis tingkat pertama. Tidak diperlukan seluruh kuitansi pembayaran terpisah untuk cakupan validasi internal ini; spesialis dapat meminta sampel jika material.
+
+<a id="pln-rekening-2026-06-08"></a>
+
+### Rekening PLN Juni–Agustus 2026
+
+**Sumber:** tiga PDF masing-masing satu halaman. Menurut Pelawan lampiran email dari invoice.pln@pln.co.id dan seluruh rekening dibayar sendiri oleh Pelawan. Email asli dan transaksi bank belum diperiksa; rekening menyatakan status lunas, bukan identitas pembayar. ID pelanggan 533311069777, RIDWAN MACHFUD, alamat rekening KP FATAHILLAH 0 RT.000 RW.00 KEDAWUNG, tarif R1M/900 VA, konsisten dengan PV-4. Status seluruhnya LUNAS - (11), tunggakan sebelumnya dan biaya keterlambatan Rp0. Lokasi fisik ID di Dawuan dirujuk melalui PV-5; kesamaan dengan instalasi IndiHome menurut konfirmasi Pelawan.
+
+| File PDF / sumber | Stand awal (tanggal 2026) | Stand akhir (tanggal 2026) | kWh | Bayar / total |
+|---|---|---|---:|---|
+| [PV-4](06-Pembuktian.md#pv-4) — Mei, pembanding lama | 37.323 (26 Mar) | 37.419 (25 Apr) | 96 | 2 Mei / Rp136.282 |
+| PLN 2026-06 Juni Lunas.pdf | 37.419 (25 Apr) | 37.518 (26 Mei) | 99 | 13 Jun / Rp140.540 |
+| PLN 2026-07 Juli Lunas.pdf | 37.518 (26 Mei) | 37.630 (25 Jun) | 112 | 16 Jul / Rp158.995 |
+| PLN 2026-08 Agustus Lunas.pdf | 37.630 (25 Jun) | 37.739 (26 Jul) | 109 | 12 Agu / Rp154.736 |
+
+Jatuh tempo masing-masing tanggal 20 bulan rekening; ketiganya dibayar sebelumnya. SHA-256:
+- `PLN 2026-06 Juni Lunas.pdf`: `cb292719925870408ad49a00093f4392c74a56a106a7f7d9b986e7009eb79257`
+- `PLN 2026-07 Juli Lunas.pdf`: `764e806341fcfb64870368e0e468c4414a41e272679888cdb0c02d8a4a9ccf76`
+- `PLN 2026-08 Agustus Lunas.pdf`: `aa8d3c28aa05986abbbf7535de92fd9e64894c75997acb471352780696b557c8`
+
+Stand akhir/tanggal pencatatan sama dengan stand awal/tanggal periode berikutnya. Total empat periode bersama PV-4: 416 kWh, Rp590.553; tiga rekening tambahan saja 320 kWh, Rp454.271. Tidak ada kekosongan rentang antarpencatatan 26 Maret–26 Juli 2026; rekening Juli mencakup 18 Juni (tanggal surat gugatan) dan batas meter 25 Juni (relaas pertama), rekening Agustus mencakup 7 Juli (relaas kedua), 20 Juli (Verstek) dan 22 Juli (pemberitahuan putusan). Tidak ada data jam pencatatan meter atau pemakaian harian. Periode meter tidak membuktikan pemakaian oleh Pelawan pribadi; pembayaran dan lokasi harus dibaca bersama PV-5, PV-15/16, KF-005 dan IndiHome. Tidak boleh dianggap bukti yang telah diajukan pada tingkat pertama. Putusan hlm. 52–53 tidak secara eksplisit menjadikan absennya rekening Juni–Agustus sebagai alasan penolakan; jangan menisbatkan kelemahan ini kepada Majelis.
+
+<a id="pengantar-rt-dawuan-2026-10-14"></a>
+
+### Surat pengantar RT/RW Dawuan — 14 Oktober 2026
+
+**File:** `2026-10-14_Domisili_RT_Dawuan.webp` (satu gambar). **SHA-256:** `eba586e63dae0b1ea76e85f98f3559949773d7f3e9608296fa57ae07f2daae83`. Pemeriksaan gambar langsung; bukan surat fisik atau autentikasi pejabat.
+
+- Formulir Surat Pengantar RT-RW, nomor tercetak 474.5/…/RT-RW/…/20… tidak terisi lengkap. RT 03 RW 02 Blok Masjid, Desa Dawuan, Kecamatan Tengah Tani. Nama MACHMUD; alamat di bagian identitas ditulis Blok Curug RT 002/001 Desa Setu Kulon, Kec. Weru, Kab. Cirebon.
+- Redaksi tercetak: “Bahwa nama tersebut diatas adalah bukan warga kami dan berdomisili dialamat tersebut diatas,” dilanjutkan maksud membuat surat; tulisan tangan “surat domisili dari th 2015”. Tanggal 14 Oktober 2026; bagian Ketua RT terlihat cap dan tanda tangan, nama terbaca Popang Suhendi (pembacaan tulisan tangan); kolom mengetahui Ketua RW 02 terlihat kosong.
+- **Konfirmasi Pelawan:** pengantar digunakan langsung untuk memperoleh PV-2 pada tanggal yang sama. Pencantuman alamat KTP dijelaskan sebagai praktik administrasi umum, dengan P-1 SKDS Beti Desa Tuk sebagai pembanding; menurut Pelawan cukup tanda tangan Ketua RT dan tidak perlu Ketua RW. Ini keterangan pengguna, bukan ketentuan administrasi yang telah divalidasi; P-1 adalah surat berbeda dan transkripsinya belum diperiksa terhadap sumber asli.
+- **Batas dan risiko:** redaksi “berdomisili dialamat tersebut diatas” jika dibaca literal merujuk alamat Setu Kulon, sehingga dapat digunakan sebagai kontra terhadap Pelawan. Tujuan pembuatan surat domisili sejak 2015 bukan otomatis pernyataan tegas RT tentang kediaman Dawuan sejak 2015; PV-2 mempunyai redaksi yang lebih eksplisit. Surat relevan untuk proses penerbitan PV-2 menurut Pelawan, tetapi belum membuktikan kewajiban hukum pengantar, kecukupan tanda tangan atau kewenangan penerbit. Pertahankan redaksi asli dan evaluasi kontra sebelum seleksi; tidak ditetapkan sebagai bukti tambahan yang akan diajukan. Lihat [KF-006](Klarifikasi-Fakta.md#kf-006) dan [AUD-003](Audit-Putusan-Verzet.md#aud-003).
