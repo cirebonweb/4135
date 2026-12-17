@@ -30,7 +30,7 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 - [Bank-Hukum.md](Bank-Hukum.md): referensi operasional GPT Spesialis, kaidah hukum tervalidasi, identitas hukum dan tautan resmi; akses selektif tanpa validasi ulang rutin. GPT Hukum menggunakan [tahapan, inventaris, hasil pemeriksaan dan titik lanjut](Hukum/Validasi.md#tahapan-penelitian) untuk kebutuhan tambahan yang material; [arsip sumber](Hukum/Sumber/README.md) untuk verifikasi khusus.
 
 - [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
-- [Indeks-Pembacaan-Parsial.md](Indeks-Pembacaan-Parsial.md): navigasi AUD, HK, PV dan KF berdasarkan anchor, rentang baris snapshot dan blob; gunakan pembacaan parsial sesuai kebutuhan dan periksa kesesuaian versi sebelum memakai rentang pada HEAD.
+- [Indeks-Pembacaan-Parsial.md](Indeks-Pembacaan-Parsial.md): navigasi AUD, HK, PV dan KF dengan rentang baris snapshot dan blob.
 - [Indeks-Duplikasi.md](Indeks-Duplikasi.md): pemetaan kutipan ekuivalen, lokasi sumber dan arsip.
 - [Info-Sidang.md](Info-Sidang.md): catatan kejadian persidangan dari Pelawan yang berkaitan langsung dengan Putusan Verzet, termasuk dialog, pemeriksaan bukti, saksi, unggahan Kesimpulan dan catatan tenggat. Bukan BAS atau fakta yang otomatis terbukti; gunakan sebagai pembanding sesuai isu. Pertanyaan/verifikasi yang belum selesai dirujuk ke Klarifikasi-Fakta.
 - [File-Bukti.md](File-Bukti.md): bukti pendukung di luar bundel PV-1–37, termasuk bukti pihak lawan dan tangkapan layar e-Court; [folder lampiran bukti Pelawan di Google Drive](https://drive.google.com/drive/u/3/folders/1FmE1GQFNbqGAfGWLO2YO53SH7CaDKeWa): cari file sesuai kode PV dan periksa isinya secara langsung apabila diperlukan.
@@ -48,18 +48,18 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 
 ## Serah terima ke GPT Banding
 
-- Mulai dari [09-Kerangka.md](09-Kerangka.md), hasil [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding). Gunakan register dan sumber rinci secara selektif sesuai argumentasi yang diuji.
+- Hasil serah terima: [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding).
 - Pertahankan batas pemeriksaan sumber dan klarifikasi terbuka; koordinasikan pemeriksaan tambahan yang material dengan spesialis terkait. Tidak perlu menunggu pemeriksaan nonmaterial untuk mengembangkan kerangka.
-- **Prioritas administratif paralel:** ikuti [klarifikasi terbaru KF-009](Klarifikasi-Fakta.md#kf-009) mengenai pilihan waktu pendaftaran untuk mematangkan Memori Banding, batas akhir yang dikonfirmasi menurut pengguna (28 Desember 2026), dan status akta/tanggal pernyataan. Selaraskan kesiapan naskah dengan pendaftaran yang sah sebelum tenggat, dengan cadangan waktu untuk kendala sistem/pembayaran. [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan perhitungan tenggat dalam cakupannya.
+- **Prioritas administratif paralel:** [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009) menjadi sumber status pendaftaran, pilihan waktu pengguna, tenggat dan hasil konfirmasi PA Sumber/e-Court; [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan perhitungan tenggat. Selaraskan kesiapan naskah dengan pendaftaran sah sebelum tenggat, dengan cadangan waktu untuk kendala sistem/pembayaran.
 - Persetujuan transisi tahap ini bukan persetujuan sasaran amar, seleksi ARG atau kerangka akhir. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
 
 ## Aturan fokus AI
 
-Baca [AGENTS.md](AGENTS.md) sebagai sumber pedoman kerja, termasuk disiplin strategi litigasi, materialitas, pengelolaan AUD/KF/HK/ARG dan integritas commit. Gunakan alur dan titik awal pada tabel di atas; dokumen kerja dibuka secara selektif sesuai isu dan tahap aktif.
+Baca [AGENTS.md](AGENTS.md) untuk pedoman kerja, sumber utama tiap jenis informasi, strategi litigasi, integritas commit dan panel tindak lanjut. Gunakan titik awal sesuai tahap aktif.
 
 ## Fokus per isu dan status sumber
 
-Untuk prosedur pembacaan parsial, pemeriksaan lampiran dan pencatatan hasil, ikuti [alur pemeriksaan sumber dalam AGENTS.md](AGENTS.md#alur-pemeriksaan-sumber-dan-pencatatan). Untuk pengembangan kerangka mulai dari 09 dan hasil AUD/HK yang relevan; gunakan [indeks pembacaan parsial](Indeks-Pembacaan-Parsial.md) untuk mencari rentang AUD/HK/PV/KF dan periksa blob sumber; saat menelusuri putusan gunakan [indeks putusan](Indeks-Putusan-Verzet.md), lalu buka pertimbangan terkait, bukti dan klarifikasi yang diperlukan.
+Ikuti [alur pemeriksaan sumber dalam AGENTS.md](AGENTS.md#alur-pemeriksaan-sumber-dan-pencatatan). Gunakan indeks sesuai jenis sumber; periksa blob sebelum memakai rentang pada HEAD dan perluas pembacaan bila konteks material belum cukup.
 
 ## Integritas dan arsip
 
