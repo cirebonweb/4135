@@ -1,6 +1,6 @@
 # 4135
 
-Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk analisis dan audit terfokus. **Tahap aktif: audit substantif Formil dan Materiil, serta riset hukum pendukung oleh GPT Hukum.** Dokumentasi telah dinyatakan cukup untuk audit; pemeriksaan lampiran dan perbaikan sumber dapat dilanjutkan sesuai kebutuhan. Penyusunan naskah Memori Banding mengikuti validasi kerangka oleh pengguna.
+Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding. **Tahap aktif: pengembangan, pengujian dan seleksi argumentasi dalam [09-Kerangka.md](09-Kerangka.md) oleh GPT Banding.** Transisi disetujui pengguna pada 17 Desember 2026 WIB. Audit Formil, Materiil dan riset hukum Tahap 1–2 selesai secara operasional dalam cakupan sumber yang tersedia. Pemeriksaan tambahan dilakukan secara terfokus apabila material; tidak mengulang pekerjaan yang telah selesai. Penyusunan `10-Banding.md` baru dilakukan setelah kerangka divalidasi pengguna.
 
 **Tujuan proyek:** menghasilkan Memori Banding perkara 4135 yang kuat, tajam, terstruktur, persuasif dan dapat dipertanggungjawabkan berdasarkan fakta, bukti dan hukum.
 
@@ -27,7 +27,7 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 
 - [AGENTS.md](AGENTS.md): pedoman berpikir, peran dan cara kerja GPT.
 - [CONTRIBUTING.md](CONTRIBUTING.md): kumpulan prompt pembuka GPT dan referensi model/lingkungan untuk pengguna; bukan bacaan rutin GPT.
-- [Bank-Hukum.md](Bank-Hukum.md): referensi operasional GPT Spesialis, kaidah hukum tervalidasi, identitas hukum dan tautan resmi; akses selektif tanpa validasi ulang rutin. GPT Hukum melanjutkan [tahapan, inventaris, hasil pemeriksaan dan titik lanjut](Hukum/Validasi.md#tahapan-penelitian); [arsip sumber](Hukum/Sumber/README.md) untuk verifikasi khusus.
+- [Bank-Hukum.md](Bank-Hukum.md): referensi operasional GPT Spesialis, kaidah hukum tervalidasi, identitas hukum dan tautan resmi; akses selektif tanpa validasi ulang rutin. GPT Hukum menggunakan [tahapan, inventaris, hasil pemeriksaan dan titik lanjut](Hukum/Validasi.md#tahapan-penelitian) untuk kebutuhan tambahan yang material; [arsip sumber](Hukum/Sumber/README.md) untuk verifikasi khusus.
 
 - [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md): halaman, isu, bukti dan rentang baris aktif.
 - [Indeks-Duplikasi.md](Indeks-Duplikasi.md): pemetaan kutipan ekuivalen, lokasi sumber dan arsip.
@@ -39,11 +39,18 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 
 | Tahap | Titik awal |
 |---|---|
-| Audit | [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md) untuk navigasi → [08-Putusan-Verzet.md](08-Putusan-Verzet.md) sebagai objek utama → dokumen pembanding sesuai isu → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) sebagai register temuan |
-| Riset hukum pendukung (paralel audit) | GPT Hukum: [Tahap 1](Hukum/Validasi.md#tahapan-penelitian) validasi rujukan 01–08 → Tahap 2 penguatan dasar hukum/yurisprudensi relevan; lanjutkan dari [titik riset](Hukum/Validasi.md#progres-dan-titik-lanjut) → [Bank-Hukum.md](Bank-Hukum.md) dan AUD terkait. Spesialis lain langsung gunakan HK sesuai cakupan. |
+| Audit (selesai operasional; buka kembali sesuai isu) | [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md) untuk navigasi → [08-Putusan-Verzet.md](08-Putusan-Verzet.md) sebagai objek utama → dokumen pembanding sesuai isu → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) sebagai register temuan |
+| Riset hukum pendukung (Tahap 1–2 selesai operasional) | Gunakan [Bank-Hukum.md](Bank-Hukum.md) sesuai cakupan HK dan [hasil serah terima](Hukum/Validasi.md#penyelesaian-operasional-tahap-2). GPT Hukum membuka kembali [titik riset](Hukum/Validasi.md#progres-dan-titik-lanjut) hanya untuk kebutuhan material. |
 | Klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
-| Seleksi dan validasi | [09-Kerangka.md](09-Kerangka.md): uji bobot, risiko dan penempatan argumentasi |
+| **Pengembangan, seleksi dan validasi (aktif)** | **[09-Kerangka.md](09-Kerangka.md)** → AUD, HK, KF dan pertimbangan/amar terkait → [standar kesiapan kerangka](09-Kerangka.md#standar-kesiapan-kerangka) → validasi pengguna |
 | Naskah akhir | Kerangka yang telah divalidasi; `10-Banding.md` baru dibuat setelah persetujuan |
+
+## Serah terima ke GPT Banding
+
+- Mulai dari [09-Kerangka.md](09-Kerangka.md), hasil [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding). Gunakan register dan sumber rinci secara selektif sesuai argumentasi yang diuji.
+- Pertahankan batas pemeriksaan sumber dan klarifikasi terbuka; koordinasikan pemeriksaan tambahan yang material dengan spesialis terkait. Tidak perlu menunggu pemeriksaan nonmaterial untuk mengembangkan kerangka.
+- **Prioritas administratif paralel:** [KF-009](Klarifikasi-Fakta.md#kf-009) mencatat status pendaftaran banding, akta dan tanggal pernyataan; [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan tenggat dalam cakupannya. Jangan menunda pendaftaran hanya karena kerangka belum selesai.
+- Persetujuan transisi tahap ini bukan persetujuan sasaran amar, seleksi ARG atau kerangka akhir. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
 
 ## Aturan fokus AI
 
@@ -51,7 +58,7 @@ Baca [AGENTS.md](AGENTS.md) sebagai sumber pedoman kerja, termasuk disiplin stra
 
 ## Fokus per isu dan status sumber
 
-Untuk prosedur pembacaan parsial, pemeriksaan lampiran dan pencatatan hasil, ikuti [alur pemeriksaan sumber dalam AGENTS.md](AGENTS.md#alur-pemeriksaan-sumber-dan-pencatatan). Mulai dari [indeks putusan](Indeks-Putusan-Verzet.md), lalu buka pertimbangan terkait, bukti dan klarifikasi yang diperlukan.
+Untuk prosedur pembacaan parsial, pemeriksaan lampiran dan pencatatan hasil, ikuti [alur pemeriksaan sumber dalam AGENTS.md](AGENTS.md#alur-pemeriksaan-sumber-dan-pencatatan). Untuk pengembangan kerangka mulai dari 09 dan hasil AUD/HK yang relevan; saat menelusuri putusan gunakan [indeks putusan](Indeks-Putusan-Verzet.md), lalu buka pertimbangan terkait, bukti dan klarifikasi yang diperlukan.
 
 ## Integritas dan arsip
 
