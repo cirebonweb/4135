@@ -1,6 +1,6 @@
 # Rencana Restrukturisasi Dokumentasi — Sementara
 
-**Status: diskusi dan perencanaan, 17 Desember 2026 WIB.** Dokumen sementara GPT Global untuk mencatat kesepakatan, urutan perubahan dan progres. Bukan bacaan rutin GPT, bukan keputusan strategi banding, dan bukan prasyarat penyusunan Memori Banding. Hapus dari versi aktif setelah transisi selesai dan hasilnya diverifikasi; riwayat tetap di Git.
+**Status: pelaksanaan bertahap, tahap 2 pemetaan rujukan selesai, 17 Desember 2026 WIB.** Dokumen sementara GPT Global untuk mencatat kesepakatan, urutan perubahan dan progres. Bukan bacaan rutin GPT, bukan keputusan strategi banding, dan bukan prasyarat penyusunan Memori Banding. Hapus dari versi aktif setelah transisi selesai dan hasilnya diverifikasi; riwayat tetap di Git.
 
 Basis sebelum restrukturisasi: [commit 4ad6ae3](https://github.com/cirebonweb/4135/tree/4ad6ae3fbee3b4b6ec8fd3a5cb1e9a0ded7fea51). Saat ini evaluasi independen EI-01–09 telah ditangani; lima ARG tetap berupa usulan kerangka yang menunggu validasi pengguna. Sasaran primer tanpa permohonan cadangan khusus tidak berubah. Pendaftaran/tenggat tetap diprioritaskan menurut [KF-009](Klarifikasi-Fakta.md#kf-009).
 
@@ -34,15 +34,15 @@ Status: **Selesai** = hasil telah diterapkan/terverifikasi; **Belum** = belum di
 | 0b | Ringkas README menjadi 231 kata; hilangkan navigasi administratif rutin ([4ad6ae3](https://github.com/cirebonweb/4135/commit/4ad6ae3fbee3b4b6ec8fd3a5cb1e9a0ded7fea51)). | Selesai |
 | 0c | Buat satu catatan transisi sementara untuk hasil diskusi dan progres. | Selesai dengan publikasi dokumen ini |
 | 1 | Pemetaan dan penetapan kode/anchor [PH-001–063 dan AM-01–06](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar); 65 halaman dan seluruh anchor lama dipertahankan. Kode pada baris pembuka agar rentang baris lama tetap berlaku; blob indeks disinkronkan. Uji penghapusan anotasi identik dengan versi sebelumnya. | Selesai dengan commit tahap 1 |
-| 2 | Tambahkan bold selektif pada frasa material di 08 (kode sudah ditambahkan pada tahap 1); uji reversibilitas anotasi dan sinkronkan blob. | Belum |
-| 3 | Sinkronkan Indeks Putusan Verzet: kode, halaman, rentang baris, blob, rujukan AUD/HK/PV/KF/ARG; periksa indeks, validator dan tautan terdampak. | Belum |
-| 4 | Pindahkan hasil filtering/penempatan aktif dari 09 ke indeks tanpa mengubah bobot secara sepihak; petakan semua 21 AUD dan amar 1–6; catat arah wajib pengguna hlm. 48 dan tinjauan GPT Banding bila ada konflik. | Belum |
+| 2 | Petakan PH/AM terhadap AUD, HK, ARG serta PV/KF terkait pada [peta pertimbangan](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar); 69 unit, 21 AUD, 25 HK pada tabel dan HK-016 lintas unit, lima ARG terhubung. Kaitan navigasi bukan seleksi. | Selesai dengan commit tahap 2 |
+| 3 | Pindahkan hasil filtering/penempatan aktif dari 09 ke indeks tanpa mengubah bobot secara sepihak; catat arah wajib pengguna PH-010, perbedaan dengan penempatan lama AUD-002 dan tinjauan GPT Banding bila diperlukan. Tambahkan kolom Seleksi; bedakan belum dinilai dan tidak digunakan. | Belum |
+| 4 | Tambahkan bold selektif pada frasa material di 08 setelah pemetaan dan seleksi; uji reversibilitas anotasi, sinkronkan blob/rentang dan pertahankan anchor. | Belum |
 | 5 | Konsolidasikan 09: keputusan aktif, ARG, hubungan bukti/hukum, respons kontra material, akibat amar, sistematika dan permohonan; rujuk indeks untuk seleksi. Ringkas evaluasi selesai dengan tautan snapshot historis yang tepat, pertahankan temuan/respons material serta validasi yang masih terbuka. | Belum |
 | 6 | Evaluasi kebutuhan, duplikasi dan penyederhanaan dokumen lainnya sesuai tabel bagian 3. Tidak ada penghapusan otomatis. | Diskusi |
 | 7 | Verifikasi akhir: teks 08, kode/anchor, blob/rentang, cakupan AUD/HK/PV/KF/ARG, hasil evaluator, keputusan pengguna, status validasi, tautan dan pemeriksaan otomatis yang tersedia. Selaraskan README/AGENTS hanya bila perubahan material memerlukan. | Belum |
 | 8 | Tutup transisi; hapus dokumen sementara dari versi aktif setelah persetujuan penyelesaian. | Belum |
 
-Urutan dapat digabung dalam satu commit utuh bila perubahan sumber dan indeks saling bergantung (terutama 1–3); jangan membiarkan rentang aktif tidak cocok dengan blob. Fokus pada hasil, bukan pelaksanaan tahapan secara birokratis. Jangan menunda pekerjaan banding hanya karena optimasi dokumentasi belum selesai.
+Urutan disesuaikan atas diskusi pengguna: pemetaan rujukan → seleksi → bold, agar penandaan didasarkan pada penelitian dan hasil seleksi. Urutan dapat digabung dalam satu commit utuh bila perubahan sumber dan indeks saling bergantung; jangan membiarkan rentang aktif tidak cocok dengan blob. Fokus pada hasil, bukan pelaksanaan tahapan secara birokratis. Jangan menunda pekerjaan banding hanya karena optimasi dokumentasi belum selesai.
 
 ## 3. Agenda diskusi berikutnya (belum diputuskan)
 
@@ -60,4 +60,4 @@ Penghapusan/penggabungan dokumen aktif hanya setelah fungsi penggantinya jelas, 
 
 ## 4. Batas pelaksanaan saat ini
 
-Persetujuan pada tahap ini adalah membuat catatan sementara, bukan izin mengubah seluruh repository. Lanjutkan diskusi dan persetujuan perubahan material secara bertahap. GPT Global menjaga arsitektur informasi; GPT Banding tetap pemilik konstruksi dan usulan penempatan strategis. Jangan membuka ulang audit/riset/evaluasi selesai tanpa perkembangan material, jangan mengubah sasaran primer atau menulis 10 sebelum validasi kerangka. Tidak ada keputusan penghapusan dokumen substantif pada saat pencatatan ini.
+Persetujuan awal adalah membuat catatan sementara; pengguna kemudian mengarahkan tahap 1 dan kelanjutan tahap 2 sesuai urutan baru. Ini bukan izin mengubah seluruh repository sekaligus. Lanjutkan diskusi dan persetujuan perubahan material secara bertahap. GPT Global menjaga arsitektur informasi; GPT Banding tetap pemilik konstruksi dan usulan penempatan strategis. Jangan membuka ulang audit/riset/evaluasi selesai tanpa perkembangan material, jangan mengubah sasaran primer atau menulis 10 sebelum validasi kerangka. Tidak ada keputusan penghapusan dokumen substantif pada saat pencatatan ini.
