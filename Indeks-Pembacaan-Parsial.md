@@ -2,7 +2,7 @@
 
 Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temuan, sumber hukum, atau seleksi ARG. Judul disalin dari sumber; status dan substansi tetap pada dokumen asal. Gunakan bersama [Indeks Putusan Verzet](Indeks-Putusan-Verzet.md) untuk pertimbangan dan amar 08.
 
-**Snapshot sumber:** [`d50978badf40a21fbf74754afc66251ba40fe0eb`](https://github.com/cirebonweb/4135/tree/d50978badf40a21fbf74754afc66251ba40fe0eb) · 17 Desember 2026 WIB. Rentang 1-based inklusif mengikuti baris Markdown, bukan nomor halaman PDF.
+**Snapshot sumber:** [`fe8213d5056d83d833d0982da24f3797535dbedc`](https://github.com/cirebonweb/4135/tree/fe8213d5056d83d833d0982da24f3797535dbedc) · 17 Desember 2026 WIB. Rentang 1-based inklusif mengikuti baris Markdown, bukan nomor halaman PDF.
 
 ## Cara menggunakan
 
@@ -15,7 +15,7 @@ Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temu
 
 | Jenis | Dokumen sumber aktif | Git blob snapshot |
 |---|---|---|
-| AUD | [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) | `341993bfaf288a3f86234647e2233d03bfe59420` |
+| AUD | [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) | `fe753a9f5c335f21d14885270635a2723949aefe` |
 | HK | [Bank-Hukum.md](Bank-Hukum.md) | `4b7b2d1b3233c3f90347cc63550f37c8edf1d84f` |
 | PV | [06-Pembuktian.md](06-Pembuktian.md) | `8850c01784e544e5cc6e2ce2a72d2b84cd4703d0` |
 | KF | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) | `39665bbd23b75a043e2f533505928f9a46c5c106` |
@@ -24,75 +24,75 @@ Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temu
 
 | ID dan judul sumber | Rentang baris snapshot |
 |---|---:|
-| [AUD-001 — Formil — penafsiran surat domisili](Audit-Putusan-Verzet.md#aud-001) | [61–79](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L61-L79) |
-| [AUD-002 — Formil — sumber bantahan atas PV-2](Audit-Putusan-Verzet.md#aud-002) | [81–112](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L81-L112) |
-| [AUD-003 — Formil — waktu penerbitan surat dan alamat KTP](Audit-Putusan-Verzet.md#aud-003) | [114–144](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L114-L144) |
-| [AUD-004 — Formil — inkonsistensi penilaian PLN dan lokasi pelanggan](Audit-Putusan-Verzet.md#aud-004) | [146–166](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L146-L166) |
-| [AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP](Audit-Putusan-Verzet.md#aud-005) | [168–224](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L168-L224) |
-| [AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan](Audit-Putusan-Verzet.md#aud-006) | [226–264](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L226-L264) |
-| [AUD-007 — Materiil — manfaat langsung pembayaran kebutuhan rumah tangga](Audit-Putusan-Verzet.md#aud-007) | [266–282](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L266-L282) |
-| [AUD-008 — Materiil — sampel nafkah dan pembelian Shopee](Audit-Putusan-Verzet.md#aud-008) | [284–300](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L284-L300) |
-| [AUD-009 — Materiil — dinamika rumah tangga](Audit-Putusan-Verzet.md#aud-009) | [302–322](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L302-L322) |
-| [AUD-010 — Materiil — kronologi kepindahan ke Batang](Audit-Putusan-Verzet.md#aud-010) | [324–344](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L324-L344) |
-| [AUD-011 — Materiil — kunjungan dan komunikasi keluarga](Audit-Putusan-Verzet.md#aud-011) | [346–366](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L346-L366) |
-| [AUD-012 — Materiil — penolakan kolektif 23 bukti berdasarkan nafkah](Audit-Putusan-Verzet.md#aud-012) | [368–392](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L368-L392) |
-| [AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga](Audit-Putusan-Verzet.md#aud-013) | [394–440](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L394-L440) |
-| [AUD-014 — Integritas — variasi tanggal bukti](Audit-Putusan-Verzet.md#aud-014) | [442–454](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L442-L454) |
-| [AUD-015 — Integritas — perbedaan identitas anak dalam amar hadhanah](Audit-Putusan-Verzet.md#aud-015) | [456–470](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L456-L470) |
-| [AUD-016 — Integritas — batas konteks dan informasi yang telah dijelaskan](Audit-Putusan-Verzet.md#aud-016) | [472–482](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L472-L482) |
-| [AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian](Audit-Putusan-Verzet.md#aud-017) | [484–534](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L484-L534) |
-| [AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian](Audit-Putusan-Verzet.md#aud-018) | [536–621](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L536-L621) |
-| [AUD-019 — Materiil/Formil — cakupan dan pelaksanaan amar hadhanah](Audit-Putusan-Verzet.md#aud-019) | [625–647](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L625-L647) |
-| [AUD-020 — Formil — dasar pembebanan dan komponen biaya Verzet](Audit-Putusan-Verzet.md#aud-020) | [649–657](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L649-L657) |
-| [AUD-021 — Formil — keterlacakan berkas Verzet dalam SIP dan Bundel A](Audit-Putusan-Verzet.md#aud-021) | [661–679](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L661-L679) |
+| [AUD-001 — Formil — penafsiran surat domisili](Audit-Putusan-Verzet.md#aud-001) | [61–79](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L61-L79) |
+| [AUD-002 — Formil — sumber bantahan atas PV-2](Audit-Putusan-Verzet.md#aud-002) | [81–112](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L81-L112) |
+| [AUD-003 — Formil — waktu penerbitan surat dan alamat KTP](Audit-Putusan-Verzet.md#aud-003) | [114–144](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L114-L144) |
+| [AUD-004 — Formil — inkonsistensi penilaian PLN dan lokasi pelanggan](Audit-Putusan-Verzet.md#aud-004) | [146–166](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L146-L166) |
+| [AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP](Audit-Putusan-Verzet.md#aud-005) | [168–224](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L168-L224) |
+| [AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan](Audit-Putusan-Verzet.md#aud-006) | [226–264](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L226-L264) |
+| [AUD-007 — Materiil — manfaat langsung pembayaran kebutuhan rumah tangga](Audit-Putusan-Verzet.md#aud-007) | [266–282](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L266-L282) |
+| [AUD-008 — Materiil — sampel nafkah dan pembelian Shopee](Audit-Putusan-Verzet.md#aud-008) | [284–300](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L284-L300) |
+| [AUD-009 — Materiil — dinamika rumah tangga](Audit-Putusan-Verzet.md#aud-009) | [302–322](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L302-L322) |
+| [AUD-010 — Materiil — kronologi kepindahan ke Batang](Audit-Putusan-Verzet.md#aud-010) | [324–344](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L324-L344) |
+| [AUD-011 — Materiil — kunjungan dan komunikasi keluarga](Audit-Putusan-Verzet.md#aud-011) | [346–366](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L346-L366) |
+| [AUD-012 — Materiil — penolakan kolektif 23 bukti berdasarkan nafkah](Audit-Putusan-Verzet.md#aud-012) | [368–392](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L368-L392) |
+| [AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga](Audit-Putusan-Verzet.md#aud-013) | [394–440](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L394-L440) |
+| [AUD-014 — Integritas — variasi tanggal bukti](Audit-Putusan-Verzet.md#aud-014) | [442–454](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L442-L454) |
+| [AUD-015 — Integritas — perbedaan identitas anak dalam amar hadhanah](Audit-Putusan-Verzet.md#aud-015) | [456–470](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L456-L470) |
+| [AUD-016 — Integritas — batas konteks dan informasi yang telah dijelaskan](Audit-Putusan-Verzet.md#aud-016) | [472–482](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L472-L482) |
+| [AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian](Audit-Putusan-Verzet.md#aud-017) | [484–534](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L484-L534) |
+| [AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian](Audit-Putusan-Verzet.md#aud-018) | [536–621](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L536-L621) |
+| [AUD-019 — Materiil/Formil — cakupan dan pelaksanaan amar hadhanah](Audit-Putusan-Verzet.md#aud-019) | [625–647](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L625-L647) |
+| [AUD-020 — Formil — dasar pembebanan dan komponen biaya Verzet](Audit-Putusan-Verzet.md#aud-020) | [649–657](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L649-L657) |
+| [AUD-021 — Formil — keterlacakan berkas Verzet dalam SIP dan Bundel A](Audit-Putusan-Verzet.md#aud-021) | [661–679](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L661-L679) |
 
 Bagian pendukung (baca sesuai kebutuhan):
 
 | Bagian | Rentang baris snapshot |
 |---|---:|
-| Navigasi temuan hukum dan register temuan | [11–56](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L11-L56) |
-| Peta konsistensi, keterikatan bukti dan posisi hakim | [681–697](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L681-L697) |
-| Penyelesaian operasional Formil | [706–721](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L706-L721) |
-| Penyelesaian operasional Materiil | [722–753](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L722-L753) |
-| Penilaian awal untuk Banding — Lapis 1 | [763–792](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Audit-Putusan-Verzet.md#L763-L792) |
+| Navigasi temuan hukum dan register temuan | [11–56](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L11-L56) |
+| Peta konsistensi, keterikatan bukti dan posisi hakim | [681–697](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L681-L697) |
+| Penyelesaian operasional Formil | [706–721](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L706-L721) |
+| Penyelesaian operasional Materiil | [722–753](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L722-L753) |
+| Penilaian awal untuk Banding — Lapis 1 | [763–980](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Audit-Putusan-Verzet.md#L763-L980) |
 
 ## HK
 
 | ID dan judul sumber | Rentang baris snapshot |
 |---|---:|
-| [HK-001 — Beban pembuktian dalam Verzet](Bank-Hukum.md#hk-001) | [65–75](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L65-L75) |
-| [HK-002 — Satu saksi dan ketiadaan saksi](Bank-Hukum.md#hk-002) | [77–87](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L77-L87) |
-| [HK-003 — Pengetahuan dan bobot saksi](Bank-Hukum.md#hk-003) | [89–103](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L89-L103) |
-| [HK-004 — Keluarga, perselisihan dan syiqaq](Bank-Hukum.md#hk-004) | [105–121](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L105-L121) |
-| [HK-005 — Alasan putusan dan pelengkapan hukum](Bank-Hukum.md#hk-005) | [123–133](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L123-L133) |
-| [HK-006 — Verstek dalam perkara cerai](Bank-Hukum.md#hk-006) | [135–143](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L135-L143) |
-| [HK-007 — Meninggalkan pasangan](Bank-Hukum.md#hk-007) | [145–161](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L145-L161) |
-| [HK-008 — Perselisihan berkelanjutan](Bank-Hukum.md#hk-008) | [163–185](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L163-L185) |
-| [HK-009 — Nafkah sebagai sebab atau alasan tersendiri](Bank-Hukum.md#hk-009) | [187–201](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L187-L201) |
-| [HK-010 — Alamat dan jenis penyampaian](Bank-Hukum.md#hk-010) | [203–223](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L203-L223) |
-| [HK-011 — Penerima surat tercatat](Bank-Hukum.md#hk-011) | [225–235](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L225-L235) |
-| [HK-012 — Acara elektronik dan rujukan SK](Bank-Hukum.md#hk-012) | [237–247](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L237-L247) |
-| [HK-013 — Pelaksanaan dan tenggang Verzet](Bank-Hukum.md#hk-013) | [249–263](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L249-L263) |
-| [HK-014 — Eksepsi di luar kompetensi](Bank-Hukum.md#hk-014) | [265–279](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L265-L279) |
-| [HK-015 — Pemeriksaan kembali dan amar](Bank-Hukum.md#hk-015) | [281–301](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L281-L301) |
-| [HK-016 — Banding atas putusan Verzet](Bank-Hukum.md#hk-016) | [303–321](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L303-L321) |
-| [HK-017 — Jangka administrasi banding elektronik](Bank-Hukum.md#hk-017) | [323–339](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L323-L339) |
-| [HK-018 — Akta, pengakuan dan pihak ketiga](Bank-Hukum.md#hk-018) | [341–359](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L341-L359) |
-| [HK-019 — Informasi, dokumen dan hasil cetak](Bank-Hukum.md#hk-019) | [361–371](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L361-L371) |
-| [HK-020 — Pencabutan dan alamat terdahulu](Bank-Hukum.md#hk-020) | [373–385](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L373-L385) |
-| [HK-021 — Perdamaian dan iktikad baik](Bank-Hukum.md#hk-021) | [387–397](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L387-L397) |
-| [HK-022 — Kesepakatan sebagian di luar gugatan](Bank-Hukum.md#hk-022) | [399–413](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L399-L413) |
-| [HK-023 — Hadhanah dan akses orang tua](Bank-Hukum.md#hk-023) | [415–429](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L415-L429) |
-| [HK-024 — Biaya perlawanan](Bank-Hukum.md#hk-024) | [431–439](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L431-L439) |
-| [HK-025 — Surat kuasa dan profesi](Bank-Hukum.md#hk-025) | [441–455](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L441-L455) |
-| [HK-026 — Sumber pengetahuan saksi dan alasan putusan banding](Bank-Hukum.md#hk-026) | [457–465](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L457-L465) |
+| [HK-001 — Beban pembuktian dalam Verzet](Bank-Hukum.md#hk-001) | [65–75](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L65-L75) |
+| [HK-002 — Satu saksi dan ketiadaan saksi](Bank-Hukum.md#hk-002) | [77–87](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L77-L87) |
+| [HK-003 — Pengetahuan dan bobot saksi](Bank-Hukum.md#hk-003) | [89–103](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L89-L103) |
+| [HK-004 — Keluarga, perselisihan dan syiqaq](Bank-Hukum.md#hk-004) | [105–121](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L105-L121) |
+| [HK-005 — Alasan putusan dan pelengkapan hukum](Bank-Hukum.md#hk-005) | [123–133](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L123-L133) |
+| [HK-006 — Verstek dalam perkara cerai](Bank-Hukum.md#hk-006) | [135–143](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L135-L143) |
+| [HK-007 — Meninggalkan pasangan](Bank-Hukum.md#hk-007) | [145–161](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L145-L161) |
+| [HK-008 — Perselisihan berkelanjutan](Bank-Hukum.md#hk-008) | [163–185](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L163-L185) |
+| [HK-009 — Nafkah sebagai sebab atau alasan tersendiri](Bank-Hukum.md#hk-009) | [187–201](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L187-L201) |
+| [HK-010 — Alamat dan jenis penyampaian](Bank-Hukum.md#hk-010) | [203–223](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L203-L223) |
+| [HK-011 — Penerima surat tercatat](Bank-Hukum.md#hk-011) | [225–235](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L225-L235) |
+| [HK-012 — Acara elektronik dan rujukan SK](Bank-Hukum.md#hk-012) | [237–247](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L237-L247) |
+| [HK-013 — Pelaksanaan dan tenggang Verzet](Bank-Hukum.md#hk-013) | [249–263](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L249-L263) |
+| [HK-014 — Eksepsi di luar kompetensi](Bank-Hukum.md#hk-014) | [265–279](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L265-L279) |
+| [HK-015 — Pemeriksaan kembali dan amar](Bank-Hukum.md#hk-015) | [281–301](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L281-L301) |
+| [HK-016 — Banding atas putusan Verzet](Bank-Hukum.md#hk-016) | [303–321](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L303-L321) |
+| [HK-017 — Jangka administrasi banding elektronik](Bank-Hukum.md#hk-017) | [323–339](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L323-L339) |
+| [HK-018 — Akta, pengakuan dan pihak ketiga](Bank-Hukum.md#hk-018) | [341–359](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L341-L359) |
+| [HK-019 — Informasi, dokumen dan hasil cetak](Bank-Hukum.md#hk-019) | [361–371](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L361-L371) |
+| [HK-020 — Pencabutan dan alamat terdahulu](Bank-Hukum.md#hk-020) | [373–385](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L373-L385) |
+| [HK-021 — Perdamaian dan iktikad baik](Bank-Hukum.md#hk-021) | [387–397](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L387-L397) |
+| [HK-022 — Kesepakatan sebagian di luar gugatan](Bank-Hukum.md#hk-022) | [399–413](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L399-L413) |
+| [HK-023 — Hadhanah dan akses orang tua](Bank-Hukum.md#hk-023) | [415–429](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L415-L429) |
+| [HK-024 — Biaya perlawanan](Bank-Hukum.md#hk-024) | [431–439](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L431-L439) |
+| [HK-025 — Surat kuasa dan profesi](Bank-Hukum.md#hk-025) | [441–455](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L441-L455) |
+| [HK-026 — Sumber pengetahuan saksi dan alasan putusan banding](Bank-Hukum.md#hk-026) | [457–465](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L457-L465) |
 
 Bagian pendukung (baca sesuai kebutuhan):
 
 | Bagian | Rentang baris snapshot |
 |---|---:|
-| Indeks status dan identitas hukum bersama | [17–64](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L17-L64) |
-| Kesiapan penggunaan oleh GPT Banding dan progres | [467–484](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Bank-Hukum.md#L467-L484) |
+| Indeks status dan identitas hukum bersama | [17–64](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L17-L64) |
+| Kesiapan penggunaan oleh GPT Banding dan progres | [467–484](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Bank-Hukum.md#L467-L484) |
 
 ## PV
 
@@ -100,77 +100,77 @@ Daftar/tujuan menunjukkan fungsi pengajuan; rentang lampiran mencakup seluruh le
 
 | ID dan judul sumber | Daftar/tujuan (baris) | Halaman PDF | Lampiran (baris) |
 |---|---:|---:|---:|
-| [PV-1 Duplikat Kutipan Akta Nikah](06-Pembuktian.md#pv-1) | [105](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L105) | 5 | [111–121](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L111-L121) |
-| [PV-2 Surat Keterangan Domisili Desa Dawuan](06-Pembuktian.md#pv-2) | [135](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L135) | 8 | [153–163](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L153-L163) |
-| [PV-3 Tagihan Rekening PLN Juli 2015](06-Pembuktian.md#pv-3) | [136](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L136) | 9 | [167–177](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L167-L177) |
-| [PV-4 Tagihan Rekening PLN Mei 2026](06-Pembuktian.md#pv-4) | [137](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L137) | 10 | [181–191](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L181-L191) |
-| [PV-5 PLN Mobile Cek Padam Sekitar Saya](06-Pembuktian.md#pv-5) | [147](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L147) | 11 | [195–205](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L195-L205) |
-| [PV-6 Amplop Relaas 1 (satu) Panggilan Sidang Pertama](06-Pembuktian.md#pv-6) | [221](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L221) | 15 | [253–263](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L253-L263) |
-| [PV-7 Pelacakan Pos Indonesia Relaas 1 (satu)](06-Pembuktian.md#pv-7) | [222](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L222) | 16–17 | [267–289](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L267-L289) |
-| [PV-8 WhatsApp Relaas 1 (satu)](06-Pembuktian.md#pv-8) | [232](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L232) | 18 | [293–303](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L293-L303) |
-| [PV-9 Amplop Relaas 2 (dua) Panggilan Sidang Kedua](06-Pembuktian.md#pv-9) | [233](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L233) | 19 | [307–317](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L307-L317) |
-| [PV-10 Pelacakan Pos Indonesia Relaas 2 (dua)](06-Pembuktian.md#pv-10) | [234](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L234) | 20–21 | [321–343](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L321-L343) |
-| [PV-11 WhatsApp Relaas 2 (dua)](06-Pembuktian.md#pv-11) | [235](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L235) | 22 | [347–357](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L347-L357) |
-| [PV-12 Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan](06-Pembuktian.md#pv-12) | [245](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L245) | 23 | [361–371](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L361-L371) |
-| [PV-13 Pelacakan Pos Indonesia Relaas 3 (tiga)](06-Pembuktian.md#pv-13) | [246](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L246) | 24–25 | [375–397](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L375-L397) |
-| [PV-14 WhatsApp Relaas 3 (tiga)](06-Pembuktian.md#pv-14) | [247](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L247) | 26 | [401–411](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L401-L411) |
-| [PV-15 CC eBilling Mandiri Hypermart Periode Agustus 2020](06-Pembuktian.md#pv-15) | [429](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L429) | 31–33 | [472–506](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L472-L506) |
-| [PV-16 CC eBilling Mandiri Hypermart Periode Juni 2021](06-Pembuktian.md#pv-16) | [439](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L439) | 34–36 | [510–544](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L510-L544) |
-| [PV-17 CC eBilling Mandiri Platinum Periode Maret 2022](06-Pembuktian.md#pv-17) | [440](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L440) | 37–39 | [548–582](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L548-L582) |
-| [PV-18 CC eBilling Mandiri Platinum Periode Oktober 2023](06-Pembuktian.md#pv-18) | [441](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L441) | 40–42 | [586–620](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L586-L620) |
-| [PV-19 CC eBilling Mandiri Platinum Periode Agustus 2024](06-Pembuktian.md#pv-19) | [442](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L442) | 43–45 | [624–658](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L624-L658) |
-| [PV-20 Shopee 26-03-2020 Belanja Susu](06-Pembuktian.md#pv-20) | [443](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L443) | 46 | [662–672](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L662-L672) |
-| [PV-21 Shopee 07-05-2023 Belanja Popok](06-Pembuktian.md#pv-21) | [453](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L453) | 47 | [676–686](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L676-L686) |
-| [PV-22 Shopee 20-05-2023 Belanja Susu](06-Pembuktian.md#pv-22) | [454](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L454) | 48 | [690–700](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L690-L700) |
-| [PV-23 Shopee 25-05-2023 Belanja Smart TV](06-Pembuktian.md#pv-23) | [455](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L455) | 49 | [704–714](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L704-L714) |
-| [PV-24 Shopee 11-06-2023 Belanja Susu](06-Pembuktian.md#pv-24) | [465](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L465) | 50 | [718–728](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L718-L728) |
-| [PV-25 Shopee 30-06-2023 Belanja Vitamin](06-Pembuktian.md#pv-25) | [466](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L466) | 51 | [732–742](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L732-L742) |
-| [PV-26 Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama](06-Pembuktian.md#pv-26) | [756](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L756) | 53 | [763–773](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L763-L773) |
-| [PV-27 Rekaman Video 29 Nov 2020 Rekreasi Keluarga](06-Pembuktian.md#pv-27) | [757](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L757) | 54 | [777–787](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L777-L787) |
-| [PV-28 Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda](06-Pembuktian.md#pv-28) | [803](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L803) | 57 | [822–832](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L822-L832) |
-| [PV-29 Halaman Identitas Murid](06-Pembuktian.md#pv-29) | [804](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L804) | 58 | [836–846](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L836-L846) |
-| [PV-30 Halaman Nilai Rapor Semester II (Dua) Juni 2023](06-Pembuktian.md#pv-30) | [805](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L805) | 59 | [850–860](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L850-L860) |
-| [PV-31 Halaman Nilai Rapor Semester I (Satu) Desember 2023](06-Pembuktian.md#pv-31) | [815](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L815) | 60 | [864–874](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L864-L874) |
-| [PV-32 Foto Acara TPQ Nurul Huda](06-Pembuktian.md#pv-32) | [816](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L816) | 61 | [878–888](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L878-L888) |
-| [PV-33 Dokumentasi Foto Tugu Desa Wonosari](06-Pembuktian.md#pv-33) | [908](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L908) | 64 | [927–937](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L927-L937) |
-| [PV-34 WhatsApp Komunikasi dengan Terlawan](06-Pembuktian.md#pv-34) | [918](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L918) | 65–67 | [941–975](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L941-L975) |
-| [PV-35 WhatsApp Komunikasi dengan Nuryanti](06-Pembuktian.md#pv-35) | [919](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L919) | 68–70 | [979–1013](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L979-L1013) |
-| [PV-36 WhatsApp Riwayat Panggilan Keluarga Terlawan](06-Pembuktian.md#pv-36) | [920](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L920) | 71 | [1017–1027](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L1017-L1027) |
-| [PV-37 WhatsApp Komunikasi dengan Mas Royo](06-Pembuktian.md#pv-37) | [921](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L921) | 72 | [1031–1041](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L1031-L1041) |
+| [PV-1 Duplikat Kutipan Akta Nikah](06-Pembuktian.md#pv-1) | [105](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L105) | 5 | [111–121](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L111-L121) |
+| [PV-2 Surat Keterangan Domisili Desa Dawuan](06-Pembuktian.md#pv-2) | [135](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L135) | 8 | [153–163](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L153-L163) |
+| [PV-3 Tagihan Rekening PLN Juli 2015](06-Pembuktian.md#pv-3) | [136](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L136) | 9 | [167–177](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L167-L177) |
+| [PV-4 Tagihan Rekening PLN Mei 2026](06-Pembuktian.md#pv-4) | [137](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L137) | 10 | [181–191](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L181-L191) |
+| [PV-5 PLN Mobile Cek Padam Sekitar Saya](06-Pembuktian.md#pv-5) | [147](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L147) | 11 | [195–205](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L195-L205) |
+| [PV-6 Amplop Relaas 1 (satu) Panggilan Sidang Pertama](06-Pembuktian.md#pv-6) | [221](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L221) | 15 | [253–263](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L253-L263) |
+| [PV-7 Pelacakan Pos Indonesia Relaas 1 (satu)](06-Pembuktian.md#pv-7) | [222](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L222) | 16–17 | [267–289](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L267-L289) |
+| [PV-8 WhatsApp Relaas 1 (satu)](06-Pembuktian.md#pv-8) | [232](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L232) | 18 | [293–303](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L293-L303) |
+| [PV-9 Amplop Relaas 2 (dua) Panggilan Sidang Kedua](06-Pembuktian.md#pv-9) | [233](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L233) | 19 | [307–317](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L307-L317) |
+| [PV-10 Pelacakan Pos Indonesia Relaas 2 (dua)](06-Pembuktian.md#pv-10) | [234](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L234) | 20–21 | [321–343](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L321-L343) |
+| [PV-11 WhatsApp Relaas 2 (dua)](06-Pembuktian.md#pv-11) | [235](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L235) | 22 | [347–357](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L347-L357) |
+| [PV-12 Amplop Relaas 3 (tiga) Pemberitahuan Isi Putusan](06-Pembuktian.md#pv-12) | [245](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L245) | 23 | [361–371](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L361-L371) |
+| [PV-13 Pelacakan Pos Indonesia Relaas 3 (tiga)](06-Pembuktian.md#pv-13) | [246](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L246) | 24–25 | [375–397](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L375-L397) |
+| [PV-14 WhatsApp Relaas 3 (tiga)](06-Pembuktian.md#pv-14) | [247](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L247) | 26 | [401–411](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L401-L411) |
+| [PV-15 CC eBilling Mandiri Hypermart Periode Agustus 2020](06-Pembuktian.md#pv-15) | [429](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L429) | 31–33 | [472–506](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L472-L506) |
+| [PV-16 CC eBilling Mandiri Hypermart Periode Juni 2021](06-Pembuktian.md#pv-16) | [439](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L439) | 34–36 | [510–544](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L510-L544) |
+| [PV-17 CC eBilling Mandiri Platinum Periode Maret 2022](06-Pembuktian.md#pv-17) | [440](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L440) | 37–39 | [548–582](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L548-L582) |
+| [PV-18 CC eBilling Mandiri Platinum Periode Oktober 2023](06-Pembuktian.md#pv-18) | [441](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L441) | 40–42 | [586–620](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L586-L620) |
+| [PV-19 CC eBilling Mandiri Platinum Periode Agustus 2024](06-Pembuktian.md#pv-19) | [442](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L442) | 43–45 | [624–658](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L624-L658) |
+| [PV-20 Shopee 26-03-2020 Belanja Susu](06-Pembuktian.md#pv-20) | [443](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L443) | 46 | [662–672](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L662-L672) |
+| [PV-21 Shopee 07-05-2023 Belanja Popok](06-Pembuktian.md#pv-21) | [453](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L453) | 47 | [676–686](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L676-L686) |
+| [PV-22 Shopee 20-05-2023 Belanja Susu](06-Pembuktian.md#pv-22) | [454](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L454) | 48 | [690–700](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L690-L700) |
+| [PV-23 Shopee 25-05-2023 Belanja Smart TV](06-Pembuktian.md#pv-23) | [455](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L455) | 49 | [704–714](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L704-L714) |
+| [PV-24 Shopee 11-06-2023 Belanja Susu](06-Pembuktian.md#pv-24) | [465](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L465) | 50 | [718–728](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L718-L728) |
+| [PV-25 Shopee 30-06-2023 Belanja Vitamin](06-Pembuktian.md#pv-25) | [466](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L466) | 51 | [732–742](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L732-L742) |
+| [PV-26 Rekaman Video 15 Jan 2020 Aktivitas Makan Bersama](06-Pembuktian.md#pv-26) | [756](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L756) | 53 | [763–773](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L763-L773) |
+| [PV-27 Rekaman Video 29 Nov 2020 Rekreasi Keluarga](06-Pembuktian.md#pv-27) | [757](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L757) | 54 | [777–787](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L777-L787) |
+| [PV-28 Cover Buku Laporan Perkembangan Anak TPQ/TKQ Nurul Huda](06-Pembuktian.md#pv-28) | [803](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L803) | 57 | [822–832](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L822-L832) |
+| [PV-29 Halaman Identitas Murid](06-Pembuktian.md#pv-29) | [804](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L804) | 58 | [836–846](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L836-L846) |
+| [PV-30 Halaman Nilai Rapor Semester II (Dua) Juni 2023](06-Pembuktian.md#pv-30) | [805](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L805) | 59 | [850–860](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L850-L860) |
+| [PV-31 Halaman Nilai Rapor Semester I (Satu) Desember 2023](06-Pembuktian.md#pv-31) | [815](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L815) | 60 | [864–874](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L864-L874) |
+| [PV-32 Foto Acara TPQ Nurul Huda](06-Pembuktian.md#pv-32) | [816](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L816) | 61 | [878–888](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L878-L888) |
+| [PV-33 Dokumentasi Foto Tugu Desa Wonosari](06-Pembuktian.md#pv-33) | [908](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L908) | 64 | [927–937](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L927-L937) |
+| [PV-34 WhatsApp Komunikasi dengan Terlawan](06-Pembuktian.md#pv-34) | [918](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L918) | 65–67 | [941–975](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L941-L975) |
+| [PV-35 WhatsApp Komunikasi dengan Nuryanti](06-Pembuktian.md#pv-35) | [919](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L919) | 68–70 | [979–1013](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L979-L1013) |
+| [PV-36 WhatsApp Riwayat Panggilan Keluarga Terlawan](06-Pembuktian.md#pv-36) | [920](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L920) | 71 | [1017–1027](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L1017-L1027) |
+| [PV-37 WhatsApp Komunikasi dengan Mas Royo](06-Pembuktian.md#pv-37) | [921](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L921) | 72 | [1031–1041](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L1031-L1041) |
 
 Bagian pendukung (baca sesuai kebutuhan):
 
 | Bagian | Rentang baris snapshot |
 |---|---:|
-| A. Pembuktian Ikatan Perkawinan (Posita Angka 1) | [97–107](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L97-L107) |
-| B. Pembuktian Domisili Faktual Pelawan (Posita Angka 2) | [125–149](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L125-L149) |
-| C. Pembuktian Penyampaian Relaas (Replik Angka 3) | [209–249](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L209-L249) |
-| D. Pembuktian Pemenuhan Kewajiban Nafkah (Posita Angka 5 Huruf a) | [415–468](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L415-L468) |
-| E. Pembuktian Dinamika Rumah Tangga (Posita Angka 5 Huruf a, b, c, d) | [746–759](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L746-L759) |
-| F. Pembuktian Dalil Kepindahan Terlawan ke Batang (Posita Angka 6) | [791–818](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L791-L818) |
-| G. Pembuktian Upaya Damai dan Iktikad Baik Pelawan (Posita Angka 7) | [892–923](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/06-Pembuktian.md#L892-L923) |
+| A. Pembuktian Ikatan Perkawinan (Posita Angka 1) | [97–107](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L97-L107) |
+| B. Pembuktian Domisili Faktual Pelawan (Posita Angka 2) | [125–149](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L125-L149) |
+| C. Pembuktian Penyampaian Relaas (Replik Angka 3) | [209–249](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L209-L249) |
+| D. Pembuktian Pemenuhan Kewajiban Nafkah (Posita Angka 5 Huruf a) | [415–468](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L415-L468) |
+| E. Pembuktian Dinamika Rumah Tangga (Posita Angka 5 Huruf a, b, c, d) | [746–759](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L746-L759) |
+| F. Pembuktian Dalil Kepindahan Terlawan ke Batang (Posita Angka 6) | [791–818](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L791-L818) |
+| G. Pembuktian Upaya Damai dan Iktikad Baik Pelawan (Posita Angka 7) | [892–923](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/06-Pembuktian.md#L892-L923) |
 
 ## KF
 
 | ID dan judul sumber | Rentang baris snapshot |
 |---|---:|
-| KF-001 — Tanggal surat gugatan dan pendaftaran (18/22/12 Juni 2026) (register saja) | [9](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L9) |
-| KF-002 — Variasi tanggal, jam, dan kode bukti (register saja) | [10](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L10) |
-| KF-003 — Perbedaan penulisan nama dalam kutipan amar Verstek (register saja) | [11](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L11) |
-| [KF-004 — Kesimpulan Terlawan](Klarifikasi-Fakta.md#kf-004) | [21–27](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L21-L27) |
-| [KF-005 — Identitas layanan dan pembayaran rumah tangga](Klarifikasi-Fakta.md#kf-005) | [29–44](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L29-L44) |
-| [KF-006 — Dua SKD Dawuan dan dokumen pendaftaran Verzet](Klarifikasi-Fakta.md#kf-006) | [46–56](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L46-L56) |
-| [KF-007 — Konteks audio-visual PV-26 dan PV-27](Klarifikasi-Fakta.md#kf-007) | [58–101](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L58-L101) |
-| [KF-008 — Kesepakatan sebagian dan batas amar 5](Klarifikasi-Fakta.md#kf-008) | [103–117](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L103-L117) |
-| [KF-009 — Status permohonan banding dan kanal bukti tambahan](Klarifikasi-Fakta.md#kf-009) | [119–147](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L119-L147) |
-| [KF-010 — Register elektronik dan kelengkapan berkas yang sudah diajukan](Klarifikasi-Fakta.md#kf-010) | [149–163](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L149-L163) |
-| [KF-011 — Kronologi terakhir serumah dan hasil kunjungan Batang](Klarifikasi-Fakta.md#kf-011) | [165–195](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L165-L195) |
+| KF-001 — Tanggal surat gugatan dan pendaftaran (18/22/12 Juni 2026) (register saja) | [9](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L9) |
+| KF-002 — Variasi tanggal, jam, dan kode bukti (register saja) | [10](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L10) |
+| KF-003 — Perbedaan penulisan nama dalam kutipan amar Verstek (register saja) | [11](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L11) |
+| [KF-004 — Kesimpulan Terlawan](Klarifikasi-Fakta.md#kf-004) | [21–27](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L21-L27) |
+| [KF-005 — Identitas layanan dan pembayaran rumah tangga](Klarifikasi-Fakta.md#kf-005) | [29–44](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L29-L44) |
+| [KF-006 — Dua SKD Dawuan dan dokumen pendaftaran Verzet](Klarifikasi-Fakta.md#kf-006) | [46–56](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L46-L56) |
+| [KF-007 — Konteks audio-visual PV-26 dan PV-27](Klarifikasi-Fakta.md#kf-007) | [58–101](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L58-L101) |
+| [KF-008 — Kesepakatan sebagian dan batas amar 5](Klarifikasi-Fakta.md#kf-008) | [103–117](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L103-L117) |
+| [KF-009 — Status permohonan banding dan kanal bukti tambahan](Klarifikasi-Fakta.md#kf-009) | [119–147](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L119-L147) |
+| [KF-010 — Register elektronik dan kelengkapan berkas yang sudah diajukan](Klarifikasi-Fakta.md#kf-010) | [149–163](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L149-L163) |
+| [KF-011 — Kronologi terakhir serumah dan hasil kunjungan Batang](Klarifikasi-Fakta.md#kf-011) | [165–195](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L165-L195) |
 
 Bagian pendukung (baca sesuai kebutuhan):
 
 | Bagian | Rentang baris snapshot |
 |---|---:|
-| Register klarifikasi (status seluruh KF) | [5–20](https://github.com/cirebonweb/4135/blob/d50978badf40a21fbf74754afc66251ba40fe0eb/Klarifikasi-Fakta.md#L5-L20) |
+| Register klarifikasi (status seluruh KF) | [5–20](https://github.com/cirebonweb/4135/blob/fe8213d5056d83d833d0982da24f3797535dbedc/Klarifikasi-Fakta.md#L5-L20) |
 
 ## Pemeliharaan
 
