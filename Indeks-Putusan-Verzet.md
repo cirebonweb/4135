@@ -4,9 +4,85 @@ Indeks navigasi dan audit; bukan bagian dari teks resmi putusan dan bukan kesimp
 
 SHA-256 PDF asli: `2e81ded1cf2fe7212440c096a17d92fd725ed86196a569feb4ee050c50712595`
 
-Git blob transkripsi yang menjadi dasar rentang baris: `bc36dc250d86ace5116faa37ef8139c24a7e79dc`
+Git blob transkripsi yang menjadi dasar rentang baris: `0bdf034ee9aa5dc6746752284101ffa782a307fb`
 
 **Cara membaca untuk AI:** identifikasi isu dari indeks; ambil rentang baris 1-based inklusif pada `08-Putusan-Verzet.md` menggunakan pembacaan parsial bila tersedia. Anchor HTML adalah navigasi stabil; tautan ke anchor tidak menjamin alat AI hanya mengambil bagian tersebut. Jika konteks belum cukup, perluas ke halaman sebelum/sesudahnya dan periksa dokumen pembanding. Kutip nama dokumen dan halaman PDF, bukan nomor baris saja. Nomor baris dihitung dari versi transkripsi yang dibuat bersama indeks ini; regenerasi indeks jika teks atau format berubah. Jangan mengoreksi typo sumber secara otomatis.
+
+## Peta pertimbangan hukum dan amar
+
+PH = unit pertimbangan hukum dalam urutan putusan, termasuk pengantar, uraian pihak yang dikutip dan rumusan dasar hukum penutup; AM = angka amar. Satu unit lintas halaman tidak dipecah. Kode stabil, bukan peringkat; penandaan isi dan seleksi belum diterapkan (lihat tahap 2 dan 4). Rentang baris inklusif dimulai pada kode; judul isu adalah label navigasi, bukan kutipan atau kesimpulan hukum.
+
+| Kode | Isu | Halaman PDF | Rentang baris MD |
+|---|---|---:|---:|
+| [PH-001](08-Putusan-Verzet.md#ph-001) | Maksud dan tujuan perlawanan | 41 | 781–782 |
+| [PH-002](08-Putusan-Verzet.md#ph-002) | Tenggang pengajuan perlawanan (Pasal 128 HIR) | 41 | 784–788 |
+| [PH-003](08-Putusan-Verzet.md#ph-003) | Kehadiran Pelawan dan kuasa | 41 | 790–793 |
+| [PH-004](08-Putusan-Verzet.md#ph-004) | Surat kuasa Terlawan | 42 | 801–810 |
+| [PH-005](08-Putusan-Verzet.md#ph-005) | Susunan perlawanan dan eksepsi | 42 | 816–823 |
+| [PH-006](08-Putusan-Verzet.md#ph-006) | Uraian eksepsi Pelawan | 42–43 | 827–879 |
+| [PH-007](08-Putusan-Verzet.md#ph-007) | Uraian tanggapan Terlawan dalam Replik | 43–46 | 883–996 |
+| [PH-008](08-Putusan-Verzet.md#ph-008) | Uraian Duplik atas eksepsi | 46–48 | 1000–1076 |
+| [PH-009](08-Putusan-Verzet.md#ph-009) | Pengajuan bukti PL/T-2–14 | 48 | 1078–1081 |
+| [PH-010](08-Putusan-Verzet.md#ph-010) | Penilaian PL/T-2: surat domisili dan bantahan Kesimpulan Terlawan | 48 | 1085–1092 |
+| [PH-011](08-Putusan-Verzet.md#ph-011) | Penilaian PL/T-3–4: historis tempat tinggal | 48–49 | 1096–1114 |
+| [PH-012](08-Putusan-Verzet.md#ph-012) | Penilaian PL/T-5: titik lokasi PLN | 49 | 1118–1129 |
+| [PH-013](08-Putusan-Verzet.md#ph-013) | Penilaian PL/T-6/9/12: amplop relaas | 49 | 1133–1140 |
+| [PH-014](08-Putusan-Verzet.md#ph-014) | Penilaian PL/T-7/10/13: pelacakan Pos | 49–50 | 1144–1167 |
+| [PH-015](08-Putusan-Verzet.md#ph-015) | Penilaian PL/T-8/11/14: WhatsApp relaas | 50 | 1171–1188 |
+| [PH-016](08-Putusan-Verzet.md#ph-016) | Pengantar pemeriksaan eksepsi | 50–51 | 1190–1201 |
+| [PH-017](08-Putusan-Verzet.md#ph-017) | Eksepsi pada jawaban pertama | 51 | 1203–1208 |
+| [PH-018](08-Putusan-Verzet.md#ph-018) | Eksepsi prosesual dan pemeriksaan bersama pokok perkara | 51 | 1210–1216 |
+| [PH-019](08-Putusan-Verzet.md#ph-019) | Ruang lingkup eksepsi | 51 | 1218–1221 |
+| [PH-020](08-Putusan-Verzet.md#ph-020) | Keberatan alamat faktual dan komunikasi | 51–52 | 1227–1246 |
+| [PH-021](08-Putusan-Verzet.md#ph-021) | Alamat dalam perkara terdahulu | 52 | 1248–1264 |
+| [PH-022](08-Putusan-Verzet.md#ph-022) | Surat domisili, KTP dan tagihan PLN | 52–53 | 1268–1292 |
+| [PH-023](08-Putusan-Verzet.md#ph-023) | Keberatan tentang penyampaian relaas | 53 | 1299–1314 |
+| [PH-024](08-Putusan-Verzet.md#ph-024) | Pengetahuan jadwal dan penilaian penyampaian relaas | 53–54 | 1316–1344 |
+| [PH-025](08-Putusan-Verzet.md#ph-025) | Rujukan yurisprudensi MA 938 dan arah perlawanan | 54 | 1346–1353 |
+| [PH-026](08-Putusan-Verzet.md#ph-026) | Maksud dan tujuan perlawanan dalam pokok perkara | 54 | 1359–1360 |
+| [PH-027](08-Putusan-Verzet.md#ph-027) | Tenggang perlawanan dalam pokok perkara | 54 | 1362–1366 |
+| [PH-028](08-Putusan-Verzet.md#ph-028) | Kehadiran Pelawan dan kuasa dalam pokok perkara | 55 | 1374–1377 |
+| [PH-029](08-Putusan-Verzet.md#ph-029) | Surat kuasa Terlawan dalam pokok perkara | 55 | 1379–1388 |
+| [PH-030](08-Putusan-Verzet.md#ph-030) | Upaya perdamaian oleh Majelis | 55 | 1390–1395 |
+| [PH-031](08-Putusan-Verzet.md#ph-031) | Proses dan hasil mediasi | 55 | 1397–1403 |
+| [PH-032](08-Putusan-Verzet.md#ph-032) | Persidangan elektronik | 55–56 | 1405–1421 |
+| [PH-033](08-Putusan-Verzet.md#ph-033) | Bantahan pokok perkara dalam perlawanan | 56 | 1423–1435 |
+| [PH-034](08-Putusan-Verzet.md#ph-034) | Posisi Terlawan dalam Replik | 56 | 1437–1438 |
+| [PH-035](08-Putusan-Verzet.md#ph-035) | Posisi Pelawan dalam Duplik | 56 | 1440–1441 |
+| [PH-036](08-Putusan-Verzet.md#ph-036) | Dalil perselisihan dan pemeriksaan saksi keluarga/dekat | 56–57 | 1443–1461 |
+| [PH-037](08-Putusan-Verzet.md#ph-037) | Pengajuan bukti Terlawan | 57 | 1465–1467 |
+| [PH-038](08-Putusan-Verzet.md#ph-038) | Penggunaan bukti dan pertimbangan Verstek | 57 | 1469–1473 |
+| [PH-039](08-Putusan-Verzet.md#ph-039) | Pengajuan bukti bantahan Pelawan | 57 | 1475–1477 |
+| [PH-040](08-Putusan-Verzet.md#ph-040) | Penilaian PL/T-1: akta nikah | 57 | 1481–1487 |
+| [PH-041](08-Putusan-Verzet.md#ph-041) | Penilaian PL/T-15–19: pembayaran tagihan | 57–58 | 1491–1511 |
+| [PH-042](08-Putusan-Verzet.md#ph-042) | Penilaian PL/T-20–25: belanja keluarga | 58 | 1515–1527 |
+| [PH-043](08-Putusan-Verzet.md#ph-043) | Penilaian PL/T-26–27: video kebersamaan | 58 | 1531–1543 |
+| [PH-044](08-Putusan-Verzet.md#ph-044) | Penilaian PL/T-28–32: dokumen prestasi anak | 58–59 | 1547–1560 |
+| [PH-045](08-Putusan-Verzet.md#ph-045) | Penilaian PL/T-33–37: komunikasi keluarga | 59 | 1564–1576 |
+| [PH-046](08-Putusan-Verzet.md#ph-046) | Kesempatan menghadirkan saksi Pelawan | 59 | 1578–1580 |
+| [PH-047](08-Putusan-Verzet.md#ph-047) | Penolakan kolektif PL/T-15–37 dengan ukuran nafkah | 59 | 1584–1592 |
+| [PH-048](08-Putusan-Verzet.md#ph-048) | Ketiadaan saksi sebagai indikator ketidakseriusan | 59–60 | 1594–1606 |
+| [PH-049](08-Putusan-Verzet.md#ph-049) | Dalil perlawanan tidak terbukti; berpegang pada Verstek | 60 | 1608–1614 |
+| [PH-050](08-Putusan-Verzet.md#ph-050) | Simpulan tidak sungguh-sungguh dan perlawanan tidak beralasan | 60 | 1616–1621 |
+| [PH-051](08-Putusan-Verzet.md#ph-051) | Perlawanan dinyatakan tidak benar | 60 | 1623–1626 |
+| [PH-052](08-Putusan-Verzet.md#ph-052) | Putusan Verstek dipertahankan | 60 | 1628–1630 |
+| [PH-053](08-Putusan-Verzet.md#ph-053) | Konsekuensi terhadap kesepakatan mediasi | 60 | 1632–1636 |
+| [PH-054](08-Putusan-Verzet.md#ph-054) | Isi kesepakatan mediasi | 60–61 | 1640–1659 |
+| [PH-055](08-Putusan-Verzet.md#ph-055) | Pengantar penilaian hasil mediasi | 61 | 1661–1662 |
+| [PH-056](08-Putusan-Verzet.md#ph-056) | Pasal 1338 ayat (1) KUHPerdata | 61 | 1664–1676 |
+| [PH-057](08-Putusan-Verzet.md#ph-057) | Pasal 1338 ayat (2) KUHPerdata | 61 | 1678–1685 |
+| [PH-058](08-Putusan-Verzet.md#ph-058) | Kesepakatan hadhanah dan tidak adanya perubahan gugatan | 62 | 1693–1705 |
+| [PH-059](08-Putusan-Verzet.md#ph-059) | Kesimpulan atas hak hadhanah | 62 | 1707–1717 |
+| [PH-060](08-Putusan-Verzet.md#ph-060) | Ketentuan pengasuhan dan akses ayah | 62–63 | 1719–1740 |
+| [PH-061](08-Putusan-Verzet.md#ph-061) | Hal lain dikesampingkan | 63 | 1742–1743 |
+| [PH-062](08-Putusan-Verzet.md#ph-062) | Pembebanan biaya perkara | 63 | 1745–1752 |
+| [PH-063](08-Putusan-Verzet.md#ph-063) | Ketentuan hukum penutup (Memperhatikan) | 63 | 1754–1755 |
+| [AM-01](08-Putusan-Verzet.md#am-01) | Perlawanan dapat diterima | 63 | 1761–1762 |
+| [AM-02](08-Putusan-Verzet.md#am-02) | Perlawanan tidak tepat dan tidak beralasan | 63 | 1764–1766 |
+| [AM-03](08-Putusan-Verzet.md#am-03) | Perlawanan tidak benar | 63 | 1768–1769 |
+| [AM-04](08-Putusan-Verzet.md#am-04) | Putusan Verstek dipertahankan | 63 | 1771–1771 |
+| [AM-05](08-Putusan-Verzet.md#am-05) | Hadhanah dan akses ayah | 63–64 | 1773–1789 |
+| [AM-06](08-Putusan-Verzet.md#am-06) | Biaya perkara | 64 | 1791–1792 |
 
 ## Indeks struktur dan isu
 

@@ -2,7 +2,7 @@
 
 Versi kerja audit Putusan Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (65 halaman). Kutipan Verzet, Replik, Duplik dan bagian amar Verstek yang telah dibandingkan dan dinilai sama substansinya disajikan sebagai rujukan per halaman. Bagian lain, termasuk daftar bukti, pertimbangan hakim dan amar Putusan Verzet, dipertahankan. [Transkripsi lengkap sebelum deduplikasi](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/08-Putusan-Verzet.md) tetap dapat diperiksa.
 
-Catatan ini dan rujukan dokumentasi bukan bagian teks resmi putusan. Ejaan/typo, angka, nama, penomoran dan ketidakkonsistenan dalam bagian yang dipertahankan tidak dikoreksi. Variasi non-substantif pada kutipan yang dirujuk tersedia dalam arsip. Gunakan [Indeks-Duplikasi.md](Indeks-Duplikasi.md) untuk pemetaan asal dan tujuan, serta PDF asli apabila diperlukan untuk verifikasi resmi. Pemetaan alat bukti: kode PV-N pada Pembuktian dan PL/T-N pada Putusan Verzet merujuk objek yang bersesuaian, bukan dua bukti berbeda; hyperlink tidak membuktikan kesamaan uraian atau kebenaran isi. Untuk rentang kode, tautan kedua ujung merujuk bukti masing-masing; lihat indeks untuk seluruh anggota rentang.
+Catatan ini dan rujukan dokumentasi bukan bagian teks resmi putusan. Ejaan/typo, angka, nama, penomoran dan ketidakkonsistenan dalam bagian yang dipertahankan tidak dikoreksi. Variasi non-substantif pada kutipan yang dirujuk tersedia dalam arsip. Gunakan [Indeks-Duplikasi.md](Indeks-Duplikasi.md) untuk pemetaan asal dan tujuan, serta PDF asli apabila diperlukan untuk verifikasi resmi. Pemetaan alat bukti: kode PV-N pada Pembuktian dan PL/T-N pada Putusan Verzet merujuk objek yang bersesuaian, bukan dua bukti berbeda; hyperlink tidak membuktikan kesamaan uraian atau kebenaran isi. Untuk rentang kode, tautan kedua ujung merujuk bukti masing-masing; lihat indeks untuk seluruh anggota rentang. **Anotasi kerja:** kode PH-001–PH-063 (unit pertimbangan hukum, termasuk rumusan dasar hukum penutup) dan AM-01–AM-06 (amar) beserta anchor adalah penanda internal, bukan bagian teks resmi putusan. Kode permanen, bukan bobot atau keputusan seleksi; lihat [peta PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar).
 
 **Navigasi:** [Indeks halaman, struktur, isu dan bukti](Indeks-Putusan-Verzet.md) · [Duduk perkara](#duduk-perkara) · [Tentang hukumnya](#tentang-hukumnya) · [Dalam eksepsi](#dalam-eksepsi) · [Dalam pokok perkara](#dalam-pokok-perkara) · [Mengadili](#mengadili) · [Biaya perkara](#perincian-biaya-perkara).
 
@@ -778,16 +778,16 @@ ini;
 
 ## TENTANG HUKUMNYA
 
-Menimbang, bahwa maksud dan tujuan perlawanan Pelawan/
+<a id="ph-001"></a>**[PH-001]** Menimbang, bahwa maksud dan tujuan perlawanan Pelawan/
 Tergugat asal adalah sebagaimana telah diuraikan di atas;
 
-Menimbang, bahwa perlawanan Pelawan / Tergugat asal telah
+<a id="ph-002"></a>**[PH-002]** Menimbang, bahwa perlawanan Pelawan / Tergugat asal telah
 diajukan dalam tenggang waktu yang ditentukan oleh undang-undang
 sebagaimana dalam pasal 128 HIR (Het Herziene Indonesisch Reglement)
 Staatsblad 1941 No. 44, sehingga perlawanan Pelawan / Tergugat asal
 dapat diterima untuk diperiksa lebih lanjut;
 
-Menibang, bahwa pada sidang yang telah ditetapkan, Pelawan/
+<a id="ph-003"></a>**[PH-003]** Menibang, bahwa pada sidang yang telah ditetapkan, Pelawan/
 Tergugat asal secara inperson telah datang menghadap di persidangan,
 sedangkan Terlawan/Penggugat asal didampingi Kuasa hukumnya datang
 menghadap di persidangan;
@@ -798,7 +798,7 @@ menghadap di persidangan;
 
 <a id="halaman-42"></a>
 
-Menimbang, bahwa Surat Kuasa Khusus yang dibuat oleh Kuasa
+<a id="ph-004"></a>**[PH-004]** Menimbang, bahwa Surat Kuasa Khusus yang dibuat oleh Kuasa
 Hukum Terlawan/Penggugat asal yaitu SAMSUL KOMAR, S.H., Advokat
 pada Kantor Advokat ”B.N.S & PARTNER’S”, sudah memenuhi syarat
 formil dan meteriil sesuai dengan ketentuan dalam pasal 123 ayat (1) HIR,
@@ -813,7 +813,7 @@ Agama Sumber;
 
 ### Dalam Eksepsi
 
-Menimbang, bahwa meskipun Pelawan/Tergugat asal dalam surat
+<a id="ph-005"></a>**[PH-005]** Menimbang, bahwa meskipun Pelawan/Tergugat asal dalam surat
 perlawanan (verzet) nya tidak memformulasikan susunan surat perlawanan
 dengan penyebutan dalam eksepsi, namun karena yang bersangkutan bukan
 orang yang berlatarbelakang atau berpendidikan hukum, maka hal itu perlu
@@ -824,7 +824,7 @@ menyebutkan dalam eksepsi;
 
 <a id="uraian-eksepsi-verzet"></a>
 
-Menimbang, bahwa Pelawan/Tergugat asal dalam surat
+<a id="ph-006"></a>**[PH-006]** Menimbang, bahwa Pelawan/Tergugat asal dalam surat
 perlawanannya telah mengajukan eksepsi sebagaimana pada Romawi II
 sebagai berikut :
 
@@ -880,7 +880,7 @@ Juli 2026;
 
 <a id="uraian-eksepsi-replik"></a>
 
-Menimbang, bahwa terhadap eksepsi Pelawan/Tergugat asal tersebut,
+<a id="ph-007"></a>**[PH-007]** Menimbang, bahwa terhadap eksepsi Pelawan/Tergugat asal tersebut,
 Terlawan/Penggugat asal dalam repliknya menyatakan sebagai berikut :
 
 1\. Bahwa surat perlawanan Pelawan/Tergugat pada poin nomor 5, 6, dan 7,
@@ -997,7 +997,7 @@ dapat dikabulkan tanpa kehadiran tergugat);
 
 <a id="uraian-eksepsi-duplik"></a>
 
-Menimbang, bahwa Pelawan/Tergugat asal dalam dupliknya
+<a id="ph-008"></a>**[PH-008]** Menimbang, bahwa Pelawan/Tergugat asal dalam dupliknya
 menyatakan tetap berpegangteguh pada permohonan perlawanan/
 verzetnya, dengan penjelasan tambahan sebagai berikut :
 
@@ -1075,14 +1075,14 @@ persidangan, dan dalil Terlawan tersebut justru membuktikan iktikad baik
 Pelawan untuk hadir di persidangan, namun Pelawan tidak memperoleh
 panggilan resmi untuk sidang kedua;
 
-Menimbang, bahwa untuk membuktikan dalil-dalil eksepsi tersebut
+<a id="ph-009"></a>**[PH-009]** Menimbang, bahwa untuk membuktikan dalil-dalil eksepsi tersebut
 Pelawan/Tergugat asal telah mengajukan bukti surat berupa [PL/T-2](06-Pembuktian.md#pv-2), [PL/T-3](06-Pembuktian.md#pv-3),
 [PL/T-4](06-Pembuktian.md#pv-4), [PL/T-5](06-Pembuktian.md#pv-5), [PL/T-6](06-Pembuktian.md#pv-6), [PL/T-7](06-Pembuktian.md#pv-7), [PL/T-8](06-Pembuktian.md#pv-8), [Pl/T-9](06-Pembuktian.md#pv-9), [PL/T-10](06-Pembuktian.md#pv-10), [PL/T-11](06-Pembuktian.md#pv-11), [PL/T-12](06-Pembuktian.md#pv-12),
 [PL/T-13](06-Pembuktian.md#pv-13) dan [PL/T-14](06-Pembuktian.md#pv-14);
 
 <a id="pertimbangan-plt-2"></a>
 
-Menimbang, bahwa surat bukti [PL/T-2](06-Pembuktian.md#pv-2) (Fotokopi Surat Keterangan)
+<a id="ph-010"></a>**[PH-010]** Menimbang, bahwa surat bukti [PL/T-2](06-Pembuktian.md#pv-2) (Fotokopi Surat Keterangan)
 An, MACHMUD, merupakan akta dibawah tangan yang membuktikan bahwa
 domisili Pelawan berada di wilayah hukum Pengadilan Agama Sumber.
 Namun bukti tersebut telah dibantah oleh Terlawan dalam kesimpulan
@@ -1093,7 +1093,7 @@ tidak dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-3-4"></a>
 
-Menimbang, bahwa surat bukti [PL/T-3](06-Pembuktian.md#pv-3) dan [PL/T-4](06-Pembuktian.md#pv-4) (Print Out Tagihan
+<a id="ph-011"></a>**[PH-011]** Menimbang, bahwa surat bukti [PL/T-3](06-Pembuktian.md#pv-3) dan [PL/T-4](06-Pembuktian.md#pv-4) (Print Out Tagihan
 PLN), merupakan bukti elektronik, yang membuktikan historis tempat tinggal
 Pelawan di Desa Dawuan sejak Juli 2015 berdasarkan ID Pelanggan PLN,
 sehingga bukti tersebut telah memenuhi syarat formil sebagaimana yang
@@ -1115,7 +1115,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-5"></a>
 
-Menimbang, bahwa surat bukti [PL/T-5](06-Pembuktian.md#pv-5) (Screenshot Mobile Cek Padam
+<a id="ph-012"></a>**[PH-012]** Menimbang, bahwa surat bukti [PL/T-5](06-Pembuktian.md#pv-5) (Screenshot Mobile Cek Padam
 Listrik) merupakan bukti elektronik, yang membuktikan titik lokasi berada di
 ID Pelanggan PLN di Daawuan Kecamatan Tengahtani bukan Kedawung,
 sehingga bukti tersebut telah memenuhi syarat formil sebagaimana yang
@@ -1130,7 +1130,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-6-9-12"></a>
 
-Menimbang, bahwa surat bukti [PL/T-6](06-Pembuktian.md#pv-6), [PL/T-9](06-Pembuktian.md#pv-9) dan [PL/T-12](06-Pembuktian.md#pv-12) (Fotokopi
+<a id="ph-013"></a>**[PH-013]** Menimbang, bahwa surat bukti [PL/T-6](06-Pembuktian.md#pv-6), [PL/T-9](06-Pembuktian.md#pv-9) dan [PL/T-12](06-Pembuktian.md#pv-12) (Fotokopi
 Amplop Relaas Panggilan dan Relaas Pemberitahuan Putusan), merupakan
 akta dibawah tangan yang membuktikan bahwa pengiriman relaas-relaas
 tersebut ke alamat KTP Pelawan. Dan bukti tersebut tidak ada bantahan dari
@@ -1141,7 +1141,7 @@ dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-7-10-13"></a>
 
-Menimbang, bahwa surat bukti [PL/T-7](06-Pembuktian.md#pv-7), [PL/T-10](06-Pembuktian.md#pv-10) dan dan [PL/T-13](06-Pembuktian.md#pv-13)
+<a id="ph-014"></a>**[PH-014]** Menimbang, bahwa surat bukti [PL/T-7](06-Pembuktian.md#pv-7), [PL/T-10](06-Pembuktian.md#pv-10) dan dan [PL/T-13](06-Pembuktian.md#pv-13)
 (Print Out Pelacakan Pos Indonesia), merupakan bukti elektronik, yang
 membuktikan Relaas Panggilan 1 (pertama) dan Relaas Panggilan 2 (dua)
 diterima LUTFI (Adik Pelawan) (DITERIMA ORANG SERUMAH)
@@ -1168,7 +1168,7 @@ dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-8-11-14"></a>
 
-Menimbang, bahwa surat bukti [PL/T-8](06-Pembuktian.md#pv-8), [PL/T-11](06-Pembuktian.md#pv-11) dan [PL/T-14](06-Pembuktian.md#pv-14)
+<a id="ph-015"></a>**[PH-015]** Menimbang, bahwa surat bukti [PL/T-8](06-Pembuktian.md#pv-8), [PL/T-11](06-Pembuktian.md#pv-11) dan [PL/T-14](06-Pembuktian.md#pv-14)
 (Screenshot percakapan WhatsApp Pelawan dengan Ummi dan Upi)
 merupakan bukti elektronik, yang membuktikan Pelawan baru mengetahui
 info sidang pertama dan sidang kedua secara tidak lansung masing-masing
@@ -1187,7 +1187,7 @@ bukti tersebut mempunyai kekuatan pembuktian yang sempurna dan cukup,
 sesuai Pasal 165 HIR juncto Pasal 1875 KUH Perdata, dan dapat
 dipertimbangkan lebih lanjut;
 
-Menimbang, bahwa dari alasan-alasan perlawanan (verzet) Pelawan/
+<a id="ph-016"></a>**[PH-016]** Menimbang, bahwa dari alasan-alasan perlawanan (verzet) Pelawan/
 jawaban Tergugat asal tentang eksepsi, replik Terlawan/Penggugat asal dan
 duplik Tergugat, dihubungkan dengan bukti-bukti surat Pelawan/Tergugat
 
@@ -1200,14 +1200,14 @@ duplik Tergugat, dihubungkan dengan bukti-bukti surat Pelawan/Tergugat
 asal tersebut, maka Majelis Hakim terlebih dahulu akan mempertimbangkan
 hal-hal sebagai berikut ;
 
-Menimbang, bahwa eksepsi Pelawan/Tergugat asal telah diajukan
+<a id="ph-017"></a>**[PH-017]** Menimbang, bahwa eksepsi Pelawan/Tergugat asal telah diajukan
 pada jawaban pertama bersama-sama dengan jawaban terhadap pokok
 perkara yang dituangkan dalam bentuk permohonan perlawanan (verzet)
 oleh Pelawan/Tergugat asal, sehingga berdasarkan ketentuan dalam pasal
 136 HIR, maka eksepsi tersebut dapat diterima untuk dipertimbangkan lebih
 lanjut;
 
-Menimbang, bahwa Majelis Hakim menilai bahwa eksepsi yang
+<a id="ph-018"></a>**[PH-018]** Menimbang, bahwa Majelis Hakim menilai bahwa eksepsi yang
 diajukan oleh Pelawan/Tergugat asal dalam jawabannya tersebut merupakan
 eksepsi prosesual (Processuele Exceptie) diluar eksepsi kompetensi, baik
 kompetensi absolut maupun kompetensi relatif, sehingga berdasarkan
@@ -1215,7 +1215,7 @@ ketentuan dalam pasal 136 HIR, Jo. Yurisprudensi Putusan Mahkamah
 Agung Nomor 935 K/Sip/1985, tanggal 30 September 1986, maka harus
 diperiksa dan diputus bersama-sama dengan pokok perkara;
 
-Menimbang, bahwa eksepsi Pelawan/Tergugat asal sebagaimana
+<a id="ph-019"></a>**[PH-019]** Menimbang, bahwa eksepsi Pelawan/Tergugat asal sebagaimana
 dalam permohonan perlawanan (verzet) nya pada Romawi II point 5 s/d point
 11 pada pokoknya menyatakan keberatan terhadap 2 (dua) hal sebagai
 berikut ;
@@ -1224,7 +1224,7 @@ berikut ;
 
 a\. Tentang alamat Pelawan/Tergugat asal tidak faktual.
 
-Menimbang, bahwa Pelawan/Tergugat asal keberatan atas
+<a id="ph-020"></a>**[PH-020]** Menimbang, bahwa Pelawan/Tergugat asal keberatan atas
 pencantuman alamatnya di Blok Curug RT 002 RW 001 Desa Setu Kulon
 Kecamatan Weru Kabuoaten Cirebon, karena alamat tersebut merupakan
 tempat tinggal orang tua Pelawan sekaligus alamat administrasi (KTP)
@@ -1245,7 +1245,7 @@ Kulon Kecamatan Weru Kabuaten Cirebon, yang dalam hal ini adalah Ummi
 (orangtua Pelawan) dan Lutfi (Adik kandung Pelawan) melalui komunikasi
 whatsApp masing-masing tanggal 25 Juni 2026 dan tanggal 20 Juli 2026;
 
-Menimbang, bahwa meskipun Pelawan/Tergugat asal menyatakan
+<a id="ph-021"></a>**[PH-021]** Menimbang, bahwa meskipun Pelawan/Tergugat asal menyatakan
 bahwa alamatnya bukan di Blok Curug RT 002 RW 001 Desa Setu Kulon
 Kecamatan Weru Kabuaten Cirebon, melainkan di Blok Masjid RT 003 RW
 002 Desa Dawuan Kecamatan Tengahtani Kabupaten Cirebon dengan
@@ -1265,7 +1265,7 @@ tersebut tidak dapat dipertimbangkan dan harus dinyatakan ditolak;
 
 <a id="pertimbangan-domisili-lanjutan"></a>
 
-Menimbang, bahwa selain itu juga surat bukti [PL/T-2](06-Pembuktian.md#pv-2) yang merupakan
+<a id="ph-022"></a>**[PH-022]** Menimbang, bahwa selain itu juga surat bukti [PL/T-2](06-Pembuktian.md#pv-2) yang merupakan
 Surat Keterangan domisili baru dibuat oleh Pelawan/Tergugat asal pada
 tanggal 14 Oktober 2026 setelah perkara a quo didaftarkan Pelawan/
 Tergugat asal ke Pengadilan Agama Sumber pada tanggal 03 Agustus 2026.
@@ -1296,7 +1296,7 @@ harus dinyatakan ditolak;
 b\. Tentang Relaas Panggilan Sidang dan Pemberitahuan Putusan tidak
 diterima secara langsung oleh Pelawan/Tergugat asal.
 
-Menimbang, bahwa Pelawan/Tergugat asal juga menyatakan
+<a id="ph-023"></a>**[PH-023]** Menimbang, bahwa Pelawan/Tergugat asal juga menyatakan
 keberatan, karena selama ini tidak mengetahui secara langsung relaas
 panggilan sidang pertama dan relaas panggilan sidang kedua, karena
 relaas-relaas tersebut dikirimkan melalui alamat Pelawan/Tergugat asal di
@@ -1313,7 +1313,7 @@ Pengadilian Agama Sumber dengan maksud mengikuti persidangan perkara
 a quo. Namun setelah menunggu cukup lama, ternyata perkara a quo telah
 diputus secara verstek pada tanggal 20 Juli 2026;
 
-Menimbang, bahwa meskipun Pelawan/Tergugat asal tidak pernah
+<a id="ph-024"></a>**[PH-024]** Menimbang, bahwa meskipun Pelawan/Tergugat asal tidak pernah
 menerima relaas sidang pertama dan relaas sidang kedua secara langsung,
 namun faktanya relaas sidang pertama maupun relaas sidang kedua telah
 disampaikan ke alamat Pelawan/Tergugat asal di Blok Curug RT 002 RW
@@ -1343,7 +1343,7 @@ sudah sah dan patut sesuai dengan ketentuan dalam SEMA Nomor 1 Tahun
 Tercatat pada point 3. Oleh karena itu alasan perlawanan Pelawan/Tergugat
 asal tersebut tidak terbukti dan harus dinyatakan ditolak;
 
-Menimbang, bahwa dengan merujuk pada Yurispudensi Putusan
+<a id="ph-025"></a>**[PH-025]** Menimbang, bahwa dengan merujuk pada Yurispudensi Putusan
 Mahkamah Agung Nomor 938/K/Pdt./1986, tanggal 30 Juli 1987, yang
 menegaskan bahwa substansi upaya hukum perlawanan (verzet) terhadap
 putusan verstek harus diarahkan untuk membantah dalil gugatan Penggugat
@@ -1356,10 +1356,10 @@ terbukti, karenanya harus dinyatakan ditolak;
 
 ### Dalam Pokok Perkara
 
-Menimbang, bahwa maksud dan tujuan perlawanan Pelawan/
+<a id="ph-026"></a>**[PH-026]** Menimbang, bahwa maksud dan tujuan perlawanan Pelawan/
 Tergugat asal adalah sebagaimana telah diuraikan di atas;
 
-Menimbang, bahwa perlawanan Pelawan / Tergugat asal telah
+<a id="ph-027"></a>**[PH-027]** Menimbang, bahwa perlawanan Pelawan / Tergugat asal telah
 diajukan dalam tenggang waktu yang ditentukan oleh undang-undang
 sebagaimana dalam pasal 129 HIR (Het Herziene Indonesisch Reglement)
 Staatsblad 1941 No. 44, sehingga perlawanan Pelawan / Tergugat asal
@@ -1371,12 +1371,12 @@ dapat diterima untuk diperiksa lebih lanjut;
 
 <a id="halaman-55"></a>
 
-Menibang, bahwa pada sidang yang telah ditetapkan, Pelawan/
+<a id="ph-028"></a>**[PH-028]** Menibang, bahwa pada sidang yang telah ditetapkan, Pelawan/
 Tergugat asal secara inperson telah datang menghadap di persidangan,
 sedangkan Terlawan/Penggugat asal didampingi Kuasa hukumnya datang
 menghadap di persidangan;
 
-Menimbang, bahwa Surat Kuasa Khusus yang dibuat oleh Kuasa
+<a id="ph-029"></a>**[PH-029]** Menimbang, bahwa Surat Kuasa Khusus yang dibuat oleh Kuasa
 Hukum Terlawan/Penggugat asal yaitu SAMSUL KOMAR, S.H., Advokat
 pada Kantor Advokat ”B.N.S & PARTNER’S”, sudah memenuhi syarat
 formil dan meteriil sesuai dengan ketentuan dalam pasal 123 ayat (1) HIR,
@@ -1387,14 +1387,14 @@ mempunyai legal standing untuk bertindak dan mewakili Pemberi Kuasa
 sebagai Terlawan/Penggugat asal dalam perkara a quo di Pengadilan
 Agama Sumber;
 
-Menimbang, bahwa Majelis Hakim telah berusaha mendamaikan para
+<a id="ph-030"></a>**[PH-030]** Menimbang, bahwa Majelis Hakim telah berusaha mendamaikan para
 pihak berperkara dalam setiap persidangan, namun tidak berhasil. Dengan
 demikian pemeriksaan perkara a quo telah memenuhi maksud pasal 130 HIR
 juncto Pasal 82 Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan
 Agama, sebagaimana telah diubah dengan Undang-Undang Nomor 3 Tahun
 2006 dan perubahan kedua dengan Undang-Undang Nomor 50 Tahun 2009;
 
-Menimbang, bahwa para pihak telah menempuh proses mediasi
+<a id="ph-031"></a>**[PH-031]** Menimbang, bahwa para pihak telah menempuh proses mediasi
 dengan mediator yang terdaftar di Pengadilan Agama Sumber Drs. AHMAD
 SODIKIN, dan berdasarkan laporan mediator tanggal 07 September 2026
 ternyata upaya mediasi berhasil mencapai kesepakatan sebagian. Dengan
@@ -1402,7 +1402,7 @@ demikian, dalam pemeriksaaan perkara a quo telah memenuhi ketentuan
 Pasal 4 dan 7 PERMA Nomor 1 Tahun 2016 tentang Prosedur Mediasi di
 Pengadilan;
 
-Menimbang, bahwa karena dalam perkara ini diajukan secara
+<a id="ph-032"></a>**[PH-032]** Menimbang, bahwa karena dalam perkara ini diajukan secara
 e-court, sehingga sesuai Peraturan Mahkamah Agung Republik Indonesia
 Nomor 1 Tahun 2019 yang diubah dengan Peraturan Mahkamah Agung
 Republik Indonesia Nomor 7 Tahun 2022 tentang Administrasi Perkara dan
@@ -1420,7 +1420,7 @@ tentang Petunjuk Teknis Administrasi Perkara dan Persidangan di
 Pengadilan Secara Elektronik, maka perkara a quo dapat diterima untuk
 diperiksa lebih lanjut secara elitigasi;
 
-Menimbang, bahwa Pelawan/Tergugat asal dalam surat perlawanan/
+<a id="ph-033"></a>**[PH-033]** Menimbang, bahwa Pelawan/Tergugat asal dalam surat perlawanan/
 verzetnya sebagaimana pada Romawi III point 12 s/d point 22 yang
 merupakan jawaban atas pokok perkara pada pokoknya telah mengakui
 tentang adanya perkawinan yang sah dan telah dikaruniai tiga orang anak,
@@ -1434,13 +1434,13 @@ kembali. Karena Pelawan/Tergugat asal tetap bersedia mempertahankan
 rumah tangga, sehingga Pelawan/Tergugat asal memohon agar putusan
 verstek Nomor 4135/Pdt.G/2026/PA. Sbr, tanggal 20 Juli 2026 dibatalkan;
 
-Menimbang, bahwa Terlawan/Penggugat asal dalam repliknya
+<a id="ph-034"></a>**[PH-034]** Menimbang, bahwa Terlawan/Penggugat asal dalam repliknya
 menyatakan tetap pada surat gugatan semula;
 
-Menimang, bahwa Pelawan/Tegugat asal dalam dupliknya tetap
+<a id="ph-035"></a>**[PH-035]** Menimang, bahwa Pelawan/Tegugat asal dalam dupliknya tetap
 sebagaimana dalil-dalil perlawanan (verzet) atau jawaban semula;
 
-Menimbang, bahwa oleh karena dalil-dalil gugatan cerai Terlawan/
+<a id="ph-036"></a>**[PH-036]** Menimbang, bahwa oleh karena dalil-dalil gugatan cerai Terlawan/
 Penggugat asal sebagian besar telah dibantah oleh Pelawan/Tergugat asal,
 sementara alasan-alasan gugatan cerai didasarkan atas sering terjadi
 perselisihan dan pertengkaran yang terus menerus antara Terlawan/
@@ -1462,23 +1462,23 @@ dan perubahan kedua dengan Undang-Undang Nomor 50 Tahun 2009;
 
 <a id="bukti-terlawan"></a>
 
-Menimbang, bahwa untuk menguatkan dalil-dalil gugatan cerai
+<a id="ph-037"></a>**[PH-037]** Menimbang, bahwa untuk menguatkan dalil-dalil gugatan cerai
 tersebut, Terlawan/Penggugat asal telah mengajukan bukti-bukti surat
 berupa (P-1), dan (P-2), serta dua orang saksi;
 
-Menimbang, bahwa terhadap bukti-bukti surat maupun keterangan
+<a id="ph-038"></a>**[PH-038]** Menimbang, bahwa terhadap bukti-bukti surat maupun keterangan
 dari dua orang saksi yang diajukan oleh Terlawan/Penggugat asal telah
 dipertimbangkan dalam putusan verstek Nomor 4135/Pdt.G/2026/PA. Sbr,
 tanggal 20 Juli 2026, dan merupakan bagian tak terpisahkan dari
 pertimbangan ini;
 
-Menimbang, bahwa Pelawan/Tergugat asal untuk menguatkan
+<a id="ph-039"></a>**[PH-039]** Menimbang, bahwa Pelawan/Tergugat asal untuk menguatkan
 dalil-dalil bantahannya telah mengajukan bukti-bukti surat [PL/T-1](06-Pembuktian.md#pv-1), dan
 [PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-37](06-Pembuktian.md#pv-37);
 
 <a id="pertimbangan-plt-1"></a>
 
-Menimbang, bahwa surat bukti [PL/T-1](06-Pembuktian.md#pv-1) (Fotokopi Duplikat Kutipan Akta
+<a id="ph-040"></a>**[PH-040]** Menimbang, bahwa surat bukti [PL/T-1](06-Pembuktian.md#pv-1) (Fotokopi Duplikat Kutipan Akta
 Nikah), merupakan akta otentik, yang membuktikan hubungan hukum antara
 Pelawan dengan Terlawan adalah pasangan suami istri yang menikah pada
 tanggal 26 November 2010. Dan surat bukti tersebut telah diakui oleh
@@ -1488,7 +1488,7 @@ mengikat, sesuai Pasal 165 HIR juncto Pasal 1870 KUH Perdata;
 
 <a id="pertimbangan-plt-15-19"></a>
 
-Menimbang, bahwa surat bukti [PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-19](06-Pembuktian.md#pv-19) (Print Out e-Billing
+<a id="ph-041"></a>**[PH-041]** Menimbang, bahwa surat bukti [PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-19](06-Pembuktian.md#pv-19) (Print Out e-Billing
 Mandiri Hypermart), merupakan bukti elektronik, yang membuktikan
 pembayaran PLN, pembayaran tagihan XL pascabayar, yang dibayarkan
 secara berkala oleh Pelawan/Tergugat asal, dan bukan merupakan nafkah
@@ -1512,7 +1512,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-20-25"></a>
 
-Menimbang, bahwa surat bukti [PL/T-20](06-Pembuktian.md#pv-20) s/d [PL/T-25](06-Pembuktian.md#pv-25) (Screenshot
+<a id="ph-042"></a>**[PH-042]** Menimbang, bahwa surat bukti [PL/T-20](06-Pembuktian.md#pv-20) s/d [PL/T-25](06-Pembuktian.md#pv-25) (Screenshot
 shopee), merupakan bukti elektronik, yang membuktikan belanja keperluan
 keluarga, seperti susu, popok, vitamin dan smart TV, hanya bagian kecil dari
 nafkah dan tidak menggambarkan nafkah secara utuh, sehingga bukti
@@ -1528,7 +1528,7 @@ juncto Pasal 1875 KUH Perdata, dan dapat dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-26-27"></a>
 
-Menimbang, bahwa bukti video [PL/T-26](06-Pembuktian.md#pv-26) dan [PL/T-27](06-Pembuktian.md#pv-27) (Rekaman
+<a id="ph-043"></a>**[PH-043]** Menimbang, bahwa bukti video [PL/T-26](06-Pembuktian.md#pv-26) dan [PL/T-27](06-Pembuktian.md#pv-27) (Rekaman
 video), merupakan bukti elektronik, yang membuktikan kebersamaan
 Pelawan dengan anak-anak di rumah (05 Januari 2020) dan di kolam renang
 (29 November 2020), sehingga bukti tersebut telah memenuhi syarat formil
@@ -1544,7 +1544,7 @@ dipertimbangkan lebih lanjut;
 
 <a id="pertimbangan-plt-28-32"></a>
 
-Menimbang, bahwa surat bukti [PL/T-28](06-Pembuktian.md#pv-28) s/d [PL/T-32](06-Pembuktian.md#pv-32) (Fotokopi Prestasi
+<a id="ph-044"></a>**[PH-044]** Menimbang, bahwa surat bukti [PL/T-28](06-Pembuktian.md#pv-28) s/d [PL/T-32](06-Pembuktian.md#pv-32) (Fotokopi Prestasi
 Anak), merupakan akta dibawah tangan, yang membuktikan prestasi anak
 yang bernama Muhammad Hafidzul Furqon, bukti tersebut tidak ditanggapi
 
@@ -1561,7 +1561,7 @@ Perdata;
 
 <a id="pertimbangan-plt-33-37"></a>
 
-Menimbang, bahwa surat bukti [PL/T-33](06-Pembuktian.md#pv-33) s/d [PL/T-37](06-Pembuktian.md#pv-37) (Screenshot foto,
+<a id="ph-045"></a>**[PH-045]** Menimbang, bahwa surat bukti [PL/T-33](06-Pembuktian.md#pv-33) s/d [PL/T-37](06-Pembuktian.md#pv-37) (Screenshot foto,
 percakapan whatsApp dan telpon), merupakan bukti elektronik, yang
 membuktikan komunikasi Pelawan dengan keluarga Termohon melalui
 whatsApp dan telepon, sehingga bukti tersebut telah memenuhi syarat formil
@@ -1575,13 +1575,13 @@ bukti tersebut mempunyai kekuatan pembuktian yang sempurna dan cukup,
 sesuai Pasal 165 HIR juncto Pasal 1875 KUH Perdata, dan dapat
 dipertimbangkan lebih lanjut;
 
-Menimbang, bahwa Pelawan/Tergugat asal telah diberikan waktu dan
+<a id="ph-046"></a>**[PH-046]** Menimbang, bahwa Pelawan/Tergugat asal telah diberikan waktu dan
 kesempatan yang cukup untuk menghadirkan saksi-saksinya, namun
 ternyata Pelawan/Tergugat asal tidak bisa menghadirkannya;
 
 <a id="pertimbangan-nafkah-keseluruhan"></a>
 
-Menimbang, bahwa meskipun Pelawan/Tergugat asal dalam
+<a id="ph-047"></a>**[PH-047]** Menimbang, bahwa meskipun Pelawan/Tergugat asal dalam
 perlawanan (verzet) nya yang merupakan jawaban atas gugatan cerai
 Terlawan/Penggugat asal telah membantah, namun karena bukti-bukti surat
 yang diajukan berupa [PL/T-15](06-Pembuktian.md#pv-15) s/d [PL/T-37](06-Pembuktian.md#pv-37) tersebut secara keseleruhan tidak
@@ -1591,7 +1591,7 @@ asal telah memenuhi kebutuhan nafkah Terlawan/Penggugat asal secara
 cukup. Dengan demikian menurut Majelis Hakim bukti-bukti surat tersebut
 tidak dapat dipertimbangkan dan secara hukum harus dinyatakan ditolak;
 
-Menimbang, bahwa di satu sisi Pelawan/Tergugat asal masih
+<a id="ph-048"></a>**[PH-048]** Menimbang, bahwa di satu sisi Pelawan/Tergugat asal masih
 berkeinginan rukun kembali bersama Terlawan/Penggugat asal, akan tetapi
 di sisi lain keinginan Pelawan/Tergugat asal tersebut tidak diwujudkan
 
@@ -1605,7 +1605,7 @@ dengan sikap keseriusan. Karena setelah diberi waktu dan kesempatan
 untuk mengajukan saksi-saksi, ternyata Pelawan/Tergugat asal tidak bisa
 mengajukannya;
 
-Menimbang, bahw oleh karena dalil-dalil perlawanan (verzet)
+<a id="ph-049"></a>**[PH-049]** Menimbang, bahw oleh karena dalil-dalil perlawanan (verzet)
 Pelawan/Tergugat asal yang merupakan jawaban atas gugatan cerai
 Terlawan/Penggugat asal tidak terbukti secara hukum, maka sudah
 sepatutnya Majelis Hakim berpegang teguh pada pertimbangan
@@ -1613,23 +1613,23 @@ sebagaimana telah tertuang dalam putusan verstek dimaksud dengan
 didasarkan pada alat-alat bukti yang telah diajukan oleh pihak
 Terlawan/Penggugat asal;
 
-Menimbang, bahwa berdasarkan pertimbangan-pertimbangan tersebut
+<a id="ph-050"></a>**[PH-050]** Menimbang, bahwa berdasarkan pertimbangan-pertimbangan tersebut
 di atas, Majelis Hakim berkesimpulan bahwa keinginan Pelawan/Tergugat
 asal tersebut harus diyatakan tidak sungguh-sungguh sehingga sepatutnya
 perlawanan Pelawan terhadap putusan verstek Nomor
 4135/Pdt.G/2026/PA.Sbr, tanggal 20 Juli 2026 harus dinyatakan tidak tepat
 dan tidak beralasan;
 
-Menimbang, bahwa oleh karena perlawanan Pelawan/Tergugat asal
+<a id="ph-051"></a>**[PH-051]** Menimbang, bahwa oleh karena perlawanan Pelawan/Tergugat asal
 telah dinyatakan tidak tepat dan tidak beralasan maka perlawanan yang
 diajukan oleh Pelawan/Tergugat asal tersebut adalah sebagai perlawanan
 yang tidak benar;
 
-Menimbang, bahwa berdasarkan pertimbangan tersebut di atas Majelis
+<a id="ph-052"></a>**[PH-052]** Menimbang, bahwa berdasarkan pertimbangan tersebut di atas Majelis
 Hakim berpendapat bahwa putusan verstek Nomor 4135/Pdt.G/2026/PA.Sbr,
 tanggal 20 Juli 2026 tersebut sudah sepatutnya harus dipertahankan;
 
-Menimbang, bahwa oleh karena putusan verstek tersebut telah
+<a id="ph-053"></a>**[PH-053]** Menimbang, bahwa oleh karena putusan verstek tersebut telah
 dipertahankan, maka sebagai konsekuensinya hasil kesepakatan bersama
 antara Pelawan/Tergugat asal dan Terlawan/Penggugat asal dalam proses
 mediasi harus dilaksanakan oleh kedua belah pihak secara sukarela dan
@@ -1637,7 +1637,7 @@ penuh tanggungjawab;
 
 <a id="kesepakatan-mediasi"></a>
 
-Menimbang, bahwa dalam proses mediasi yang dilaksanakan pada
+<a id="ph-054"></a>**[PH-054]** Menimbang, bahwa dalam proses mediasi yang dilaksanakan pada
 tanggal .07 September 2026 telah terjadi kesepakatan antara Penggugat dan
 Tergugat pada pokoknya sebagai berikut :
 
@@ -1658,10 +1658,10 @@ untuk bertemu dengan anak-anak tersebut;
 mengadili perkara ini untuk menguatkan kesepakatan perdamain ini ke
 dalam pertimbangan dan amar putusan;
 
-Menimbang, bahwa terhadap hasil mediasi tersebut, maka Majelis
+<a id="ph-055"></a>**[PH-055]** Menimbang, bahwa terhadap hasil mediasi tersebut, maka Majelis
 Hakim akan mempertimbangkan sebagai berikut;
 
-Menimbang, bahwa dalam ketentuan pasal 1338 ayat (1) KUHPerdata
+<a id="ph-056"></a>**[PH-056]** Menimbang, bahwa dalam ketentuan pasal 1338 ayat (1) KUHPerdata
 dijelaskan, bahwa ”Semua perjanjian yang dibuat secara sah berlaku
 sebagai undang-undang bagi yang membuatnya.” Sehingga berdasarkan
 ketentuan tersebut dapatlah dikatakan bahwa berlakunya asas
@@ -1675,7 +1675,7 @@ bertentangan dengan undang-undang, kesusilaan, maupun dengan
 ketertiban umum, sebagaimana yang ditentukan dalam pasal 1337
 KUHPerdata;
 
-Menimbang, bahwa sementara menurut ketentuan dalam pasal 1338
+<a id="ph-057"></a>**[PH-057]** Menimbang, bahwa sementara menurut ketentuan dalam pasal 1338
 ayat (2) KUHPerdata disebutkan bahwa ”Suatu perjanjian tidak dapat ditarik
 kembali selain dengan sepakat kedua belah pihak, atau dengan
 alasan-alasan yang oleh undang undang dinyatakan cukup untuk itu.”
@@ -1690,7 +1690,7 @@ dibenarkan oleh hukum;
 
 <a id="halaman-62"></a>
 
-Menimbang, bahwa meskipun hasil mediasi antara Pelawan/Tergugat
+<a id="ph-058"></a>**[PH-058]** Menimbang, bahwa meskipun hasil mediasi antara Pelawan/Tergugat
 asal dan Terlawan/Penggugat asal tentang hak pengasuhan anak yang
 bernama Muhammad Hafidz Zul Furqon (L), lahir di Cirebon, 18 April 2016,
 dan Muhammad Alif (L), lahir di Cirebon, 14 April 2018 tidak dituangkan
@@ -1704,7 +1704,7 @@ Penggugat asal memohona agar hasil kesepakatan dimasukan dalam
 pertimbangan dan amar putusan, maka hal ini dapat diterima untuk di
 pertimbangkan lebih lanjut;
 
-Menimbang, bahwa berdasarkan pada pertimbangan-pertimbangan
+<a id="ph-059"></a>**[PH-059]** Menimbang, bahwa berdasarkan pada pertimbangan-pertimbangan
 tersebut di atas, maka Majelis Hakim berpendapat bahwa hak Hadhanah
 (hak mengasuh dan mendidik) anak yang bernama Muhammad Hafidz Zul
 Furqon (L), lahir di Cirebon, 18 April 2016, dan Muhammad Alif (L), lahir di
@@ -1716,7 +1716,7 @@ kandung untuk mencurahkan kasih sayangnya dengan bertemu dan
 mengajak jalan-jalan sepanjang tidak mengganggu kegiatan pendidikan anak
 dan tidak dipaksa;
 
-Menimbang, bahwa oleh karena hak hadhanah (hak mengasuh dan
+<a id="ph-060"></a>**[PH-060]** Menimbang, bahwa oleh karena hak hadhanah (hak mengasuh dan
 melihara) anak yang bernama Muhammad Hafidz Zul Furqon (L), lahir di
 Cirebon, 18 April 2016, dan Muhammad Alif (L), lahir di Cirebon, 14 April
 2018 telah diserahkan kepada Terlawan/Penggugat asal dan tinggal satu
@@ -1739,10 +1739,10 @@ hak hadhanah kepada Pengadilan Agama, sesuai dengan ketentuan dalam
 poin 1.4 SEMA Nomor 1 Tahun 2017, Tentang Hasil Rapat Pleno Kamar
 Agama Mahkamah Agung RI Tahun 2017;
 
-Menimbang, bahwa hal-hal lain yang tidak dipertimbangkan dalam
+<a id="ph-061"></a>**[PH-061]** Menimbang, bahwa hal-hal lain yang tidak dipertimbangkan dalam
 pertimbangan ini, Majelis Hakim cukup menyatakan untuk dikesampingkan;
 
-Menimbang, bahwa berdasarkan Pasal 89 ayat (1) Undang-undang No.
+<a id="ph-062"></a>**[PH-062]** Menimbang, bahwa berdasarkan Pasal 89 ayat (1) Undang-undang No.
 7 Tahun 1989 Tentang Peradilan Agama sebagaimana telah diubah dengan
 Undang-undang No. 3 Tahun 2006 tentang Perubahan Atas Undang-undang
 Nomor 7 Tahun 1989 tentang Peradilan Agama dan telah diubah dan
@@ -1751,26 +1751,26 @@ Perubahan Kedua Atas Undang-undang Nomor 7 Tahun 1989 Tentang
 Peradilan Agama, karena pihak Pelawan yang bekepentingan dalam
 perlawanan ini maka seluruh biaya perkara ini dibebankan kepada Pelawan;
 
-Memperhatikan pasal 129 HIR serta ketentuan hukum lain yang
+<a id="ph-063"></a>**[PH-063]** Memperhatikan pasal 129 HIR serta ketentuan hukum lain yang
 berkaitan dengan perkara ini;
 
 <a id="mengadili"></a>
 
 ## MENGADILI
 
-1\. Menyatakan perlawanan yang diajukan oleh Pelawan/Tergugat asal
+<a id="am-01"></a>**[AM-01]** 1\. Menyatakan perlawanan yang diajukan oleh Pelawan/Tergugat asal
 dapat diterima;
 
-2\. Menyatakan perlawanan terhadap putusan verstek Nomor
+<a id="am-02"></a>**[AM-02]** 2\. Menyatakan perlawanan terhadap putusan verstek Nomor
 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 yang diajukan oleh
 Pelawan/Tergugat asal tidak tepat dan tidak beralasan;
 
-3\. Menyatakan perlawanan yang diajukan oleh Pelawan/Tergugat asal
+<a id="am-03"></a>**[AM-03]** 3\. Menyatakan perlawanan yang diajukan oleh Pelawan/Tergugat asal
 adalah perlawanan yang tidak benar;
 
-4\. Mempertahankan putusan verstek tersebut;
+<a id="am-04"></a>**[AM-04]** 4\. Mempertahankan putusan verstek tersebut;
 
-5\. Menetapkan hak hadhanah (hak mengasuh dan memelihara) anak yang
+<a id="am-05"></a>**[AM-05]** 5\. Menetapkan hak hadhanah (hak mengasuh dan memelihara) anak yang
 bernama Muhammad Hafidz Zul Furqon (L), lahir di Cirebon, 18 April
 2016, dan Muhammad Alif (L), lahir di Cirebon, 14 April 2018 diserahkan
 
@@ -1788,7 +1788,7 @@ kandung untuk mencurahkan kasih sayangnya dengan bertemu dan
 mengajak jalan-jalan sepanjang tidak mengganggu kegiatan pendidikan
 anak dan tidak dipaksa;
 
-6\. Membebankan kepada Pelawan/Tergugat asal untuk membayar biaya
+<a id="am-06"></a>**[AM-06]** 6\. Membebankan kepada Pelawan/Tergugat asal untuk membayar biaya
 perkara sejumlah Rp. 90.000,00 (sembilan puluh ribu rupiah);
 
 <a id="penutup-putusan"></a>

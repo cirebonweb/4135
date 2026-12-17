@@ -33,8 +33,8 @@ Status: **Selesai** = hasil telah diterapkan/terverifikasi; **Belum** = belum di
 | 0a | Ringkas AGENTS menjadi 494 kata / empat bagian; selaraskan referensi ([bf0af67](https://github.com/cirebonweb/4135/commit/bf0af676f211bbb13ed94bf795a9fdb1fe39c024)). | Selesai |
 | 0b | Ringkas README menjadi 231 kata; hilangkan navigasi administratif rutin ([4ad6ae3](https://github.com/cirebonweb/4135/commit/4ad6ae3fbee3b4b6ec8fd3a5cb1e9a0ded7fea51)). | Selesai |
 | 0c | Buat satu catatan transisi sementara untuk hasil diskusi dan progres. | Selesai dengan publikasi dokumen ini |
-| 1 | Petakan seluruh unit pertimbangan hukum dan amar 08, tetapkan kode/anchor stabil; pertahankan halaman dan anchor semantik lama. | Belum |
-| 2 | Tambahkan kode dan bold selektif pada 08; uji bahwa penghapusan anotasi menghasilkan teks sebelum perubahan secara identik. | Belum |
+| 1 | Pemetaan dan penetapan kode/anchor [PH-001–063 dan AM-01–06](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar); 65 halaman dan seluruh anchor lama dipertahankan. Kode pada baris pembuka agar rentang baris lama tetap berlaku; blob indeks disinkronkan. Uji penghapusan anotasi identik dengan versi sebelumnya. | Selesai dengan commit tahap 1 |
+| 2 | Tambahkan bold selektif pada frasa material di 08 (kode sudah ditambahkan pada tahap 1); uji reversibilitas anotasi dan sinkronkan blob. | Belum |
 | 3 | Sinkronkan Indeks Putusan Verzet: kode, halaman, rentang baris, blob, rujukan AUD/HK/PV/KF/ARG; periksa indeks, validator dan tautan terdampak. | Belum |
 | 4 | Pindahkan hasil filtering/penempatan aktif dari 09 ke indeks tanpa mengubah bobot secara sepihak; petakan semua 21 AUD dan amar 1–6; catat arah wajib pengguna hlm. 48 dan tinjauan GPT Banding bila ada konflik. | Belum |
 | 5 | Konsolidasikan 09: keputusan aktif, ARG, hubungan bukti/hukum, respons kontra material, akibat amar, sistematika dan permohonan; rujuk indeks untuk seleksi. Ringkas evaluasi selesai dengan tautan snapshot historis yang tepat, pertahankan temuan/respons material serta validasi yang masih terbuka. | Belum |
