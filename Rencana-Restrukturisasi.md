@@ -1,6 +1,6 @@
 # Rencana Restrukturisasi Dokumentasi — Sementara
 
-**Status: pelaksanaan bertahap, tahap 5 konsolidasi kerangka selesai, 17 Desember 2026 WIB.** Dokumen sementara GPT Global untuk mencatat kesepakatan, urutan perubahan dan progres. Bukan bacaan rutin GPT, bukan keputusan strategi banding, dan bukan prasyarat penyusunan Memori Banding. Hapus dari versi aktif setelah transisi selesai dan hasilnya diverifikasi; riwayat tetap di Git.
+**Status: pelaksanaan bertahap, tahap 6A konsolidasi AUD diterapkan, 17 Desember 2026 WIB.** Dokumen sementara GPT Global untuk mencatat kesepakatan, urutan perubahan dan progres. Bukan bacaan rutin GPT, bukan keputusan strategi banding, dan bukan prasyarat penyusunan Memori Banding. Hapus dari versi aktif setelah transisi selesai dan hasilnya diverifikasi; riwayat tetap di Git.
 
 Basis sebelum restrukturisasi: [commit 4ad6ae3](https://github.com/cirebonweb/4135/tree/4ad6ae3fbee3b4b6ec8fd3a5cb1e9a0ded7fea51). Saat ini evaluasi independen EI-01–09 telah ditangani; lima ARG tetap berupa usulan kerangka yang menunggu validasi pengguna. Sasaran primer tanpa permohonan cadangan khusus tidak berubah. Pendaftaran/tenggat tetap diprioritaskan menurut [KF-009](Klarifikasi-Fakta.md#kf-009).
 
@@ -38,7 +38,7 @@ Status: **Selesai** = hasil telah diterapkan/terverifikasi; **Belum** = belum di
 | 3 | Kolom Seleksi pada 69 PH/AM: 19 Wajib, 27 Pendukung, 15 Internal, 8 Tidak digunakan. [Batas seleksi](Indeks-Putusan-Verzet.md#batas-seleksi) mencatat PH-010 sesuai arahan pengguna, kontrol kondisional dan sikap seluruh amar. Usulan strategi tetap menunggu validasi. | Selesai dengan commit tahap 3 |
 | 4 | Bold selektif pada 46 unit Wajib/Pendukung (81 rentang frasa); [08](08-Putusan-Verzet.md) tetap identik setelah markup tambahan dilepas. Seluruh 1.870 baris dan 209 anchor tetap, blob indeks sinkron. Tidak mengubah seleksi. | Selesai dengan commit tahap 4 |
 | 5 | [09](09-Kerangka.md#inti-hasil) dikonsolidasikan dari 11516 menjadi 5217 kata (hitungan whitespace); lima ARG, bobot, batas, permohonan primer, hasil EI-01–09 dan anchor lama dipertahankan. Seleksi per PH/AM merujuk indeks, log evaluator/keputusan lama dirujuk melalui snapshot. PH-010 terintegrasi, validasi kerangka/AM-05 tetap terbuka. | Selesai dengan commit tahap 5 |
-| 6 | Evaluasi kebutuhan, duplikasi dan penyederhanaan dokumen lainnya sesuai tabel bagian 3. Tidak ada penghapusan otomatis. | Diskusi |
+| 6 | Evaluasi kebutuhan, duplikasi dan penyederhanaan dokumen lainnya sesuai tabel bagian 3. Tidak ada penghapusan otomatis. | 6A AUD diterapkan; berikutnya HK dan Hukum/Validasi (diskusi) |
 | 7 | Verifikasi akhir: teks 08, kode/anchor, blob/rentang, cakupan AUD/HK/PV/KF/ARG, hasil evaluator, keputusan pengguna, status validasi, tautan dan pemeriksaan otomatis yang tersedia. Selaraskan README/AGENTS hanya bila perubahan material memerlukan. | Belum |
 | 8 | Tutup transisi; hapus dokumen sementara dari versi aktif setelah persetujuan penyelesaian. | Belum |
 
@@ -78,7 +78,7 @@ Alur GPT Banding pada tahap aktif:
 
 Contoh jalur: [PH-010](08-Putusan-Verzet.md#ph-010) (hlm. 48, highlight pengguna; pembacaan parsial baris 1085–1092 telah diuji pada blob `f267b2a41267eef63291869df89ec113f886c613`) → AUD-001/002 → HK-005/018, PV-2, KF-004 dan bukti e-Court → ARG-04 → 10. PH-010 wajib disinggung sesuai arahan sebelumnya; batas AUD-002 tetap berlaku.
 
-### Konsep konsolidasi AUD (belum dilaksanakan)
+### Konsep konsolidasi AUD (basis sebelum pelaksanaan)
 
 Basis pemeriksaan: [AUD](Audit-Putusan-Verzet.md) blob `3cf5d8bfc2f9d59c43a5ace79200af4e314ce596`, 30.249 kata (whitespace), 982 baris menurut hasil pembacaan. Struktur: navigasi/register awal 2.456 kata; detail 21 temuan 17.330; peta konsistensi, penyelesaian dan proses 2.919; Lapis 1 7.544. Ini ukuran struktur, bukan ukuran redundansi yang telah terbukti.
 
@@ -88,4 +88,10 @@ Basis pemeriksaan: [AUD](Audit-Putusan-Verzet.md) blob `3cf5d8bfc2f9d59c43a5ace7
 - Pertahankan Indeks Pembacaan Parsial selama berguna. Blob AUD aktif di atas berbeda dari blob AUD snapshot `fe753a9f5c335f21d14885270635a2723949aefe` pada indeks saat pemeriksaan. Rentang snapshot sah hanya untuk snapshot-nya; sinkronkan rentang/blob saat konsolidasi dan uji pembacaan parsial terhadap hasil terbaru.
 - Keberhasilan: satu ARG memperoleh konteks material dengan penelusuran sesingkat mungkin tanpa kehilangan analisis, kontra dan batas. Tidak ada target kata tetap; perkiraan pengurangan sebelumnya hanya ilustrasi. Uji dengan jalur PH-010/ARG-04 serta isu lintas AUD seperti ARG-02/03.
 
-**Titik lanjut jika percakapan terputus:** GPT Global melanjutkan tahap 6 dari konsep AUD ini, tanpa mengulang diskusi teknis yang sudah didelegasikan. Susun konsolidasi dan periksa preservasi substansi, rujukan/anchor dan indeks sebelum pelaksanaan; diskusikan keputusan material yang masih diperlukan. Setelah AUD, evaluasi dokumen lain sesuai §3. Pencatatan konsep ini saja diizinkan sekarang; belum merupakan izin pelaksanaan konsolidasi, penghapusan/penggabungan dokumen substantif, perubahan strategi atau penulisan 10. Tahap 6 tetap Diskusi. Jangan menunda pekerjaan banding karena restrukturisasi.
+**Titik lanjut jika percakapan terputus:** GPT Global melanjutkan tahap 6 dari konsep AUD ini, tanpa mengulang diskusi teknis yang sudah didelegasikan. Susun konsolidasi dan periksa preservasi substansi, rujukan/anchor dan indeks sebelum pelaksanaan; diskusikan keputusan material yang masih diperlukan. Setelah AUD, evaluasi dokumen lain sesuai §3. Pada saat pencatatan awal belum ada izin pelaksanaan; otorisasi tahap 6A diberikan kemudian (lihat §6). Tidak mengizinkan penghapusan/penggabungan dokumen substantif, perubahan strategi atau penulisan 10. Jangan menunda pekerjaan banding karena restrukturisasi.
+
+## 6. Pelaksanaan tahap 6A — AUD
+
+**Otorisasi pengguna:** “Laksanakan tahap 6 untuk AUD”. Metode GPT bebas ditentukan; ilustrasi cara kerja pengguna bukan metode wajib. Basis [commit cb3bf57](https://github.com/cirebonweb/4135/tree/cb3bf5730e8ce3f6f25f1b1bda68b4dbfb7981d5). Konsolidasi konservatif: 30.249 → 30.076 kata (whitespace), 1209 baris (termasuk baris akhir kosong). Semua 21 ID dan 35 anchor eksplisit dipertahankan. 63 sel register yang identik dengan detail tidak diulang; 21 sel tidak identik diperiksa: 20 dipertahankan dalam entri, satu parafrasa AUD-001 tidak diulang karena observasi induk sudah memuat substansi yang sama. 18 blok Lapis 1 individual dipindahkan utuh dengan atribusi sumber; analisis lintas temuan A–E, kontra dan batas tetap aktif. Tidak ada target pemendekan; redundansi analitis yang belum dapat dihapus secara aman dipertahankan. Snapshot awal tetap tersedia. Tidak ada perubahan penilaian hukum, seleksi PH/AM, 09, atau rekaman perkara.
+
+Metadata penilai yang diulang dalam hasil pindahan dirujuk langsung ke anchor spesialis asal. Validator diperluas untuk rentang anchor spesialis Lapis 1; indeks parsial diregenerasi terhadap commit sumber sebelum publikasi satu kesatuan. Uji preservasi teks entri dan blok pindahan, keunikan anchor, rentang dan blob; status CI diperiksa setelah publikasi. Berikutnya evaluasi HK dan Hukum/Validasi; diskusikan perubahan material sebelum mengubahnya. Tidak menunda pendaftaran/penyelesaian banding.

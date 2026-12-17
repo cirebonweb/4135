@@ -65,6 +65,12 @@ function indexCore(files, ref) {
       headingRange("Penyelesaian operasional Formil",/^## Penyelesaian operasional audit Formil/,/^## /);
       headingRange("Penyelesaian operasional Materiil",/^## Penyelesaian operasional audit Materiil/,/^## /);
       if(l.some(s=>/^## Penilaian awal untuk Banding/.test(s)))headingRange("Penilaian awal untuk Banding — Lapis 1",/^## Penilaian awal untuk Banding/,/^## /);
+      // Anchor spesialis: akses lintas temuan tanpa mengambil semua Lapis 1.
+      for(const q of l.flatMap((s,j)=>/^<a id="lapis-1-(materiil|formil|hukum)-[a-e]"><\/a>$/.test(s)?[{s,j}]:[])){
+        const id=q.s.match(/id="([^"]+)"/)[1];
+        const end=l.findIndex((s,k)=>k>q.j&&/^<a id="lapis-1-/.test(s));
+        aux.push(`| ${id} | ${link(path,q.j+1,trim((end<0?l.length:end)-1)+1)} |`);
+      }
     }
     if(kind==="HK"){
       headingRange("Indeks status dan identitas hukum bersama",/^## Indeks kaidah hukum/,/^<a id="hk-001">/);
