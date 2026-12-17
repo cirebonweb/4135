@@ -66,7 +66,9 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Posisi dan sumber:** Alamat KTP berbeda dari domisili faktual sejak 2015. [PV-2](06-Pembuktian.md#pv-2), [tujuan bagian B](06-Pembuktian.md#halaman-6). **Pertimbangan:** [Hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2).
 
-**Observasi:** Frasa bukan penduduk dipakai untuk menolak surat yang justru menerangkan tinggal dan menetap di Dawuan selama 11 tahun.
+**Observasi:** Frasa bukan penduduk dipakai dalam pertimbangan penolakan surat yang justru menerangkan tinggal dan menetap di Dawuan selama 11 tahun.
+
+**Penegasan konteks (17 Desember 2026, [KF-006](Klarifikasi-Fakta.md#kf-006)):** Pelawan menjelaskan bahwa “Bukan penduduk desa kami” menunjuk alamat kependudukan/KTP Setu Kulon, bukan penyangkalan kediaman Dawuan. Uji kalimat PV-2 secara utuh, khususnya lanjutan “akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap”. [P-1](File-Bukti.md#p-1-transkripsi) memuat alamat asal yang secara substansial sama tetapi menerangkan domisili Tuk sejak 2024; gunakan pembanding yang sudah diajukan ini untuk menguji konsistensi pemaknaan alamat dan alasan penilaian surat (02 hlm. 9 vs 08 hlm. 48), tanpa harus membawa perkara 623. Bedakan kesamaan fungsi keterangan dari kekuatan pembuktian formal (HK-018), dan uji pula alasan lanjutan hlm. 52–53 pada AUD-003/004. Tidak menganggap Majelis hanya menggunakan satu frasa, P-1 telah dicocokkan dengan asli, atau kediaman faktual otomatis terbukti. Penjelasan pengguna sudah diperoleh; tidak perlu meminta ulang. Seleksi ARG tetap pada tahap 09.
 
 **Evaluasi awal, batas dan arah pengujian:** Surat membedakan status penduduk administratif dengan tempat tinggal faktual; kutipan harus dibaca utuh. Hakim menggolongkan surat sebagai akta bawah tangan dan merujuk Pasal 1880 KUHPerdata. Uji karakter surat keterangan pejabat dan akibat bantahan terhadap nilai bukti, bukan hanya frasa. Terkait AUD-002, AUD-003 dan KF-004.
 
