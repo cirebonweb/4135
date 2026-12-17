@@ -109,6 +109,8 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 
 **Jawaban dan verifikasi:** Belum ada jawaban. Naskah bertanda tangan dan kutipan akta belum ditemukan dalam sumber repositori yang diperiksa. Lihat [AUD-015](Audit-Putusan-Verzet.md#aud-015) dan [AUD-019](Audit-Putusan-Verzet.md#aud-019); belum ada ARG.
 
+**Pemeriksaan ketersediaan oleh GPT Formil, 17 Desember 2026 WIB:** daftar isi folder lampiran PV yang dirujuk README dapat diakses; tidak tampak naskah kesepakatan mediasi atau akta kelahiran sebagai file terpisah. Pencarian metadata Drive yang dapat diakses dengan nama mengandung Mediasi/mediasi/Kesepakatan/kesepakatan tidak menghasilkan item. Ini bukan pemeriksaan seluruh akun, bukan bukti dokumen tidak ada, dan bukan pemeriksaan isi bundel pengadilan. Pertanyaan KF-008 tetap terbuka; jika dokumen tersedia pada pengguna atau Bundel A, cukup bagian hasil tertulis yang ditandatangani, tanpa isi perundingan rahasia. Tidak menghambat seleksi keberatan cerai.
+
 <a id="kf-009"></a>
 
 ### KF-009 — Status permohonan banding dan kanal bukti tambahan
@@ -130,6 +132,8 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 - **23 November.** Cari kalender, BAS dan simpulan yang menurut [hlm. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan) diunggah Terlawan. Bila ditemukan, cocokkan halaman 6 dan jejak penerusan. Bila tidak ditemukan, catat lingkup berkas yang diperiksa, termasuk tanggapan pengadilan bila ada. Jawaban pengguna [KF-004](#kf-004) tetap selesai.
 
 **Status.** Belum tersedia register lengkap, BAS atau hasil inzage dalam bahan yang diperiksa. Tidak meminta ulang kronologi atau akses akun. Bila ada pemberitahuan inzage elektronik, catat tanggalnya dan sampaikan kekurangan berkas dalam jangka [HK-017](Bank-Hukum.md#hk-017), tanpa menunggu audit lanjutan. Untuk peninjauan cukup cuplikan relevan yang disamarkan. Belum ada kesimpulan kehilangan dokumen atau kesalahan petugas.
+
+**Penajaman pemeriksaan, GPT Formil 17 Desember 2026 WIB (bukan pertanyaan ulang):** pada daftar dokumen awal perlawanan, cek khusus tanda terima/daftar lampiran 3 Agustus dan keberadaan SKD 30 Juli yang disebut [KF-006](#kf-006). Jika tidak ada dalam berkas resmi, pisahkan dari kekurangan Bundel A dan nilai jalur bukti tambahan menurut HK-016/017. Pada relaas, cek juga apakah bukti penerimaan pengganti memperlihatkan alasan tidak diserahkan pribadi, pemenuhan angka 6–7/13 SEMA 1/2023, serta salinan gugatan pada panggilan pertama sesuai PP 9/1975 Pasal 26(5) sejauh tercatat; tidak ada indikasi konkret saat ini bahwa salinan gugatan tidak disertakan, sehingga bukan temuan cacat baru. Untuk hasil mediasi, gunakan KF-008; untuk kesimpulan gunakan KF-004 dan cek penerusan kepada pihak, bukan sekadar keberadaan file. Prioritas praktis setelah pendaftaran: relaas kedua, BAS pembuktian asal/19 Oktober, kesimpulan yang dirujuk pada hlm. 48, dan kelengkapan bukti final. Tidak meminta akses login atau mengulang pertanyaan yang telah dijawab.
 
 ## Format entri
 
