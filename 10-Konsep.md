@@ -1,6 +1,6 @@
 # Konsep Memori Banding — Perkara 4135
 
-**Status:** rancangan konkret untuk validasi pengguna, 17 Desember 2026. Bukan naskah untuk PTA. Substansi mengikuti [09 yang telah disetujui](09-Kerangka.md#inti-hasil); peta seleksi per unit tetap [Indeks PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar). Tidak mengulang audit atau riset. Simulasi lama [11-Banding](11-Banding.md) dipertahankan sampai konsep disetujui.
+**Status:** disetujui pengguna pada 17 Desember 2026 WIB. Bukan naskah untuk PTA. Substansi mengikuti [09 yang telah disetujui](09-Kerangka.md#inti-hasil); peta seleksi per unit tetap [Indeks PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar). Tidak mengulang audit atau riset. [11-Banding](11-Banding.md) telah direkonstruksi berdasarkan persetujuan ini ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); menunggu telaah naskah.
 
 ## 1. Filtering temuan
 
@@ -89,4 +89,4 @@ Sintesis tanpa mengulang rincian: kekurangan pembuktian b/f (II), formil terarah
 
 - 21 AUD terpetakan; 13 PH wajib: PH-010 (III.A), 024 (III.C), 033/036/038 (II.A–B), 047 (II.C), 048–052 (II.D), 053/058 (IV); keenam AM mendapat sikap di I/V. PH pendukung menurut indeks, bukan wajib diulang sebagai dalil. Uraian hlm. 41 dan 35 terwakili meski di luar PH.
 - Periksa kutipan terhadap 08/02, halaman fisik, kode bukti, norma HK dan konsekuensi. Jawab kontra material secara afirmatif; catatan UJI terpisah, tidak menambahkan keraguan hipotetis sebagai dalil. 07 merupakan rujukan gaya, bukan sumber keputusan hukum baru.
-- Penomoran dalil final berkelanjutan dan fleksibel sesuai isi; tidak memaksakan jumlah. Pengguna menilai struktur ini sebelum rekonstruksi 11. Tidak membuka pekerjaan dokumentasi baru.
+- Penomoran dalil final berkelanjutan dan fleksibel sesuai isi; tidak memaksakan jumlah. Struktur telah disetujui pengguna sebelum rekonstruksi 11. Tidak membuka pekerjaan dokumentasi baru.
