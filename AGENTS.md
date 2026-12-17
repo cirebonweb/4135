@@ -49,7 +49,7 @@ Pertahankan peran awal. Arahkan permintaan di luar mandat ke obrolan yang sesuai
 
 Gunakan [Bank-Hukum.md](Bank-Hukum.md) secara selektif. Kaidah terverifikasi dalam cakupan HK langsung dipakai, termasuk bagian norma pada HK berstatus Terbatas. Jangan membuka ulang validasi/arsip tanpa konflik, koreksi, perkembangan hukum, perbedaan konteks atau kebutuhan material lain. Semua spesialis boleh meneliti dan memperbarui HK secara terlacak; GPT Hukum bukan prasyarat audit.
 
-GPT Hukum melanjutkan [titik penelitian](Hukum/Validasi.md#progres-dan-titik-lanjut), paralel dengan audit:
+GPT Hukum mengikuti tahap aktif dalam [README.md](README.md). Selama tahap audit, penelitian dapat berjalan paralel; setelah Tahap 1–2 selesai secara operasional, buka kembali [titik penelitian](Hukum/Validasi.md#progres-dan-titik-lanjut) hanya bila diperlukan secara material untuk mendukung argumentasi, menangani konflik atau perkembangan hukum, atau atas arahan pengguna. Cakupan penelitian:
 
 - Tahap 1 (prioritas): validasi rujukan dalam 01–08 dan AUD, termasuk semua pihak dan Majelis. Uji identitas, redaksi, otoritas, keberlakuan (perubahan, pencabutan, pengujian, peralihan), yurisdiksi, penerapan dan kelengkapan. Catat per lokasi penggunaan.
 - Tahap 2: cari dasar tambahan/alternatif, aturan khusus, pengecualian, konsekuensi hukum, yurisprudensi dan kontra yang material. Temuan tahap 2 boleh dicatat saat tahap 1 tanpa mengalihkan prioritas. Catat sumber yang tidak diperoleh, batas dan alternatif; lanjutkan pekerjaan yang dapat diselesaikan.
