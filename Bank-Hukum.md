@@ -336,6 +336,8 @@ Untuk pihak yang mengikuti sidang elektronik, hitungan permohonan 14 hari kalend
 
 **Klarifikasi aktual 17 Desember 2026:** Pelawan menyatakan banding belum didaftarkan (KF-009). Tenggat kerja 28 Desember jika pemicu sah 14 Desember; segera daftarkan, jangan menunggu penelitian. Akta dan kanal bukti tambahan belum tersedia. [SEMA 4/2026](https://jdih.mahkamahagung.go.id/legal-product/sema-nomor-4-tahun-2026/download/dokumen) hlm. 1,3 mengatur pidana/penuntut umum, bukan banding PA; jangan memindahkan sanksi gugur memori pidana ke perkara ini. Tidak mengubah norma r3.
 
+**Catatan dokumentasi lanjutan 17 Desember 2026 (arahan administratif, bukan revisi HK):** [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009) mencatat pilihan pengguna mengenai waktu pendaftaran, konfirmasi tenggat menurut pengguna dan alasan pematangan memori. Untuk pelaksanaan, ikuti klarifikasi terbaru tersebut dengan cadangan waktu sebelum tenggat; anjuran pendaftaran segera pada catatan terdahulu bukan jadwal yang diputuskan pengguna. Norma, status Terbatas dan versi r3 tetap.
+
 <a id="hk-018"></a>
 
 ### HK-018 — Akta, pengakuan dan pihak ketiga
@@ -464,7 +466,7 @@ Periksa pihak, posisi, keperluan dan pokok sengketa tertentu. Jika kuasa secara 
 
 ## Kesiapan penggunaan oleh GPT Banding
 
-**Selesai operasional Tahap 1 dan 2 · 17 Desember 2026.** Gunakan [peta fungsi norma, batas sumber dan amar](Hukum/Validasi.md#penyelesaian-operasional-tahap-2) bersama AUD, bukan mengulang penelitian. Dasar langsung HK-001–009 (pembuktian/unsur/alasan), HK-010–015 (relaas dan Verzet), HK-016/017 (banding), HK-018–020 (surat, elektronik, pencabutan), HK-021–023 (mediasi dan amar anak), HK-025 bila material; HK-026 pembanding terbatas, HK-024 biaya dikecualikan. Gunakan norma yang diperiksa dari HK Terbatas sesuai cakupan; jangan kutip sumber primer yang belum diperoleh sebagai ratio. Prioritas administratif KF-009: segera daftar banding, tanggal memori dari pernyataan. Seleksi ARG, sasaran amar dan validasi kerangka tetap GPT Banding/pengguna. Tidak perlu menunggu penelitian tambahan, kecuali konflik hukum/sumber baru material terhadap ARG yang dipilih.
+**Selesai operasional Tahap 1 dan 2 · 17 Desember 2026.** Gunakan [peta fungsi norma, batas sumber dan amar](Hukum/Validasi.md#penyelesaian-operasional-tahap-2) bersama AUD, bukan mengulang penelitian. Dasar langsung HK-001–009 (pembuktian/unsur/alasan), HK-010–015 (relaas dan Verzet), HK-016/017 (banding), HK-018–020 (surat, elektronik, pencabutan), HK-021–023 (mediasi dan amar anak), HK-025 bila material; HK-026 pembanding terbatas, HK-024 biaya dikecualikan. Gunakan norma yang diperiksa dari HK Terbatas sesuai cakupan; jangan kutip sumber primer yang belum diperoleh sebagai ratio. Prioritas administratif: ikuti [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009) untuk pilihan waktu pendaftaran sebelum tenggat; tanggal memori dihitung dari pernyataan. Seleksi ARG, sasaran amar dan validasi kerangka tetap GPT Banding/pengguna. Tidak perlu menunggu penelitian tambahan, kecuali konflik hukum/sumber baru material terhadap ARG yang dipilih.
 
 ## Progres dan titik lanjut
 
