@@ -1,6 +1,6 @@
 // Validasi dokumentasi 4135. Node.js >= 20, Git, tanpa paket eksternal.
 import {execFileSync} from 'node:child_process';
-import {readFileSync, writeFileSync, lstatSync} from 'node:fs';
+import {writeFileSync, lstatSync} from 'node:fs';
 import path from 'node:path';
 
 function indexCore(files, ref) {
@@ -99,7 +99,7 @@ function checkPutusan(index,source){
  if(!index.includes("`"+source.sha+"`"))errors.push("Blob indeks Putusan Verzet tidak cocok (periksa/regenerasi manual).");
  let pages=new Set();
  for(const m of index.matchAll(/^\| \[Halaman (\d+)\]\(08-Putusan-Verzet\.md#halaman-\d+\) \| (\d+)–(\d+) \|$/gm)){
-   const [,p,a,b]=m;if(pages.has(+p)||l[+a-1]!==`<a id="halaman-${p}"></a>`||+b<+a||+b>l.length||!l[+b-1]?.includes(`Halaman ${p} dari`))errors.push("Rentang halaman putusan: "+p);
+   const [,p,a,b]=m;if(pages.has(+p)||l[+a-1]!==`<a id="halaman-${p}"></a>`||+b<+a||+b>l.length||!(+p===65?l.slice(+a-1,+b).some(s=>s.includes("Halaman 65 dari 65"))&&+b===l.findLastIndex(s=>s.trim())+1:l[+b-1]?.includes(`Halaman ${p} dari`)))errors.push("Rentang halaman putusan: "+p);
    pages.add(+p);
  }
  if(pages.size!==65)errors.push("Jumlah halaman indeks putusan bukan 65.");
@@ -125,7 +125,7 @@ if(mode==='--regenerate'){
   // Hanya regenerasi dari sumber HEAD; jangan menimpa perubahan lokal pada indeks/sumber.
   if(git('status','--porcelain','--',INDEX,...SOURCE))throw Error('Commit atau amankan perubahan lokal indeks/sumber dahulu.');
   if(!lstatSync(INDEX).isFile())throw Error('Indeks bukan file reguler.');
-  if(!stale.length){console.log('Indeks sudah sesuai HEAD; tidak diubah.');process.exit(0)}
+  if(!stale.length&&!checkIndex(index,current,snap).errors.length){console.log('Indeks sudah sesuai HEAD; tidak diubah.');process.exit(0)}
   const model=indexCore(current,head);
   const start=index.indexOf('\n## AUD\n'),end=index.indexOf('\n## Pemeliharaan\n');
   if(start<0||end<=start)throw Error('Struktur indeks berubah; tinjau manual.');
