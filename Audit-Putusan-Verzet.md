@@ -310,6 +310,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
 
+**Penguatan Tahap 2 (HK-007 r4/026 r2):** PA Probolinggo 541/2024 membedakan pengetahuan tentang pertengkaran dari kepergian suami; tidak otomatis menggugurkan seluruh saksi. Pembanding verstek tingkat pertama dengan batas yang dicatat, bukan analogi langsung 4135. Uji pengetahuan dan dukungan tiap fakta.
+
 **Kontrol akhir HK-004 r5:** MA 495 K/Ag/2000 (17 Januari 2003), Kompilasi resmi cetak 97–99/PDF 7–9, pertimbangan/amar telah diperiksa visual. Koreksi PTA yang membatasi saksi keluarga pada cerai gugat; bukan kuota saksi tiap pihak atau pembenaran setiap isi keterangan. Baca bersama aturan kategori lebih baru. Dalam 4135 keluarga sudah didengar; fokus tetap bobot dan pengetahuan saksi.
 
 **Kontrol HK-004 r4:** 08 hlm. 56–57 merujuk PP 22 jo. UU PA 76; yang terakhir khusus syiqaq. Tidak otomatis terjadi perubahan kategori; tidak ada kuota saksi tiap pihak. Ketiadaan saksi Pelawan tidak otomatis membuktikan gugatan; uji sebab, sumber pengetahuan, bukti bantahan dan fakta afirmatif Pelawan.
@@ -386,6 +388,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Penguatan Tahap 2 (HK-007 r4/008 r7):** MA 534 K/Pdt/1996, hanya indeks karakterisasi KY, memberi petunjuk risiko koreksi dari b ke f; belum ratio terverifikasi. MA 379 K/Ag/1995 scan cetak 15–16 menunjukkan kontra broken marriage (amar lengkap/tanggal belum ada); sebelum SEMA 3/2023. Jangan bertumpu pada perbedaan pasal atau kehendak sepihak; uji b dan f mandiri dengan norma tervalidasi. PA Probolinggo 353/2024 contoh b bermasalah, bukan dasar afirmatif.
+
 **Kontrol akhir HK-005 r2:** iura novit curia (07 angka 11–12) didukung HIR 178(1), UU 48/2009 5(1),10(1), bukan penggantian fakta/unsur atau kebebasan melampaui tuntutan. Uji alasan b/f, bukan perbedaan nomor pasal saja.
 
 **Kontrol HK-004 r4/007 r3/008 r6/009 r3:** 01 posita 8 f; 02 hlm. 10–12 b; 08 hlm. 56–60 membahas f dan mengadopsi b. Uji PP 21(2)–(3)/KHI 133(2) (subjek, durasi, alasan, sikap kembali) mandiri dari PP 19 f/KHI 116 f/SEMA 3/2023 (kumulatif, pengecualian KDRT berdasarkan fakta hukum). Tidak otomatis batal karena perbedaan dasar; jangan menganggap bantahan Oktober 2023 otomatis menggugurkan enam bulan/dua tahun, atau kehendak rukun sepihak memveto perceraian. Nafkah posita 5 a sebab f, bukan otomatis alasan mandiri 12 bulan. Uji jika PTA mengoreksi dasar dengan fakta/tuntutan yang sama; tidak memilih ARG.
@@ -429,6 +433,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Penguatan Tahap 2 (HK-026 r2):** pertimbangan MA 379 tidak menyelesaikan alasan kasasi foto; tidak ada kaidah otomatis penolakan foto. PTA 104 tetap terbatas, 93 belum salinan primer. Dasar langsung HK-005 dan HIR untuk uji pengetahuan saksi dan kecukupan alasan atas bukti berbeda tujuan; tidak menjadikan keterbatasan preseden sebagai penghambat.
 
 **Kontrol akhir HK-004 r5/005 r2:** MA 495 K/Ag/2000 terpusat di HK-004, ratio/amar resmi PDF 7–9; tidak menyamakan penerimaan saksi keluarga dengan bobot. HIR 178/184, UU PA 60A/62 dan UU 48/2009 50/53: adopsi dan pengesampingan umum diuji terhadap bantahan material, bukan kewajiban jawaban per kalimat atau pembatalan otomatis. MA 547 tetap belum tervalidasi.
 
