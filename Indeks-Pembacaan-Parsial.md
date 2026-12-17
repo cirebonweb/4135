@@ -174,3 +174,19 @@ Bagian pendukung (baca sesuai kebutuhan):
 ## Pemeliharaan
 
 Indeks ini merupakan turunan teknis, bukan sumber tunggal isi perkara. Regenerasi bagian terdampak dari HEAD terbaru setelah perubahan dokumen sumber yang menggeser baris atau mengubah blob; periksa keunikan ID, batas entri dan halaman PV, termasuk entri yang baru ditambah. Jika hanya sebagian sumber berubah, jangan mencampur rentang dan blob dari versi berbeda; buat snapshot konsisten baru atau tandai bagian terdampak tidak berlaku untuk versi aktif. Jangan mengubah sumber hanya agar cocok dengan indeks. Pemeliharaan indeks tidak menghalangi pengembangan ARG; gunakan anchor dan versi terbaru sebagai jalur cadangan.
+
+### Pemeriksaan dan regenerasi
+
+Gunakan Node.js 20+ dan Git pada salinan repository (histori lengkap, termasuk commit snapshot). Setelah sumber di-commit dan salinan lokal tersinkron:
+
+```sh
+node scripts/validate-docs.mjs --check
+node scripts/validate-docs.mjs --regenerate
+git diff -- Indeks-Pembacaan-Parsial.md
+```
+
+`--check` memeriksa snapshot, ID/rentang, blob, indeks halaman 08, anchor eksplisit dan rujukan Markdown lokal (heuristik). Indeks snapshot yang tertinggal serta rujukan lokal yang perlu ditinjau dilaporkan sebagai peringatan; kesalahan struktural menghasilkan exit code 1. Gunakan `--strict` untuk menjadikan peringatan sebagai kegagalan bila diperlukan. Tidak memeriksa URL eksternal, autentisitas atau substansi hukum.
+
+`--regenerate` hanya menulis indeks pembacaan parsial dari sumber HEAD yang telah di-commit; menolak perubahan lokal pada sumber/indeks, tidak mengubah rekaman perkara, tidak commit/push otomatis. Tinjau diff lalu commit manual. Bila tidak ada perubahan yang diperlukan, indeks tidak ditulis ulang. Indeks Putusan Verzet tetap dikelola terpisah; validator memeriksa tetapi tidak meregenerasinya.
+
+[GitHub Actions](https://github.com/cirebonweb/4135/actions/workflows/docs-integrity.yml) menjalankan pemeriksaan read-only saat push Markdown/validator/workflow ke main atau pemicu manual. Tidak memakai kredensial tulis, tidak mengunggah artefak dokumen dan tidak memperbaiki substansi. Jika indeks tertinggal, gunakan anchor versi terbaru sambil menunggu regenerasi; jangan memakai rentang snapshot pada blob berbeda.
