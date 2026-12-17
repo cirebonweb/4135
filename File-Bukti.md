@@ -63,6 +63,8 @@ DELIA NURUL F
 
 **Sumber:** tangkapan layar yang diberikan Pelawan pada 15 Desember 2026 dan telah dibaca dalam percakapan proyek. Gambar belum disalin ke repository; berikut transkripsi informasi material, bukan hasil akses langsung ke SIP.
 
+**Pemeriksaan ulang file digital — 17 Desember 2026 WIB (GPT Dokumentasi):** Pelawan mengirim ulang tangkapan layar halaman utuh e-Court dan menyebut nama file asli `Screenshot 2026-12-15 at 23-56-05 E-Filing.png` serta versi zoom. File yang tersedia dalam sesi berbentuk `Screenshot 2026-12-15 at 23-56-05 E-Filing.webp` (WEBP, 1036 × 2048 piksel, 109550 byte; SHA-256 `c038ba581ea7b8833b4e52aa1837ad72e04ddbd56249763fe59853094030d3fd`). Hash berlaku pada salinan WEBP yang diperiksa, bukan PNG asli atau dua file terpisah. Tampilan perkara 4135 dan agenda 23 November terbaca; pemeriksaan visual mengonfirmasi satu entri Kesimpulan Pelawan pukul 11.27, batas 13.00, status tidak memerlukan verifikasi, penundaan untuk Musyawarah Majelis, serta catatan Samsul pukul 17.31 mengenai kendala unggah. Tidak terlihat entri Kesimpulan Terlawan maupun agenda susulan Kesimpulan hingga agenda hasil musyawarah 7 Desember dan Upload Putusan 14 Desember pada halaman tersebut. Selisih waktu catatan dari batas unggah 4 jam 31 menit, bukan waktu percobaan unggah. Simpan PNG asli tanpa perubahan untuk pencocokan/inzage atau pengajuan jika dipilih; tidak ada file biner diunggah ke repo, tidak ada autentikasi SIP/BAS atau penetapan status alat bukti resmi. Rujuk AUD-002/018.
+
 **Catatan sistem yang terlihat:**
 
 - Agenda: kesimpulan, Senin, 23 November 2026 pukul 13.00 WIB; batas unggah yang ditampilkan: pukul 13.00 WIB pada hari tersebut.
