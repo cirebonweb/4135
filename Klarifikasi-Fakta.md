@@ -16,8 +16,7 @@
 | KF-008 | Cakupan kesepakatan 7 September 2026 dan identitas anak kedua | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) | Keterangan pengguna cukup 17 Desember: telah tanda tangan, tidak mengetahui pencantuman dalam amar, tidak memiliki salinan; verifikasi dokumen dan identitas tersisa |
 | KF-009 | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Dijawab 17 Desember: banding belum didaftarkan; akta/kanal menyusul |
 | [KF-010](#kf-010) | Register Verzet dan kelengkapan berkas lama dalam Bundel A | [IS-06](Info-Sidang.md#is-06), [AUD-002](Audit-Putusan-Verzet.md#aud-002), AUD-021 | Perlu bukti resmi saat tersedia |
-
-| [KF-011](#kf-011) | Kronologi terakhir serumah dan hasil kunjungan Batang Mei 2026 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), AUD-017/018 | Belum diklarifikasi |
+| [KF-011](#kf-011) | Kronologi terakhir serumah dan hasil kunjungan Batang Mei 2026 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), AUD-017/018 | Dijawab sebagian 17 Desember: sebab dan kesepakatan pisah, keluarga yang ditemui serta sifat kunjungan Batang; awal pisah, kediaman sesudahnya dan bukti pendukung tersisa |
 
 <a id="kf-004"></a>
 
@@ -152,7 +151,16 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 
 **Materialitas:** jawaban pertama menguji durasi, kesinambungan dan karakter meninggalkan pasangan, bukan sekadar membuktikan salah tanggal. Jawaban kedua menentukan kekuatan bantahan per fakta terhadap kesaksian tidak pernah datang menemui, serta batas klaim kesungguhan. Keterangan pengguna belum otomatis bukti persidangan. Tidak perlu mengulang KF-005/007/008/010 atau menunda banding.
 
-**Jawaban:** belum tersedia. **Status:** belum diklarifikasi; gunakan batas klaim AUD-010/011 sambil melanjutkan seleksi.
+**Jawaban langsung pengguna — 17 Desember 2026 WIB (dipertahankan verbatim):**
+
+1. “Beti yang meninggalkan rumah karena usaha seblak mulai berkembang dan atas dasar kesepakatan.”
+2. “Mbok, Nuryanti dan Royo. ini hampir fatal dalam kesimpulan, seakan beti ada di Batang. padahal beti tidak pernah sama sekali menetap dan tinggal di Batang dalam jangka waktu lama. bedakan momen pulang dan tinggal sehari di Batang serta momen seperti mudik yang tinggal beberapa minggu dengan tinggal dan menetap di Batang (sesuai gugatan).”
+
+**Penegasan dan batas.** Menurut Pelawan, perpisahan kediaman berkaitan dengan perkembangan usaha seblak Beti dan kesepakatan, bukan peristiwa meninggalkan pasangan tanpa izin. Beti yang meninggalkan rumah; Pelawan membantah Beti pernah menetap lama di Batang, bukan membantah setiap kunjungan atau mudik. Orang yang disebut ditemui langsung pada kunjungan Mei adalah Mbok, Nuryanti dan Royo; jangan memasukkan Beti sebagai orang yang ditemui atau menetapkan lokasi Beti ketika chat berlangsung. PV-33–37 mendukung perjalanan/komunikasi dan konteks silaturahmi, bukan bukti langsung Beti berada di Batang. Sejalan dengan Verzet 19 dan Duplik J angka 14 serta K angka 17; alasan usaha dan kesepakatan merupakan klarifikasi baru, belum otomatis fakta persidangan. P-1 dalam [File-Bukti](File-Bukti.md#p-1-transkripsi) menyebut domisili Tuk sejak 2024; bukan penetapan tanggal awal pisah atau bukti tempat tinggal Beti setiap hari. 
+
+**Tersisa:** kapan (bulan/tahun) Beti pindah dari rumah bersama karena usaha seblak, ke kediaman mana, dan apakah setelah itu pernah kembali serumah? Identifikasi bukti sezaman tentang usaha/kesepakatan bila ada, tanpa menuntut pengguna mengulang fakta yang sudah disampaikan. Tidak mengasumsikan kesepakatan tertulis, tidak menyatakan Beti tidak pernah berada di Batang, dan tidak menyimpulkan persetujuan awal mencakup semua keadaan sesudahnya.
+
+**Status:** dijawab sebagian. Arah materiil diperjelas pada AUD-010/011/017/018; tanggal awal, tujuan pindah, kesinambungan serumah dan dukungan bukti masih terbuka. Tidak menunda pekerjaan banding.
 
 ## Format entri
 
