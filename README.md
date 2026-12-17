@@ -2,7 +2,7 @@
 
 Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding. **Tahap aktif: pengembangan argumentasi dua lapis — penilaian awal spesialis dan seleksi strategis GPT Banding dalam [09-Kerangka.md](09-Kerangka.md).** Transisi dan metode dua lapis disetujui pengguna pada 17 Desember 2026 WIB. Status pekerjaan mengikuti register progres dan kerangka di bawah. Audit Formil, Materiil dan riset hukum Tahap 1–2 selesai secara operasional dalam cakupan sumber yang tersedia. Pemeriksaan tambahan dilakukan secara terfokus apabila material; tidak mengulang pekerjaan yang telah selesai. Penyusunan `10-Banding.md` baru dilakukan setelah kerangka divalidasi pengguna.
 
-**Tujuan proyek:** menghasilkan Memori Banding perkara 4135 yang kuat, tajam, terstruktur, persuasif dan dapat dipertanggungjawabkan berdasarkan fakta, bukti dan hukum. Dokumentasi adalah ruang kerja GPT; pengguna cukup membaca [inti hasil 09](09-Kerangka.md#inti-hasil) untuk validasi keputusan material, dan membaca utuh `10-Banding.md` sebagai produk akhir untuk penyesuaian Word/PDF dan unggah e-Court.
+**Tujuan proyek:** menghasilkan Memori Banding perkara 4135 yang kuat, tajam, terstruktur, persuasif dan dapat dipertanggungjawabkan berdasarkan fakta, bukti dan hukum. **Sasaran primer seluruh GPT (ditegaskan pengguna 17 Desember 2026 WIB):** membatalkan Putusan Verzet pada bagian merugikan dan Putusan Verstek serta menolak gugatan cerai asal. Tidak ada permohonan cadangan khusus; penutup *ex aequo et bono* mengikuti arahan pengguna. Ikuti [AGENTS.md](AGENTS.md#filosofi): ada buktinya, ada dasar hukumnya, maju dan jangan pernah ragu. Dokumentasi adalah ruang kerja GPT; pengguna cukup membaca [inti hasil 09](09-Kerangka.md#inti-hasil) untuk validasi keputusan material, dan membaca utuh `10-Banding.md` sebagai produk akhir untuk penyesuaian Word/PDF dan unggah e-Court.
 
 ## Dokumen perkara
 
@@ -52,7 +52,7 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 - Hasil serah terima: [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding).
 - Ikuti [mandat dua lapis](AGENTS.md#penilaian-argumentasi-dua-lapis). Gunakan hasil yang siap tanpa menunggu pemeriksaan nonmaterial. Pertahankan independensi penilaian seluruh amar (termasuk hadhanah) serta batas sumber; koordinasikan kebutuhan material melalui repository, bukan melalui pengguna.
 - **Prioritas administratif paralel:** [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009) menjadi sumber status pendaftaran, pilihan waktu pengguna, tenggat dan hasil konfirmasi PA Sumber/e-Court; [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan perhitungan tenggat. Selaraskan kesiapan naskah dengan pendaftaran sah sebelum tenggat, dengan cadangan waktu untuk kendala sistem/pembayaran.
-- Persetujuan metode/transisi bukan persetujuan sasaran amar, bobot, seleksi ARG atau kerangka akhir. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
+- Sasaran primer dan tanpa opsi cadangan telah ditegaskan pengguna; persetujuan metode/transisi dan penegasan tersebut bukan validasi seluruh kerangka/amar 5. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
 
 ## Aturan fokus AI
 
