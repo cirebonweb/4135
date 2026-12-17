@@ -122,7 +122,9 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 ## III. KEBERATAN FORMIL
 
-### A. Penyampaian Kesimpulan Terbanding
+<a id="a-penyampaian-kesimpulan-terbanding"></a>
+
+### A. Kekeliruan pertimbangan atas Kesimpulan para pihak
 
 31\. Bahwa Judex Facti Tingkat Pertama pada halaman 41 Putusan Verzet menyatakan:
 
@@ -138,7 +140,7 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 33\. Bahwa berdasarkan Pasal 22 ayat (1), (3) dan (4) PERMA Nomor 1 Tahun 2019 sebagaimana diubah dengan PERMA Nomor 7 Tahun 2022 *jo.* SK KMA Nomor 363/KMA/SK/XII/2022, penerimaan dan penerusan dokumen persidangan elektronik wajib mengikuti tata cara yang ditentukan. Catatan kendala unggah bukan bukti penerimaan dan penerusan Kesimpulan. Replik Terbanding angka 3 yang diunggah tanggal 5 Oktober 2026 juga bukan sumber bantahan spesifik tersebut karena mendahului penerbitan PL/T-2 tanggal 14 Oktober 2026;
 
-34\. Bahwa Judex Facti Tingkat Pertama telah keliru dalam mempertimbangkan Kesimpulan para pihak. Keberatan materiil dalam Kesimpulan Pembanding yang diunggah tepat waktu belum dijawab secara memadai sebagaimana bagian II, sedangkan bantahan dari Kesimpulan Terbanding yang unggahannya tidak tercatat dalam riwayat e-Court tersebut justru digunakan untuk menolak PL/T-2. Ketidakseimbangan pertimbangan ini tidak memenuhi kewajiban memberikan alasan dan dasar putusan yang tepat sebagaimana Pasal 50 ayat (1) dan Pasal 53 ayat (2) UU Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman. **Oleh karena itu, penggunaan bantahan tersebut untuk mengesampingkan PL/T-2 tanpa dasar penerimaan dan penerusan dokumen yang jelas harus dikesampingkan, dan PL/T-2 harus dinilai berdasarkan isi dan persesuaiannya dengan alat bukti lainnya;**
+34\. Bahwa Judex Facti Tingkat Pertama telah keliru dalam mempertimbangkan Kesimpulan para pihak. Keberatan materiil dalam Kesimpulan Pembanding yang diunggah tepat waktu belum dijawab secara memadai sebagaimana bagian II, sedangkan bantahan dari Kesimpulan Terbanding yang unggahannya tidak tercatat dalam riwayat e-Court tersebut justru digunakan untuk menolak PL/T-2. Ketidakseimbangan pertimbangan ini tidak memenuhi kewajiban memberikan alasan dan dasar putusan yang tepat sebagaimana Pasal 50 ayat (1) dan Pasal 53 ayat (2) UU Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman. **Oleh karena itu, pertimbangan Judex Facti Tingkat Pertama pada halaman 48 Putusan Verzet yang menjadikan bantahan dalam Kesimpulan Terbanding sebagai dasar penolakan alat bukti PL/T-2 tidak mempunyai dasar pertimbangan yang memadai dan secara hukum harus dikesampingkan;**
 
 ### B. Penilaian alamat dan tempat tinggal
 
