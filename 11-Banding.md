@@ -132,29 +132,33 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 <a id="a-penyampaian-kesimpulan-terbanding"></a>
 
-### A. Kekeliruan pertimbangan atas Kesimpulan para pihak
+<a id="kekeliruan-pertimbangan-atas-kesimpulan-para-pihak"></a>
 
-31\. Bahwa Judex Facti Tingkat Pertama telah keliru menjadikan bantahan dalam Kesimpulan Terbanding sebagai dasar pengesampingan PL/T-2 tanpa menjelaskan ketidaksesuaian riwayat penyampaiannya. Pada halaman 41 Putusan Verzet dinyatakan:
+### A. Ketidaksesuaian pencatatan dan penggunaan Kesimpulan Terbanding
 
-   > Bahwa begitu pula Terlawan telah menyampaikan kesimpulan tertulis bertanggal 23 November 2026 yang diunggah (diupload) ke Sistim Informasi Pengadilan pada sidang elitigasi tanggal 23 November 2026;
-
-   Selanjutnya pada halaman 48 dinyatakan:
-
-   > Namun bukti tersebut telah dibantah oleh Terlawan dalam kesimpulan halaman 6, karena dalam surat bukti disebutkan bukan penduduk desa kami (Dawuan). Sehingga bukti tersebut tidak memiliki kekuatan pembuktian terhadap pihak lain sesuai dengan Pasal 1880 KUHPerdata, oleh karena itu tidak dapat dipertimbangkan lebih lanjut;
-
-32\. Bahwa pernyataan mengenai unggahan Kesimpulan Terbanding tersebut tidak bersesuaian dengan riwayat e-Court yang dapat diakses Pembanding. Pada agenda tanggal 23 November 2026 hanya tercantum unggahan Kesimpulan Pembanding pukul 11.27 WIB, sebelum batas unggah pukul 13.00 WIB, dan tidak terlihat agenda susulan Kesimpulan. Bahkan kuasa Terbanding, Samsul Komar, S.H., pada pukul 17.31 WIB menyatakan dalam Catatan Persidangan:
+31\. Bahwa pada agenda Kesimpulan tanggal 23 November 2026, riwayat e-Court mencatat unggahan Kesimpulan Pembanding pukul 11.27 WIB dengan batas unggah pukul 13.00 WIB. Tidak tercatat unggahan Kesimpulan Terbanding maupun agenda susulan Kesimpulan pada tampilan riwayat tersebut. Bahkan kuasa Terbanding, Samsul Komar, S.H., pada pukul 17.31 WIB menyatakan dalam Catatan Persidangan e-Court:
 
    > Assalamualaikum...... Kami dari TERLAWAN/PENGGUGAT kaitan sidang agenda Kesimpulan, kami tidak bisa menguplod berkas karena ada kendala di ecort trims..
 
-33\. Bahwa Pasal 22 ayat (1), (3) dan (4) PERMA Nomor 1 Tahun 2019 sebagaimana diubah dengan PERMA Nomor 7 Tahun 2022 *jo.* SK KMA Nomor 363/KMA/SK/XII/2022 mengatur penerimaan dan penerusan dokumen persidangan elektronik serta penanganan kendala penyampaiannya. **Laporan kendala unggah bukan bukti bahwa dokumen telah diterima dan diteruskan kepada pihak lawan.** Replik Terbanding angka 3 tanggal 5 Oktober 2026 pun mendahului penerbitan PL/T-2 tanggal 14 Oktober 2026 dan tidak memuat bantahan spesifik terhadap frasa surat tersebut;
+32\. Bahwa bertentangan dengan catatan e-Court tersebut, Judex Facti Tingkat Pertama pada halaman 41 Putusan Verzet menyatakan:
 
-34\. Bahwa keberatan material dalam Kesimpulan Pembanding mengenai pokok perkara sebagaimana bagian II dan tempat tinggal faktual sebagaimana Kesimpulan angka 5–7 belum dijawab secara memadai. Sebaliknya, Judex Facti menggunakan bantahan spesifik dalam Kesimpulan Terbanding tanpa menjelaskan dasar penerimaan dan penerusannya kepada Pembanding. Ketidakseimbangan tersebut menyangkut hak Pembanding untuk mengetahui bahan yang digunakan dalam menilai alat buktinya dan tidak memenuhi kewajiban memberikan alasan putusan yang tepat menurut Pasal 50 ayat (1) dan Pasal 53 ayat (2) UU Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman. **Oleh karena itu, pertimbangan pada halaman 48 Putusan Verzet yang menjadikan bantahan dalam Kesimpulan Terbanding sebagai dasar pengesampingan PL/T-2 harus dikesampingkan.** Kekeliruan tersebut berpengaruh terhadap penilaian tempat tinggal dan kepatutan panggilan yang mendasari dipertahankannya Putusan Verstek sebagaimana bagian III.B–C;
+   > Bahwa begitu pula Terlawan telah menyampaikan kesimpulan tertulis bertanggal 23 November 2026 yang diunggah (diupload) ke Sistim Informasi Pengadilan pada sidang elitigasi tanggal 23 November 2026;
+
+   **Pernyataan Judex Facti mengenai unggahan Kesimpulan Terbanding tidak bersesuaian dengan riwayat e-Court maupun pernyataan kuasa Terbanding sendiri;**
+
+33\. Bahwa ketidaksesuaian tersebut mempunyai akibat langsung terhadap penilaian alat bukti Pembanding. Pada halaman 48 Putusan Verzet, Judex Facti justru menjadikan Kesimpulan Terbanding sebagai dasar penolakan PL/T-2 dengan menyatakan:
+
+   > Namun bukti tersebut telah dibantah oleh Terlawan dalam kesimpulan halaman 6, karena dalam surat bukti disebutkan bukan penduduk desa kami (Dawuan). Sehingga bukti tersebut tidak memiliki kekuatan pembuktian terhadap pihak lain sesuai dengan Pasal 1880 KUHPerdata, oleh karena itu tidak dapat dipertimbangkan lebih lanjut;
+
+   Replik Terbanding angka 3 tanggal 5 Oktober 2026 mendahului penerbitan PL/T-2 tanggal 14 Oktober 2026 dan tidak memuat bantahan spesifik terhadap frasa surat tersebut;
+
+34\. Bahwa penggunaan Kesimpulan Terbanding sebagai dasar pengesampingan PL/T-2 tanpa penjelasan penerimaan dan penerusannya dalam persidangan elektronik bertentangan dengan tata cara penyampaian dokumen menurut Pasal 22 ayat (1), (3) dan (4) PERMA Nomor 1 Tahun 2019 sebagaimana diubah dengan PERMA Nomor 7 Tahun 2022 *jo.* SK KMA Nomor 363/KMA/SK/XII/2022. Judex Facti tidak menjawab secara memadai keberatan material dalam Kesimpulan Pembanding yang tercatat diunggah tepat waktu, tetapi menggunakan bantahan dari Kesimpulan Terbanding yang unggahannya tidak tercatat dalam riwayat e-Court tersebut. Ketidakseimbangan ini merugikan hak pembelaan Pembanding dan tidak memenuhi kewajiban memberikan alasan putusan yang tepat menurut Pasal 50 ayat (1) dan Pasal 53 ayat (2) UU Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman. **Oleh karena itu, pertimbangan yang menggunakan Kesimpulan Terbanding untuk mengesampingkan PL/T-2 harus dikesampingkan sebagai dasar penilaian tempat tinggal dan kepatutan panggilan yang mendasari dipertahankannya Putusan Verstek;**
 
 <a id="b-penilaian-alamat-dan-tempat-tinggal"></a>
 
 ### B. Kekeliruan penilaian alamat dan tempat tinggal
 
-35\. Bahwa Judex Facti Tingkat Pertama telah keliru menyamakan status kependudukan administratif dengan tempat tinggal faktual. Pengesampingan PL/T-2 pada halaman 48 Putusan Verzet sebagaimana bagian III.A bertumpu pada frasa bukan penduduk, padahal Surat Keterangan Kantor Kuwu Dawuan Nomor 474.5/0239/SKD/Des/X/2026 tanggal 14 Oktober 2026 secara utuh menerangkan:
+35\. Bahwa selain kekeliruan penggunaan Kesimpulan Terbanding sebagaimana dalil 31–34, Judex Facti Tingkat Pertama telah keliru menyamakan status kependudukan administratif dengan tempat tinggal faktual dalam menilai PL/T-2, padahal Surat Keterangan Kantor Kuwu Dawuan Nomor 474.5/0239/SKD/Des/X/2026 tanggal 14 Oktober 2026 secara utuh menerangkan:
 
    > Bahwa nama tersebut di atas adalah Bukan penduduk desa kami, akan tetapi yang bersangkutan saat ini bertempat tinggal dan menetap di alamat Blok Masjid Rt 003 / Rw 002 Desa Dawuan Kecamatan Tengah Tani Kabupaten Cirebon selama 11 tahun terhitung dari tahun 2015.
 
