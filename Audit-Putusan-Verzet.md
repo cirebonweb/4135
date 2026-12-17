@@ -346,6 +346,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-015 — Integritas — perbedaan identitas anak dalam amar hadhanah
 
+**Kontrol HK-023 r2 (17 Desember).** Hak anak untuk berhubungan dengan kedua orang tua tidak bergantung pada status amar cerai. Perbedaan ejaan/tanggal lahir tetap isu identitas, bukan bukti pengasuhan salah atau alasan mengganti pengasuh. Periksa dokumen otoritatif dan naskah kesepakatan hanya bila material (KF-008). Amar 5 hanya dua anak.
+
 **Rujukan terkait amar.** [HK-023](Bank-Hukum.md#hk-023) mengatur kepentingan anak dan akses, tanpa menentukan identitas anak. Lihat [AUD-019](#aud-019) untuk dasar penguatan hasil mediasi.
 
 **Posisi dan sumber:** Identitas murid anak kedua berbeda penulisan nama dan tanggal lahir dari amar. [PV-29](06-Pembuktian.md#pv-29). **Pertimbangan:** [Hal. 61–62](08-Putusan-Verzet.md#halaman-61), [amar hal. 63–64](08-Putusan-Verzet.md#mengadili).
@@ -479,6 +481,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-019 — Materiil/Formil — cakupan dan pelaksanaan amar hadhanah
 
+**Kontrol HK-023 r2/HK-022 r3 (17 Desember).** Naskah resmi SEMA 1/2017 Kamar Agama angka 4 (bukan “1.4”) sesuai substansi akses dan kemungkinan gugatan pencabutan, bukan otomatis. SEMA 1/2025 C.1 revisi 3/2015 C.10 (yang sebelumnya disempurnakan 3/2018 1.i), Buku II 819 k: jangan memakai larangan lama tanpa tuntutan secara mutlak; jalur tanpa kesepakatan tidak otomatis menjawab penguatan kesepakatan di luar petitum. Pasal 14 UU Perlindungan Anak menjaga hubungan anak dengan kedua orang tua; amar 5 tidak memberi izin menghalangi akses tanpa dasar atau memaksa anak. Hlm. 60 mengaitkan pelaksanaan dengan amar 4; jika Pasal 31 PERMA berlaku (kumulasi), penolakan gugatan cerai berbeda dari penolakan Verzet dan perlu uji akibat pada amar 5. Tidak menetapkan bahwa kesepakatan pasti batal/mandiri/dapat dieksekusi segera. Naskah kesepakatan, laporan mediator dan klausul belum diperiksa. Tidak ada sengketa pengasuhan baru atau ARG; GPT Banding menilai kesesuaian permohonan terhadap amar 4/5.
+
 **Perbandingan.** [Gugatan angka 4](01-Gugatan.md) menyebut tiga anak; [petitum](01-Gugatan.md#petitum) meminta perceraian dan biaya tanpa tuntutan khusus pengasuhan. [Verzet hlm. 10](08-Putusan-Verzet.md#riwayat-mediasi) mencatat mediasi sebagian 7 September. [Hal. 60–61](08-Putusan-Verzet.md#kesepakatan-mediasi) merangkum kesepakatan hanya untuk dua anak: ibu mengasuh, ayah mendapat akses bertemu, kedua pihak meminta penguatan. [Hal. 62–64 dan amar 5](08-Putusan-Verzet.md#halaman-62) merinci tinggal satu atap, mengajak jalan-jalan, perlindungan pendidikan dan larangan pemaksaan. Rincian itu dapat melindungi anak; belum terbukti merupakan perubahan sepihak karena putusan hanya menyajikan pokok kesepakatan. Jangan perluas amar kepada anak pertama. Perbedaan identitas anak kedua (AUD-015) perlu pengecekan tersendiri; kedua versi tanggal lahir masih menempatkannya di bawah 12 tahun pada 14 Desember 2026.
 
 **Batas keberatan.** [Kompilasi MA, SEMA 1/2017 angka 4](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf#page=193) mendukung kewajiban akses dan pertimbangan kemungkinan gugatan pencabutan, bukan pencabutan otomatis. Keduanya terlihat pada hal. 62–64. [SEMA 1/2025, Kamar Agama angka 1](https://kepaniteraan.mahkamahagung.go.id/images/artikel/2026_buku_kompilasi_rumusan_kamar.pdf#page=175) merevisi pedoman 2015: hakim dapat menggali fakta meski tanpa tuntutan; jalur penetapan berdasarkan kepentingan terbaik anak ketika tidak ada kesepakatan berbeda dari permintaan bersama di sini. Bandingkan pula rumusan 2018 angka 1.i pada hlm. 172 yang melarang penetapan ex officio tanpa tuntutan; bedakan dari adanya permintaan bersama. Jangan menyimpulkan ultra petita hanya dari petitum awal, atau menganggap pedoman baru otomatis menyelesaikan persoalan perubahan gugatan.
@@ -491,7 +495,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Pembaruan hukum 17 Desember 2026:** [HK-022 r2](Bank-Hukum.md#hk-022) dan [validasi](Hukum/Validasi.md#hk-022) mencocokkan BW 1337–1338 serta Pasal 25(2) PERMA 1/2016 pada hlm. 61–62. Redaksi substantif BW sesuai, berlaku dalam cakupan norma umum perjanjian; lengkapi dengan BW 1320 dan 1338 alinea (3). Daya ikat saja tidak menjelaskan pengecualian prosedural; permintaan bersama tetap harus diperhitungkan bersama Pasal 25, 27, 30–31 dan HK-023. PERMA 3/2022 tidak mencabut PERMA 1/2016 dan hanya relevan khusus mediasi elektronik bila terbukti. Akibat terhadap amar belum ditetapkan; tidak otomatis batal atau ultra petita.
 
-**Status:** HK-021/023 siap pakai, HK-022 terbatas r2. [KF-008](Klarifikasi-Fakta.md#kf-008) untuk teks kesepakatan dan identitas saja. Tidak ada dasar dari selisih redaksi ini untuk mengusulkan pergantian pengasuh.
+**Status:** HK-021/023 siap pakai (HK-023 r2), HK-022 terbatas r3. [KF-008](Klarifikasi-Fakta.md#kf-008) untuk teks kesepakatan dan identitas saja. Tidak ada dasar dari selisih redaksi ini untuk mengusulkan pergantian pengasuh.
 
 <a id="aud-020"></a>
 
