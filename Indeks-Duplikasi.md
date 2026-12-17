@@ -1,8 +1,19 @@
 # Indeks Deduplikasi Substantif
 
-**Status:** perapihan dokumentasi, bukan hasil audit hukum. Tujuan: fokus AI, bukan sekadar penghematan konteks. Pengulangan dalil tidak merupakan fakta atau bukti tambahan. Perbedaan material/ambigu tetap dipertahankan.
+**Status:** referensi integritas historis; bukan bacaan rutin GPT Banding dan bukan hasil audit hukum. Tujuan: fokus AI, bukan sekadar penghematan konteks. Pengulangan dalil tidak merupakan fakta atau bukti tambahan. Perbedaan material/ambigu tetap dipertahankan.
 
 Arsip utuh pra-deduplikasi: [branch arsip-transkripsi-lengkap](https://github.com/cirebonweb/4135/tree/arsip-transkripsi-lengkap), [commit tetap `0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5`](https://github.com/cirebonweb/4135/commit/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5). Rujukan arsip memakai commit tetap.
+
+**Versi pemetaan rentang aktif:** [snapshot `c0a27d86e2f78a0b3856dba4b6f9a7787800f864`](https://github.com/cirebonweb/4135/tree/c0a27d86e2f78a0b3856dba4b6f9a7787800f864). Rentang tujuan/sumber di tabel berikut hanya sah pada blob yang cocok. Jika HEAD berubah, gunakan anchor/teks rujukan dan arsip tetap untuk verifikasi; jangan menggunakan angka baris lama pada blob berbeda. Identitas ini tidak menyatakan isi PDF telah diperiksa ulang.
+
+| Dokumen | Git blob versi pemetaan |
+|---|---|
+| [01-Gugatan.md](01-Gugatan.md) | `b5c4bfcd3cc4b92c2d023cd4d7b584528fd3b842` |
+| [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | `8240608700105c34c819d649f181878e273838cc` |
+| [03-Verzet.md](03-Verzet.md) | `be74925947f3e6922272c627c9a840e72f389ce0` |
+| [04-Replik.md](04-Replik.md) | `98e9e875ed1953ac236f9dee166f071515977f74` |
+| [05-Duplik.md](05-Duplik.md) | `fffb8a0357334eb4db6dd5e24f164990f8862ca9` |
+| [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | `f267b2a41267eef63291869df89ec113f886c613` |
 
 ## Aturan perbandingan
 

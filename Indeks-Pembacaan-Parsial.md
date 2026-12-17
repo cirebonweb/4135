@@ -1,8 +1,10 @@
 # Indeks Pembacaan Parsial — AUD, HK, VAL, PV, KF
 
-Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temuan, sumber hukum, atau seleksi ARG. Judul disalin dari sumber; status dan substansi tetap pada dokumen asal. Gunakan bersama [Indeks Putusan Verzet](Indeks-Putusan-Verzet.md) untuk pertimbangan dan amar 08.
+Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temuan, sumber hukum, atau seleksi ARG. Judul disalin dari sumber; status dan substansi tetap pada dokumen asal. Mulai dari [navigasi ARG/PH/AM](Indeks-Putusan-Verzet.md#navigasi-berdasarkan-arg) bila perlu pemetaan isu. Indeks parsial ini adalah satu sumber utama rentang teknis dokumen pendukung.
 
 **Snapshot sumber:** [`5a499b82a98be9176578dc9041eac5e2c74ad0e2`](https://github.com/cirebonweb/4135/tree/5a499b82a98be9176578dc9041eac5e2c74ad0e2) · 17 Desember 2026 WIB. Rentang 1-based inklusif mengikuti baris Markdown, bukan nomor halaman PDF.
+
+**Akses langsung:** [AUD](#aud) · [HK](#hk) · [VAL](#val) · [PV](#pv) · [KF](#kf). Pertimbangan dan amar 08 tetap di [peta PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar); [Indeks Duplikasi](Indeks-Duplikasi.md) hanya untuk verifikasi kutipan.
 
 ## Cara menggunakan
 
@@ -254,8 +256,8 @@ node scripts/validate-docs.mjs --regenerate
 git diff -- Indeks-Pembacaan-Parsial.md
 ```
 
-`--check` memeriksa snapshot, ID/rentang, blob, indeks halaman 08, anchor eksplisit dan rujukan Markdown lokal (heuristik). Indeks snapshot yang tertinggal serta rujukan lokal yang perlu ditinjau dilaporkan sebagai peringatan; kesalahan struktural menghasilkan exit code 1. Gunakan `--strict` untuk menjadikan peringatan sebagai kegagalan bila diperlukan. Tidak memeriksa URL eksternal, autentisitas atau substansi hukum.
+`--check` memeriksa snapshot, ID/rentang, blob, indeks halaman dan unit PH/AM 08, navigasi balik ARG, pemetaan PV/PL/T, referensi deduplikasi, anchor eksplisit dan rujukan Markdown lokal (heuristik). Indeks snapshot yang tertinggal serta rujukan lokal yang perlu ditinjau dilaporkan sebagai peringatan; kesalahan struktural menghasilkan exit code 1. Gunakan `--strict` untuk menjadikan peringatan sebagai kegagalan bila diperlukan. Tidak memeriksa URL eksternal, autentisitas atau substansi hukum.
 
-`--regenerate` hanya menulis indeks pembacaan parsial dari sumber HEAD yang telah di-commit; menolak perubahan lokal pada sumber/indeks, tidak mengubah rekaman perkara, tidak commit/push otomatis. Tinjau diff lalu commit manual. Bila tidak ada perubahan yang diperlukan, indeks tidak ditulis ulang. Indeks Putusan Verzet tetap dikelola terpisah; validator memeriksa tetapi tidak meregenerasinya.
+`--regenerate` hanya menulis indeks pembacaan parsial dari sumber HEAD yang telah di-commit; menolak perubahan lokal pada sumber/indeks, tidak mengubah rekaman perkara, tidak commit/push otomatis. Tinjau diff lalu commit manual. Bila tidak ada perubahan yang diperlukan, indeks tidak ditulis ulang. Indeks Putusan Verzet dan Indeks Duplikasi tetap dikelola terpisah; validator memeriksa tetapi tidak meregenerasinya. Untuk perubahan peta PH/AM, hitung ulang blok navigasi balik ARG (termasuk posisi baris indeks sendiri). Validator memeriksa kesesuaian blok turunan.
 
 [GitHub Actions](https://github.com/cirebonweb/4135/actions/workflows/docs-integrity.yml) menjalankan pemeriksaan read-only saat push Markdown/validator/workflow ke main atau pemicu manual. Tidak memakai kredensial tulis, tidak mengunggah artefak dokumen dan tidak memperbaiki substansi. Jika indeks tertinggal, gunakan anchor versi terbaru sambil menunggu regenerasi; jangan memakai rentang snapshot pada blob berbeda.

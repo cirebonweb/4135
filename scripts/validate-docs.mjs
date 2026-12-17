@@ -149,6 +149,94 @@ function checkPutusan(index,source){
  return errors;
 }
 
+
+function putusanRows(index){
+  return index.split(/\r?\n/).flatMap((line,j)=>{
+    const m=line.match(/^\| \[((?:PH|AM)-\d+)\]\(08-Putusan-Verzet\.md#([^)]*)\)(?: <a id="([^"]+)"><\/a>)? \|/);
+    if(!m)return [];
+    const c=line.split(" | ");
+    const range=c[3]?.match(/^(\d+)–(\d+)$/),page=c[2]?.match(/^(\d+)(?:–(\d+))?$/);
+    return [{id:m[1],target:m[2],anchor:m[3],j:j+1,a:+(range?.[1]??0),b:+(range?.[2]??0),page:+(page?.[1]??0),lastPage:+(page?.[2]??page?.[1]??0),args:[...new Set([...c[6].matchAll(/\[?(ARG-\d+)\]?/g)].map(x=>x[1]))],cells:c}];
+  });
+}
+function compactRanges(nums){
+  const runs=[];
+  for(const n of nums){const prev=runs.at(-1);if(prev&&prev[1]+1===n)prev[1]=n;else runs.push([n,n]);}
+  return runs.map(([a,b])=>a===b?String(a):a+"–"+b).join(", ");
+}
+function argNav(index){
+  const rows=putusanRows(index),argIds=[...new Set(rows.flatMap(r=>r.args))].sort();
+  return [
+    "| ARG | Unit terkait (tautan ke baris peta) | Baris MD peta ini |",
+    "|---|---|---|",
+    ...argIds.map(id=>{
+      const units=rows.filter(r=>r.args.includes(id));
+      return "| ["+id+"](09-Kerangka.md#"+id.toLowerCase()+") | "+units.map(r=>"["+r.id+"](#map-"+r.id.toLowerCase()+")").join(" · ")+" | "+compactRanges(units.map(r=>r.j))+" |";
+    })
+  ].join("\n");
+}
+function checkPutusanUnits(index,source,pv,kerangka){
+  const errors=[],l=source.content.split(/\r?\n/),rows=putusanRows(index);
+  const ids=[...l.flatMap((s,j)=>[...s.matchAll(/<a id="((?:ph|am)-\d+)"><\/a>/g)].map(m=>({id:m[1].toUpperCase(),j:j+1})))];
+  const expected=[...Array.from({length:63},(_,i)=>"PH-"+String(i+1).padStart(3,"0")),...Array.from({length:6},(_,i)=>"AM-"+String(i+1).padStart(2,"0"))];
+  if(ids.length!==expected.length||rows.length!==expected.length||expected.some((id,i)=>id!==ids[i]?.id||id!==rows[i]?.id))errors.push("Cakupan/urutan PH/AM berbeda");
+  const pageAt=n=>{for(let i=n-1;i>=0;i--){const m=l[i]?.match(/^<a id="halaman-(\d+)"><\/a>$/);if(m)return +m[1]}return 0};
+  const kIds=new Set([...kerangka.content.matchAll(/<a id="(arg-\d+)"><\/a>/g)].map(x=>x[1].toUpperCase()));
+  const selections=new Set(["Wajib","Pendukung","Internal","Tidak digunakan","Belum dinilai"]);
+  for(const [i,r] of rows.entries()){
+    const next=ids[i+1]?.j??l.length+1;
+    if(r.anchor!=="map-"+r.id.toLowerCase()||r.target!==r.id.toLowerCase()||r.a!==ids[i]?.j||r.a>r.b||r.b>=next||!l[r.b-1]?.trim()||pageAt(r.a)!==r.page||pageAt(r.b)!==r.lastPage)errors.push("Rentang/anchor/halaman unit: "+r.id);
+    if(r.args.some(x=>!kIds.has(x)))errors.push("ARG tidak ditemukan: "+r.id);
+    const status=r.cells[8]?.replace(/\*\*/g,"").split(" — ")[0];
+    if(!selections.has(status))errors.push("Seleksi tidak dikenal: "+r.id);
+  }
+  if(!/^\| \[PH-010\].*\| \*\*Wajib\*\* —/m.test(index))errors.push("Arahan PH-010 wajib hilang");
+  if(rows.filter(r=>r.id.startsWith("AM-")).some(r=>!r.cells[8]?.startsWith("**Wajib**")))errors.push("Sikap seluruh AM wajib");
+  const nav=index.match(/<!-- ARG-NAV:BEGIN -->\n([\s\S]*?)\n<!-- ARG-NAV:END -->/)?.[1];
+  if(nav!==argNav(index))errors.push("Navigasi balik ARG berbeda; hasilkan ulang dari peta PH/AM");
+  // Pemetaan PV/PL/T: rentang putusan, bukan salinan rentang 06.
+  const pvl=pv.content.split(/\r?\n/),pvRows=index.split(/\r?\n/).filter(s=>/^\| \[PV-\d+:/.test(s));
+  const pvIds=pvl.flatMap(s=>[...s.matchAll(/<a id="pv-(\d+)"><\/a>/g)].map(m=>+m[1]));
+  if(pvRows.length!==37||pvIds.length!==37)errors.push("Cakupan PV/PL/T bukan 37");
+  for(const [j,r] of pvRows.entries()){
+    const m=r.match(/^\| \[PV-(\d+):[^\n]*?\]\(06-Pembuktian\.md#pv-(\d+)\) \| \[PL\/T-(\d+)\]\(08-Putusan-Verzet\.md#bukti-plt-(\d+)\) \(hal\. (\d+)\) \| (\d+)–(\d+) \|/);
+    if(!m){errors.push("Format peta PV: "+(j+1));continue;}
+    const [n,pn,q,qn,pg,a,b]=m.slice(1).map(Number);
+    if([n,pn,q,qn,pvIds[j]].some(x=>x!==j+1)||a>b||b>l.length||!l.slice(a-1,b).some(s=>s.includes('<a id="bukti-plt-'+n+'"></a>'))||pageAt(a)!==pg)errors.push("Peta PV/PL/T: "+n);
+    const cells=r.split(" | ");
+    for(const match of cells[3].matchAll(/\]\(08-Putusan-Verzet\.md#([^)]*)\) \((\d+)–(\d+)\)/g)){
+      const [,anchor,first,last]=match;
+      if(+first>+last||+last>l.length||!l.slice(+first-1,+last).some(s=>s.includes('<a id="'+anchor+'"></a>')))errors.push("Rentang pertimbangan PV-"+n+": "+anchor);
+    }
+  }
+  return errors;
+}
+function checkDedup(index,files){
+  const errors=[],rows=index.split(/\r?\n/).filter(s=>/^\| \[0[28]-.*\(baris \d+\)/.test(s));
+  const identities=new Map([...index.matchAll(/^\| \[([^\]]+\.md)\]\([^)]+\) \| \x60([a-f0-9]{40})\x60 \|$/gm)].map(m=>[m[1],m[2]]));
+  const archive="0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5";
+  for(const [p,f] of Object.entries(files))if(identities.get(p)!==f.sha)errors.push("Blob deduplikasi tidak cocok: "+p);
+  const seen=new Set();
+  for(const r of rows){
+    const cells=r.split(" | ");
+    const dest=cells[0].match(/\]\(([^)#]+)#([^)]*)\) \(baris (\d+)\)/);
+    const src=cells[2]?.match(/\]\(([^)#]+)#([^)]*)\) \((\d+)–(\d+)\)/);
+    const arc=cells[4]?.match(/https:\/\/github\.com\/cirebonweb\/4135\/blob\/([a-f0-9]{40})\/([^#]+)#L(\d+)(?:-L(\d+))?/);
+    if(!dest||!src||!arc){errors.push("Format pemetaan deduplikasi: "+r.slice(0,80));continue;}
+    const [,dp,da,n]=dest,[,sp,sa,a,b]=src;
+    const dl=files[dp]?.content.split(/\r?\n/),sl=files[sp]?.content.split(/\r?\n/),line=dl?.[+n-1]??"";
+    const key=dp+":"+n;
+    const url=arc[0],equiv=url.replace(/#L(\d+)-L\1$/,"#L$1");
+    const srcAnchor=sl?.some(s=>s.includes('<a id="'+sa+'"></a>'));
+    const destPage=dl?.findIndex(s=>s.includes('<a id="'+da+'"></a>'))??-1;
+    const nextPage=dl?.findIndex((s,i)=>i>destPage&&/^<a id="halaman-\d+"><\/a>$/.test(s))??-1;
+    if(seen.has(key)||!dl||!sl||destPage<0||+n<=destPage||(nextPage>=0&&+n>nextPage)||!line.includes("Rujukan dokumentasi")||!line.includes("]("+sp+"#"+sa+") (baris "+a+"–"+b+")")||(!line.includes(url)&&!line.includes(equiv))||!srcAnchor||+a<1||+b<+a||+b>sl.length||arc[1]!==archive||arc[2]!==dp)errors.push("Rujukan deduplikasi: "+key);
+    seen.add(key);
+  }
+  if(rows.length!==39||seen.size!==39)errors.push("Cakupan deduplikasi bukan 39 rujukan");
+  return errors;
+}
+
 const INDEX='Indeks-Pembacaan-Parsial.md';
 const SOURCE=['Audit-Putusan-Verzet.md','Bank-Hukum.md','Hukum/Validasi.md','06-Pembuktian.md','Klarifikasi-Fakta.md'];
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024}).trimEnd();
@@ -185,7 +273,12 @@ const errors=[],warnings=[];
 const snapshot=load(snap);
 const checked=checkIndex(index,snapshot,snap);errors.push(...checked.errors);
 if(stale.length)warnings.push('Indeks snapshot tertinggal: '+stale.join(', ')+'. Jalankan --regenerate setelah commit sumber.');
-errors.push(...checkPutusan(read(head,'Indeks-Putusan-Verzet.md').content,read(head,'08-Putusan-Verzet.md')));
+const putusanIndex=read(head,'Indeks-Putusan-Verzet.md').content;
+const putusan=read(head,'08-Putusan-Verzet.md');
+errors.push(...checkPutusan(putusanIndex,putusan));
+errors.push(...checkPutusanUnits(putusanIndex,putusan,current['06-Pembuktian.md'],read(head,'09-Kerangka.md')));
+const dedupPaths=["01-Gugatan.md","02-Putusan-Verstek.md","03-Verzet.md","04-Replik.md","05-Duplik.md","08-Putusan-Verzet.md"];
+errors.push(...checkDedup(read(head,'Indeks-Duplikasi.md').content,Object.fromEntries(dedupPaths.map(p=>[p,read(head,p)]))));
 const tracked=new Set(git('ls-tree','-r','--name-only',head).split('\n'));
 const md=new Map([...tracked].filter(p=>/\.md$/i.test(p)).map(p=>[p,read(head,p).content]));
 function anchors(content){
