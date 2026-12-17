@@ -16,7 +16,7 @@
 | KF-008 | Cakupan kesepakatan 7 September 2026 dan identitas anak kedua | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) | Keterangan pengguna cukup 17 Desember: telah tanda tangan, tidak mengetahui pencantuman dalam amar, tidak memiliki salinan; verifikasi dokumen dan identitas tersisa |
 | KF-009 | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Dijawab 17 Desember: banding belum didaftarkan; akta/kanal menyusul |
 | [KF-010](#kf-010) | Register Verzet dan kelengkapan berkas lama dalam Bundel A | [IS-06](Info-Sidang.md#is-06), [AUD-002](Audit-Putusan-Verzet.md#aud-002), AUD-021 | Perlu bukti resmi saat tersedia |
-| [KF-011](#kf-011) | Kronologi terakhir serumah dan hasil kunjungan Batang Mei 2026 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), AUD-017/018 | Dijawab sebagian 17 Desember: sebab dan kesepakatan pisah, keluarga yang ditemui serta sifat kunjungan Batang; awal pisah, kediaman sesudahnya dan bukti pendukung tersisa |
+| [KF-011](#kf-011) | Kronologi terakhir serumah dan hasil kunjungan Batang Mei 2026 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), AUD-017/018 | Keterangan cukup untuk audit — 17 Desember; konteks kunjungan dan Kesimpulan 16 diklarifikasi; perluasan pembuktian usaha/kronologi tidak dilanjutkan |
 
 <a id="kf-004"></a>
 
@@ -158,9 +158,17 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 
 **Penegasan dan batas.** Menurut Pelawan, perpisahan kediaman berkaitan dengan perkembangan usaha seblak Beti dan kesepakatan, bukan peristiwa meninggalkan pasangan tanpa izin. Beti yang meninggalkan rumah; Pelawan membantah Beti pernah menetap lama di Batang, bukan membantah setiap kunjungan atau mudik. Orang yang disebut ditemui langsung pada kunjungan Mei adalah Mbok, Nuryanti dan Royo; jangan memasukkan Beti sebagai orang yang ditemui atau menetapkan lokasi Beti ketika chat berlangsung. PV-33–37 mendukung perjalanan/komunikasi dan konteks silaturahmi, bukan bukti langsung Beti berada di Batang. Sejalan dengan Verzet 19 dan Duplik J angka 14 serta K angka 17; alasan usaha dan kesepakatan merupakan klarifikasi baru, belum otomatis fakta persidangan. P-1 dalam [File-Bukti](File-Bukti.md#p-1-transkripsi) menyebut domisili Tuk sejak 2024; bukan penetapan tanggal awal pisah atau bukti tempat tinggal Beti setiap hari. 
 
-**Tersisa:** kapan (bulan/tahun) Beti pindah dari rumah bersama karena usaha seblak, ke kediaman mana, dan apakah setelah itu pernah kembali serumah? Identifikasi bukti sezaman tentang usaha/kesepakatan bila ada, tanpa menuntut pengguna mengulang fakta yang sudah disampaikan. Tidak mengasumsikan kesepakatan tertulis, tidak menyatakan Beti tidak pernah berada di Batang, dan tidak menyimpulkan persetujuan awal mencakup semua keadaan sesudahnya.
+**Klarifikasi lanjutan pengguna — 17 Desember 2026 WIB (dipertahankan verbatim):**
 
-**Status:** dijawab sebagian. Arah materiil diperjelas pada AUD-010/011/017/018; tanggal awal, tujuan pindah, kesinambungan serumah dan dukungan bukti masih terbuka. Tidak menunda pekerjaan banding.
+> Kesimpulan angka 16 ini sebenarnya mau saya revisi, namun karena sudah tidak memungkinkan akhirnya saya batalkan (tidak revisi) kemudian upload ke e-court.
+>
+> kalau bisa di klarifikasi jika ada dalam putusan verzet. karena saat beti memandu saya (komunikasi) ke rumah mbok, posisi beti ada di Cirebon.
+>
+> perihal **4. Klarifikasi lanjutan** ini bukannya saya tidak mau jawab. namun bisa mengalihkan fokus Banding. terlebih lagi seblak candhu tidak saya singgung sama sekali. karena dari awal tujuan saya adalah membatalkan putusan verstek (saat sidang verzet) bukan untuk membebankan pembuktian saya (fakta tambahan).
+
+**Hasil pemeriksaan putusan:** [08 hlm. 41](08-Putusan-Verzet.md#halaman-41) mencatat unggahan Kesimpulan 23 November. Hlm. 56–57 merangkum bantahan dan mengadopsi pertimbangan Verstek; [hlm. 59](08-Putusan-Verzet.md#pertimbangan-plt-33-37) menilai PV-33–37 sebagai komunikasi dengan keluarga, bukan pertemuan Beti di Batang; hlm. 59–60 menolak kolektif dengan alasan nafkah dan mengaitkan ketiadaan saksi dengan keseriusan. Tidak ditemukan kutipan eksplisit Kesimpulan 16 atau inferensi Majelis bahwa Pelawan bertemu Beti di Batang dalam transkripsi aktif. Tidak perlu membuka agenda perbaikan Kesimpulan lama. Pertahankan 07 sebagai rekaman unggahan; gunakan konteks benar dalam argumentasi berdasarkan bukti yang sudah diajukan. Posisi Beti di Cirebon ketika memandu perjalanan merupakan keterangan pengguna, bukan lokasi yang ditetapkan putusan atau dibuktikan secara mandiri oleh PV-34.
+
+**Batas fokus dan status:** keterangan cukup untuk audit; tutup pertanyaan lanjutan mengenai tanggal pindah, kediaman setelah pisah dan bukti usaha/kesepakatan sebagai agenda aktif. Pertanyaan semula tetap terekam, bukan berarti pengguna menolak menjawab atau fakta sudah diverifikasi. Usaha seblak tidak disebut dalam persidangan menurut pengguna, sehingga simpan sebagai konteks internal, bukan dasar keberatan afirmatif baru atau prasyarat banding. Tidak mengalihkan beban pembuktian Penggugat asal. Buka kembali hanya atas arahan pengguna atau kebutuhan material yang timbul dari rekaman/kontra konkret; utamakan AUD-010/011/012/017/018 dari berkas lama. KF-010 tetap untuk berkas resmi.
 
 ## Format entri
 
