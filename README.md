@@ -49,7 +49,7 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 
 - Mulai dari [09-Kerangka.md](09-Kerangka.md), hasil [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding). Gunakan register dan sumber rinci secara selektif sesuai argumentasi yang diuji.
 - Pertahankan batas pemeriksaan sumber dan klarifikasi terbuka; koordinasikan pemeriksaan tambahan yang material dengan spesialis terkait. Tidak perlu menunggu pemeriksaan nonmaterial untuk mengembangkan kerangka.
-- **Prioritas administratif paralel:** [KF-009](Klarifikasi-Fakta.md#kf-009) mencatat status pendaftaran banding, akta dan tanggal pernyataan; [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan tenggat dalam cakupannya. Jangan menunda pendaftaran hanya karena kerangka belum selesai.
+- **Prioritas administratif paralel:** ikuti [klarifikasi terbaru KF-009](Klarifikasi-Fakta.md#kf-009) mengenai pilihan waktu pendaftaran untuk mematangkan Memori Banding, batas akhir yang dikonfirmasi menurut pengguna (28 Desember 2026), dan status akta/tanggal pernyataan. Selaraskan kesiapan naskah dengan pendaftaran yang sah sebelum tenggat, dengan cadangan waktu untuk kendala sistem/pembayaran. [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan perhitungan tenggat dalam cakupannya.
 - Persetujuan transisi tahap ini bukan persetujuan sasaran amar, seleksi ARG atau kerangka akhir. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
 
 ## Aturan fokus AI
