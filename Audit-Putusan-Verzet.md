@@ -146,6 +146,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
 
+**Penguatan formil Tahap 2 (HK-013/015 r4):** pisahkan keabsahan relaas pada waktunya dari pemulihan kesempatan membela setelah Verzet. 08 hlm. 54 mengutip angka 3 dan pengetahuan aktual; tetap uji 6–7,13 c–e, tidak otomatis disembuhkan Verzet. Belum ada preseden primer langsung yang menetapkan sanksi otomatis; jangan menisbatkan kaidah demikian. Arsip SIP/BAS belum diperiksa.
+
 **Sinkronisasi HK-016/017 r3:** bukti tambahan domisili tidak langsung membuktikan cacat dokumentasi penerima; tetap uji PV-6–14 dan arsip SIP. Permohonan pemeriksaan tambahan jika perlu bersifat diskresioner; tidak menjamin pembatalan.
 
 **Batas keberatan (17 Desember 2026).** Kompetensi PA Sumber tidak dipersoalkan sesuai klarifikasi pengguna dan 08 hlm. 51. Fokus hanya alamat kediaman Dawuan yang didalilkan dan prosedur relaas, termasuk syarat penerima pengganti. Lihat AUD-003/HK-010; tidak memperluas ke Pasal 73.
@@ -177,6 +179,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-006"></a>
 
 ### AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan
+
+**Penguatan formil Tahap 2 (HK-015 r4):** PA Jakarta Timur 0621/2015 hanya pembanding terbatas (salinan akademik, visual gagal): alamat dipakai kembali, penerima aparat kelurahan berstempel/tanda tangan dan surat sakit, bukan penerima keluarga melalui pos. Pengetahuan aktual dapat menjadi kontra dampak, bukan pengganti syarat SEMA. IS-01: tidak hadir 6 Juli karena kurang sehat menurut Pelawan, 20 Juli datang ke gedung tetapi tidak terbukti hadir di sidang. Jangan menyatakan tidak mengetahui kedua jadwal. Bedakan proses awal dan pemeriksaan Verzet.
 
 **Kontrol akhir HK-005 r2:** asas audi et alteram partem (07 angka 3,9) didukung UU 48/2009 4(1)–(2) bersama aturan khusus pemanggilan/Verzet. Uji kesempatan nyata dan prosedur; tidak menyamakan setiap ketidakhadiran atau perbedaan penilaian dengan diskriminasi atau batal otomatis.
 
@@ -388,6 +392,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Penguatan formil Tahap 2 (HK-015 r4):** sekalipun relaas tidak memenuhi syarat, hasil perceraian tidak otomatis batal setelah pemeriksaan kembali; jika PTA menilai unsur b/f terbukti dan kesempatan membela efektif, hasil dapat dipertahankan. Uji secara mandiri unsur gugatan dan alasan, tidak bergantung pada relaas saja. Tidak mengubah ARG.
+
 **Penguatan Tahap 2 (HK-007 r4/008 r7):** MA 534 K/Pdt/1996, hanya indeks karakterisasi KY, memberi petunjuk risiko koreksi dari b ke f; belum ratio terverifikasi. MA 379 K/Ag/1995 scan cetak 15–16 menunjukkan kontra broken marriage (amar lengkap/tanggal belum ada); sebelum SEMA 3/2023. Jangan bertumpu pada perbedaan pasal atau kehendak sepihak; uji b dan f mandiri dengan norma tervalidasi. PA Probolinggo 353/2024 contoh b bermasalah, bukan dasar afirmatif.
 
 **Kontrol akhir HK-005 r2:** iura novit curia (07 angka 11–12) didukung HIR 178(1), UU 48/2009 5(1),10(1), bukan penggantian fakta/unsur atau kebebasan melampaui tuntutan. Uji alasan b/f, bukan perbedaan nomor pasal saja.
@@ -433,6 +439,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Penguatan formil Tahap 2 (HK-015 r4):** PN Jakarta Selatan 345/2014 (7 Maret 2017) membatalkan Verstek karena gugatan tidak terbukti setelah pemeriksaan pokok, bukan cacat panggilan; PTA Kalimantan Selatan 11/2018 (teks salinan lampiran akademik, visual gagal) membatalkan Verzet/Verstek karena isu perkawinan dan bantahan yang belum dijawab memadai. Pembanding struktur pemeriksaan saja, tidak mengimpor fakta atau akibat otomatis. 08 memang menilai bukti dan mengadopsi alasan lama; uji kecukupan atas bantahan material, bukan mendalilkan tidak pernah diperiksa.
 
 **Penguatan Tahap 2 (HK-026 r2):** pertimbangan MA 379 tidak menyelesaikan alasan kasasi foto; tidak ada kaidah otomatis penolakan foto. PTA 104 tetap terbatas, 93 belum salinan primer. Dasar langsung HK-005 dan HIR untuk uji pengetahuan saksi dan kecukupan alasan atas bukti berbeda tujuan; tidak menjadikan keterbatasan preseden sebagai penghambat.
 
