@@ -60,7 +60,7 @@ Identitas hukum bersama (berdasarkan validasi 16 Desember 2026, bukan validasi b
 - UU 11/2008 tentang Informasi dan Transaksi Elektronik, sebagaimana diubah dengan UU 19/2016 dan terakhir UU 1/2024; perubahan Pasal 5 dan penjelasan serta putusan MK dijelaskan pada HK-019/validasinya. [Detail perubahan kedua](https://peraturan.bpk.go.id/Details/274494/uu-no-1-tahun-2024).
 - Buku II PA 2026 diberlakukan melalui SK KMA 159/KMA/SK.HK2/VIII/2026 sejak 19 Agustus 2026; jangan gunakan surut untuk tindakan sebelumnya. [Detail keputusan](https://jdih.mahkamahagung.go.id/index.php/legal-product/sk-kma-nomor-159kmaskhk2viil2026/detail).
 
-Gunakan identitas lengkap dan pasal yang relevan pada 09-Kerangka/10-Banding; cek catatan validasi hanya bila ada kebutuhan material.
+Gunakan identitas lengkap dan pasal yang relevan pada 09-Kerangka/11-Banding; cek catatan validasi hanya bila ada kebutuhan material.
 
 <a id="hk-001"></a>
 

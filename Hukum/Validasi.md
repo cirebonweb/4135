@@ -14,7 +14,7 @@ Prioritas awal: beban pembuktian; alamat faktual dan pemanggilan/relaas melalui 
 
 ## Register pemeriksaan rujukan asli
 
-Gunakan lokasi dokumen/halaman/anchor, identitas rujukan sebagaimana tercatat, hasil pemeriksaan (dapat lebih dari satu), dasar terkoreksi/pelengkap (HK), dan dampak material/AUD. Kategori: sesuai dalam cakupan; kurang lengkap; berubah (uji pasal dan waktu, bukan otomatis salah); tidak berlaku pada periode relevan; keliru rujukan; keliru penerapan; belum terverifikasi; penerapan faktual belum dapat disimpulkan. Kategori ini berbeda dari status kesiapan HK. Jangan mengubah 01–08. Catat koreksi material pada AUD terkait untuk digunakan oleh GPT Banding di 09-Kerangka, kemudian 10-Banding setelah kerangka divalidasi.
+Gunakan lokasi dokumen/halaman/anchor, identitas rujukan sebagaimana tercatat, hasil pemeriksaan (dapat lebih dari satu), dasar terkoreksi/pelengkap (HK), dan dampak material/AUD. Kategori: sesuai dalam cakupan; kurang lengkap; berubah (uji pasal dan waktu, bukan otomatis salah); tidak berlaku pada periode relevan; keliru rujukan; keliru penerapan; belum terverifikasi; penerapan faktual belum dapat disimpulkan. Kategori ini berbeda dari status kesiapan HK. Jangan mengubah 01–08. Catat koreksi material pada AUD terkait untuk digunakan oleh GPT Banding di 09-Kerangka, kemudian 11-Banding setelah konsep divalidasi.
 
 Pemetaan awal dari catatan yang sudah tersedia (bukan pemeriksaan baru atau register lengkap). Lengkapi secara selektif dari inventaris di bawah dan catatan per HK; jangan ulang validasi norma yang telah dilakukan.
 

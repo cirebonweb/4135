@@ -20,8 +20,8 @@ Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temu
 | Jenis | Dokumen sumber aktif | Git blob snapshot |
 |---|---|---|
 | AUD | [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) | `6c6097b7d86e904809166fcbbf1d29651e569069` |
-| HK | [Bank-Hukum.md](Bank-Hukum.md) | `00d42e63910eda10686aebc23055da6031001a67` |
-| VAL | [Hukum/Validasi.md](Hukum/Validasi.md) | `d138f7e09118d395f5dd4ffe9494a57d93dabc92` |
+| HK | [Bank-Hukum.md](Bank-Hukum.md) | `baa57ecba0d64236bf966e1d17f58a435b9a5533` |
+| VAL | [Hukum/Validasi.md](Hukum/Validasi.md) | `48303da96571c8d9a20d6dacdc5b086a2f2abb5c` |
 | PV | [06-Pembuktian.md](06-Pembuktian.md) | `8850c01784e544e5cc6e2ce2a72d2b84cd4703d0` |
 | KF | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) | `36f550fabba033fbfded80f7998030675490c75c` |
 | IS | [Info-Sidang.md](Info-Sidang.md) | `4324232068aa70d461ffdd7ec7a6e07380061a09` |

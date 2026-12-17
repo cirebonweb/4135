@@ -1,0 +1,92 @@
+# Konsep Memori Banding — Perkara 4135
+
+**Status:** rancangan konkret untuk validasi pengguna, 17 Desember 2026. Bukan naskah untuk PTA. Substansi mengikuti [09 yang telah disetujui](09-Kerangka.md#inti-hasil); peta seleksi per unit tetap [Indeks PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar). Tidak mengulang audit atau riset. Simulasi lama [11-Banding](11-Banding.md) dipertahankan sampai konsep disetujui.
+
+## 1. Filtering temuan
+
+D = digunakan langsung; G = digabungkan sebagai penguat; S = digunakan sebagian; I = internal; X = tidak digunakan sebagai alasan mandiri. Status di bawah memetakan **materi** dari AUD ke lokasi naskah, bukan mengganti keputusan seleksi PH/AM. Nilai menurut bukti, HK, materialitas terhadap amar, kontra dan manfaat menuju petitum. Semua AUD tetap di Audit. Kode bagian mengacu pada §2.
+
+| AUD | Status | Lokasi | Materi yang dipilih/alasan |
+|---|---|---|---|
+| [001](Audit-Putusan-Verzet.md#aud-001) | G | III.B | Isi surat tempat tinggal dan Pasal 1880; gabung PH-010. |
+| [002](Audit-Putusan-Verzet.md#aud-002) | D | III.A | Hlm. 41 dan PH-010 hlm. 48 wajib: ketidaksesuaian unggahan dan dasar pengesampingan PL/T-2; batas penerimaan resmi internal. |
+| [003](Audit-Putusan-Verzet.md#aud-003) | G | III.B | Waktu terbit, riwayat tinggal dan KTP; jawab kontra 3436. |
+| [004](Audit-Putusan-Verzet.md#aud-004) | G | III.B | Persesuaian PLN, lokasi dan riwayat alamat, bukan kepastian penghuni. |
+| [005](Audit-Putusan-Verzet.md#aud-005) | D | III.C | Penerima, penolakan foto KTP dan jalur desa; PH-024. |
+| [006](Audit-Putusan-Verzet.md#aud-006) | G | III.C | Pengetahuan jadwal bukan kepatutan penyerahan; pisahkan dampak Verzet. |
+| [007](Audit-Putusan-Verzet.md#aud-007) | G | II.C | Manfaat pembayaran rumah tangga, bukan seluruh nafkah terbukti. |
+| [008](Audit-Putusan-Verzet.md#aud-008) | G | II.C | Belanja keluarga sebagai penguat 007, bukan alasan tersendiri. |
+| [009](Audit-Putusan-Verzet.md#aud-009) | G | II.C | Video kebersamaan; fungsi selain nafkah. |
+| [010](Audit-Putusan-Verzet.md#aud-010) | G | II.C | Kronologi dokumen anak/foto; bukan bukti pulih serumah. |
+| [011](Audit-Putusan-Verzet.md#aud-011) | G | II.C–D | Kontak keluarga; nilai upaya tanpa klaim pertemuan/rujuk. Bukti di C, inferensi di D. |
+| [012](Audit-Putusan-Verzet.md#aud-012) | D | II.C | Penolakan kolektif PL/T-15–37; poros ARG-03. |
+| [013](Audit-Putusan-Verzet.md#aud-013) | D | II.D | Ketiadaan saksi bukan bukti ketidaksungguhan; rantai amar 2–4. |
+| [014](Audit-Putusan-Verzet.md#aud-014) | I | — | Kontrol tanggal, bukan alasan mandiri. |
+| [015](Audit-Putusan-Verzet.md#aud-015) | I | IV | Kontrol identitas anak, verifikasi akta sebelum koreksi; bukan alasan mandiri. |
+| [016](Audit-Putusan-Verzet.md#aud-016) | I | — | Batas konteks dan inferensi bukti. |
+| [017](Audit-Putusan-Verzet.md#aud-017) | D | II.A, II.D | Unsur b dan f; arah primer. |
+| [018](Audit-Putusan-Verzet.md#aud-018) | S | II.B–D | Kecukupan pertimbangan kesaksian, pengakuan dan beban; bukan klaim wajib ulang semua saksi. |
+| [019](Audit-Putusan-Verzet.md#aud-019) | D | IV | Koreksi terbatas amar 5 dan perlindungan akses. |
+| [020](Audit-Putusan-Verzet.md#aud-020) | X | V | Tidak ada alasan biaya mandiri; biaya menurut hukum. |
+| [021](Audit-Putusan-Verzet.md#aud-021) | I | — | Kelengkapan Bundel A/inzage, kondisional; bukan alasan pembatalan mandiri. |
+
+PH-005/017/018 internal; PH-016/019 tidak digunakan. Tidak membuka sengketa kompetensi atau bab eksepsi tersendiri. Gunakan substansi kepatutan relaas. Keputusan seleksi material tetap 09; bila muncul fakta baru yang mengubah strategi, validasi kembali hanya bagian itu.
+
+## 2. Sistematika dan urutan materi 11
+
+Karakter [07-Kesimpulan](07-Kesimpulan.md): judul ringkas, nomor dalil berkelanjutan, titik koma sesuai konstruksi. Judex Facti Tingkat Pertama sebagai objek kritik; nama putusan dan halaman eksplisit di dalil; rujukan internal hanya di konsep. Urutan materiil didahulukan karena menentukan penolakan gugatan asal; formil tetap terarah. Setiap bagian dapat dibaca mandiri.
+
+### I. PENDAHULUAN
+
+Identitas, objek banding Putusan Verzet 14 Desember 2026, kedudukan para pihak, lingkup keberatan dan arah petitum. Pertahankan penerimaan formil perlawanan (08 hlm. 63 AM-01; PH-027 hlm. 54). Jangan menyatakan banding telah terdaftar tanpa verifikasi [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
+
+### II. KEBERATAN DALAM POKOK PERKARA
+
+**A. Penerapan alasan meninggalkan pasangan**
+
+- 08 hlm. 56–57, 60 (PH-033/038/049/052); 02 hlm. 9–11; 01 posita 6 dan 8; 07 angka 12. Kutip pengambilalihan pertimbangan dan dasar huruf b. Uji perbuatan meninggalkan kediaman dan enggan kembali, bukan hanya pisah lama. Tidak menyimpulkan setiap perubahan dasar hukum ultra petita.
+- [ARG-01](09-Kerangka.md#arg-01), AUD-017; HK-007/005. PP 9/1975 Pasal 19 b, 21; KHI 116 b, 133; simpulkan unsur b tidak cukup terbukti. Hubungkan dengan D untuk f.
+
+**B. Penilaian alat bukti Terbanding**
+
+- 08 hlm. 35, 56–57 (PH-033/036–038); 02 hlm. 6–10. Bedakan penerimaan bukti lama dari pengakuan seluruh isinya, P-1 domisili dan P-2 perkawinan dari bukti konflik. Uji sumber pengetahuan masing-masing saksi tentang peristiwa/frekuensi, kesesuaian P-1 dan kronologi, pengakuan terbatas dalam 04 angka 9–13/05 J14. Tidak menolak saksi hanya karena keluarga.
+- [ARG-02](09-Kerangka.md#arg-02), AUD-018/017; HK-001/003/004/005/006/008/015/026 sesuai cakupan. HIR 129(3), 163–164, 171–173. Kesimpulan bukti asal belum cukup menunjukkan perselisihan berkelanjutan; rujuk C untuk bukti tandingan, D untuk sintesis.
+
+**C. Penilaian alat bukti Pembanding**
+
+- 08 hlm. 57–59 (PH-039/041–045/047), hlm. 63 PH-061. Kutip PH-047 terlebih dahulu; sandingkan fungsi bukti yang sebelumnya diuraikan. Empat kelompok berurutan: PL/T-15–25 (pembayaran/belanja); 26–27 (video); 28–32 (kronologi); 33–37 (kontak/upaya). Gunakan contoh spesifik dan persesuaian lintas bukti sesuai ARG-03, bukan daftar panjang.
+- [ARG-03](09-Kerangka.md#arg-03), AUD-007–012; HK-001/005/008/009/018/019. HIR 163–164, aturan alasan putusan dan bukti elektronik sesuai HK. Ukuran nafkah tidak menjawab fungsi bukti nonnafkah; penilaian substantif diperlukan bahkan bila rentang 15–37 merupakan salah tulis. Jangan mengulang seluruh bukti pada D.
+
+**D. Beban pembuktian dan alasan perselisihan terus-menerus**
+
+- 08 hlm. 41, 55–57, 59–60 (PH-030/033/036/038/046–052); 02 hlm. 9–10. Kutip inferensi ketiadaan saksi → tidak serius → perlawanan tidak beralasan/tidak benar → pertahankan Verstek. Kesempatan saksi diberikan; tidak membawa saksi tidak membuktikan gugatan atau ketidaksungguhan. Gunakan DAB dan Kesimpulan yang terdokumentasi untuk kesungguhan beracara; kontak keluarga dari C untuk menentang generalisasi. Tidak mengeklaim semua kehadiran terverifikasi.
+- [ARG-02](09-Kerangka.md#arg-02) dan [uji kumulatif f](09-Kerangka.md#uji-unsur-dan-persangkaan-kumulatif-f-ei-0203), AUD-013/017/018; HK-001/002/003/004/005/008/009/015/021. HIR 163–164/173, PP 19 f/22(2), KHI 116 f/134, SEMA 3/2023. Hadapi pisah lama, gagal damai, riwayat talak dicabut dan persangkaan secara nyata; fakta ini tidak dengan sendirinya membuktikan sebab dan kontinuitas pertengkaran. Jangan jadikan ambang enam bulan poros serangan. Simpulkan b maupun f tidak cukup terbukti, sehingga AM-02–04 harus dibalik.
+
+### III. KEBERATAN FORMIL
+
+**A. Penyampaian Kesimpulan Terbanding**
+
+- 08 hlm. 41 [uraian kesimpulan](08-Putusan-Verzet.md#penyampaian-kesimpulan), hlm. 48 [PH-010](08-Putusan-Verzet.md#ph-010). Kutip dua pernyataan secara langsung; e-Court 23 November 2026: unggahan Pembanding 11.27, batas 13.00, catatan kendala kuasa Terbanding 17.31, tidak terlihat entri Terbanding. [AUD-002](Audit-Putusan-Verzet.md#aud-002), KF-004, IS-07, [bukti e-Court](File-Bukti.md#ecourt-kesimpulan-2026-11-23). Replik angka 3 mendahului surat PL/T-2.
+- HK-005/017/018 dan prosedur elektronik dalam AUD-002; kritik ketidaksesuaian pencatatan serta dasar bantahan spesifik yang dipakai mengesampingkan PL/T-2. Jangan mendalilkan dokumen fiktif atau pasti tidak pernah diterima. Verifikasi penerimaan/penerusan/BAS sebagai kontrol internal. **PH-010 wajib terlihat, bukan sisipan tersembunyi.**
+
+**B. Penilaian alamat dan tempat tinggal**
+
+- 08 hlm. 48–49 dan 51–53 (PH-010–012/020–022); PL/T-2–5, persesuaian bukti terkait II.C; 01 posita 2, 07 angka 5–7. Tanggapi penggunaan BW 1880, tanggal surat, nama pelanggan, alamat KTP dan perkara 3436; riwayat domisili sebagai penguat, bukan penetapan penghuni saat relaas. AUD-001/003/004, ARG-04; HK-018/019/020.
+
+**C. Kepatutan panggilan**
+
+- 08 hlm. 49–50, 53–54 (PH-013–015/023–024); 02 hlm. 7–8/11; PL/T-6–14 khusus PV-7/10/11. Kutip PH-024; bedakan pengetahuan jadwal dari syarat serah, penolakan foto KTP, penerima pengganti dan jalur desa. Pemberitahuan putusan bukan panggilan. ARG-04, AUD-005/006; HK-010/011/012/015/021; HIR 125(1), SEMA 1/2023. Verzet memberi pembelaan tetapi tidak mengesahkan serah surut. Dampak pada AM-04; keberatan materiil tetap penentu penolakan cerai.
+
+### IV. HADHANAH DAN AKSES ANAK
+
+08 hlm. 60–63 (PH-053/054/056–060), AM-05 hlm. 63–64. Kutip kaitan dengan dipertahankannya Verstek serta tidak adanya perubahan gugatan; akui kesepakatan dan permintaan bersama. [ARG-05](09-Kerangka.md#arg-05), AUD-019, KF-008; HK-022/023. Uji dasar pencantuman dan keterpisahan; mohon koreksi terbatas bagian bergantung perceraian, perjuangkan perintah akses dua anak sejauh sah dan mandiri. Jika tidak dapat dipertahankan, tegaskan hak anak dalam pertimbangan, bukan pengganti perintah. Identitas tetap sesuai sumber resmi; AUD-015 internal. Jangan membuka sengketa pengasuhan baru.
+
+### V. KESIMPULAN DAN PETITUM
+
+Sintesis tanpa mengulang rincian: kekurangan pembuktian b/f (II), formil terarah (III), koreksi akses (IV). Ikuti [petitum primer 09](09-Kerangka.md#permohonan-primer-tunggal): pertahankan AM-01; batalkan AM-02–04, nyatakan perlawanan beralasan/Pembanding Pelawan benar, adili sendiri batalkan Verstek dan tolak gugatan asal; AM-05 koreksi terbatas sesuai IV; AM-06 biaya menurut hukum; ex aequo et bono. Tidak ada alternatif khusus.
+
+## 3. Kontrol sebelum penulisan
+
+- 21 AUD terpetakan; 13 PH wajib: PH-010 (III.A), 024 (III.C), 033/036/038 (II.A–B), 047 (II.C), 048–052 (II.D), 053/058 (IV); keenam AM mendapat sikap di I/V. PH pendukung menurut indeks, bukan wajib diulang sebagai dalil. Uraian hlm. 41 dan 35 terwakili meski di luar PH.
+- Periksa kutipan terhadap 08/02, halaman fisik, kode bukti, norma HK dan konsekuensi. Jawab kontra material secara afirmatif; catatan UJI terpisah, tidak menambahkan keraguan hipotetis sebagai dalil. 07 merupakan rujukan gaya, bukan sumber keputusan hukum baru.
+- Penomoran dalil final berkelanjutan dan fleksibel sesuai isi; tidak memaksakan jumlah. Pengguna menilai struktur ini sebelum rekonstruksi 11. Tidak membuka pekerjaan dokumentasi baru.

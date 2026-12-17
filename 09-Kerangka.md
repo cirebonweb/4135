@@ -1,6 +1,6 @@
 # Kerangka Memori Banding
 
-**Validasi akhir pengguna · 17 Desember 2026 WIB.** Pengguna menyetujui keseluruhan kerangka versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md), termasuk ARG-05 dan arah amar 5, setelah persetujuan atas ARG-01–04 dan arah amar 1–4 serta 6. Sasaran primer tetap pembatalan Verstek dan penolakan gugatan cerai asal. PH-010 wajib disinggung. GPT Banding diberi kewenangan menentukan teknik konstruksi hukum dan pengembangan argumentasi dengan menjaga integritas fakta, bukti dan dasar hukum. Penyusunan `10-Banding.md` menunggu izin terpisah dari pengguna.
+**Validasi akhir pengguna · 17 Desember 2026 WIB.** Pengguna menyetujui keseluruhan kerangka versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md), termasuk ARG-05 dan arah amar 5, setelah persetujuan atas ARG-01–04 dan arah amar 1–4 serta 6. Sasaran primer tetap pembatalan Verstek dan penolakan gugatan cerai asal. PH-010 wajib disinggung. GPT Banding diberi kewenangan menentukan teknik konstruksi hukum dan pengembangan argumentasi dengan menjaga integritas fakta, bukti dan dasar hukum. Transisi penyajian diizinkan 17 Desember 2026: [10-Konsep](10-Konsep.md) memetakan struktur naskah, [11-Banding](11-Banding.md) direkonstruksi setelah konsep divalidasi; strategi di bawah tetap.
 
 <a id="inti-hasil"></a>
 
@@ -131,7 +131,7 @@ PH-053–060; AM-05 terkait AM-04; AUD-015/019; HK-005/022/023. **Penegasan sing
 
 ## 3. Sistematika dan permohonan
 
-Identitas dan objek banding → ARG-01 (b) → ARG-02 (f, beban, sumber pengetahuan, persangkaan dan subbagian khusus ketidaksungguhan) dengan ARG-03 sebagai subbagian fungsi bukti → ARG-04 formil terarah → ARG-05 singkat → kesimpulan terpadu dan petitum primer. ARG-03 menjelaskan fungsi/persesuaian bukti, ARG-02 menarik kesimpulan unsur, tanpa mengulang bukti. ARG-04 dapat didahulukan bila alur naskah menuntut tanpa mengubah hierarki. Jangan menyusun 10 dari log risiko atau register internal.
+Identitas dan objek banding → ARG-01 (b) → ARG-02 (f, beban, sumber pengetahuan, persangkaan dan subbagian khusus ketidaksungguhan) dengan ARG-03 sebagai subbagian fungsi bukti → ARG-04 formil terarah → ARG-05 singkat → kesimpulan terpadu dan petitum primer. ARG-03 menjelaskan fungsi/persesuaian bukti, ARG-02 menarik kesimpulan unsur, tanpa mengulang bukti. ARG-04 dapat didahulukan bila alur naskah menuntut tanpa mengubah hierarki. Urutan di atas adalah prioritas strategis, bukan judul wajib; struktur penyajian operatif di 10-Konsep. Jangan menyusun 11 dari log risiko atau register internal.
 
 <a id="permohonan-primer-tunggal"></a>
 
