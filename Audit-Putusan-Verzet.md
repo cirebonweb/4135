@@ -92,6 +92,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-003 — Formil — waktu penerbitan surat dan alamat KTP
 
+**Sinkronisasi HK-016/017 r3:** SKD Juli cek rekaman pendaftaran/bundel terlebih dahulu, bukan otomatis bukti baru. Pengantar RT literal menunjuk Setu Kulon, tidak membuktikan domisili sejak 2015 atau kewenangan penandatangan. Evaluasi risiko dan tujuan PV-2; jangan menyamakan pengantar dengan SKD. Tidak memperluas kompetensi. KF-009 untuk status pengajuan.
+
 **Batas mandat perkara 4135 (klarifikasi pengguna, 17 Desember 2026).** PA Sumber berwenang mengadili perkara ini dan kompetensinya tidak dipersoalkan. Keberatan adalah eksepsi prosesual tentang alamat kediaman faktual yang didalilkan Dawuan dan penyampaian relaas ke Setu Kulon/penerima pengganti; sesuai 05 angka 23–26, 07 angka 4–10 dan penggolongan Majelis 08 hlm. 51. Jangan mengembangkan pengecualian forum Pasal 73 UU PA atau menjadikannya kandidat keberatan. Norma forum tetap arsip referensi umum. Klarifikasi posisi bukan penetapan domisili sebagai fakta terbukti, tidak mengurangi uji bukti kediaman/serumah dan dokumentasi.
 
 **Kontrol HK-010 r5 (17 Desember).** Pasal 73 UU PA menyangkut forum, bukan alamat relaas. SEMA 9–10/12 e–f mengatur pernyataan aparat dalam pelaksanaan pengiriman untuk alamat tidak ditemukan/tidak ditinggali, bukan pembatasan semua alat bukti domisili di persidangan. Jangan menyamakan KTP atau kegagalan membuktikan Dawuan dengan bukti serumah. Uji dokumen tambahan sesuai statusnya, belum alat bukti persidangan.
@@ -122,6 +124,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-004 — Formil — inkonsistensi penilaian PLN dan lokasi pelanggan
 
+**Sinkronisasi HK-016 r3:** kontrak 2024 dan faktur April–Juli 2026 merupakan penguatan material identitas/alamat, faktur Agustus–September kontinuitas; PLN tambahan menyambung meter selama relaas. Ajukan bila terpilih melalui Pasal 11(3), salinan untuk lawan dan bukti pencatatan; jika diperlukan mohon pemeriksaan tambahan spesifik tentang alamat instalasi/riwayat layanan. Jangan mengandalkan penerimaan tambahan sebagai satu-satunya dasar AUD; bukan bukti keberadaan harian. Dokumen belum diajukan.
+
 **Kandidat penguatan banding (17 Desember 2026; pemeriksaan isi digital selesai, belum diajukan/diterima).** [Kontrak IndiHome 26 November 2024](File-Bukti.md#indihome-kontrak-2024-11-26) menyebut nama Pelawan serta alamat pelanggan/instalasi Dawuan, lampiran KTP Setu Kulon. [Enam faktur April–September 2026](File-Bukti.md#indihome-faktur-2026) menunjukkan nomor layanan, identitas, alamat dan paket konsisten dengan kontrak serta transaksi PV-15/16/19 (nol awal). [PLN Juni–Agustus](File-Bukti.md#pln-rekening-2026-06-08) menyambung tanggal dan stand PV-4 hingga 26 Juli, mencakup masa relaas. KF-005 memuat konfirmasi asal file, lokasi yang sama dan pembayar PLN. Tidak ada kekosongan antarpencatatan meter; tidak membuktikan penggunaan harian/keberadaan fisik. Putusan tidak menyebut ketiadaan rekening tambahan sebagai alasan penolakan, sehingga jangan menggeser fokus dari inkonsistensi penilaian PV lama. Pertahankan argumentasi PV lama mandiri; nilai tambah dan risiko dokumen tambahan pada seleksi 09, jalur formal HK-016/017 r2. Autentikasi independen belum dilakukan; tidak menetapkan ARG.
 
 **Kontrol pembuktian 17 Desember.** [HK-019 r2](Bank-Hukum.md#hk-019) membedakan penerimaan ITE dari kekuatan pembuktian menurut 165/1875 dan inferensi lokasi. Nilai yang telah diakui dalam putusan tidak otomatis menetapkan domisili faktual, tetapi harus diuji konsistensi alasan selanjutnya.
@@ -141,6 +145,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-005"></a>
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
+
+**Sinkronisasi HK-016/017 r3:** bukti tambahan domisili tidak langsung membuktikan cacat dokumentasi penerima; tetap uji PV-6–14 dan arsip SIP. Permohonan pemeriksaan tambahan jika perlu bersifat diskresioner; tidak menjamin pembatalan.
 
 **Batas keberatan (17 Desember 2026).** Kompetensi PA Sumber tidak dipersoalkan sesuai klarifikasi pengguna dan 08 hlm. 51. Fokus hanya alamat kediaman Dawuan yang didalilkan dan prosedur relaas, termasuk syarat penerima pengganti. Lihat AUD-003/HK-010; tidak memperluas ke Pasal 73.
 

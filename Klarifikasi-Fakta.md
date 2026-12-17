@@ -14,6 +14,7 @@
 | KF-006 | Dua SKD Dawuan: pendaftaran Verzet dan pembuktian | [SKD 30 Juli](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [PV-2](06-Pembuktian.md#pv-2), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | Telah dijawab; penyerahan SKD Juli menurut Pelawan; status berkas pengadilan belum diketahui |
 | KF-007 | Konteks audio-visual PV-26 dan PV-27 | [PV-26](06-Pembuktian.md#pv-26), [PV-27](06-Pembuktian.md#pv-27), [AUD-009](Audit-Putusan-Verzet.md#aud-009) | Telah dijawab; keempat MP4 diperiksa visual, laporan transkripsi AI dibaca dan hash audio cocok; audio belum diverifikasi secara independen |
 | KF-008 | Cakupan kesepakatan 7 September 2026 dan identitas anak kedua | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) | Perlu bukti; belum dijawab |
+| KF-009 | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Belum diklarifikasi; segera verifikasi administratif |
 
 <a id="kf-004"></a>
 
@@ -106,6 +107,14 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 **Alasan:** [Riwayat mediasi](08-Putusan-Verzet.md#riwayat-mediasi) dan [ringkasan hal. 60–61](08-Putusan-Verzet.md#kesepakatan-mediasi) tidak menggantikan naskah lengkap. [Amar 5](08-Putusan-Verzet.md#mengadili) lebih rinci; [PV-29](06-Pembuktian.md#pv-29) berbeda dari amar. Bandingkan untuk memisahkan kesepakatan dari perincian oleh hakim, bukan untuk membuka sengketa pengasuhan baru. Tidak menghambat audit alasan perceraian.
 
 **Jawaban dan verifikasi:** Belum ada jawaban. Naskah bertanda tangan dan kutipan akta belum ditemukan dalam sumber repositori yang diperiksa. Lihat [AUD-015](Audit-Putusan-Verzet.md#aud-015) dan [AUD-019](Audit-Putusan-Verzet.md#aud-019); belum ada ARG.
+
+<a id="kf-009"></a>
+
+### KF-009 — Status permohonan banding dan kanal bukti tambahan
+
+**Pertanyaan material (17 Desember 2026):** Apakah permohonan banding sudah dinyatakan? Jika sudah, tanggal pernyataan pada akta/riwayat SIP, status pengiriman berkas jika tersedia, serta petunjuk resmi kepaniteraan tentang cara mencatat bukti tambahan. Tangkapan layar/akta boleh disamarkan data yang tidak diperlukan; tidak meminta kredensial. Jika belum, jangan menunda karena riset atau seleksi dokumen. HK-017 r3: tenggat kerja 28 Desember jika pemicu sah 14 Desember; memori dihitung dari tanggal pernyataan, bukan tanggal putusan.
+
+**Status:** belum ditemukan akta/status pengiriman pada versi repository 6daeb7d; bukan kesimpulan banding belum diajukan. Belum ada jawaban atau konfirmasi langsung kepaniteraan. Tidak mengulang KF-005/006. Riset kelayakan normatif dapat dipakai tanpa menunggu, tetapi penerapan waktu/kanal konkret perlu segera dipastikan.
 
 ## Format entri
 
