@@ -10,6 +10,8 @@
 
 ## Navigasi temuan hukum material — GPT Hukum
 
+**Kontrol kesiapan:** [Penyelesaian operasional Tahap 2 dan peta fungsi HK](Hukum/Validasi.md#penyelesaian-operasional-tahap-2). Gunakan dalam seleksi GPT Banding; tidak menggantikan penilaian masing-masing AUD.
+
 Ringkasan lintas AUD untuk koordinasi Formil, Materiil dan Banding. Periksa saat menguji dasar hukum pertimbangan/amar dan sebelum seleksi ARG. Bukan daftar seluruh temuan, penetapan bobot, atau ARG terpilih; seluruh register AUD tetap harus dipertimbangkan sesuai materialitas. Rincian penerapan tetap pada AUD terkait, kaidah pada [Bank Hukum](Bank-Hukum.md), bukti validasi pada [Hukum/Validasi.md](Hukum/Validasi.md). Tambahkan temuan lintas domain yang material di AUD terkait (AUD baru hanya bila isu berbeda), dan perbarui navigasi ini bila diperlukan agar koreksi/penguat hukum tidak terlewat; jangan menyalin riwayat riset secara penuh.
 
 | Rujukan / lokasi | Temuan hukum dan implikasi untuk pengujian putusan | Kontrol / batas | AUD dan HK |
@@ -516,6 +518,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-019"></a>
 
 ### AUD-019 — Materiil/Formil — cakupan dan pelaksanaan amar hadhanah
+
+**Kontrol akhir Tahap 2 (HK-016/022 r4):** Pasal 81(2) UU PA dan Pasal 34(2) PP 9/1975 menempatkan akibat cerai gugat setelah inkracht. Hlm. 60 mengaitkan pelaksanaan kesepakatan dengan dipertahankannya Verstek; bila Pasal 31 PERMA berlaku, konsekuensi ayat (3)–(4) ditentukan oleh hasil cerai dan kekuatan hukum tetap. Amar 5 perlu diselaraskan secara eksplisit dalam evaluasi sasaran banding bila amar 4 dimohonkan batal; belum menetapkan pilihan karena KF-008 belum tersedia. Hak anak dan akses tidak hilang dengan berubahnya putusan cerai; persetujuan pengasuhan bukan persetujuan cerai. Tidak membuka sengketa pengasuhan.
 
 **Kontrol HK-023 r2/HK-022 r3 (17 Desember).** Naskah resmi SEMA 1/2017 Kamar Agama angka 4 (bukan “1.4”) sesuai substansi akses dan kemungkinan gugatan pencabutan, bukan otomatis. SEMA 1/2025 C.1 revisi 3/2015 C.10 (yang sebelumnya disempurnakan 3/2018 1.i), Buku II 819 k: jangan memakai larangan lama tanpa tuntutan secara mutlak; jalur tanpa kesepakatan tidak otomatis menjawab penguatan kesepakatan di luar petitum. Pasal 14 UU Perlindungan Anak menjaga hubungan anak dengan kedua orang tua; amar 5 tidak memberi izin menghalangi akses tanpa dasar atau memaksa anak. Hlm. 60 mengaitkan pelaksanaan dengan amar 4; jika Pasal 31 PERMA berlaku (kumulasi), penolakan gugatan cerai berbeda dari penolakan Verzet dan perlu uji akibat pada amar 5. Tidak menetapkan bahwa kesepakatan pasti batal/mandiri/dapat dieksekusi segera. Naskah kesepakatan, laporan mediator dan klausul belum diperiksa. Tidak ada sengketa pengasuhan baru atau ARG; GPT Banding menilai kesesuaian permohonan terhadap amar 4/5.
 
