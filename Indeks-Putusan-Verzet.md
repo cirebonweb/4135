@@ -4,13 +4,13 @@ Indeks navigasi dan audit; bukan bagian dari teks resmi putusan dan bukan kesimp
 
 SHA-256 PDF asli: `2e81ded1cf2fe7212440c096a17d92fd725ed86196a569feb4ee050c50712595`
 
-Git blob transkripsi yang menjadi dasar rentang baris: `0bdf034ee9aa5dc6746752284101ffa782a307fb`
+Git blob transkripsi yang menjadi dasar rentang baris: `f267b2a41267eef63291869df89ec113f886c613`
 
 **Cara membaca untuk AI:** identifikasi isu dari indeks; ambil rentang baris 1-based inklusif pada `08-Putusan-Verzet.md` menggunakan pembacaan parsial bila tersedia. Anchor HTML adalah navigasi stabil; tautan ke anchor tidak menjamin alat AI hanya mengambil bagian tersebut. Jika konteks belum cukup, perluas ke halaman sebelum/sesudahnya dan periksa dokumen pembanding. Kutip nama dokumen dan halaman PDF, bukan nomor baris saja. Nomor baris dihitung dari versi transkripsi yang dibuat bersama indeks ini; regenerasi indeks jika teks atau format berubah. Jangan mengoreksi typo sumber secara otomatis.
 
 ## Peta pertimbangan hukum dan amar
 
-PH = unit pertimbangan hukum dalam urutan putusan; AM = angka amar. Unit lintas halaman tidak dipecah. Kode, halaman dan rentang baris digunakan untuk identifikasi, kutipan dan pembacaan parsial. AUD/HK/ARG/PV/KF adalah rujukan terkait; gunakan HK sesuai cakupan dan status sumber. Judul isu bukan kutipan resmi. **Seleksi** memetakan hasil [09, §5–7 dan §10–13](09-Kerangka.md#seleksi-dua-lapis) (usulan GPT Banding setelah EI-01–09) ke tingkat PH/AM, belum validasi keseluruhan kerangka. Khusus PH-010, wajib berdasarkan arahan pengguna. Wajib = harus disinggung atau diberi sikap operatif (AM), bukan wajib ARG mandiri; Pendukung = gunakan sesuai fungsi dan kebutuhan; Internal = kontrol, bukan materi naskah langsung; Tidak digunakan = tidak dipilih sebagai unit uraian; Belum dinilai = belum dipetakan, bukan berarti ditolak. Seleksi bukan skor kekuatan hukum. Bold mengikuti tahap 4.
+PH = unit pertimbangan hukum dalam urutan putusan; AM = angka amar. Unit lintas halaman tidak dipecah. Kode, halaman dan rentang baris digunakan untuk identifikasi, kutipan dan pembacaan parsial. AUD/HK/ARG/PV/KF adalah rujukan terkait; gunakan HK sesuai cakupan dan status sumber. Judul isu bukan kutipan resmi. **Seleksi** memetakan hasil [09, §5–7 dan §10–13](09-Kerangka.md#seleksi-dua-lapis) (usulan GPT Banding setelah EI-01–09) ke tingkat PH/AM, belum validasi keseluruhan kerangka. Khusus PH-010, wajib berdasarkan arahan pengguna. Wajib = harus disinggung atau diberi sikap operatif (AM), bukan wajib ARG mandiri; Pendukung = gunakan sesuai fungsi dan kebutuhan; Internal = kontrol, bukan materi naskah langsung; Tidak digunakan = tidak dipilih sebagai unit uraian; Belum dinilai = belum dipetakan, bukan berarti ditolak. Seleksi bukan skor kekuatan hukum. Bold pada 08 menandai frasa material dari unit Wajib/Pendukung (termasuk kontra dan bagian yang dipertahankan); seleksi tetap mengikuti kolom tabel.
 
 | Kode | Isu | Halaman PDF | Rentang baris MD | AUD | HK | ARG terkait | PV/KF | Seleksi |
 |---|---|---:|---:|---|---|---|---|---|
