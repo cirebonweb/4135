@@ -77,7 +77,14 @@ function indexCore(files, ref) {
       headingRange("Kesiapan penggunaan oleh GPT Banding dan progres",/^## Kesiapan penggunaan/,/^## Status dan format/);
       headingRange("Peta fungsi norma",/^### Peta fungsi norma/,/^## /);
     }
-    if(kind==="KF")headingRange("Register klarifikasi (status seluruh KF)",/^## Register klarifikasi/,/^<a id="kf-\d+">/);
+    if(kind==="KF"){
+      headingRange("Register klarifikasi (status seluruh KF)",/^## Register klarifikasi/,/^<a id="kf-\d+">/);
+      for(const q of l.flatMap((s,j)=>/^<a id="kf-(007|009)-[a-z-]+"><\/a>$/.test(s)?[{s,j}]:[])){
+        const id=q.s.match(/id="([^"]+)"/)[1];
+        const next=l.findIndex((s,k)=>k>q.j&&(/<a id="kf-/.test(s)||/^## /.test(s)));
+        aux.push("| ["+id+"]("+path+"#"+id+") | "+link(path,q.j+1,trim((next<0?l.length:next)-1)+1)+" |");
+      }
+    }
     if(kind==="PV"){
       const groups=l.flatMap((s,j)=>/^## \*\*[A-G]\. /.test(s)?[j]:[]);
       assert(groups.length===7,"Kelompok PV tidak lengkap");
@@ -105,6 +112,38 @@ function indexCore(files, ref) {
     auxRows.push(...aux);
     tables.push(`## ${kind}\n\n`+(kind==="PV"?"Daftar/tujuan menunjukkan fungsi pengajuan; rentang lampiran mencakup seluruh lembar PV (termasuk halaman lanjutan). Judul mengikuti dokumen; perbedaan tanggal/ejaan tidak dikoreksi.\n\n| ID dan judul sumber | Daftar/tujuan (baris) | Halaman PDF | Lampiran (baris) |\n|---|---:|---:|---:|":"| ID dan judul sumber | Rentang baris snapshot |\n|---|---:|")+"\n"+section.sort((x,y)=>x.n-y.n).map(x=>x.row).join("\n")+(aux.length?"\n\nBagian pendukung (baca sesuai kebutuhan):\n\n| Bagian | Rentang baris snapshot |\n|---|---:|\n"+aux.join("\n"):""));
   }
+
+  // IS dan File Bukti: unit berbasis anchor semantik; judul dan rentang dari sumber.
+  for(const [kind,p,min] of [["IS","Info-Sidang.md",8],["File Bukti","File-Bukti.md",10]]){
+    const f=files[p];assert(f&&/^[a-f0-9]{40}$/.test(f.sha),"Identitas sumber: "+p);
+    blobs[p]=f.sha;
+    const l=f.content.split(/\r?\n/),a=l.flatMap((s,j)=>{const m=s.match(/^<a id="([^"]+)"><\/a>$/);return m?[{j,id:m[1]}]:[]});
+    assert(new Set(a.map(x=>x.id)).size===a.length,"Anchor ganda: "+p);
+    if(kind==="IS")for(let n=1;n<=min;n++)assert(a.some(x=>x.id==="is-"+String(n).padStart(2,"0")),"IS hilang "+n);
+    else assert(a.length>=min&&a.some(x=>x.id==="ecourt-batas-banding-2026-12-28"),"Cakupan File Bukti");
+    const rs=[];
+    for(const {j,id} of a){
+      let h=j+1;while(h<l.length&&!l[h].trim())h++;
+      const title=l[h]?.match(/^#{2,3} (.+)$/)?.[1];
+      assert(title,"Judul anchor: "+p+"#"+id);
+      let end=l.findIndex((s,k)=>k>h&&(/^<a id=/.test(s)||/^## /.test(s)));
+      if(end<0)end=l.length;
+      while(end>h+1&&!l[end-1].trim())end--;
+      assert(end>h+1,"Rentang kosong "+id);
+      const row="| ["+esc(title.replace(/\*\*/g,""))+"]("+p+"#"+id+") | "+link(p,j+1,end)+" |";
+      rs.push(row);rows.push(row);
+    }
+    const aux=[];
+    if(kind==="File Bukti"){
+      const j=l.findIndex(s=>/^## Pemeriksaan dokumen tambahan domisili/.test(s));
+      const end=l.findIndex((s,k)=>k>j&&/^<a id=/.test(s));
+      assert(j>=0&&end>j,"Konteks bersama File Bukti");
+      aux.push("| Konteks pemeriksaan tambahan domisili | "+link(p,j+1,end)+" |");
+    }
+    auxRows.push(...aux);
+    tables.push("## "+kind+"\n\n| Anchor dan judul sumber | Rentang baris snapshot |\n|---|---:|\n"+rs.join("\n")+(aux.length?"\n\nBagian pendukung (baca sesuai kebutuhan):\n\n| Bagian | Rentang baris snapshot |\n|---|---:|\n"+aux.join("\n"):""));
+  }
+
   // Status/revisi operasional di Bank Hukum; Validasi menunjuk entri/revisi yang sama.
   const bank=files["Bank-Hukum.md"].content, val=files["Hukum/Validasi.md"].content;
   const hk=bank.split(/\r?\n/), vl=val.split(/\r?\n/);
@@ -125,7 +164,7 @@ function indexCore(files, ref) {
 function checkIndex(index,files,ref) {
  const model=indexCore(files,ref);
  const errors=[];
- const actual=index.split("\n").filter(l=>/^\| (?:\[(?:AUD|HK|PV|KF)-\d+|KF-\d+ —)/.test(l));
+ const actual=index.split("\n").filter(l=>/^\| (?:\[(?:AUD|HK|PV|KF)-\d+|KF-\d+ —)/.test(l)||/^\| \[[^\]]+\]\((?:Info-Sidang|File-Bukti)\.md#[^)]+\) \| \[\d/.test(l));
  if(actual.length!==model.rows.length||new Set(actual).size!==actual.length||model.rows.some(r=>!actual.includes(r)))errors.push("Baris ID/rentang indeks berbeda dari sumber snapshot; regenerasi diperlukan.");
  if(model.auxRows.some(r=>!index.split("\n").includes(r)))errors.push("Rentang pendukung tidak cocok dengan snapshot.");
  for(const [p,sha] of Object.entries(model.blobs))if(!index.includes(`| [${p}](${p}) | \`${sha}\` |`))errors.push("Blob snapshot tidak cocok: "+p);
@@ -238,7 +277,7 @@ function checkDedup(index,files){
 }
 
 const INDEX='Indeks-Pembacaan-Parsial.md';
-const SOURCE=['Audit-Putusan-Verzet.md','Bank-Hukum.md','Hukum/Validasi.md','06-Pembuktian.md','Klarifikasi-Fakta.md'];
+const SOURCE=['Audit-Putusan-Verzet.md','Bank-Hukum.md','Hukum/Validasi.md','06-Pembuktian.md','Klarifikasi-Fakta.md','Info-Sidang.md','File-Bukti.md'];
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024}).trimEnd();
 const root=git('rev-parse','--show-toplevel');
 process.chdir(root);

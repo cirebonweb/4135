@@ -2,6 +2,8 @@
 
 **Status:** register kerja — belum merupakan hasil audit hukum. Keterangan pengguna harus dipisahkan dari dalil, alat bukti, fakta yang dinilai hakim, dan interpretasi AI. Keterangan tambahan tidak otomatis menjadi fakta persidangan yang terbukti. Jangan mengisi jawaban dari asumsi.
 
+**Akses:** gunakan [indeks parsial KF](Indeks-Pembacaan-Parsial.md#kf). Status terbaru pada awal entri yang berkembang mengendalikan tindakan; riwayat bukan instruksi aktif. Bukti PV di 06, sumber di luar PV di [File Bukti](File-Bukti.md), kejadian di [Info Sidang](Info-Sidang.md), penilaian di AUD.
+
 ## Register klarifikasi
 
 | ID | Topik | Rujukan | Status |
@@ -14,7 +16,7 @@
 | KF-006 | Dua SKD Dawuan: pendaftaran Verzet dan pembuktian | [SKD 30 Juli](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [PV-2](06-Pembuktian.md#pv-2), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | Telah dijawab; penyerahan SKD Juli menurut Pelawan; status berkas pengadilan belum diketahui |
 | KF-007 | Konteks audio-visual PV-26 dan PV-27 | [PV-26](06-Pembuktian.md#pv-26), [PV-27](06-Pembuktian.md#pv-27), [AUD-009](Audit-Putusan-Verzet.md#aud-009) | Telah dijawab; keempat MP4 diperiksa visual, laporan transkripsi AI dibaca dan hash audio cocok; audio belum diverifikasi secara independen |
 | KF-008 | Cakupan kesepakatan 7 September 2026 dan identitas anak kedua | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) | Keterangan pengguna cukup 17 Desember: telah tanda tangan, tidak mengetahui pencantuman dalam amar, tidak memiliki salinan; verifikasi dokumen dan identitas tersisa |
-| KF-009 | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Dijawab 17 Desember: waktu pendaftaran direncanakan; tenggat 28 Desember dikonfirmasi menurut pengguna; akta/kanal menyusul |
+| [KF-009](#kf-009) | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Dijawab 17 Desember: belum terdaftar; preferensi 23 jika siap, 28 jika belum; tanggal belum diputuskan. Tampilan mendukung tenggat 28; WA memperingatkan pembayaran/registrasi; jam resmi dan prosedur gangguan belum dijelaskan |
 | [KF-010](#kf-010) | Register Verzet dan kelengkapan berkas lama dalam Bundel A | [IS-06](Info-Sidang.md#is-06), [AUD-002](Audit-Putusan-Verzet.md#aud-002), AUD-021 | Perlu bukti resmi saat tersedia |
 | [KF-011](#kf-011) | Kronologi terakhir serumah dan hasil kunjungan Batang Mei 2026 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), AUD-017/018 | Keterangan cukup untuk audit — 17 Desember; konteks kunjungan dan Kesimpulan 16 diklarifikasi; perluasan pembuktian usaha/kronologi tidak dilanjutkan |
 
@@ -59,6 +61,12 @@ Pelawan menjelaskan pada 16 Desember 2026 bahwa saat mendaftarkan Verzet pada 3 
 
 ### KF-007 — Konteks audio-visual PV-26 dan PV-27
 
+**Status terkini:** klarifikasi telah dijawab. Keempat MP4 diperiksa melalui sampel visual; laporan transkripsi AI dan hash audio telah diperiksa, tetapi audio belum diverifikasi secara independen. Tidak ada kode PV baru. Akses [keterangan pengguna](#kf-007-keterangan), [laporan audio](#kf-007-audio), [hasil visual dan status](#kf-007-visual). Baca batas penggunaan sesuai sumber.
+
+<a id="kf-007-keterangan"></a>
+
+#### Keterangan pengguna
+
 **Sumber:** penjelasan langsung Pelawan pada 16 Desember 2026. Uraian dan dialog di bawah berasal dari Pelawan, bukan transkripsi audio atau pemeriksaan video langsung oleh AI. Identitas, lokasi, tindakan dan konteks dibaca sesuai keterangan ini. Status lampiran tangkapan layar tetap seperti tercatat pada masing-masing PV.
 
 **PV-26 — 15 Januari 2020.** Nama rekaman VID20200115125554, durasi 1:01, lokasi rumah sewa Tengah Tani. Tautan tambahan yang diberikan Pelawan: [PV-26](https://photos.app.goo.gl/DMTKtxci5UjNc4RX8); upaya akses 16 Desember 2026 tidak berhasil. Menurut Pelawan, Beti merekam; Pelawan baru mandi, tidak memakai baju dan menggunakan handuk di kepala. Pelawan, Putri dan Apis sedang makan, sedangkan Alip bermain nasi. Putri memberitahukan bahwa Beti sedang merekam. Pelawan bermaksud mengambil HP Beti dan menjelaskan interaksi akhir sebagai bagian candaan, bukan perlakuan kasar.
@@ -77,6 +85,10 @@ Dialog menurut Pelawan, termasuk terjemahan dan penjelasan yang diberikannya (ej
 - Rekaman selesai; menurut Pelawan terdengar suara Apis tetapi ucapannya tidak jelas; Alip bermain nasi.
 
 **PV-27 — 29 November 2020.** Menurut Pelawan, lokasi Zam-Zam Pool Kuningan, Beti merekam, Pelawan menjaga Apis (anak kedua) dan Alip (anak ketiga). Beti tidak terlihat karena merekam, tetapi suaranya terdengar jelas; Putri (anak pertama) tidak terlihat saat direkam karena sedang bermain bersama teman sekolahnya. Album berisi tiga video dan dua foto, sesuai jumlah thumbnail pada lampiran. Pelawan menjelaskan terdapat momen Beti tertawa lepas saat semburan busa kolam pada satu rekaman dan mengobrol santai bersama teman pada rekaman lainnya. Pembaruan 16 Desember 2026: Pelawan menegaskan tawa Beti terdapat pada video_20201129_091412.mp4 (99,20 detik) dan pria berkaos putih Samsung adalah dirinya. Video_20201129_091006.mp4 (160,87 detik) dan video_20201129_091412.mp4 telah diperiksa melalui sampel frame; kegiatan mendampingi anak dan semburan busa pada file kedua terkonfirmasi visual. Pelawan kemudian mengidentifikasi percakapan Beti dengan temannya pada video_20201129_090816.mp4 (20,69 detik). Sampel frame file ini telah diperiksa dan memperlihatkan pria berkaos Samsung mendampingi dua anak dalam satu pelampung, termasuk saat bergerak mendekati kamera. Percakapan dan tawa tetap berdasarkan keterangan Pelawan. Frasa “Terlawan terlihat asyik merekam” dalam uraian pengajuan dibaca dengan konteks penjelasan ini: Beti menurut Pelawan berada di balik kamera, interaksinya diketahui dari suara/aktivitas merekam, bukan gambar dirinya yang telah diperiksa.
+
+<a id="kf-007-audio"></a>
+
+#### Pemeriksaan pembanding audio
 
 **Pemeriksaan pembanding transkripsi audio (16 Desember 2026).** Pelawan menyampaikan hasil dari sesi AI lain berupa [Transkripsi_PV-26_PV-27.pdf](https://chatgpt.com/library?file_id=libfile_d6c37010d7a88191b7cc4ce8c5a6861d&account_id=personal) (7 halaman, telah dibaca seluruhnya oleh GPT Dokumentasi) dan [Takarir_PV-26_PV-27.zip](https://chatgpt.com/library?file_id=libfile_8acb81a72818819194b1b5dd92557ae0&account_id=personal) (tautan dari Pelawan; isi SRT belum diperiksa). Laporan menyatakan audio didengarkan menggunakan dekode mono, dengan pengulangan dan perlambatan bagian tertentu. Hasilnya transkripsi kerja AI, bukan hasil dengar independen GPT Dokumentasi atau transkripsi yang sudah divalidasi manusia. Pencocokan SHA-256 dihitung ulang pada arsip serta empat M4A hasil ekstraksi sebelumnya; kelimanya identik dengan PDF hal. 1. Pemetaan kode PV mengikuti nama file MP4/M4A yang sudah dikonfirmasi sebelumnya, bukan penetapan identitas oleh laporan.
 
@@ -97,6 +109,10 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 **Riwayat salinan (keterangan Pelawan):** file Drive berasal dari salinan Google Photos akun utama ke akun cadangan, kemudian dibagikan melalui Google Photos, diunduh dan diunggah ke Drive. Pelawan menyatakan menjamin metadata sumber utama. Ini konteks administratif perbedaan metadata, bukan verifikasi forensik dan bukan isu yang dipersoalkan dalam putusan. Tidak dijadikan tugas audit baru.
 
 **Batas penggunaan:** gunakan hasil transkripsi sebagai alat bantu penelusuran sumber PV yang telah diajukan, bukan kode PV tambahan atau bukti yang dinilai Majelis. Bagian tidak pasti tetap ditandai; untuk kutipan dialog langsung dalam naskah, gunakan hanya yang sudah dipastikan terhadap rekaman oleh penutur yang memahami dialek. Tidak perlu mengulang pemeriksaan atau membuat PR baru jika substansi dapat dibangun dari bukti dan pertimbangan hakim. Dua foto PV-27 tetap baru diperiksa melalui thumbnail.
+
+<a id="kf-007-visual"></a>
+
+#### Hasil visual dan status
 
 **Status:** klarifikasi telah dijawab; tidak ada pertanyaan tambahan. Pembaruan 16 Desember 2026: file [PV-26 MP4](https://drive.google.com/file/d/154a8ss4FhDNUeVJLV25CclEGWdAxAf7m/view) berhasil diperiksa melalui sampel frame; rincian pengamatan dan identitas file tercatat pada [PV-26](06-Pembuktian.md#pv-26). Urutan gerak kamera dan tangan sekitar detik 48–51 serta kelanjutan kegiatan makan bersesuaian dengan garis besar keterangan Pelawan. Dialog, nada suara, tawa dan identitas perekam belum diverifikasi langsung. PV-27 telah diperiksa melalui sampel frame ketiga MP4 berdurasi 0:20, 2:40 dan 1:39; rincian pengamatan, metadata dan hash pada [PV-27](06-Pembuktian.md#pv-27). Dua foto belum diperiksa sebagai file mandiri; audio belum diverifikasi. Pemeriksaan lanjutan bukan prasyarat audit. Pertimbangan Putusan Verzet hal. 58 sudah mengakui kebersamaan Pelawan dengan anak-anak dan nilai pembuktian PV-26/27 tanpa bantahan. Jangan memperluas pengakuan hakim itu menjadi pengakuan setiap dialog, ekspresi atau tindakan. Pertahankan adegan akhir PV-26 beserta konteks sebelum dan sesudahnya, bukan menghilangkan bagian yang berpotensi ditafsirkan berbeda. Rujuk [AUD-009](Audit-Putusan-Verzet.md#aud-009) dan [AUD-012](Audit-Putusan-Verzet.md#aud-012). Tidak menambah kode PV atau AUD baru.
 
@@ -120,6 +136,44 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 
 ### KF-009 — Status permohonan banding dan kanal bukti tambahan
 
+<a id="kf-009-status-terkini"></a>
+
+#### Status terkini — 17 Desember 2026 WIB
+
+- **Banding belum didaftarkan menurut klarifikasi pengguna terakhir; tanggal belum diputuskan.** Preferensi kondisional pengguna: Rabu 23 Desember jika dokumen Banding siap; Senin 28 Desember jika belum. Ini bukan pendaftaran aktual, bukan persetujuan menunggu hari terakhir, dan bukan jaminan aman.
+- **Tenggat pendaftaran:** tampilan e-Court yang diperiksa mendukung Senin, 28 Desember 2026 ([sumber dan hash](File-Bukti.md#ecourt-batas-banding-2026-12-28)); dasar perhitungan [HK-017](Bank-Hukum.md#hk-017). Tenggat memori aktual mengikuti pernyataan banding dan informasi sistem. Simulasi tujuh hari kalender: 30 Desember jika pernyataan sah 23 Desember; 4 Januari 2027 jika sah 28 Desember.
+- **Jam/proses:** pengguna menyebut pengalaman Verzet pada pagi sekitar 08.00–11.00 WIB, sebelum pukul 12.00. Bukan batas resmi pendaftaran/pembayaran banding. Layanan PA Sumber memperingatkan bahwa jika tidak dibayar dan tidak diregister pada hari terakhir, sistem menganggap tidak ada upaya hukum. Jam resmi, prosedur gangguan, serta detail waktu validasi/registrasi belum dijelaskan. Lihat [WA verbatim dan keterangan pengguna](#kf-009-wa-terbaru).
+- **Tindakan:** prioritaskan kesiapan naskah tanpa menunda pengajuan sah; sediakan cadangan waktu, cek pembayaran dan registrasi/akta aktual. Jika 23 belum siap, jangan menganggap 28 otomatis aman; antisipasi gangguan. Jangan mengulang pertanyaan yang telah diajukan tanpa alasan material. Kanal bukti tambahan masih belum terkonfirmasi; pilihan tanggal tetap pengguna.
+
+<a id="kf-009-wa-terbaru"></a>
+
+#### Percakapan WhatsApp dan arahan terbaru
+
+Transkripsi lanjutan yang disampaikan pengguna (17 Desember 2026 WIB), dipertahankan verbatim; belum dicocokkan dengan tangkapan layar asli:
+
+```text
+[12.29, 17/12/2026] Saya: Baik, terima kasih atas informasinya.
+Mohon informasi tambahan, apabila saya mendaftar banding pada Senin, 28 Desember 2026, sampai pukul berapa batas waktu pendaftaran dan pembayaran melalui e-Court?
+Apabila terjadi kendala sistem atau pembayaran pada hari tersebut, bagaimana prosedurnya?
+Terima kasih.
+
+[14.53, 17/12/2026] Informasi dan Pengaduan Pengadilan Agama Sumber: Sebaiknya kl mau daftar upaya hukum jangan mepet pak,karena sistem itukan diluar kendali kita.sementar yg namanya upaya hukum itukan  ada batas waktunya.Jika tidak di bayar dan tdk diregister di hari terakhir itu otomatis sistem menganggap tidak ada upaya hukum.
+```
+
+**Catatan tambahan pengguna (verbatim):**
+
+```text
+perihal Batas jam pendaftaran dan Batas jam pembayaran berdasarkan pengalaman verzet itu sebelum jam 12 siang dikisaran pagi antara jam 08.00 sampai jam 11.00
+
+tergantung kesiapan dokumen Banding. paling aman tanggal 23 sudah daftar, namun kalau banding belum jadi maka daftar tanggal 28.
+```
+
+**Batas:** jawaban layanan informasi tidak menyebut jam penutupan atau prosedur gangguan, tidak menetapkan kapan registrasi otomatis terjadi dan bukan akta/ketetapan norma. Pengalaman Verzet tidak menetapkan jam resmi banding. Tidak ada perubahan HK-017 atau sasaran banding.
+
+<a id="kf-009-riwayat"></a>
+
+#### Riwayat klarifikasi (bukan agenda aktif)
+
 **Pertanyaan material (17 Desember 2026):** Apakah permohonan banding sudah dinyatakan? Jika sudah, tanggal pernyataan pada akta/riwayat SIP, status pengiriman berkas jika tersedia, serta petunjuk resmi kepaniteraan tentang cara mencatat bukti tambahan. Tangkapan layar/akta boleh disamarkan data yang tidak diperlukan; tidak meminta kredensial. Jika belum, jangan menunda karena riset atau seleksi dokumen. HK-017 r3: tenggat kerja 28 Desember jika pemicu sah 14 Desember; memori dihitung dari tanggal pernyataan, bukan tanggal putusan.
 
 **Jawaban pengguna 17 Desember 2026:** banding belum didaftarkan. **Status:** sudah diklarifikasi mengenai pendaftaran; akta, tanggal pernyataan aktual, status SIP dan kanal bukti tambahan belum ada. Batas kerja 28 Desember jika pemicu sah 14 Desember. Jangan menunggu penelitian atau seleksi dokumen untuk mendaftar. Memori dihitung dari tanggal pernyataan. Tidak ada konfirmasi langsung kepaniteraan; tidak mengulang KF-005/006.
@@ -140,11 +194,11 @@ Transkripsi percakapan WhatsApp yang diberikan pengguna (belum diperiksa terhada
 
 **Hasil dan batas:** jawaban layanan PA Sumber mendukung penyerahan memori setelah pendaftaran dengan tenggat otomatis; tidak menyebut tanggal pasti, jam batas, waktu pembayaran/validasi, atau prosedur gangguan. Tidak mengubah norma HK-017 maupun menyamakan keterangan WA dengan akta. Pertanyaan tambahan yang material: (1) jam batas 28 Desember dan tindakan apa yang harus selesai agar permohonan sah/tepat waktu (pengajuan, pembayaran, validasi/akta), terutama jika petugas baru memproses kemudian; (2) kesiapan layanan/VA pada 23 dan 28 serta prosedur resmi jika sistem atau pembayaran bermasalah pada hari terakhir; (3) apakah jadwal memori untuk dua tanggal tersebut mengikuti simulasi tujuh hari kalender, termasuk libur, dan dapatkah unggah pada hari libur; (4) kanal formal, bukti penerimaan dan pencatatan bukti tambahan bila diperlukan (HK-016/017). Pilihan tanggal tetap pengguna; tidak menetapkan pendaftaran hari terakhir sebagai aman.
 
-**Pemeriksaan tangkapan layar dan penyempitan pertanyaan — 17 Desember 2026 WIB (GPT Dokumentasi).** Pengguna menyatakan gambar berasal dari akun e-Court, menu Pendaftaran Upaya Hukum → Verzet. Salinan yang diperiksa `image.webp` (WEBP, 595 × 328 piksel; SHA-256 `9b8320f97ef38dbb7521ac61459f07f5d8ceec6a58d77a5c51dd421e6ce0a1c3`). Tampilan berjudul “BATAS WAKTU PENGAJUAN UPAYA HUKUM BANDING”, menyebut perkara 4135/Pdt.G/2026/PA.Sbr, tanggal “Senin, 28 Desember 2026”, catatan “*Sesuai Perma 7 Tahun 2022 Hari adalah Hari Kalender”, dan © PENGADILAN AGAMA SUMBER. Ini mendukung tanggal batas pendaftaran dan satuan hari kalender; bukan bukti permohonan sudah diajukan, jam batas, atau jadwal memori aktual. Pemeriksaan visual atas salinan yang diberikan, bukan akses langsung akun atau autentikasi independen; file tidak disalin ke repository.
+**Pemeriksaan tangkapan layar:** hasil pemeriksaan visual, metadata dan hash dipusatkan pada [File Bukti — batas banding 28 Desember](File-Bukti.md#ecourt-batas-banding-2026-12-28).
 
 **Pengalaman pengguna pada Verzet:** validasi otomatis setelah pembayaran; revisi dokumen relatif sulit walaupun masih dalam tenggat dan tersedia keterangan dapat mengajukan revisi. Pengguna memperkirakan bukti tambahan banding diunggah melalui e-Court. Bedakan pengalaman Verzet dan perkiraan kanal banding dari kepastian prosedur banding. Tidak perlu mengulang pertanyaan hari kalender, validasi, kanal bukti atau revisi saat ini; periksa menu/status banding aktual bila material. Utamakan naskah matang sebelum unggah.
 
-**Pertanyaan tersisa kepada PA Sumber:** (1) sampai pukul berapa pendaftaran dan pembayaran dapat diselesaikan pada Senin, 28 Desember 2026; (2) prosedur resmi jika sistem atau pembayaran bermasalah pada hari tersebut. Pertanyaan sebelumnya dipertahankan sebagai riwayat, bukan daftar wajib. Pilihan 23/28 Desember masih terbuka; norma HK-017 tidak diubah.
+**Pertanyaan sebelumnya (riwayat):** jam pendaftaran/pembayaran dan prosedur gangguan telah ditanyakan; jawaban terbaru dan batasnya tercatat di [WA](#kf-009-wa-terbaru). Tidak perlu mengulangi pertanyaan secara otomatis. Norma HK-017 tidak diubah.
 
 <a id="kf-010"></a>
 
@@ -165,6 +219,8 @@ Transkripsi percakapan WhatsApp yang diberikan pengguna (belum diperiksa terhada
 <a id="kf-011"></a>
 
 ### KF-011 — Kronologi terakhir serumah dan hasil kunjungan Batang
+
+**Status terkini:** keterangan cukup untuk audit. Pelawan menyatakan perpisahan kediaman terkait usaha dan kesepakatan; pada kunjungan Batang ia menemui keluarga, sedangkan Beti memandu dari Cirebon. Jangan menetapkan tanggal terakhir serumah atau fakta usaha yang belum dibuktikan. Pertanyaan lanjutan tentang usaha/kronologi bukan agenda aktif sesuai batas fokus pengguna. Pertahankan jawaban verbatim, koreksi konteks Kesimpulan 16 dan batas pembuktian di bawah.
 
 **Pertanyaan material · GPT Materiil, 17 Desember 2026 WIB.** Sumber [Duplik J angka 14](05-Duplik.md#halaman-12), [PV-28–32](06-Pembuktian.md#pv-28), [PV-33–37](06-Pembuktian.md#pv-33), [IS-05/06](Info-Sidang.md#is-05), [Verstek hlm. 6–7 dan 10](02-Putusan-Verstek.md#halaman-6). Keberadaan pisah telah diakui; tidak meminta penyangkalan ulang.
 
@@ -202,7 +258,7 @@ Gunakan ID KF-NNN yang tetap. Catat pertanyaan spesifik, dokumen/halaman rujukan
 
 ## Catatan lama dari Putusan Verstek
 
-Salinan catatan tambahan yang sebelumnya berada setelah footer halaman 12. Bukan teks resmi putusan; asal-usul dan kebenaran setiap catatan belum diverifikasi pada tahap perapihan. Instruksi lama untuk menggunakan Putusan Verstek saja sebagai sumber gugatan tidak berlaku dalam alur baru. [Sumber arsip catatan lengkap](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L267-L281).
+Referensi historis, bukan instruksi aktif. Salinan catatan tambahan yang sebelumnya berada setelah footer halaman 12. Bukan teks resmi putusan; asal-usul dan kebenaran setiap catatan belum diverifikasi pada tahap perapihan. Instruksi lama untuk menggunakan Putusan Verstek saja sebagai sumber gugatan tidak berlaku dalam alur baru. [Sumber arsip catatan lengkap](https://github.com/cirebonweb/4135/blob/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5/02-Putusan-Verstek.md#L267-L281).
 
 **Inisial:**
 - Beti = BATROTIN BINTI MUHYIDIN atau Terlawan atau Penggugat asal;

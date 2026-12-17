@@ -1,14 +1,14 @@
 # Bukti Pendukung di Luar Bundel PV
 
-Dokumentasi bukti pihak lawan dan bukti pendukung lain yang tidak termasuk bundel PV-1–37. Untuk bukti PV gunakan [06-Pembuktian.md](06-Pembuktian.md). Penyebutan bukti tambahan di sini adalah kategori dokumentasi internal, bukan penetapan status pengajuan resmi di pengadilan. Simpan isi sumber yang material sekali saja dan rujuk anchor terkait dari dokumen kerja.
+Dokumentasi bukti pihak lawan dan bukti pendukung lain yang tidak termasuk bundel PV-1–37. Untuk bukti PV gunakan [06-Pembuktian.md](06-Pembuktian.md). Penyebutan bukti tambahan di sini adalah kategori dokumentasi internal, bukan penetapan status pengajuan resmi di pengadilan. Simpan isi sumber yang material sekali saja dan rujuk anchor terkait dari dokumen kerja. Gunakan [indeks parsial File Bukti](Indeks-Pembacaan-Parsial.md#file-bukti). Bedakan isi sumber, keterangan asal-usul menurut pengguna, metode pemeriksaan, status pengajuan resmi dan batas autentikasi. Dokumen administratif banding bukan bukti pokok perkara dengan sendirinya.
 
 | Bukti | Sumber dan rujukan |
 |---|---|
 | [P-1 — Domisili Tuk Beti](#p-1-transkripsi) | Transkripsi yang tersedia; [IS-03](Info-Sidang.md#is-03) |
 | [e-Court — Kesimpulan 23 November 2026](#ecourt-kesimpulan-2026-11-23) | Tangkapan layar dari Pelawan; [IS-07](Info-Sidang.md#is-07), [KF-004](Klarifikasi-Fakta.md#kf-004) |
 | [e-Court — Agenda 7 dan 14 Desember 2026](#ecourt-agenda-2026-12) | Tangkapan layar dari Pelawan; [IS-08](Info-Sidang.md#is-08) |
+| [e-Court — batas pendaftaran banding 28 Desember 2026](#ecourt-batas-banding-2026-12-28) | Salinan gambar diperiksa 17 Desember; [KF-009](Klarifikasi-Fakta.md#kf-009); administratif, bukan akta pendaftaran |
 | [SKD Dawuan — administrasi Verzet 30 Juli 2026](#skd-dawuan-verzet-2026-07-30) | Transkripsi dan keterangan Pelawan 16 Desember 2026; [KF-006](Klarifikasi-Fakta.md#kf-006), [AUD-003](Audit-Putusan-Verzet.md#aud-003) |
-
 | [IndiHome — kontrak perubahan paket 26 November 2024](#indihome-kontrak-2024-11-26) | PDF 5 halaman diperiksa; [KF-005](Klarifikasi-Fakta.md#kf-005), [AUD-004](Audit-Putusan-Verzet.md#aud-004) |
 | [IndiHome — faktur April–September 2026](#indihome-faktur-2026) | 6 PDF/12 halaman diperiksa; KF-005, AUD-004/005 |
 | [PLN — rekening Juni–Agustus 2026](#pln-rekening-2026-06-08) | 3 PDF/3 halaman diperiksa; KF-005, AUD-004/005 |
@@ -93,6 +93,14 @@ DELIA NURUL F
 Batas unggah berkas ditampilkan pada tanggal dan jam masing-masing agenda.
 
 **Rujukan:** [IS-08](Info-Sidang.md#is-08) dan [Putusan Verzet hal. 64](08-Putusan-Verzet.md#penutup-putusan).
+
+<a id="ecourt-batas-banding-2026-12-28"></a>
+
+## Tangkapan layar e-Court — batas pendaftaran banding 28 Desember 2026
+
+**Pemeriksaan tangkapan layar dan penyempitan pertanyaan — 17 Desember 2026 WIB (GPT Dokumentasi).** Pengguna menyatakan gambar berasal dari akun e-Court, menu Pendaftaran Upaya Hukum → Verzet. Salinan yang diperiksa `image.webp` (WEBP, 595 × 328 piksel; SHA-256 `9b8320f97ef38dbb7521ac61459f07f5d8ceec6a58d77a5c51dd421e6ce0a1c3`). Tampilan berjudul “BATAS WAKTU PENGAJUAN UPAYA HUKUM BANDING”, menyebut perkara 4135/Pdt.G/2026/PA.Sbr, tanggal “Senin, 28 Desember 2026”, catatan “*Sesuai Perma 7 Tahun 2022 Hari adalah Hari Kalender”, dan © PENGADILAN AGAMA SUMBER. Ini mendukung tanggal batas pendaftaran dan satuan hari kalender; bukan bukti permohonan sudah diajukan, jam batas, atau jadwal memori aktual. Pemeriksaan visual atas salinan yang diberikan, bukan akses langsung akun atau autentikasi independen; file tidak disalin ke repository.
+
+**Status penggunaan:** dokumentasi administratif dari salinan yang diperiksa sebelumnya, bukan bukti pembayaran, registrasi, akta atau jam penutupan. Tidak ada pengajuan bukti baru yang ditetapkan. Untuk keterangan WA, pengalaman pengguna, pilihan kondisional dan status aktif gunakan [KF-009](Klarifikasi-Fakta.md#kf-009).
 
 <a id="skd-dawuan-verzet-2026-07-30"></a>
 
