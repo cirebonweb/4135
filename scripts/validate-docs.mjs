@@ -64,6 +64,7 @@ function indexCore(files, ref) {
       headingRange("Peta konsistensi, keterikatan bukti dan posisi hakim",/^## Peta konsistensi/,/^## Format pemeriksaan/);
       headingRange("Penyelesaian operasional Formil",/^## Penyelesaian operasional audit Formil/,/^## /);
       headingRange("Penyelesaian operasional Materiil",/^## Penyelesaian operasional audit Materiil/,/^## /);
+      if(l.some(s=>/^## Penilaian awal untuk Banding/.test(s)))headingRange("Penilaian awal untuk Banding — Lapis 1",/^## Penilaian awal untuk Banding/,/^## /);
     }
     if(kind==="HK"){
       headingRange("Indeks status dan identitas hukum bersama",/^## Indeks kaidah hukum/,/^<a id="hk-001">/);
