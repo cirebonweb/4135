@@ -757,3 +757,35 @@ Domisili faktual; keabsahan relaas; pemeriksaan saksi; penilaian bukti; nafkah; 
 
 
 Audit Formil dan Materiil dapat berjalan berdasarkan domain. Pemeriksaan lampiran yang masih berlangsung tidak menghalangi audit isu lain. Periksa versi terbaru sebelum menulis register bersama.
+
+<a id="penilaian-awal-banding"></a>
+
+## Penilaian awal untuk Banding — Lapis 1
+
+**Metode disetujui pengguna 17 Desember 2026 WIB; penilaian aktual belum dikerjakan.** Bagian internal GPT; audit Formil/Materiil dan riset Tahap 1–2 yang telah selesai tidak dibuka ulang secara rutin. Peta berikut adalah pembagian kerja dan lokasi pengujian, bukan bobot, seleksi ARG, keputusan terhadap amar atau sasaran final. Uji seluruh pertimbangan dan keenam amar 08, termasuk aspek yang semula dipersepsikan kurang penting; hormati pengecualian riset biaya yang telah ditetapkan. AUD baru bila ada temuan berbeda yang material, bukan semata karena penilaian ulang.
+
+| Kelompok | Tolok ukur 08 | AUD (kelompok utama) | Pemilik penilaian awal | Amar untuk pengujian (bukan sasaran disetujui) |
+|---|---|---|---|---|
+| A — Eksepsi, domisili dan relaas | [08 hlm. 42–54](08-Putusan-Verzet.md#dalam-eksepsi) | [AUD-001](#aud-001), [AUD-002](#aud-002), [AUD-003](#aud-003), [AUD-004](#aud-004), [AUD-005](#aud-005), [AUD-006](#aud-006) | Formil | 2–4 (uji akibat pasca-Verzet); kontrol amar 1 |
+| B — Penilaian alat bukti | [08 hlm. 57–59](08-Putusan-Verzet.md#pertimbangan-plt-15-19) | [AUD-007](#aud-007), [AUD-008](#aud-008), [AUD-009](#aud-009), [AUD-010](#aud-010), [AUD-011](#aud-011), [AUD-012](#aud-012) | Materiil | 2–4; hubungan dengan C |
+| C — Dasar/unsur cerai dan kesaksian | [08 hlm. 54–60](08-Putusan-Verzet.md#dalam-pokok-perkara) | [AUD-013](#aud-013), [AUD-017](#aud-017), [AUD-018](#aud-018) | Materiil; Formil dan Hukum sesuai isu | 2–4; hubungan dengan A/B |
+| D — Kesepakatan dan hadhanah | [08 hlm. 60–64](08-Putusan-Verzet.md#kesepakatan-mediasi) | [AUD-015](#aud-015), [AUD-019](#aud-019) | Formil; Hukum dan Materiil sesuai isu | 5; uji keterkaitan dengan amar lain |
+| E — Integritas dan administrasi | [Daftar bukti 08](08-Putusan-Verzet.md#daftar-bukti); [amar](08-Putusan-Verzet.md#mengadili); berkas terkait | [AUD-014](#aud-014), [AUD-016](#aud-016), [AUD-020](#aud-020), [AUD-021](#aud-021) | Dokumentasi (navigasi); Formil/Materiil sesuai substansi | Lintas amar; 6 untuk biaya (riset biaya dikecualikan) |
+
+Peta tidak membatasi hubungan lintas domain: uji antara lain AUD-002/018, AUD-012/017/018 dan AUD-014/016 terhadap kelompok terkait. Periksa amar 1 sebagai kontrol posisi yang menguntungkan, bukan otomatis keberatan. Uji amar 5 secara independen (kekuatan, akibat hukum tersendiri, hubungan dengan amar lain dan risiko penggunaan/pengabaian); pandangan awal pengguna bukan hasil penilaian. AUD-020 tetap direkam sebagai pengecualian riset; buka hanya bila timbul dampak material baru atau arahan pengguna. AUD-021 juga merupakan kontrol berkas, bukan bukti dokumen hilang. Untuk administrasi pendaftaran gunakan [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009), bukan anjuran historis dalam bagian audit.
+
+### Format hasil penilaian awal
+
+Catat satu hasil ringkas per isu/konstruksi (boleh mencakup beberapa AUD), dengan tanggal WIB, peran penilai, commit/blob sumber, ID AUD, lokasi 08 dan amar terkait; inti keberatan; fakta/PV/KF dan HK dengan batasnya; **kekuatan substantif** (sangat kuat/kuat/sedang/lemah/belum dapat dinilai) beserta alasan; **dampak potensial** terhadap pertimbangan/amar (termasuk mandiri/kumulatif); kontra terkuat yang didukung sumber, apakah putusan tetap dapat dipertahankan dengan dasar lain, respons/penguatan atau pembatasan; risiko penggunaan dan pengabaian; hubungan/konflik lintas AUD; kesiapan dan kebutuhan verifikasi material. Jangan mengulang detail audit, memberi skor probabilitas, menetapkan ARG, atau memutuskan penempatan akhir. Kekuatan dan dampak tidak dirata-ratakan. Sumber yang belum cukup tidak boleh diperlakukan sebagai terbukti; jangan membuang isu berdampak besar sebelum menguji penguatan yang layak.
+
+### Progres penilaian awal
+
+| Kelompok | Pemilik utama | Status | Rujukan hasil |
+|---|---|---|---|
+| A | Formil | Belum dikerjakan | — |
+| B | Materiil | Belum dikerjakan | — |
+| C | Materiil; Formil/Hukum pada isu lintas domain | Belum dikerjakan | — |
+| D | Formil; Hukum/Materiil pada isu terkait | Belum dikerjakan | — |
+| E | Dokumentasi untuk navigasi; spesialis sesuai isu | Belum dikerjakan (penelitian biaya tetap dikecualikan) | — |
+
+Hukum menguji konstruksi yuridis dan konsekuensi yang material dari hasil A–E, bukan mengulang penelitian 26 HK. Pemilik kelompok mencatat hasil di subbagian baru di bawah ini, memperbarui baris progres dan commit satu kesatuan kerja; gunakan anchor unik dan koordinasikan perubahan yang bersamaan. Ketidaksepakatan spesialis dicatat bersama alasannya, bukan diselesaikan dengan voting/skor rata-rata. GPT Banding dapat mulai dari hasil yang tersedia tanpa menunggu isu nonmaterial, menilai ulang secara independen dan menyimpan keputusan akhir di [09-Kerangka.md](09-Kerangka.md). Tidak ada hasil penilaian atau keputusan ARG pada saat metode ini diterapkan.
