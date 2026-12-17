@@ -90,6 +90,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-003 — Formil — waktu penerbitan surat dan alamat KTP
 
+**Batas mandat perkara 4135 (klarifikasi pengguna, 17 Desember 2026).** PA Sumber berwenang mengadili perkara ini dan kompetensinya tidak dipersoalkan. Keberatan adalah eksepsi prosesual tentang alamat kediaman faktual yang didalilkan Dawuan dan penyampaian relaas ke Setu Kulon/penerima pengganti; sesuai 05 angka 23–26, 07 angka 4–10 dan penggolongan Majelis 08 hlm. 51. Jangan mengembangkan pengecualian forum Pasal 73 UU PA atau menjadikannya kandidat keberatan. Norma forum tetap arsip referensi umum. Klarifikasi posisi bukan penetapan domisili sebagai fakta terbukti, tidak mengurangi uji bukti kediaman/serumah dan dokumentasi.
+
 **Kontrol HK-010 r5 (17 Desember).** Pasal 73 UU PA menyangkut forum, bukan alamat relaas. SEMA 9–10/12 e–f mengatur pernyataan aparat dalam pelaksanaan pengiriman untuk alamat tidak ditemukan/tidak ditinggali, bukan pembatasan semua alat bukti domisili di persidangan. Jangan menyamakan KTP atau kegagalan membuktikan Dawuan dengan bukti serumah. Uji dokumen tambahan sesuai statusnya, belum alat bukti persidangan.
 
 **Bukti tambahan banding (17 Desember 2026; isi digital diperiksa, belum alat bukti persidangan).** [HK-016 r2](Bank-Hukum.md#hk-016)/[HK-017 r2](Bank-Hukum.md#hk-017): kontrak dan faktur IndiHome serta rekening PLN tambahan telah diperiksa (AUD-004/KF-005). [Surat pengantar RT 14 Oktober](File-Bukti.md#pengantar-rt-dawuan-2026-10-14) diperiksa dan menurut Pelawan digunakan untuk PV-2; redaksi literal dapat mendukung alamat Setu Kulon, kolom RW kosong, penjelasan praktik administratif belum tervalidasi hukum. P-1 membedakan alamat asal dan domisili, tetapi bukan formulir identik atau dasar kewajiban tanda tangan. Pertimbangkan sebagai konteks proses, bukan otomatis bukti mandiri atau wajib diajukan. KF-006 SKD Juli diperiksa melalui inzage jika tercatat dalam berkas; bedakan kelengkapan rekaman dengan bukti baru. Jika dipilih, ikuti jalur formal HK-016/017 dan kesempatan tanggapan lawan; lampiran memori bukan otomatis bukti diperiksa. ARG belum ditentukan.
@@ -138,6 +140,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
 
+**Batas keberatan (17 Desember 2026).** Kompetensi PA Sumber tidak dipersoalkan sesuai klarifikasi pengguna dan 08 hlm. 51. Fokus hanya alamat kediaman Dawuan yang didalilkan dan prosedur relaas, termasuk syarat penerima pengganti. Lihat AUD-003/HK-010; tidak memperluas ke Pasal 73.
+
 **Kontrol HK-011 r2 (17 Desember).** Angka 3 SEMA harus dibaca dengan angka 6 a–b,7 dan 13 c–e. PV-7/10/13 masing-masing berstatus Delivered/orang serumah dan memuat penolakan foto KTP. Jika tidak ada foto penerima + kartu identitas lain yang memenuhi syarat atau bukti jalur desa, syarat penerima pengganti belum terpenuhi meski serumah. Angka 8 mengenai rumah kosong; angka 12 d format dua pengantaran ke jalur desa, bukan dasar menghapus 7. Tanggal pengiriman 24 Juni/7 Juli dan penerimaan 25 Juni/7 Juli secara jarak waktu cukup jika patut; 02 hlm. 4 menyebut tanggal 30 Juni/7 Juli, 08 hlm. 53 tanggal terima 25 Juni/7 Juli. Cocokkan relaas asli, jangan menyimpulkan manipulasi atau terlambat. PV-13 pemberitahuan putusan. Arsip foto, ID, geotag, bukti jalur desa/SIP belum diperiksa; status tracking tidak membuktikan lengkap atau tiadanya arsip. PP 26(3) vs SEMA 3 tidak perlu diputus abstrak untuk menguji syarat internal SEMA.
 
 **Tinjauan Work (17 Desember 2026).** HK-014/015 r3: MA 935/938 tetap Belum tervalidasi; gunakan HIR 136 dan 125/129/Buku II PA sesuai fungsi, bukan nomor MA untuk menetapkan sahnya relaas. [Hasil](Hukum/Validasi.md#handoff-work-hk-003-014-015-01).
@@ -166,6 +170,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan
 
+**Batas keberatan (17 Desember 2026).** Eksepsi prosesual relaas, bukan kompetensi absolut/relatif. Klarifikasi pengguna sesuai 05 angka 23–26, 07 angka 4–10 dan 08 hlm. 51; tidak menjadikan forum sebagai kandidat banding.
+
 **Kontrol HK-012 r2/013 r3 (17 Desember).** 02 hlm. 5/8: ketidakhadiran dianggap setuju, padahal PERMA 20(6) mengandaikan panggilan patut. Pengetahuan jadwal dan hadir di gedung dapat relevan bagi kesempatan nyata tetapi tidak menggantikan prosedur. HIR 128 pada 08 hlm. 41 mengatur pelaksanaan, bukan tenggang; hlm. 54/63 memakai 129 dan menerima Verzet. 3 Agustus berselisih 12 hari dari 22 Juli tanpa menetapkan pemicu nonpribadi. Penerimaan Verzet tidak mengesahkan panggilan secara surut dan cacat awal tidak otomatis membatalkan amar setelah pemeriksaan kembali; uji akibat material bersama HK-015/005 dan bukti pokok. BAS dan arsip SIP belum diperiksa.
 
 **Tinjauan Work (17 Desember 2026).** HK-014/015 r3: salinan MA 935/938 belum diperoleh; kesimpulan normatif tidak berubah, indeks negatif bukan bukti putusan tidak ada. [Hasil](Hukum/Validasi.md#handoff-work-hk-003-014-015-01).
@@ -188,6 +194,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-007 — Materiil — manfaat langsung pembayaran kebutuhan rumah tangga
 
+**Kontrol HK-009 r3:** UU 34(1)/KHI 80(4) a–b mendukung pengujian manfaat biaya fasilitas langsung, bukan bentuk tunai tunggal. Keluhan posita 5 a adalah sebab f, tidak otomatis alasan mandiri nafkah 12 bulan. Uji frekuensi, manfaat dan kemampuan; sampel tidak otomatis membuktikan seluruh kewajiban.
+
 **Kontrol persangkaan 17 Desember.** [HK-002 r2](Bank-Hukum.md#hk-002): 07 angka 18 mengandalkan kebiasaan nafkah tunai dan sampel pembayaran. HIR 173 jo. BW 1915/1922 mensyaratkan fakta dasar yang relevan dan persesuaian; kebiasaan tidak otomatis membuktikan pembayaran tertentu atau kecukupan seluruh periode. Redaksi 1922 PDF JDIH MA berbeda dari versi Kemenkeu; gunakan HIR langsung.
 
 **Posisi dan sumber:** PLN, IndiHome dan nomor pribadi Beti dibayar berkala; nomor pribadi Machmud dipisahkan. [PV-15–19](06-Pembuktian.md#pv-15), [bagian D](06-Pembuktian.md#halaman-27), [Kesimpulan angka 18](07-Kesimpulan.md#halaman-7), [KF-005](Klarifikasi-Fakta.md#kf-005). **Pertimbangan:** [Hal. 57–58](08-Putusan-Verzet.md#pertimbangan-plt-15-19).
@@ -201,6 +209,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-008"></a>
 
 ### AUD-008 — Materiil — sampel nafkah dan pembelian Shopee
+
+**Kontrol HK-009 r3:** 07 angka 18 tepat merujuk kategori biaya, tetapi sampel dan persangkaan tidak menetapkan nafkah tunai atau kecukupan seluruh periode. 08 hlm. 58 mengakui belanja keluarga; uji alasan dan beban pembuktian tanpa mengubah dalil jarang menjadi tidak pernah.
 
 **Dasar hukum.** [HK-009](Bank-Hukum.md#hk-009) membedakan sampel pengeluaran dari keteraturan dan kecukupan nafkah. Uji kategori biaya menurut KHI 80(4) dan syarat ayat (5)–(7) tanpa mengasumsikan pembebasan atau nusyuz.
 
@@ -236,6 +246,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-010 — Materiil — kronologi kepindahan ke Batang
 
+**Kontrol HK-007 r3/008 r6:** Keberadaan Februari 2024 tidak otomatis menggugurkan ambang 6 bulan atau dua tahun hingga Juni 2026; tanggal tersebut bukan penetapan awal pisah. Uji kronologi absolut, karakter perpisahan dan siapa meninggalkan siapa, bukan durasi semata.
+
 **Dasar hukum.** [HK-007](Bank-Hukum.md#hk-007) dan [HK-008](Bank-Hukum.md#hk-008) membedakan awal meninggalkan pasangan dari pisah tempat tinggal. Terapkan [HK-003](Bank-Hukum.md#hk-003) pada sumber pengetahuan tentang waktu kepindahan.
 
 **Posisi dan sumber:** Buku sekolah, nama/tanda tangan wali Batrotin dan foto acara setelah Oktober 2023. [PV-28–32](06-Pembuktian.md#halaman-55), [PV-31](06-Pembuktian.md#pv-31), [PV-32](06-Pembuktian.md#pv-32), [Kesimpulan angka 20](07-Kesimpulan.md#halaman-7). **Pertimbangan:** [Hal. 58–59](08-Putusan-Verzet.md#pertimbangan-plt-28-32), [hal. 59](08-Putusan-Verzet.md#pertimbangan-nafkah-keseluruhan).
@@ -264,6 +276,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-012 — Materiil — penolakan kolektif 23 bukti berdasarkan nafkah
 
+**Kontrol HK-009 r3:** 08 hlm. 59 menilai seluruh PL/T-15–37 berdasarkan kecukupan nafkah, padahal PV-26–37 berfungsi menguji dinamika, kronologi dan prospek rukun. Kegagalan membuktikan seluruh nafkah tidak otomatis membuktikan dalil kelalaian atau unsur cerai; uji fungsi per kelompok.
+
 **Kontrol klasifikasi 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018)/[HK-019 r2](Bank-Hukum.md#hk-019): ITE 5–7 dasar penerimaan bersyarat, bukan kekuatan sempurna otomatis. 165/1875 perlu dasar penyetaraan. Uji penilaian tiap kelompok 15–19, 20–25, 26–27, 28–32 (surat sekolah), 33–37 terhadap fungsi pembuktian; pengakuan atau tidak adanya bantahan tidak otomatis berarti semua fakta terbukti. Kekurangan klasifikasi tidak otomatis menggugurkan bukti pihak Pelawan atau membenarkan penolakan kolektif.
 
 **Surat dan hasil cetak.** [HK-018](Bank-Hukum.md#hk-018) dan [HK-019](Bank-Hukum.md#hk-019) membatasi dasar yang dipakai pada hlm. 57–59. Bedakan sifat dokumen dari klaim kekuatan sempurna serta dari tujuan pengajuannya.
@@ -283,6 +297,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-013"></a>
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
+
+**Kontrol HK-004 r4:** 08 hlm. 56–57 merujuk PP 22 jo. UU PA 76; yang terakhir khusus syiqaq. Tidak otomatis terjadi perubahan kategori; tidak ada kuota saksi tiap pihak. Ketiadaan saksi Pelawan tidak otomatis membuktikan gugatan; uji sebab, sumber pengetahuan, bukti bantahan dan fakta afirmatif Pelawan.
 
 **Kontrol perdamaian/mediasi (17 Desember 2026).** [HK-021 r2](Bank-Hukum.md#hk-021): 08 hlm. 55 mencatat upaya damai dan laporan mediasi sebagian; Pasal 7 PERMA 1/2016 mengatur iktikad baik dalam mediasi, bukan kewajiban saksi pada pembuktian. Uji inferensi ketidaksungguhan pada hlm. 59–60 secara mandiri berdasarkan beban bukti dan unsur cerai; tidak menyatakan hakim menjatuhkan sanksi formal mediasi.
 
@@ -354,6 +370,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Kontrol HK-004 r4/007 r3/008 r6/009 r3:** 01 posita 8 f; 02 hlm. 10–12 b; 08 hlm. 56–60 membahas f dan mengadopsi b. Uji PP 21(2)–(3)/KHI 133(2) (subjek, durasi, alasan, sikap kembali) mandiri dari PP 19 f/KHI 116 f/SEMA 3/2023 (kumulatif, pengecualian KDRT berdasarkan fakta hukum). Tidak otomatis batal karena perbedaan dasar; jangan menganggap bantahan Oktober 2023 otomatis menggugurkan enam bulan/dua tahun, atau kehendak rukun sepihak memveto perceraian. Nafkah posita 5 a sebab f, bukan otomatis alasan mandiri 12 bulan. Uji jika PTA mengoreksi dasar dengan fakta/tuntutan yang sama; tidak memilih ARG.
+
 **Tinjauan Work (17 Desember 2026).** HK-008 r5: pindaian Columbia/NYU cetak 82/PDF 88 menurut Work membahas lafaz kiasan/niat, target tidak ditemukan pada 81–83 atau 69–80 yang diperiksa. Edisi hakim belum diketahui, akses visual Chat gagal. Ketidakcocokan memperkuat kontrol atribusi, bukan bukti seluruh edisi salah atau Ghayatul Maram pasti sumbernya. Karena 02 mengadopsi dalil dan menerapkan b, uji unsur b/f dan bukti tanpa doktrin belum terverifikasi. Tidak otomatis batal. [Hasil](Hukum/Validasi.md#handoff-work-hk-008-01).
 
 **Kontrol doktrin (17 Desember 2026).** [HK-008 r4](Bank-Hukum.md#hk-008) dan [validasi](Hukum/Validasi.md#hk-008) menguji Al-Muhadzab II/82 pada 02 hlm. 10–11. Identitas kitab al-Syirazi teridentifikasi, tetapi edisi dan sumber kutipan belum terverifikasi; teks edisi pembanding II/82 membahas pinjaman, dan PA Tolitoli/PA Probolinggo menisbatkan kalimat serupa pada Ghayatul Maram. Jangan mengganti nama kitab tanpa bukti primer. Terjemahan umum searah, namun doktrin tidak menggantikan unsur b/f atau pembuktian nafkah. Tidak otomatis membatalkan putusan; uji materialitas alasan lain. 08 mengadopsi pertimbangan Verstek, tidak menyebut kitab secara eksplisit.
@@ -393,6 +411,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Kontrol HK-004 r4/008 r6:** 07 angka 15 mengutip PP 22(2)/UU PA 76/KHI 134; bedakan syiqaq dari f, sumpah dari pengetahuan aktual. 08 mengadopsi saksi lama; uji apakah alasan menjawab konflik bukti material untuk unsur b/f, bukan menuntut otomatis pengulangan saksi atau kuota masing-masing.
 
 **Tinjauan Work (17 Desember 2026).** HK-003/015 r3, HK-008 r5: MA 547/938 tetap belum tervalidasi; kontrol visual satu edisi kitab memperkuat ketidakcocokan lokasi kutipan, bukan atribusi alternatif. Gunakan HK-005/007/008 dan HIR 171–173; uji kecukupan adopsi alasan lama terhadap bantahan dan unsur cerai tanpa doktrin belum terverifikasi. Fokus kesaksian tetap. [Hasil](Hukum/Validasi.md#handoff-work-hk-008-01).
 
