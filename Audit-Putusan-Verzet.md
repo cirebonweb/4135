@@ -172,6 +172,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-006 — Formil — pengetahuan jadwal versus penyampaian panggilan
 
+**Kontrol akhir HK-005 r2:** asas audi et alteram partem (07 angka 3,9) didukung UU 48/2009 4(1)–(2) bersama aturan khusus pemanggilan/Verzet. Uji kesempatan nyata dan prosedur; tidak menyamakan setiap ketidakhadiran atau perbedaan penilaian dengan diskriminasi atau batal otomatis.
+
 **Batas keberatan (17 Desember 2026).** Eksepsi prosesual relaas, bukan kompetensi absolut/relatif. Klarifikasi pengguna sesuai 05 angka 23–26, 07 angka 4–10 dan 08 hlm. 51; tidak menjadikan forum sebagai kandidat banding.
 
 **Kontrol HK-012 r2/013 r3 (17 Desember).** 02 hlm. 5/8: ketidakhadiran dianggap setuju, padahal PERMA 20(6) mengandaikan panggilan patut. Pengetahuan jadwal dan hadir di gedung dapat relevan bagi kesempatan nyata tetapi tidak menggantikan prosedur. HIR 128 pada 08 hlm. 41 mengatur pelaksanaan, bukan tenggang; hlm. 54/63 memakai 129 dan menerima Verzet. 3 Agustus berselisih 12 hari dari 22 Juli tanpa menetapkan pemicu nonpribadi. Penerimaan Verzet tidak mengesahkan panggilan secara surut dan cacat awal tidak otomatis membatalkan amar setelah pemeriksaan kembali; uji akibat material bersama HK-015/005 dan bukti pokok. BAS dan arsip SIP belum diperiksa.
@@ -278,6 +280,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-012 — Materiil — penolakan kolektif 23 bukti berdasarkan nafkah
 
+**Kontrol akhir HK-005 r2:** adopsi pertimbangan lama dan pengesampingan umum (08 hlm. 57,59–60,63) harus memungkinkan penelusuran alasan atas bantahan yang material. HIR 178(2) mengenai seluruh bagian tuntutan, bukan kewajiban menjawab setiap kalimat; UU PA 60A/62 dan UU 48/2009 50/53 melandasi uji kecukupan alasan. Tidak menyatakan semua bukti tidak diperiksa.
+
 **Kontrol HK-009 r3:** 08 hlm. 59 menilai seluruh PL/T-15–37 berdasarkan kecukupan nafkah, padahal PV-26–37 berfungsi menguji dinamika, kronologi dan prospek rukun. Kegagalan membuktikan seluruh nafkah tidak otomatis membuktikan dalil kelalaian atau unsur cerai; uji fungsi per kelompok.
 
 **Kontrol klasifikasi 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018)/[HK-019 r2](Bank-Hukum.md#hk-019): ITE 5–7 dasar penerimaan bersyarat, bukan kekuatan sempurna otomatis. 165/1875 perlu dasar penyetaraan. Uji penilaian tiap kelompok 15–19, 20–25, 26–27, 28–32 (surat sekolah), 33–37 terhadap fungsi pembuktian; pengakuan atau tidak adanya bantahan tidak otomatis berarti semua fakta terbukti. Kekurangan klasifikasi tidak otomatis menggugurkan bukti pihak Pelawan atau membenarkan penolakan kolektif.
@@ -299,6 +303,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-013"></a>
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
+
+**Kontrol akhir HK-004 r5:** MA 495 K/Ag/2000 (17 Januari 2003), Kompilasi resmi cetak 97–99/PDF 7–9, pertimbangan/amar telah diperiksa visual. Koreksi PTA yang membatasi saksi keluarga pada cerai gugat; bukan kuota saksi tiap pihak atau pembenaran setiap isi keterangan. Baca bersama aturan kategori lebih baru. Dalam 4135 keluarga sudah didengar; fokus tetap bobot dan pengetahuan saksi.
 
 **Kontrol HK-004 r4:** 08 hlm. 56–57 merujuk PP 22 jo. UU PA 76; yang terakhir khusus syiqaq. Tidak otomatis terjadi perubahan kategori; tidak ada kuota saksi tiap pihak. Ketiadaan saksi Pelawan tidak otomatis membuktikan gugatan; uji sebab, sumber pengetahuan, bukti bantahan dan fakta afirmatif Pelawan.
 
@@ -374,6 +380,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
+**Kontrol akhir HK-005 r2:** iura novit curia (07 angka 11–12) didukung HIR 178(1), UU 48/2009 5(1),10(1), bukan penggantian fakta/unsur atau kebebasan melampaui tuntutan. Uji alasan b/f, bukan perbedaan nomor pasal saja.
+
 **Kontrol HK-004 r4/007 r3/008 r6/009 r3:** 01 posita 8 f; 02 hlm. 10–12 b; 08 hlm. 56–60 membahas f dan mengadopsi b. Uji PP 21(2)–(3)/KHI 133(2) (subjek, durasi, alasan, sikap kembali) mandiri dari PP 19 f/KHI 116 f/SEMA 3/2023 (kumulatif, pengecualian KDRT berdasarkan fakta hukum). Tidak otomatis batal karena perbedaan dasar; jangan menganggap bantahan Oktober 2023 otomatis menggugurkan enam bulan/dua tahun, atau kehendak rukun sepihak memveto perceraian. Nafkah posita 5 a sebab f, bukan otomatis alasan mandiri 12 bulan. Uji jika PTA mengoreksi dasar dengan fakta/tuntutan yang sama; tidak memilih ARG.
 
 **Tinjauan Work (17 Desember 2026).** HK-008 r5: pindaian Columbia/NYU cetak 82/PDF 88 menurut Work membahas lafaz kiasan/niat, target tidak ditemukan pada 81–83 atau 69–80 yang diperiksa. Edisi hakim belum diketahui, akses visual Chat gagal. Ketidakcocokan memperkuat kontrol atribusi, bukan bukti seluruh edisi salah atau Ghayatul Maram pasti sumbernya. Karena 02 mengadopsi dalil dan menerapkan b, uji unsur b/f dan bukti tanpa doktrin belum terverifikasi. Tidak otomatis batal. [Hasil](Hukum/Validasi.md#handoff-work-hk-008-01).
@@ -415,6 +423,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Kontrol akhir HK-004 r5/005 r2:** MA 495 K/Ag/2000 terpusat di HK-004, ratio/amar resmi PDF 7–9; tidak menyamakan penerimaan saksi keluarga dengan bobot. HIR 178/184, UU PA 60A/62 dan UU 48/2009 50/53: adopsi dan pengesampingan umum diuji terhadap bantahan material, bukan kewajiban jawaban per kalimat atau pembatalan otomatis. MA 547 tetap belum tervalidasi.
 
 **Kontrol HK-004 r4/008 r6:** 07 angka 15 mengutip PP 22(2)/UU PA 76/KHI 134; bedakan syiqaq dari f, sumpah dari pengetahuan aktual. 08 mengadopsi saksi lama; uji apakah alasan menjawab konflik bukti material untuk unsur b/f, bukan menuntut otomatis pengulangan saksi atau kuota masing-masing.
 
