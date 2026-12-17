@@ -146,6 +146,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
 
+**Kontrol AGENTS terbaru (HK-015 r5):** pengetahuan aktual tidak memenuhi sendiri syarat serumah/dokumentasi. Pertimbangan hlm. 53–54 belum cukup menunjukkan kepatuhan angka 6–7,13 SEMA; kekurangan alasan ini dapat ditegaskan tanpa menunggu kesimpulan tentang akibat akhir. Jika arsip lengkap menunjukkan dokumentasi lain, nilai konkret, bukan asumsi ada atau tidak ada.
+
 **Penguatan formil Tahap 2 (HK-013/015 r4):** pisahkan keabsahan relaas pada waktunya dari pemulihan kesempatan membela setelah Verzet. 08 hlm. 54 mengutip angka 3 dan pengetahuan aktual; tetap uji 6–7,13 c–e, tidak otomatis disembuhkan Verzet. Belum ada preseden primer langsung yang menetapkan sanksi otomatis; jangan menisbatkan kaidah demikian. Arsip SIP/BAS belum diperiksa.
 
 **Sinkronisasi HK-016/017 r3:** bukti tambahan domisili tidak langsung membuktikan cacat dokumentasi penerima; tetap uji PV-6–14 dan arsip SIP. Permohonan pemeriksaan tambahan jika perlu bersifat diskresioner; tidak menjamin pembatalan.
@@ -314,6 +316,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
 
+**Kontrol AGENTS terbaru (HK-008 r8/026 r3):** ketiadaan saksi Pelawan tidak membuktikan ketidakseriusan, dalil kelalaian atau perselisihan terus-menerus dengan sendirinya. HIR 163 tetap menempatkan pembuktian dalil asal pada Penggugat; penilaian bukti tandingan terpisah. Majelis belum menjelaskan sumber pengetahuan konkret dan mengapa ketiadaan saksi mengatasi bukti material lain. Tidak menyatakan seluruh saksi gugur.
+
 **Penguatan Tahap 2 (HK-007 r4/026 r2):** PA Probolinggo 541/2024 membedakan pengetahuan tentang pertengkaran dari kepergian suami; tidak otomatis menggugurkan seluruh saksi. Pembanding verstek tingkat pertama dengan batas yang dicatat, bukan analogi langsung 4135. Uji pengetahuan dan dukungan tiap fakta.
 
 **Kontrol akhir HK-004 r5:** MA 495 K/Ag/2000 (17 Januari 2003), Kompilasi resmi cetak 97–99/PDF 7–9, pertimbangan/amar telah diperiksa visual. Koreksi PTA yang membatasi saksi keluarga pada cerai gugat; bukan kuota saksi tiap pihak atau pembenaran setiap isi keterangan. Baca bersama aturan kategori lebih baru. Dalam 4135 keluarga sudah didengar; fokus tetap bobot dan pengetahuan saksi.
@@ -392,7 +396,7 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-017 — Materiil/Formil — ketidaksesuaian unsur alasan perceraian
 
-**Penguatan formil Tahap 2 (HK-015 r4):** sekalipun relaas tidak memenuhi syarat, hasil perceraian tidak otomatis batal setelah pemeriksaan kembali; jika PTA menilai unsur b/f terbukti dan kesempatan membela efektif, hasil dapat dipertahankan. Uji secara mandiri unsur gugatan dan alasan, tidak bergantung pada relaas saja. Tidak mengubah ARG.
+**Penguatan formil Tahap 2 (HK-015 r5):** keabsahan relaas dan kecukupan pemeriksaan kembali wajib diuji mandiri. Kesempatan mengajukan bantahan tidak menunjukkan dengan sendirinya bahwa bantahan telah dinilai secara memadai. Kekurangan alasan pada hlm. 53–54 dan 57,59–60 harus dinilai berdasarkan norma dan bukti, bukan praduga hasil PTA. Tidak mengubah ARG.
 
 **Penguatan Tahap 2 (HK-007 r4/008 r7):** MA 534 K/Pdt/1996, hanya indeks karakterisasi KY, memberi petunjuk risiko koreksi dari b ke f; belum ratio terverifikasi. MA 379 K/Ag/1995 scan cetak 15–16 menunjukkan kontra broken marriage (amar lengkap/tanggal belum ada); sebelum SEMA 3/2023. Jangan bertumpu pada perbedaan pasal atau kehendak sepihak; uji b dan f mandiri dengan norma tervalidasi. PA Probolinggo 353/2024 contoh b bermasalah, bukan dasar afirmatif.
 
@@ -432,13 +436,15 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 2. **Pisah sekurang-kurangnya enam bulan.** [Replik 13–14](04-Replik.md#halaman-7) mengklaim durasi tidak dibantah. Duplik bagian J angka 14 membedakan keberadaan pisah dari tempat dan tanggalnya. [Catatan dialog PV-33–37](Info-Sidang.md) bukan BAS. P-1 diterbitkan 18 Juni 2026 menyebut domisili sejak 2024, tanpa bulan atau keterangan hidup bersama. Bahkan bila diasumsikan hidup bersama sampai foto 24 Februari 2024 dan berpisah segera sesudahnya, hingga Juni 2026 masih lebih dari dua tahun. Ini uji kemungkinan, bukan penetapan tanggal. Karena itu kesimpulan angka 20 bahwa foto menggugurkan ambang enam bulan tidak mengikuti buktinya. Sebaliknya, peluang waktu yang cukup bukan bukti kesinambungan.
 3. **Harapan rukun.** [Duplik bagian C angka 12–16](05-Duplik.md) menguraikan permohonan talak 22 Mei dan pencabutan 9 Juni 2026. Pengajuan dapat mendukung gambaran keretakan, pencabutan membatasi inferensi kehendak terakhir. Jangan mengasumsikan isi permohonan atau menyamakannya dengan ucapan talak 2019–2023. Upaya keluarga, sikap Terlawan mempertahankan gugatan dan perdamaian hanya sebagian (hal. 55–56) dapat mendukung penilaian pesimistis sekalipun Pelawan sungguh ingin rukun. Itu berbeda dari pembuktian sebab dan durasi.
 
-**Akibat:** dasar b tidak terjelaskan bahkan tanpa mendiskreditkan saksi. Dasar f masih berisiko menopang hasil yang sama bila penilai fakta menerima kronologi saksi dan rangkaian keretakan. Yang paling menentukan ialah kecukupan penjelasan sebab serta kesinambungan, bukan pembuktian alamat tunggal atau siapa yang bersalah. Seleksi diserahkan kepada GPT Banding.
+**Akibat (kontrol AGENTS terbaru):** pertimbangan tertulis belum cukup menunjukkan pemenuhan b, bahkan tanpa mendiskreditkan saksi: kepulangan Penggugat dan tidak adanya kunjungan bukan pembuktian Tergugat meninggalkan kediaman bersama dan menolak kembali. Untuk f, persesuaian narasi saksi, pisah rumah dan gagal damai tidak menjawab sendiri sumber pengetahuan, perselisihan berulang dan prospek rukun, terlebih setelah bantahan material. Penolakan kolektif PV-15–37 dan ketiadaan saksi Pelawan tidak menutup kekurangan pembuktian Penggugat asal. Dasar alternatif bukan jalan membenarkan amar; uji syaratnya secara mandiri. Ini alasan materiil untuk menguji pembatalan putusan, bukan kepastian hasil banding atau pernyataan tidak ada bukti sama sekali. Lihat HK-007 r5/008 r8. Seleksi diserahkan kepada GPT Banding.
 
 **Status:** UU, PP, pedoman dan putusan MK pada HK di atas siap pakai sesuai cakupan. KHI 116 b/f dan 133–134 terpetakan dalam [HK-007](Bank-Hukum.md#hk-007), [HK-008](Bank-Hukum.md#hk-008) dan [HK-004](Bank-Hukum.md#hk-004). Sejumlah putusan MA dan penerapan faktual masih terbuka.
 
 <a id="aud-018"></a>
 
 ### AUD-018 — Formil/Materiil — kecukupan pertimbangan atas keberatan material terhadap kesaksian
+
+**Kontrol AGENTS terbaru (HK-026 r3):** temuan kekurangan penalaran bukan sekadar kemungkinan: hlm. 57 mengadopsi alasan sebelum bantahan, hlm. 59 memakai ukuran nafkah untuk bukti dengan fungsi nonnafkah, dan hlm. 59–60 menarik inferensi ketidakseriusan dari ketiadaan saksi. Alasan tertulis tersebut belum memadai untuk mempertahankan fakta material b/f menurut HK-001/003/005/007/008. Batas BAS bukan keraguan atas kaidah hukum atau alasan menunda keberatan; tidak menetapkan hasil akhir.
 
 **Penguatan formil Tahap 2 (HK-015 r4):** PN Jakarta Selatan 345/2014 (7 Maret 2017) membatalkan Verstek karena gugatan tidak terbukti setelah pemeriksaan pokok, bukan cacat panggilan; PTA Kalimantan Selatan 11/2018 (teks salinan lampiran akademik, visual gagal) membatalkan Verzet/Verstek karena isu perkawinan dan bantahan yang belum dijawab memadai. Pembanding struktur pemeriksaan saja, tidak mengimpor fakta atau akibat otomatis. 08 memang menilai bukti dan mengadopsi alasan lama; uji kecukupan atas bantahan material, bukan mendalilkan tidak pernah diperiksa.
 
