@@ -17,6 +17,8 @@
 | KF-009 | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Dijawab 17 Desember: banding belum didaftarkan; akta/kanal menyusul |
 | [KF-010](#kf-010) | Register Verzet dan kelengkapan berkas lama dalam Bundel A | [IS-06](Info-Sidang.md#is-06), [AUD-002](Audit-Putusan-Verzet.md#aud-002), AUD-021 | Perlu bukti resmi saat tersedia |
 
+| [KF-011](#kf-011) | Kronologi terakhir serumah dan hasil kunjungan Batang Mei 2026 | [AUD-010](Audit-Putusan-Verzet.md#aud-010), [AUD-011](Audit-Putusan-Verzet.md#aud-011), AUD-017/018 | Belum diklarifikasi |
+
 <a id="kf-004"></a>
 
 ### KF-004 — Kesimpulan Terlawan
@@ -138,6 +140,19 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 **Status.** Belum tersedia register lengkap, BAS atau hasil inzage dalam bahan yang diperiksa. Tidak meminta ulang kronologi atau akses akun. Bila ada pemberitahuan inzage elektronik, catat tanggalnya dan sampaikan kekurangan berkas dalam jangka [HK-017](Bank-Hukum.md#hk-017), tanpa menunggu audit lanjutan. Untuk peninjauan cukup cuplikan relevan yang disamarkan. Belum ada kesimpulan kehilangan dokumen atau kesalahan petugas.
 
 **Penajaman pemeriksaan, GPT Formil 17 Desember 2026 WIB (bukan pertanyaan ulang):** pada daftar dokumen awal perlawanan, cek khusus tanda terima/daftar lampiran 3 Agustus dan keberadaan SKD 30 Juli yang disebut [KF-006](#kf-006). Jika tidak ada dalam berkas resmi, pisahkan dari kekurangan Bundel A dan nilai jalur bukti tambahan menurut HK-016/017. Pada relaas, cek juga apakah bukti penerimaan pengganti memperlihatkan alasan tidak diserahkan pribadi, pemenuhan angka 6–7/13 SEMA 1/2023, serta salinan gugatan pada panggilan pertama sesuai PP 9/1975 Pasal 26(5) sejauh tercatat; tidak ada indikasi konkret saat ini bahwa salinan gugatan tidak disertakan, sehingga bukan temuan cacat baru. Untuk hasil mediasi, gunakan KF-008; untuk kesimpulan gunakan KF-004 dan cek penerusan kepada pihak, bukan sekadar keberadaan file. Prioritas praktis setelah pendaftaran: relaas kedua, BAS pembuktian asal/19 Oktober, kesimpulan yang dirujuk pada hlm. 48, dan kelengkapan bukti final. Tidak meminta akses login atau mengulang pertanyaan yang telah dijawab.
+
+<a id="kf-011"></a>
+
+### KF-011 — Kronologi terakhir serumah dan hasil kunjungan Batang
+
+**Pertanyaan material · GPT Materiil, 17 Desember 2026 WIB.** Sumber [Duplik J angka 14](05-Duplik.md#halaman-12), [PV-28–32](06-Pembuktian.md#pv-28), [PV-33–37](06-Pembuktian.md#pv-33), [IS-05/06](Info-Sidang.md#is-05), [Verstek hlm. 6–7 dan 10](02-Putusan-Verstek.md#halaman-6). Keberadaan pisah telah diakui; tidak meminta penyangkalan ulang.
+
+1. Kapan terakhir Pelawan dan Terlawan benar-benar hidup serumah sebagai suami istri (bulan/tahun jika tanggal tidak pasti)? Siapa yang meninggalkan kediaman bersama, ke mana, dan apakah setelah itu pernah kembali hidup serumah? Bedakan dari pertemuan atau kunjungan singkat. Bila ada bukti sezaman yang sudah diajukan atau belum, identifikasi saja; jangan merekonstruksi tanggal dari foto.
+2. Pada 5–6 Mei 2026 di Batang, apakah Pelawan bertemu langsung Terlawan atau hanya berkomunikasi dengannya? Siapa anggota keluarga yang benar-benar ditemui (terutama Nuryanti), kapan dan di mana secara umum? PV-34 mencatat ajakan jalan/renang dan maksud salaman sebelum sidang; PV-35 mencatat penantian, dan PV-37 pesan bahwa semalam datang tetapi tidak ada. Apa hasil kunjungan yang sebenarnya? Jangan mengasumsikan pertemuan atau kesepakatan rukun dari chat.
+
+**Materialitas:** jawaban pertama menguji durasi, kesinambungan dan karakter meninggalkan pasangan, bukan sekadar membuktikan salah tanggal. Jawaban kedua menentukan kekuatan bantahan per fakta terhadap kesaksian tidak pernah datang menemui, serta batas klaim kesungguhan. Keterangan pengguna belum otomatis bukti persidangan. Tidak perlu mengulang KF-005/007/008/010 atau menunda banding.
+
+**Jawaban:** belum tersedia. **Status:** belum diklarifikasi; gunakan batas klaim AUD-010/011 sambil melanjutkan seleksi.
 
 ## Format entri
 

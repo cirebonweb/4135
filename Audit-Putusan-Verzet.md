@@ -275,6 +275,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
+**Uji akhir fungsi bukti · Materiil, 17 Desember 2026 WIB.** [Gugatan 5 a](01-Gugatan.md#posita) mendalilkan jarang menafkahi dan uang untuk kepentingan sendiri; [Replik 9](04-Replik.md#halaman-5) mengakui pemberian uang tetapi menyatakan untuk anak dan kurang. Jangan mengubah dalil menjadi tidak pernah memberi. [PV-15/16](06-Pembuktian.md#pv-15) mencatat tiga jenis biaya, PV-17/18 pembayaran XL, PV-19 XL dan Telkom. Identitas pengguna XL menurut KF-005 didukung keterkaitan nomor dalam PV-29; pembayaran XL pribadi Terlawan tetap relevan langsung, meskipun kartu dipegang Pelawan. Biaya listrik/Internet pada masa serumah adalah kebutuhan rumah tangga, bukan otomatis pengeluaran eksklusif suami; setelah pisah, Internet Dawuan tidak diklaim sebagai manfaat langsung Terlawan. Hlm. 57–58 mengakui pembayaran berkala tetapi tidak menjelaskan mengapa manfaat XL pribadi dan biaya rumah tangga tidak dihitung sesuai HK-009. Keberatan afirmatif: penilaian mengabaikan peruntukan yang teridentifikasi dan tidak menjawab tuduhan penggunaan uang bagi diri sendiri. Bukan bukti kecukupan seluruh periode. Pemeriksaan tertulis selesai; tidak mengulang KF-005.
+
 <a id="aud-008"></a>
 
 ### AUD-008 — Materiil — sampel nafkah dan pembelian Shopee
@@ -290,6 +292,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 **Evaluasi awal, batas dan arah pengujian:** Total enam nota Rp2.940.716; nama Beti, alamat keluarga dan kontak Machmud konsisten. Bukti sampel tidak diklaim sebagai seluruh nafkah; nafkah tunai tetap merupakan dalil Pelawan. Hakim dapat menilai kecukupan berdasarkan keseluruhan perkara; uji alasan penilaian dan beban pembuktian terhadap dalil kelalaian sejak Agustus 2019. Tidak perlu memperluas audit ke resi/serah terima atau rekening sumber dana yang tidak dipersengketakan. Rujukan hukum dalam Kesimpulan perlu diverifikasi.
 
 **Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
+
+**Uji akhir fungsi bukti · Materiil, 17 Desember 2026 WIB.** PV-20 bertanggal Maret 2020, PV-21–25 terkonsentrasi Mei–Juni 2023; tidak boleh dianggap enam sampel tersebar merata sepanjang 2019–2023. Susu/popok/vitamin dan TV berbeda kategori; total nota tidak identik dengan nafkah tunai istri. Hlm. 58 sendiri mengakui belanja keluarga, tetapi menyebut bagian kecil tanpa ukuran kebutuhan, kemampuan atau rentang yang dinilai. Ukuran ini tidak menjawab tuduhan prioritas pengeluaran bagi diri sendiri. Gunakan bersama PV-15–19 sebagai fakta kontribusi yang diakui; dalil uang tunai tetap tidak terverifikasi. HK-001/002/009: Penggugat membuktikan kelalaian sebagai penyebab perselisihan, Pelawan membuktikan fakta pembayaran afirmatif; tidak mengalihkan seluruh beban ke salah satu pihak. Pemeriksaan tertulis selesai.
 
 <a id="aud-009"></a>
 
@@ -311,6 +315,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
+**Uji akhir fungsi bukti · Materiil, 17 Desember 2026 WIB.** Hlm. 58 menerima kebersamaan di rumah dan kolam pada 2020 sebagai fakta. Hal ini berlawanan dengan penggambaran menyeluruh tentang pengabaian keluarga, tetapi momen harmonis tidak meniadakan kemungkinan pertengkaran berulang pada kesempatan lain. [Gugatan 5 b–d](01-Gugatan.md#posita) memakai frekuensi sering/setiap bertengkar, bukan dalil tidak pernah ada momen baik. Serang generalisasi dan sumber pengetahuan saksi (AUD-018), bukan menyatakan video membuktikan seluruh periode harmonis, tidak pernah bermain game atau mengucap talak. Gunakan fakta kebersamaan yang diterima sendiri oleh Majelis, tanpa bergantung pada tafsir tawa/gerak atau audio belum diverifikasi. Ukuran nafkah pada hlm. 59 tidak menjawab relevansi ini. Pemeriksaan tertulis selesai.
+
 <a id="aud-010"></a>
 
 ### AUD-010 — Materiil — kronologi kepindahan ke Batang
@@ -327,6 +333,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 **Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
 
+**Uji akhir fungsi bukti · Materiil, 17 Desember 2026 WIB.** [PV-30/31](06-Pembuktian.md#pv-30) adalah dua titik tanggal rapor; tanggal 30 Desember melekat pada rapor, bukan tanggal tersendiri di kolom tanda tangan wali. PV-32 menampilkan tanggal/tempat acara 24 Februari 2024 dan pose bersama menurut identifikasi dalam DAB. Rangkaian ini merupakan bukti yang perlu dinilai terhadap kronologi perpindahan dan cakupan pernyataan saksi, bukan bukti otomatis hidup bersama terus-menerus. [Verstek hlm. 6–7](02-Putusan-Verstek.md#halaman-6) mengatakan tidak pernah berkumpul kembali; hlm. 10 mempersempit menjadi tidak berkumpul kembali dalam satu rumah tangga. Bedakan pertemuan dari kembali serumah. Replik 13 memperluas pengakuan keberadaan pisah menjadi durasi; Duplik J angka 14 menolak perluasan tersebut. Tanggal aktual terakhir hidup serumah material bagi pengujian b/f: [KF-011](Klarifikasi-Fakta.md#kf-011). Tidak menghitung sejak foto sebagai awal pisah. Pemeriksaan tertulis selesai; fakta kronologi aktual masih terbuka.
+
 <a id="aud-011"></a>
 
 ### AUD-011 — Materiil — kunjungan dan komunikasi keluarga
@@ -340,6 +348,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 **Evaluasi awal, batas dan arah pengujian:** PV-34 pukul 10.58 juga memuat pesan akan sidang cerai, maksud salaman dan tidak ke kampung lagi; catat sebagai potensi kontra. Baca bersama respons hangat, petunjuk, foto tugu, panggilan dan komunikasi pulang. Komunikasi tidak otomatis persetujuan rujuk, namun relevan dengan iktikad baik dan kesaksian tidak pernah datang. Jangan menghapus konteks yang tidak menguntungkan.
 
 **Status:** Dasar hukum di atas siap pakai sebatas cakupan HK. Penilaian bukti tetap terbuka.
+
+**Uji akhir fungsi bukti · Materiil, 17 Desember 2026 WIB.** PV-33/34 mengikat kedatangan di Wonosari dan komunikasi dengan Terlawan; PV-35 menunjukkan penantian dan tawaran menginap, tetapi pukul 17.44 masih ada pertanyaan mengapa belum ke rumah Nuryanti. PV-37 6 Mei pukul 05.55 mencatat pesan Pelawan bahwa semalam datang namun tidak ada orang (referen tempat perlu konteks). Tidak menyamakan kedatangan di desa/rumah keluarga dengan pertemuan langsung dengan Terlawan; fakta terakhir diperlukan untuk menilai bantahan terhadap kesaksian tidak pernah datang menemui. PV-34 pukul 10.58 menunjukkan konteks sidang cerai dan maksud salaman; ajakan jalan/renang, petunjuk, panggilan dan sambutan menunjukkan komunikasi aktif, bukan persetujuan rujuk. Kesungguhan harus diuji dari keseluruhan tindakan, bukan ketiadaan saksi. Klarifikasi terarah [KF-011](Klarifikasi-Fakta.md#kf-011) mengenai hasil kunjungan yang tidak tercantum pasti pada tangkapan layar. Tanpa jawaban, gunakan kedatangan dan komunikasi yang terdukung, jangan klaim pertemuan fisik atau tujuan tunggal rujuk. Pemeriksaan tertulis selesai.
 
 <a id="aud-012"></a>
 
@@ -364,6 +374,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 **Evaluasi awal, batas dan arah pengujian:** PV-15–25 (11) nafkah, PV-26–27 (2) dinamika, PV-28–32 (5) kronologi, PV-33–37 (5) iktikad baik. Penerimaan formal dan kekuatan bukti berbeda dari penilaian relevansi/kecukupan; bukan otomatis kontradiksi hanya karena bukti sah tetapi tidak cukup. Yang diuji ialah penggunaan alasan nafkah untuk menolak kelompok dengan tujuan lain, serta pengaruh terhadap pembuktian alasan perceraian. Hubungkan AUD-007–011 dan AUD-013 dengan [HK-008](Bank-Hukum.md#hk-008) dan [HK-009](Bank-Hukum.md#hk-009). Seleksi pada kerangka.
 
 **Status:** Dasar umum siap pakai. Penilaian per bukti dan aturan khusus masih terbuka.
+
+**Penyelesaian uji kelompok · Materiil, 17 Desember 2026 WIB.** Penilaian hlm. 57–60 menghasilkan tiga lompatan: (1) manfaat/kontribusi tertentu diakui tetapi kecukupan nafkah tidak terbukti; (2) alasan itu dipakai menolak 23 bukti, termasuk 12 yang tujuan utamanya dinamika, kronologi, dan iktikad baik; (3) kegagalan bantahan dan saksi Pelawan dipakai untuk kembali pada Verstek. Langkah (1) belum membuktikan dalil kelalaian atau sebab konflik; langkah (2) tidak menjawab tujuan kelompok E–G DAB; langkah (3) tidak memulihkan kekurangan pembuktian unsur b/f. Hlm. 59 menyebut seluruh bukti surat, termasuk dua video yang telah dinilai sendiri. Keberatan bukan bahwa setiap bukti yang diterima wajib membuktikan semua dalil, melainkan bahwa alasan kolektif tidak mempunyai hubungan dengan fungsi bukti yang dibuang. HK-001/003/005/007/008/009/019; baca bersama AUD-007–011, 013, 017–018. Dampak: dasar mempertahankan amar 2–4 harus diuji ulang per unsur, bukan sekadar koreksi klasifikasi bukti. Uji tertulis selesai untuk kelompok PV-15–37 berdasarkan pemeriksaan digital terdahulu dan transkripsi; BAS/bundel pada KF-010 serta fakta KF-011 tetap terbuka. GPT Banding menyeleksi ARG; tidak membuat naskah banding sebelum kerangka divalidasi.
 
 <a id="aud-013"></a>
 
