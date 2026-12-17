@@ -6,9 +6,9 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 ## Tahap aktif
 
-**Tahap aktif: telaah dan finalisasi [11-Banding.md](11-Banding.md).** Audit, riset hukum dan strategi [09-Kerangka.md](09-Kerangka.md#inti-hasil) selesai; 09 dan [10-Konsep.md](10-Konsep.md) disetujui pengguna pada 17 Desember 2026 WIB. Naskah 11 telah direkonstruksi sesuai 10 ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); belum disetujui sebagai naskah resmi.
+**Tahap aktif: persetujuan pengguna atas [11-Banding.md](11-Banding.md).** Penyempurnaan BAB I–V dan pemeriksaan akhir redaksional selesai pada 18 Desember 2026 WIB ([commit 52a177f](https://github.com/cirebonweb/4135/commit/52a177f65038e0e0e07f396dfa4f8cbdbea0af6b)); status tetap draf. Audit, riset hukum dan strategi [09-Kerangka.md](09-Kerangka.md#inti-hasil) selesai; 09 dan [10-Konsep.md](10-Konsep.md) disetujui pengguna pada 17 Desember 2026 WIB. Naskah 11 telah direkonstruksi sesuai 10 ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); belum disetujui sebagai naskah resmi.
 
-**Fokus pengguna: [11-Banding.md](11-Banding.md).** Telaah naskah secara bertahap; tidak perlu membaca dokumen turunan untuk setiap revisi.
+**Fokus pengguna: [11-Banding.md](11-Banding.md).** Telaah naskah utuh untuk persetujuan akhir; tidak perlu membaca dokumen turunan. Sebelum pengajuan, periksa status pendaftaran/akta, tanggal, tanda tangan dan data identitas yang diperlukan.
 
 **Alur GPT Banding:** AGENTS → bagian 11 yang dikerjakan → pertimbangan 08 dan keberatan relevan 07 → revisi dan verifikasi 11. Gunakan 09/10 sebagai kontrol strategi dan struktur; audit, indeks, bukti dan Bank Hukum sebagai referensi sesuai kebutuhan. Jangan mengulang audit/riset atau membuat dokumen turunan baru tanpa kebutuhan material. Pertahankan ARG-01–05, PH-010, akses anak dan petitum primer. Naskah belum resmi.
 
@@ -28,7 +28,7 @@ Status pendaftaran dan tenggat banding: [KF-009 — status terkini](Klarifikasi-
 | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | Majelis Hakim |
 | [09-Kerangka.md](09-Kerangka.md) | Strategi internal |
 | [10-Konsep.md](10-Konsep.md) | Konsep/filtering dan sistematika; disetujui |
-| [11-Banding.md](11-Banding.md) | Draf hasil rekonstruksi; telaah dan finalisasi |
+| [11-Banding.md](11-Banding.md) | Draf hasil penyempurnaan; menunggu persetujuan pengguna |
 
 Machmud adalah Pelawan/Tergugat asal. Samsul Komar, S.H. adalah kuasa Terlawan/Penggugat asal.
 
