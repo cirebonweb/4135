@@ -6,7 +6,7 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 ## Tahap aktif
 
-Audit, riset hukum dan evaluasi independen selesai secara operasional. Pengguna telah memberikan validasi akhir atas keseluruhan [09-Kerangka.md](09-Kerangka.md#inti-hasil) versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md) pada 17 Desember 2026 WIB, termasuk ARG-05 dan arah amar 5. Pengguna mengizinkan penyusunan bertahap. [Draf Memori Banding](10-Banding.md) memuat objek banding dan alasan pertama (huruf b). Tahap aktif adalah penelaahan bagian pertama oleh pengguna.
+Audit, riset hukum dan evaluasi independen selesai secara operasional. Pengguna telah memberikan validasi akhir atas keseluruhan [09-Kerangka.md](09-Kerangka.md#inti-hasil) versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md) pada 17 Desember 2026 WIB, termasuk ARG-05 dan arah amar 5. Pengguna mengizinkan penyusunan bertahap. Pengguna menyetujui [bagian pertama versi 3faa86f](https://github.com/cirebonweb/4135/blob/3faa86f1af2f9a86f41f583e2278d16bac453bba/10-Banding.md). Tahap aktif adalah penelaahan alasan banding kedua dalam [10-Banding.md](10-Banding.md), termasuk penilaian bukti tandingan dan simpulan ketidaksungguhan.
 
 Gunakan hasil yang telah teruji. Pemeriksaan tambahan hanya dilakukan apabila material.
 
