@@ -130,6 +130,16 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 
 **Tindak lanjut:** susun kerangka dan persiapan naskah secara terarah sesuai tahap aktif, selaraskan waktu pendaftaran dan penyelesaian memori, sediakan cadangan waktu untuk kendala sistem/pembayaran dan pastikan pengajuan sah sebelum tenggat yang dikonfirmasi pengguna. Jangan mengulang dorongan mendaftar segera tanpa mempertimbangkan klarifikasi ini; jangan pula menganggap tanggal batas akhir sebagai target pendaftaran yang telah diputuskan. Catat akta, tanggal pernyataan aktual dan informasi e-Court ketika tersedia; hitung tenggat memori sesuai HK-017. Kanal bukti tambahan tetap belum diklarifikasi. Riwayat jawaban sebelumnya dipertahankan sebagai catatan proses.
 
+**Klarifikasi lanjutan — pilihan tanggal dan WhatsApp PA Sumber, 17 Desember 2026 WIB.** Pengguna mempertimbangkan pendaftaran pada 23 atau 28 Desember 2026, belum memilih. Koreksi kalender: tanggal 23 adalah Rabu (pengguna menyebut Kamis); tanggal 28 adalah Senin. Menurut pengguna, 24–25 Desember cuti/libur dan 26–27 PA Sumber libur; jadwal layanan belum diverifikasi langsung. Dengan asumsi pernyataan sah pada tanggal pilihan dan tujuh hari kalender HK-017, simulasi batas memori adalah 30 Desember 2026 atau 4 Januari 2027; bukan tanggal aktual yang ditampilkan e-Court.
+
+Transkripsi percakapan WhatsApp yang diberikan pengguna (belum diperiksa terhadap tangkapan layar asli):
+
+- 08.28 — Saya: “Assalamu’alaikum. Mohon informasi, apakah Memori Banding wajib diserahkan bersamaan dengan pendaftaran permohonan banding, atau dapat diserahkan setelahnya? Jika dapat diserahkan setelahnya, kapan batas waktu penyerahannya? Terima kasih.”
+- 11.25 — Informasi dan Pengaduan Pengadilan Agama Sumber: “Wa'alikum salam,setelah bapak mendaftar banding nanti di akun ecourt akan tertera batas akhir penyerahan memorinya pak,biasnya diberi waktu kurang lebih 1 minggu.”
+- 11.26 — Informasi dan Pengaduan Pengadilan Agama Sumber: “jadi akan ada keterangan secara otomatis”
+
+**Hasil dan batas:** jawaban layanan PA Sumber mendukung penyerahan memori setelah pendaftaran dengan tenggat otomatis; tidak menyebut tanggal pasti, jam batas, waktu pembayaran/validasi, atau prosedur gangguan. Tidak mengubah norma HK-017 maupun menyamakan keterangan WA dengan akta. Pertanyaan tambahan yang material: (1) jam batas 28 Desember dan tindakan apa yang harus selesai agar permohonan sah/tepat waktu (pengajuan, pembayaran, validasi/akta), terutama jika petugas baru memproses kemudian; (2) kesiapan layanan/VA pada 23 dan 28 serta prosedur resmi jika sistem atau pembayaran bermasalah pada hari terakhir; (3) apakah jadwal memori untuk dua tanggal tersebut mengikuti simulasi tujuh hari kalender, termasuk libur, dan dapatkah unggah pada hari libur; (4) kanal formal, bukti penerimaan dan pencatatan bukti tambahan bila diperlukan (HK-016/017). Pilihan tanggal tetap pengguna; tidak menetapkan pendaftaran hari terakhir sebagai aman. 
+
 <a id="kf-010"></a>
 
 ### KF-010 — Register elektronik dan kelengkapan berkas yang sudah diajukan
