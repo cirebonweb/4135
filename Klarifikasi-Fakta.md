@@ -9,12 +9,13 @@
 | KF-001 | Tanggal surat gugatan dan pendaftaran (18/22/12 Juni 2026) | [Gugatan](01-Gugatan.md#halaman-1), [Verstek](02-Putusan-Verstek.md#halaman-2), [Replik](04-Replik.md#pokok-replik) | Belum diklarifikasi |
 | KF-002 | Variasi tanggal, jam, dan kode bukti | [Catatan integritas indeks putusan](Indeks-Putusan-Verzet.md) | Perlu pemeriksaan sumber apabila relevan |
 | KF-003 | Perbedaan penulisan nama dalam kutipan amar Verstek | [Amar Verstek](02-Putusan-Verstek.md#mengadili), [kutipan dalam Putusan Verzet](08-Putusan-Verzet.md#kutipan-amar-verstek) | Belum diverifikasi terhadap PDF |
-| KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Telah diklarifikasi; tangkapan layar mendukung; lanjut audit |
+| KF-004 | Perbedaan keterangan unggahan Kesimpulan Terlawan dan rujukan kesimpulan halaman 6 | [IS-07](Info-Sidang.md#is-07), [hal. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan), [hal. 48](08-Putusan-Verzet.md#pertimbangan-plt-2) | Telah diklarifikasi; tangkapan layar mendukung; uji AUD-002 selesai, verifikasi berkas di KF-010 |
 | KF-005 | Identitas pelanggan PLN, XL, IndiHome dan konteks pembayaran kartu kredit | [PV-3–5](06-Pembuktian.md#pv-3), [PV-15–19](06-Pembuktian.md#pv-15), [PV-29](06-Pembuktian.md#pv-29), [Kesimpulan angka 18](07-Kesimpulan.md), [Posita Gugatan angka 2](01-Gugatan.md#posita) | Telah dijawab; sumber PV cocok untuk nomor dan transaksi; batas verifikasi dicatat |
 | KF-006 | Dua SKD Dawuan: pendaftaran Verzet dan pembuktian | [SKD 30 Juli](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [PV-2](06-Pembuktian.md#pv-2), [hal. 52–53](08-Putusan-Verzet.md#pertimbangan-domisili-lanjutan), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | Telah dijawab; penyerahan SKD Juli menurut Pelawan; status berkas pengadilan belum diketahui |
 | KF-007 | Konteks audio-visual PV-26 dan PV-27 | [PV-26](06-Pembuktian.md#pv-26), [PV-27](06-Pembuktian.md#pv-27), [AUD-009](Audit-Putusan-Verzet.md#aud-009) | Telah dijawab; keempat MP4 diperiksa visual, laporan transkripsi AI dibaca dan hash audio cocok; audio belum diverifikasi secara independen |
 | KF-008 | Cakupan kesepakatan 7 September 2026 dan identitas anak kedua | [AUD-015](Audit-Putusan-Verzet.md#aud-015), [AUD-019](Audit-Putusan-Verzet.md#aud-019) | Perlu bukti; belum dijawab |
 | KF-009 | Status permohonan banding dan kanal bukti tambahan | [IS-08](Info-Sidang.md#is-08), [HK-017](Bank-Hukum.md#hk-017) | Dijawab 17 Desember: banding belum didaftarkan; akta/kanal menyusul |
+| [KF-010](#kf-010) | Register Verzet dan kelengkapan berkas lama dalam Bundel A | [IS-06](Info-Sidang.md#is-06), [AUD-002](Audit-Putusan-Verzet.md#aud-002), AUD-021 | Perlu bukti resmi saat tersedia |
 
 <a id="kf-004"></a>
 
@@ -115,6 +116,20 @@ SHA-256 Audio_PV-26_PV-27.zip: `0d80a258fd8bfe9fcae3f9431a26f8d93fb4168882c6cc32
 **Pertanyaan material (17 Desember 2026):** Apakah permohonan banding sudah dinyatakan? Jika sudah, tanggal pernyataan pada akta/riwayat SIP, status pengiriman berkas jika tersedia, serta petunjuk resmi kepaniteraan tentang cara mencatat bukti tambahan. Tangkapan layar/akta boleh disamarkan data yang tidak diperlukan; tidak meminta kredensial. Jika belum, jangan menunda karena riset atau seleksi dokumen. HK-017 r3: tenggat kerja 28 Desember jika pemicu sah 14 Desember; memori dihitung dari tanggal pernyataan, bukan tanggal putusan.
 
 **Jawaban pengguna 17 Desember 2026:** banding belum didaftarkan. **Status:** sudah diklarifikasi mengenai pendaftaran; akta, tanggal pernyataan aktual, status SIP dan kanal bukti tambahan belum ada. Batas kerja 28 Desember jika pemicu sah 14 Desember. Jangan menunggu penelitian atau seleksi dokumen untuk mendaftar. Memori dihitung dari tanggal pernyataan. Tidak ada konfirmasi langsung kepaniteraan; tidak mengulang KF-005/006.
+
+<a id="kf-010"></a>
+
+### KF-010 — Register elektronik dan kelengkapan berkas yang sudah diajukan
+
+**Perlu bukti resmi · 17 Desember 2026 WIB · GPT Formil.** Pemeriksaan dokumen untuk AUD-021, [AUD-002](Audit-Putusan-Verzet.md#aud-002), [AUD-005](Audit-Putusan-Verzet.md#aud-005), [AUD-006](Audit-Putusan-Verzet.md#aud-006) dan [AUD-018](Audit-Putusan-Verzet.md#aud-018). Terpisah dari status pendaftaran banding dan bukti baru pada [KF-009](#kf-009).
+
+**Pertanyaan saat berkas dapat diakses.** Apakah register Verzet dan daftar Bundel A memperlihatkan rangkaian agenda serta berkas final yang sama meski riwayat di layar terbagi? Cocokkan kode yang tampil dengan [08 hlm. 2](08-Putusan-Verzet.md#halaman-2), riwayat [IS-02](Info-Sidang.md#is-02) dan [IS-06](Info-Sidang.md#is-06). Cukup identifikasi entri hilang, berbeda, atau tidak dapat dibuka, jika ada.
+
+- **6 dan 20 Juli.** Cocokkan dua relaas dengan bukti serah sesuai resi, terutama dokumentasi penerima pengganti atau jalur desa untuk panggilan kedua. Bila rincian tidak dapat dilihat pihak, minta konfirmasi pemeriksaan melalui kepaniteraan. Tidak perlu menyalin foto identitas atau koordinat ke sini.
+- **Pembuktian.** Cocokkan BAS saksi perkara asal serta redaksi konfirmasi 19 Oktober dengan [08 hlm. 35](08-Putusan-Verzet.md#halaman-35). Periksa BAS 16 November dan bukti final PL/T-1–37, termasuk keterbacaan pelacakan dan keberadaan media video. Jangan menyamakan unggahan awal dengan versi perbaikan.
+- **23 November.** Cari kalender, BAS dan simpulan yang menurut [hlm. 41](08-Putusan-Verzet.md#penyampaian-kesimpulan) diunggah Terlawan. Bila ditemukan, cocokkan halaman 6 dan jejak penerusan. Bila tidak ditemukan, catat lingkup berkas yang diperiksa, termasuk tanggapan pengadilan bila ada. Jawaban pengguna [KF-004](#kf-004) tetap selesai.
+
+**Status.** Belum tersedia register lengkap, BAS atau hasil inzage dalam bahan yang diperiksa. Tidak meminta ulang kronologi atau akses akun. Bila ada pemberitahuan inzage elektronik, catat tanggalnya dan sampaikan kekurangan berkas dalam jangka [HK-017](Bank-Hukum.md#hk-017), tanpa menunggu audit lanjutan. Untuk peninjauan cukup cuplikan relevan yang disamarkan. Belum ada kesimpulan kehilangan dokumen atau kesalahan petugas.
 
 ## Format entri
 
