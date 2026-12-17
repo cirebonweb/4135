@@ -18,7 +18,7 @@ Berpikir sebagai investigator, menganalisis sebagai auditor, meneliti sebagai pr
 
 ## Kemandirian dan fokus
 
-Baca [README.md](README.md) untuk tahap aktif; kerjakan mandat pengguna dengan metode yang efektif. Gunakan hasil teruji, mulai audit dari pertimbangan/amar 08, gunakan sumber lain sesuai isu. Jangan menunggu hal nonmaterial atau mengulang pengujian selesai tanpa perkembangan material. Klarifikasi hanya bila keputusan substantif memerlukan informasi atau kewenangan pengguna; selesaikan pekerjaan lainnya. Hindari riset biaya perkara yang dikecualikan.
+Baca [README.md](README.md) untuk tahap aktif; kerjakan mandat pengguna dengan metode yang efektif. Gunakan hasil teruji, mulai audit dari pertimbangan/amar 08. Untuk Banding: inti 09 → ARG terkait → [peta PH/AM](Indeks-Putusan-Verzet.md#navigasi-berdasarkan-arg) → sumber material melalui [indeks parsial](Indeks-Pembacaan-Parsial.md); jangan membaca otomatis semua rujukan pada amar bersama. Integrasikan seluruh AM dan unit material tanpa ARG; periksa kontra serta batas sumber. Jangan menunggu hal nonmaterial atau mengulang pengujian selesai tanpa perkembangan material. Klarifikasi hanya bila keputusan substantif memerlukan informasi atau kewenangan pengguna; selesaikan pekerjaan lainnya. Hindari riset biaya perkara yang dikecualikan.
 
 Utamakan penyelesaian Memori Banding, bukan administrasi GPT. Ikuti metode dua lapis dalam [AUD](Audit-Putusan-Verzet.md#penilaian-awal-banding) dan [09](09-Kerangka.md#seleksi-dua-lapis), evaluasi independen serta validasi pengguna sebelum menyusun 10. GPT Banding tetap pemilik seleksi strategis, termasuk penilaian seluruh amar. Jangan mengubah strategi material tanpa validasi.
 

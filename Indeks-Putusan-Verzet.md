@@ -10,7 +10,7 @@ Git blob transkripsi yang menjadi dasar rentang baris: `f267b2a41267eef63291869d
 
 ## Navigasi berdasarkan ARG
 
-Turunan mekanis kolom ARG terkait pada peta PH/AM; tidak memuat keputusan seleksi baru. Tautan unit menuju **baris peta** (rujukan AUD/HK/PV/KF dan Seleksi), bukan langsung teks 08. Baris MD adalah posisi dalam versi indeks ini; gunakan hanya pada blob indeks yang baru diperiksa. Periksa [batas seleksi](#batas-seleksi) dan seluruh AM, termasuk unit tanpa ARG. Jika anchor tidak membatasi pengambilan, gunakan rentang baris peta, kemudian rentang 08 sesuai kolom sumber. Perbarui blok ini dari tabel bila peta berubah; validator menolak ketidaksesuaian.
+Turunan mekanis kolom ARG terkait pada peta PH/AM; tidak memuat keputusan seleksi baru. Tautan unit menuju **baris peta** (rujukan AUD/HK/PV/KF dan Seleksi), bukan langsung teks 08. Baris MD adalah posisi dalam versi indeks ini; gunakan hanya pada blob indeks yang baru diperiksa. Periksa [batas seleksi](#batas-seleksi) dan seluruh AM, termasuk unit tanpa ARG. Jika anchor tidak membatasi pengambilan, gunakan rentang baris peta, kemudian rentang 08 sesuai kolom sumber. Tautan AUD/HK pada amar bersama adalah konteks integrasi, bukan daftar bacaan wajib untuk setiap ARG; mulai dari poros ARG dalam 09, perluas jika material. Unit tanpa ARG tetap mengikuti kolom Seleksi (khusus PH-027, PH-028, PH-039 sebagai Pendukung; AM-01/06 Wajib). Perbarui blok ini dari tabel bila peta berubah; validator menolak ketidaksesuaian.
 
 <!-- ARG-NAV:BEGIN -->
 | ARG | Unit terkait (tautan ke baris peta) | Baris MD peta ini |

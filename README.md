@@ -10,7 +10,7 @@ Audit, riset hukum dan evaluasi independen selesai secara operasional. Fokus pad
 
 Gunakan hasil yang telah teruji. Pemeriksaan tambahan hanya dilakukan apabila material.
 
-Status pendaftaran dan tenggat banding: [KF-009](Klarifikasi-Fakta.md#kf-009).
+Status pendaftaran dan tenggat banding: [KF-009 — status terkini](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
 ## Dokumen perkara
 
@@ -45,7 +45,7 @@ Machmud adalah Pelawan/Tergugat asal. Samsul Komar, S.H. adalah kuasa Terlawan/P
 
 ## Navigasi cepat
 
-- [Indeks Putusan Verzet](Indeks-Putusan-Verzet.md)
+- [Indeks Putusan Verzet — navigasi ARG](Indeks-Putusan-Verzet.md#navigasi-berdasarkan-arg)
 - [Indeks Pembacaan Parsial](Indeks-Pembacaan-Parsial.md)
 
 Gunakan sumber secara selektif sesuai persoalan yang sedang dikerjakan.
