@@ -1,6 +1,6 @@
 # CONTRIBUTING.md — Proyek 4135
 
-Referensi praktis pengguna untuk membuka percakapan baru, menyalin prompt dan memilih lingkungan/model GPT. **Bukan bacaan rutin GPT atau sumber pedoman kerja.** [README.md](README.md) menetapkan navigasi dan tahap aktif; [AGENTS.md](AGENTS.md) menetapkan pedoman kerja. GPT hanya perlu membuka atau memperbarui dokumen ini atas permintaan pengguna atau ketika perubahan referensi, mandat, alur atau struktur proyek berdampak langsung pada isinya.
+Referensi praktis pengguna untuk membuka percakapan baru, menyalin prompt dan memilih lingkungan/model GPT. **Bukan bacaan rutin GPT atau sumber pedoman kerja.** [README.md](README.md) menetapkan navigasi dan tahap aktif; [AGENTS.md](AGENTS.md) menetapkan pedoman berpikir dan integritas. GPT hanya perlu membuka atau memperbarui dokumen ini atas permintaan pengguna atau ketika perubahan referensi, mandat, alur atau struktur proyek berdampak langsung pada isinya.
 
 ## Cara penggunaan
 
@@ -20,8 +20,6 @@ Lakukan audit dan riset hukum acara serta prosedur terhadap Putusan Verzet. Cata
 
 Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
 
-Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
-Fokus pilihan pada keberatan prosedural, AUD/KF terkait dan tindak lanjut pemeriksaan hukum acara.
 ```
 
 ### GPT Materiil
@@ -36,8 +34,6 @@ Lakukan audit dan riset substansi perkara, fakta, kesaksian, alat bukti serta pe
 
 Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
 
-Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
-Fokus pilihan pada fakta, kelompok bukti, kontradiksi dan AUD/KF yang material.
 ```
 
 ### GPT Banding
@@ -54,8 +50,6 @@ Kelola strategi dan argumentasi dalam 09-Kerangka.md. Susun 10-Banding.md setela
 
 Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan perkembangan hasil audit. Commit hasil secara bertahap.
 
-Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
-Fokus pilihan pada sasaran, pengujian/seleksi ARG, risiko, kesiapan kerangka atau penyusunan naskah sesuai tahap; jangan mendahului validasi pengguna.
 ```
 
 ### GPT Hukum
@@ -68,7 +62,7 @@ Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT
 
 Periksa status dan titik lanjut penelitian dalam Hukum/Validasi.md serta HK terkait dalam Bank-Hukum.md. Jangan mengulang penelitian yang telah tervalidasi tanpa alasan material.
 
-Ikuti cakupan Tahap 1–2 dan standar validasi dalam AGENTS.md serta Hukum/Validasi.md. Pertahankan hasil kedua tahap; setelah selesai operasional, buka kembali hanya sesuai kebutuhan material atau arahan pengguna.
+Ikuti cakupan Tahap 1–2 dan standar validasi dalam Hukum/Validasi.md. Pertahankan hasil kedua tahap; setelah selesai operasional, buka kembali hanya sesuai kebutuhan material atau arahan pengguna.
 
 Kelola Bank-Hukum.md sebagai referensi operasional GPT Spesialis (kaidah, identitas hukum, versi yang berlaku, tautan detail resmi jika tersedia, naskah opsional, status dan batas cakupan). Pusatkan proses, inventaris, validasi, progres dan titik lanjut dalam Hukum/Validasi.md. Hubungkan hasil material dengan AUD terkait untuk penyempurnaan 09-Kerangka.md oleh GPT Banding dan 10-Banding.md setelah validasi pengguna. Jangan mengubah substansi rekaman perkara.
 
@@ -76,8 +70,6 @@ Hasilkan kaidah hukum tervalidasi yang siap digunakan oleh seluruh GPT Spesialis
 
 Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit setiap kesatuan penelitian secara bertahap.
 
-Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
-Fokus pilihan pada kelompok rujukan yang belum diperiksa, status HK, implikasi AUD dan titik lanjut tahap penelitian.
 ```
 
 ### GPT Dokumentasi
@@ -94,7 +86,6 @@ Pertahankan integritas rekaman perkara. Jangan mengubah fakta, kesimpulan hukum,
 
 Peran dokumentasi dan diskusi umum bersifat fleksibel. Kerjakan permintaan pengguna secara mandiri, lakukan koreksi yang termasuk mandat, dan commit hasil secara bertahap apabila ada perubahan repository.
 
-Untuk pekerjaan bertahap, tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
 ```
 
 ### GPT Work
@@ -158,7 +149,7 @@ GPT Work memeriksa penanda literal `HANDOFF-WORK` pada versi main terbaru dari d
 | Perolehan bahan klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
 | Eksekusi pendukung kerangka | [09-Kerangka.md](09-Kerangka.md) |
 
-Untuk hasil pemeriksaan PV, rujuk anchor di 06-Pembuktian.md tanpa mengubah substansi rekaman perkara; pencatatan/status mengikuti AGENTS.md. Jika dokumen pencarian tidak dapat diakses, jangan menyimpulkan antrean kosong.
+Untuk hasil pemeriksaan PV, rujuk anchor di 06-Pembuktian.md tanpa mengubah substansi rekaman perkara; catat sumber, tanggal/jam WIB, hasil, status dan batas pemeriksaan pada anchor PV. Jika dokumen pencarian tidak dapat diakses, jangan menyimpulkan antrean kosong.
 
 ### Format dan siklus status
 

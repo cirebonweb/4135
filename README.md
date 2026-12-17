@@ -25,7 +25,7 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 
 ## Navigasi dan informasi pendukung
 
-- [AGENTS.md](AGENTS.md): pedoman berpikir, peran dan cara kerja GPT.
+- [AGENTS.md](AGENTS.md): pedoman berpikir, argumentasi, fokus dan integritas GPT.
 - [CONTRIBUTING.md](CONTRIBUTING.md): kumpulan prompt pembuka GPT dan referensi model/lingkungan untuk pengguna; bukan bacaan rutin GPT.
 - [Bank-Hukum.md](Bank-Hukum.md): referensi operasional GPT Spesialis, kaidah hukum tervalidasi, identitas hukum dan tautan resmi; akses selektif tanpa validasi ulang rutin. GPT Hukum menggunakan [tahapan, inventaris, hasil pemeriksaan dan titik lanjut](Hukum/Validasi.md#tahapan-penelitian) untuk kebutuhan tambahan yang material; [arsip sumber](Hukum/Sumber/README.md) untuk verifikasi khusus.
 
@@ -50,21 +50,21 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 ## Serah terima ke GPT Banding
 
 - Hasil serah terima: [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding).
-- Ikuti [mandat dua lapis](AGENTS.md#penilaian-argumentasi-dua-lapis). Gunakan hasil yang siap tanpa menunggu pemeriksaan nonmaterial. Pertahankan independensi penilaian seluruh amar (termasuk hadhanah) serta batas sumber; koordinasikan kebutuhan material melalui repository, bukan melalui pengguna.
+- Ikuti [metode seleksi dua lapis](09-Kerangka.md#seleksi-dua-lapis). Gunakan hasil yang siap tanpa menunggu pemeriksaan nonmaterial. Pertahankan independensi penilaian seluruh amar (termasuk hadhanah) serta batas sumber; koordinasikan kebutuhan material melalui repository, bukan melalui pengguna.
 - **Prioritas administratif paralel:** [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009) menjadi sumber status pendaftaran, pilihan waktu pengguna, tenggat dan hasil konfirmasi PA Sumber/e-Court; [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan perhitungan tenggat. Selaraskan kesiapan naskah dengan pendaftaran sah sebelum tenggat, dengan cadangan waktu untuk kendala sistem/pembayaran.
 - Sasaran primer dan tanpa opsi cadangan telah ditegaskan pengguna; persetujuan metode/transisi dan penegasan tersebut bukan validasi seluruh kerangka/amar 5. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
 
 ## Aturan fokus AI
 
-Baca [AGENTS.md](AGENTS.md) untuk pedoman kerja, sumber utama tiap jenis informasi, strategi litigasi, integritas commit dan panel tindak lanjut. Gunakan titik awal sesuai tahap aktif.
+Baca [AGENTS.md](AGENTS.md) sebagai pedoman berpikir dan integritas. Gunakan titik awal sesuai tahap aktif; format laporan dan metode kerja fleksibel sesuai kebutuhan.
 
 ## Fokus per isu dan status sumber
 
-Ikuti [alur pemeriksaan sumber dalam AGENTS.md](AGENTS.md#alur-pemeriksaan-sumber-dan-pencatatan). Gunakan indeks sesuai jenis sumber; periksa blob sebelum memakai rentang pada HEAD dan perluas pembacaan bila konteks material belum cukup.
+Ikuti [prinsip integritas AGENTS.md](AGENTS.md#integritas). Gunakan indeks sesuai jenis sumber; periksa blob sebelum memakai rentang pada HEAD dan perluas pembacaan bila konteks material belum cukup.
 
 ## Integritas dan arsip
 
-Aturan perlindungan rekaman perkara dan koreksi terlacak berada di [AGENTS.md](AGENTS.md#bank-hukum-dan-integritas-sumber).
+Aturan perlindungan rekaman perkara dan koreksi terlacak berada di [AGENTS.md](AGENTS.md#integritas).
 
 Versi aktif 02 dan 08 sama-sama menggunakan deduplikasi kutipan, tetapi berbeda fungsi: 02 merupakan dokumen pembanding, sedangkan 08 merupakan objek utama audit. Keduanya bukan transkripsi verbatim pada bagian kutipan yang diganti rujukan. [Arsip lengkap pra-deduplikasi](https://github.com/cirebonweb/4135/tree/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5) pada [commit tetap `0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5`](https://github.com/cirebonweb/4135/commit/0c3ae6b9c70b1f32653bb1c2ecc3113bf7e610a5) mempertahankan teks lama. PDF asli tetap sumber otoritatif untuk verifikasi hukum bila tersedia; tidak diperlukan untuk pembacaan rutin. Pemetaan kutipan terdapat pada [Indeks-Duplikasi.md](Indeks-Duplikasi.md).
 

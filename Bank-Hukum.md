@@ -6,7 +6,7 @@
 
 ## Cara menggunakan
 
-Mulai dari isu/AUD → indeks → HK terkait (baca selektif; jika sudah tersedia dalam konteks, tidak perlu membuka ulang). Gunakan kaidah tervalidasi langsung sesuai cakupannya; uji penerapan pada fakta, bukan ulangi validasi hukum. Status Terbatas: gunakan bagian yang terverifikasi, teliti sisanya hanya jika material. Cari/ajukan dasar tambahan atau koreksi jika diperlukan; evaluasi ulang hanya karena konflik, perubahan hukum, kebutuhan kutipan atau perbedaan konteks material. [Pedoman](AGENTS.md#bank-hukum-dan-integritas-sumber) · [Validasi dan progres GPT Hukum](Hukum/Validasi.md) · [Sumber](Hukum/Sumber/README.md). Dua tautan terakhir bukan bacaan rutin.
+Mulai dari isu/AUD → indeks → HK terkait (baca selektif; jika sudah tersedia dalam konteks, tidak perlu membuka ulang). Gunakan kaidah tervalidasi langsung sesuai cakupannya; uji penerapan pada fakta, bukan ulangi validasi hukum. Status Terbatas: gunakan bagian yang terverifikasi, teliti sisanya hanya jika material. Cari/ajukan dasar tambahan atau koreksi jika diperlukan; evaluasi ulang hanya karena konflik, perubahan hukum, kebutuhan kutipan atau perbedaan konteks material. [Pedoman](AGENTS.md#integritas) · [Validasi dan progres GPT Hukum](Hukum/Validasi.md) · [Sumber](Hukum/Sumber/README.md). Dua tautan terakhir bukan bacaan rutin.
 
 ## Profil dan cakupan penelitian
 
@@ -497,5 +497,5 @@ Format ringkas entri (template, bukan hasil riset):
 
 ## Penanganan temuan dan koreksi
 
-Ikuti [AGENTS.md — Bank Hukum dan integritas sumber](AGENTS.md#bank-hukum-dan-integritas-sumber) untuk koreksi HK dan penanganan AUD/ARG terdampak. Pertahankan rekaman perkara 01–08; gunakan status dan format entri di atas serta [standar validasi](Hukum/Validasi.md#standar-validasi). Seleksi ARG dan naskah akhir tetap mengikuti tahap yang diizinkan.
+Ikuti [AGENTS.md — Integritas](AGENTS.md#integritas) untuk koreksi HK dan penanganan AUD/ARG terdampak. Pertahankan rekaman perkara 01–08; gunakan status dan format entri di atas serta [standar validasi](Hukum/Validasi.md#standar-validasi). Seleksi ARG dan naskah akhir tetap mengikuti tahap yang diizinkan.
 
