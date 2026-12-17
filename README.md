@@ -1,8 +1,8 @@
 # 4135
 
-Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding. **Tahap aktif: pengembangan, pengujian dan seleksi argumentasi dalam [09-Kerangka.md](09-Kerangka.md) oleh GPT Banding.** Transisi disetujui pengguna pada 17 Desember 2026 WIB. Audit Formil, Materiil dan riset hukum Tahap 1–2 selesai secara operasional dalam cakupan sumber yang tersedia. Pemeriksaan tambahan dilakukan secara terfokus apabila material; tidak mengulang pekerjaan yang telah selesai. Penyusunan `10-Banding.md` baru dilakukan setelah kerangka divalidasi pengguna.
+Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding. **Tahap aktif: pengembangan argumentasi dua lapis — penilaian awal spesialis dan seleksi strategis GPT Banding dalam [09-Kerangka.md](09-Kerangka.md).** Transisi dan metode dua lapis disetujui pengguna pada 17 Desember 2026 WIB. Status pekerjaan mengikuti register progres dan kerangka di bawah. Audit Formil, Materiil dan riset hukum Tahap 1–2 selesai secara operasional dalam cakupan sumber yang tersedia. Pemeriksaan tambahan dilakukan secara terfokus apabila material; tidak mengulang pekerjaan yang telah selesai. Penyusunan `10-Banding.md` baru dilakukan setelah kerangka divalidasi pengguna.
 
-**Tujuan proyek:** menghasilkan Memori Banding perkara 4135 yang kuat, tajam, terstruktur, persuasif dan dapat dipertanggungjawabkan berdasarkan fakta, bukti dan hukum.
+**Tujuan proyek:** menghasilkan Memori Banding perkara 4135 yang kuat, tajam, terstruktur, persuasif dan dapat dipertanggungjawabkan berdasarkan fakta, bukti dan hukum. Dokumentasi adalah ruang kerja GPT; pengguna cukup membaca [inti hasil 09](09-Kerangka.md#inti-hasil) untuk validasi keputusan material, dan membaca utuh `10-Banding.md` sebagai produk akhir untuk penyesuaian Word/PDF dan unggah e-Court.
 
 ## Dokumen perkara
 
@@ -18,10 +18,10 @@ Dokumentasi kerja perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori B
 | 6 | [06-Pembuktian.md](06-Pembuktian.md) | Machmud — Pelawan/Tergugat | Alat bukti |
 | 7 | [07-Kesimpulan.md](07-Kesimpulan.md) | Machmud — Pelawan/Tergugat | Kesimpulan Pelawan |
 | 8 | **[08-Putusan-Verzet.md](08-Putusan-Verzet.md)** | Majelis Hakim | **Dokumen utama dan objek audit; pertimbangan serta amar** |
-| 9 | [09-Kerangka.md](09-Kerangka.md) | Internal proyek | Kerangka internal: seleksi, bobot dan penempatan argumentasi |
-| 10 | `10-Banding.md` | Internal proyek (rancangan) | Naskah Memori Banding; dibuat setelah validasi kerangka |
+| 9 | [09-Kerangka.md](09-Kerangka.md) | Internal proyek | Inti hasil untuk validasi; seleksi, bobot dan penempatan ARG internal |
+| 10 | `10-Banding.md` | Produk akhir pengguna (belum dibuat) | Naskah Memori Banding; dibuat setelah validasi kerangka |
 
-Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum Terlawan (semula Penggugat). Pihak asal menunjukkan pihak yang menyusun, mengajukan atau menerbitkan dokumen, bukan otomatis sumber setiap pernyataan atau penerbit setiap alat bukti di dalamnya. Dokumen 09–10 merupakan dokumen kerja internal proyek.
+Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum Terlawan (semula Penggugat). Pihak asal menunjukkan pihak yang menyusun, mengajukan atau menerbitkan dokumen, bukan otomatis sumber setiap pernyataan atau penerbit setiap alat bukti di dalamnya. 09 merupakan ruang kerja internal GPT dengan ringkasan untuk validasi pengguna; 10 merupakan produk akhir pengguna, bukan register proses.
 
 ## Navigasi dan informasi pendukung
 
@@ -43,15 +43,16 @@ Machmud adalah Pelawan (semula Tergugat); Samsul Komar, S.H. adalah kuasa hukum 
 | Audit (selesai operasional; buka kembali sesuai isu) | [Indeks-Putusan-Verzet.md](Indeks-Putusan-Verzet.md) untuk navigasi → [08-Putusan-Verzet.md](08-Putusan-Verzet.md) sebagai objek utama → dokumen pembanding sesuai isu → [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) sebagai register temuan |
 | Riset hukum pendukung (Tahap 1–2 selesai operasional) | Gunakan [Bank-Hukum.md](Bank-Hukum.md) sesuai cakupan HK dan [hasil serah terima](Hukum/Validasi.md#penyelesaian-operasional-tahap-2). GPT Hukum membuka kembali [titik riset](Hukum/Validasi.md#progres-dan-titik-lanjut) hanya untuk kebutuhan material. |
 | Klarifikasi | [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) |
-| **Pengembangan, seleksi dan validasi (aktif)** | **[09-Kerangka.md](09-Kerangka.md)** → AUD, HK, KF dan pertimbangan/amar terkait → [standar kesiapan kerangka](09-Kerangka.md#standar-kesiapan-kerangka) → validasi pengguna |
+| **Lapis 1 — penilaian awal (aktif)** | [Peta A–E dan progres](Audit-Putusan-Verzet.md#penilaian-awal-banding) → Formil/Materiil; Hukum menguji konstruksi dan akibat yang material; gunakan 08, AUD, HK, PV, KF selektif. |
+| **Lapis 2 — seleksi strategis (aktif sesuai hasil tersedia)** | [09-Kerangka.md](09-Kerangka.md#seleksi-dua-lapis) → integrasi, pengujian dan keputusan penempatan → [evaluasi independen](09-Kerangka.md#evaluasi-independen) → [inti hasil](09-Kerangka.md#inti-hasil) dan [standar kesiapan](09-Kerangka.md#standar-kesiapan-kerangka) → validasi pengguna |
 | Naskah akhir | Kerangka yang telah divalidasi; `10-Banding.md` baru dibuat setelah persetujuan |
 
 ## Serah terima ke GPT Banding
 
 - Hasil serah terima: [audit Formil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-formil--17-desember-2026-wib), [audit Materiil](Audit-Putusan-Verzet.md#penyelesaian-operasional-audit-materiil--17-desember-2026-wib) dan [kesiapan Bank Hukum](Bank-Hukum.md#kesiapan-penggunaan-oleh-gpt-banding).
-- Pertahankan batas pemeriksaan sumber dan klarifikasi terbuka; koordinasikan pemeriksaan tambahan yang material dengan spesialis terkait. Tidak perlu menunggu pemeriksaan nonmaterial untuk mengembangkan kerangka.
+- Ikuti [mandat dua lapis](AGENTS.md#penilaian-argumentasi-dua-lapis). Gunakan hasil yang siap tanpa menunggu pemeriksaan nonmaterial. Pertahankan independensi penilaian seluruh amar (termasuk hadhanah) serta batas sumber; koordinasikan kebutuhan material melalui repository, bukan melalui pengguna.
 - **Prioritas administratif paralel:** [KF-009 terbaru](Klarifikasi-Fakta.md#kf-009) menjadi sumber status pendaftaran, pilihan waktu pengguna, tenggat dan hasil konfirmasi PA Sumber/e-Court; [HK-017](Bank-Hukum.md#hk-017) menjadi rujukan perhitungan tenggat. Selaraskan kesiapan naskah dengan pendaftaran sah sebelum tenggat, dengan cadangan waktu untuk kendala sistem/pembayaran.
-- Persetujuan transisi tahap ini bukan persetujuan sasaran amar, seleksi ARG atau kerangka akhir. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
+- Persetujuan metode/transisi bukan persetujuan sasaran amar, bobot, seleksi ARG atau kerangka akhir. Validasi kerangka tetap diperlukan sebelum penyusunan naskah.
 
 ## Aturan fokus AI
 
