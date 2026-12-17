@@ -6,7 +6,9 @@
 
 ## 0. Inti hasil — ringkasan untuk validasi pengguna
 
-Pertahankan penerimaan formal Verzet; mohon pembatalan bagian merugikan Putusan Verzet, adili sendiri, nyatakan perlawanan beralasan/benar, batalkan Verstek dan **tolak gugatan cerai asal**. Tidak ada permohonan cadangan khusus; penutup *ex aequo et bono* sesuai keputusan pengguna. Rincian [permohonan primer](#permohonan-primer-tunggal).
+**Hasil integrasi GPT Banding untuk keputusan pengguna.** Pertahankan amar 1. Mohon PTA membatalkan bagian Putusan Verzet yang merugikan dan mengadili sendiri: nyatakan perlawanan beralasan dan Pelawan benar, batalkan Verstek, lalu **tolak gugatan cerai asal**. Biaya menurut hukum. Arah primer telah ditetapkan pengguna, termasuk penutup *ex aequo et bono*. [Urutan permohonan per amar](#permohonan-primer-tunggal).
+
+**Mengapa amar 2–4 perlu dibalik.** Pada huruf b, Verstek menetapkan istri pulang dan suami tidak menyusul. Bahkan jika seluruh masa pisah diterima, belum ditunjukkan kapan suami meninggalkan rumah bersama atau bagaimana ia menunjukkan keengganan kembali ke rumah itu. Pada huruf f, Verzet sendiri mencatat perselisihan dan penyebabnya dibantah, lalu mengambil alih kesaksian lama. Dua saksi keluarga memberi dasar untuk menilai kepulangan dan upaya damai. Untuk menilai pertengkaran berulang, yang menentukan ialah bagaimana masing-masing mengetahui peristiwa yang diceritakannya dan bagaimana keterangannya bersesuaian dengan bukti lain. Pisah lama, gagalnya perdamaian, dan riwayat permohonan talak yang dicabut paling kuat mendukung sulitnya rukun. Ketiadaan saksi Pelawan dan keterbatasan bukti nafkah tidak mengisi kekurangan pembuktian tentang pertengkaran. Karena itu mintakan penilaian materiil bahwa alasan cerai belum cukup terbukti, sekalipun PTA memberi bobot rendah pada bukti Pelawan. [02 hlm. 6–10](02-Putusan-Verstek.md#halaman-6) · [08 hlm. 56–57](08-Putusan-Verzet.md#ph-033) · [08 hlm. 59–60](08-Putusan-Verzet.md#ph-047) · [HK-007](Bank-Hukum.md#hk-007) · [HK-008](Bank-Hukum.md#hk-008).
 
 | ARG | Fungsi dan arah argumentasi |
 |---|---|
@@ -16,9 +18,9 @@ Pertahankan penerimaan formal Verzet; mohon pembatalan bagian merugikan Putusan 
 | [ARG-04](#arg-04) | Keberatan formil terarah — pengetahuan jadwal tidak membuktikan kepatutan; PH-010 wajib disinggung atas arahan pengguna. |
 | [ARG-05](#arg-05) | Koreksi terbatas — dasar pencantuman hadhanah dan akibat penolakan gugatan, tanpa sengketa pengasuhan baru. |
 
-AM-01 dipertahankan, AM-02–04 sasaran primer, AM-06 biaya menurut hukum. AM-05: usulkan peniadaan penetapan pascacerai yang tidak mempunyai dasar mandiri sah, tanpa meniadakan hak anak/kewajiban orang tua. Risiko hilangnya instrumen akses spesifik perlu divalidasi pengguna. Tidak memindahkan pengasuh, menebak identitas, atau meminta hasil cerai alternatif.
+**Keputusan substantif yang masih terbuka.** (1) Validasi hierarki lima ARG di atas dan hubungannya dengan amar. (2) Validasi akibat AM-05 apabila gugatan cerai ditolak. Usulan GPT Banding: mohon peniadaan penetapan pengasuhan yang oleh PH-053 digantungkan pada dipertahankannya Verstek sejauh tidak ada dasar mandiri yang sah. Pertahankan perlindungan akses yang mempunyai dasar mandiri dan sesuai dengan perkawinan tetap utuh. Amar 5 kini secara khusus mewajibkan ibu memberi ayah akses bertemu dan mengajak dua anak berjalan-jalan sepanjang pendidikan tidak terganggu dan anak tidak dipaksa. Jika amar itu ditiadakan seluruhnya, perintah spesifik dalam putusan ini ikut hilang meskipun hak anak dan kewajiban orang tua tetap ada. Usulan ini tidak meminta pergantian pengasuh. [08 hlm. 60–61](08-Putusan-Verzet.md#ph-053) · [08 amar 5](08-Putusan-Verzet.md#am-05) · [batas kesepakatan](Klarifikasi-Fakta.md#kf-008).
 
-B dan f harus sama-sama diuji; penilaian ulang bukti/persangkaan oleh PTA masih dapat menopang f. Risiko ini bukan alternatif permohonan. Dokumen resmi tambahan bukan prasyarat. Seluruh 21 AUD dan enam AM telah diperhitungkan; administrasi banding berjalan paralel sesuai [KF-009](Klarifikasi-Fakta.md#kf-009) (tenggat pendaftaran 28 Desember 2026 berdasarkan tangkapan layar e-Court; tanggal aktual belum dilaporkan).
+Risiko utama tetap pada penilaian kesaksian dan persangkaan secara kumulatif: jika PTA memperoleh dasar cukup untuk huruf f, koreksi huruf b saja belum mengubah hasil cerai. Seluruh 21 AUD dan enam AM telah diperhitungkan. Untuk status pendaftaran, tenggat dan batas informasi jam layanan, gunakan [KF-009 — status terkini](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
 <a id="seleksi-dua-lapis"></a>
 
