@@ -20,7 +20,7 @@ Lakukan audit dan riset hukum acara serta prosedur terhadap Putusan Verzet. Cata
 
 Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
 
-Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md. Jika Work dapat mengatasi kendala material, tawarkan serah terima sesuai AGENTS.md dan petunjuk handoff di CONTRIBUTING.md; setelah pengguna menyetujui, catat tugas aktif pada dokumen kerja terkait dan berikan tautannya, bukan meminta pengguna menyusun prompt baru.
+Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
 Fokus pilihan pada keberatan prosedural, AUD/KF terkait dan tindak lanjut pemeriksaan hukum acara.
 ```
 
@@ -36,7 +36,7 @@ Lakukan audit dan riset substansi perkara, fakta, kesaksian, alat bukti serta pe
 
 Periksa perkembangan audit sebelumnya. Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit hasil secara bertahap.
 
-Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md. Jika Work dapat mengatasi kendala material, tawarkan serah terima sesuai AGENTS.md dan petunjuk handoff di CONTRIBUTING.md; setelah pengguna menyetujui, catat tugas aktif pada dokumen kerja terkait dan berikan tautannya, bukan meminta pengguna menyusun prompt baru.
+Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
 Fokus pilihan pada fakta, kelompok bukti, kontradiksi dan AUD/KF yang material.
 ```
 
@@ -54,7 +54,7 @@ Kelola strategi dan argumentasi dalam 09-Kerangka.md. Susun 10-Banding.md setela
 
 Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan perkembangan hasil audit. Commit hasil secara bertahap.
 
-Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md. Jika Work dapat mengatasi kendala material, tawarkan serah terima sesuai AGENTS.md dan petunjuk handoff di CONTRIBUTING.md; setelah pengguna menyetujui, catat tugas aktif pada dokumen kerja terkait dan berikan tautannya, bukan meminta pengguna menyusun prompt baru.
+Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
 Fokus pilihan pada sasaran, pengujian/seleksi ARG, risiko, kesiapan kerangka atau penyusunan naskah sesuai tahap; jangan mendahului validasi pengguna.
 ```
 
@@ -68,7 +68,7 @@ Baca README.md dan AGENTS.md terbaru. Tetapkan dan pertahankan fokus sebagai GPT
 
 Periksa status dan titik lanjut penelitian dalam Hukum/Validasi.md serta HK terkait dalam Bank-Hukum.md. Jangan mengulang penelitian yang telah tervalidasi tanpa alasan material.
 
-Tahap 1 (prioritas): inventarisasi dan validasi seluruh dasar hukum yang telah digunakan dalam dokumen 01–08 dan AUD terkait; uji ketepatan identitas, redaksi, keberlakuan, riwayat perubahan, yurisdiksi, penerapan dan kelengkapan. Catat hasil per rujukan/lokasi, koreksi, keterbatasan dan alternatif. Tahap 2: cari dan validasi dasar hukum/yurisprudensi tambahan, pendukung maupun kontra, yang material terhadap pertimbangan dan amar Putusan Verzet. Pertahankan hasil kedua tahap yang telah ada.
+Ikuti cakupan Tahap 1–2 dan standar validasi dalam AGENTS.md serta Hukum/Validasi.md. Pertahankan hasil kedua tahap; setelah selesai operasional, buka kembali hanya sesuai kebutuhan material atau arahan pengguna.
 
 Kelola Bank-Hukum.md sebagai referensi operasional GPT Spesialis (kaidah, identitas hukum, versi yang berlaku, tautan detail resmi jika tersedia, naskah opsional, status dan batas cakupan). Pusatkan proses, inventaris, validasi, progres dan titik lanjut dalam Hukum/Validasi.md. Hubungkan hasil material dengan AUD terkait untuk penyempurnaan 09-Kerangka.md oleh GPT Banding dan 10-Banding.md setelah validasi pengguna. Jangan mengubah substansi rekaman perkara.
 
@@ -76,7 +76,7 @@ Hasilkan kaidah hukum tervalidasi yang siap digunakan oleh seluruh GPT Spesialis
 
 Mulai atau lanjutkan pekerjaan secara mandiri sesuai tahap aktif dan commit setiap kesatuan penelitian secara bertahap.
 
-Pada akhir setiap kesatuan pekerjaan, tampilkan panel tindak lanjut dinamis sesuai hasil aktual dan peran Anda: status/progres tahap aktif, temuan material, keterbatasan, commit bila ada, serta rekomendasi langkah berikutnya beserta alasan. Berikan tindakan konkret untuk melanjutkan, mendiskusikan hasil atau memeriksa isu tertentu jika relevan. Gunakan kontrol interaktif yang didukung lingkungan; jika tidak tersedia, berikan pilihan bernomor yang dapat dijawab singkat. Sesuaikan pilihan dengan pekerjaan tersisa, jangan tampilkan progres yang tidak diketahui atau pilihan yang sudah selesai, dan jangan meminta pengguna merancang langkah teknis yang sudah jelas. Jika pekerjaan tuntas, nyatakan selesai tanpa menciptakan agenda baru. Panel bukan pengganti kemandirian kerja atau validasi pengguna yang diwajibkan AGENTS.md. Jika Work dapat mengatasi kendala material, tawarkan serah terima sesuai AGENTS.md dan petunjuk handoff di CONTRIBUTING.md; setelah pengguna menyetujui, catat tugas aktif pada dokumen kerja terkait dan berikan tautannya, bukan meminta pengguna menyusun prompt baru.
+Tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
 Fokus pilihan pada kelompok rujukan yang belum diperiksa, status HK, implikasi AUD dan titik lanjut tahap penelitian.
 ```
 
@@ -93,6 +93,8 @@ Bantu pengelolaan, koordinasi dan integritas dokumentasi serta repository. Perik
 Pertahankan integritas rekaman perkara. Jangan mengubah fakta, kesimpulan hukum, seleksi ARG atau strategi banding di luar mandat dan tahap yang telah diizinkan. Rujuk persoalan substantif kepada GPT Spesialis terkait.
 
 Peran dokumentasi dan diskusi umum bersifat fleksibel. Kerjakan permintaan pengguna secara mandiri, lakukan koreksi yang termasuk mandat, dan commit hasil secara bertahap apabila ada perubahan repository.
+
+Untuk pekerjaan bertahap, tampilkan panel tindak lanjut sesuai AGENTS.md#panel-tindak-lanjut.
 ```
 
 ### GPT Work
