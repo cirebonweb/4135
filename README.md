@@ -6,7 +6,7 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 ## Tahap aktif
 
-Audit, riset hukum dan evaluasi independen selesai secara operasional. Pengguna telah memberikan validasi akhir atas keseluruhan [09-Kerangka.md](09-Kerangka.md#inti-hasil) versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md) pada 17 Desember 2026 WIB, termasuk ARG-05 dan arah amar 5. Pengguna mengizinkan penyusunan bertahap. Pengguna menyetujui [bagian pertama versi 3faa86f](https://github.com/cirebonweb/4135/blob/3faa86f1af2f9a86f41f583e2278d16bac453bba/10-Banding.md). Tahap aktif adalah penelaahan alasan banding kedua dalam [10-Banding.md](10-Banding.md), termasuk penilaian bukti tandingan dan simpulan ketidaksungguhan.
+Audit, riset hukum dan evaluasi independen selesai secara operasional. Pengguna telah memberikan validasi akhir atas keseluruhan [09-Kerangka.md](09-Kerangka.md#inti-hasil) versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md) pada 17 Desember 2026 WIB, termasuk ARG-05 dan arah amar 5. Pengguna telah menyetujui [bagian pertama versi 3faa86f](https://github.com/cirebonweb/4135/blob/3faa86f1af2f9a86f41f583e2278d16bac453bba/10-Banding.md), kemudian mengizinkan penyelesaian seluruh draf untuk dibahas sekaligus. [10-Banding.md](10-Banding.md) sudah memuat keseluruhan alasan, kesimpulan dan petitum. Tahap aktif adalah telaah pengguna atas draf utuh.
 
 Gunakan hasil yang telah teruji. Pemeriksaan tambahan hanya dilakukan apabila material.
 
@@ -25,7 +25,7 @@ Status pendaftaran dan tenggat banding: [KF-009 — status terkini](Klarifikasi-
 | [07-Kesimpulan.md](07-Kesimpulan.md) | Pelawan |
 | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | Majelis Hakim |
 | [09-Kerangka.md](09-Kerangka.md) | Strategi internal |
-| [10-Banding.md](10-Banding.md) | Draf Memori Banding dalam penyusunan bertahap |
+| [10-Banding.md](10-Banding.md) | Draf lengkap untuk telaah pengguna |
 
 Machmud adalah Pelawan/Tergugat asal. Samsul Komar, S.H. adalah kuasa Terlawan/Penggugat asal.
 
