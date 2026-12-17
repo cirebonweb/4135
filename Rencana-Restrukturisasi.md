@@ -61,3 +61,31 @@ Penghapusan/penggabungan dokumen aktif hanya setelah fungsi penggantinya jelas, 
 ## 4. Batas pelaksanaan saat ini
 
 Persetujuan awal adalah membuat catatan sementara; pengguna kemudian mengarahkan pelaksanaan tahap 1–5 sesuai urutan baru. Ini bukan izin mengubah seluruh repository sekaligus. Lanjutkan diskusi dan persetujuan perubahan material secara bertahap. GPT Global menjaga arsitektur informasi; GPT Banding tetap pemilik konstruksi dan usulan penempatan strategis. Jangan membuka ulang audit/riset/evaluasi selesai tanpa perkembangan material, jangan mengubah sasaran primer atau menulis 10 sebelum validasi kerangka. Tidak ada keputusan penghapusan dokumen substantif pada saat pencatatan ini.
+
+<a id="konsep-tahap-6"></a>
+
+## 5. Serah terima konsep tahap 6 — 17 Desember 2026 WIB
+
+**Arahan pengguna:** seluruh dokumentasi kerja dioptimalkan untuk kebutuhan GPT; produk utama yang dibaca dan digunakan pengguna adalah `10-Banding.md`. Pengguna mendelegasikan pilihan teknis struktur, anchor, tautan, pembacaan parsial/bertahap dan pengelolaan konteks kepada GPT Global. Ukuran dokumen bukan masalah dengan sendirinya. Tidak ada target pengurangan kata/file. Fokus pada kualitas argumentasi dan efektivitas pembacaan, bukan kenyamanan membaca dokumen internal oleh manusia. Keputusan substantif dan validasi kerangka tetap melalui pengguna; tidak perlu meminta pengguna membaca seluruh dokumen internal.
+
+**Konsep teknis pilihan GPT Global:** AI First — Argument Oriented — Selective Context — Source Integrity — Output Focused. Adaptasi cara pengguna menandai pertimbangan PDF, memetakan isu dan menyusun kerangka seperti [07-Kesimpulan.md](07-Kesimpulan.md), dengan penelusuran bukti dan hukum yang lebih eksplisit. Gunakan 07 sebagai contoh pengelompokan dan alur advokasi, bukan mengadopsi otomatis semua klaim atau urutan lamanya.
+
+Alur GPT Banding pada tahap aktif:
+1. Baca README dan AGENTS; pahami inti hasil, sasaran, sistematika dan status validasi 09.
+2. Kerjakan berdasarkan ARG, bukan membaca seluruh repository berurutan. Gunakan rincian ARG di 09, peta PH/AM dan seleksi pada Indeks Putusan Verzet, lalu redaksi asli pertimbangan/amar pada 08.
+3. Ambil AUD, HK, PV, KF, dokumen 01–07 dan sumber lain secara parsial sesuai kebutuhan ARG; perluas konteks jika ada hubungan lintas isu, kontra material, koreksi atau batas sumber. Anchor adalah identitas navigasi; pembacaan parsial aktual memakai rentang yang cocok dengan blob atau snapshot. Jangan menjadikan bold atau seleksi sebagai pengganti pembacaan konteks pertimbangan.
+4. Integrasikan semua ARG dan periksa cakupan seluruh PH/AM yang material, termasuk kontra dan posisi yang dipertahankan, konsistensi fakta/hukum serta hubungan dengan permohonan. Gunakan hasil penelitian yang sudah teruji, bukan membuka kembali seluruh audit. Susun 10 hanya setelah validasi kerangka.
+
+Contoh jalur: [PH-010](08-Putusan-Verzet.md#ph-010) (hlm. 48, highlight pengguna; pembacaan parsial baris 1085–1092 telah diuji pada blob `f267b2a41267eef63291869df89ec113f886c613`) → AUD-001/002 → HK-005/018, PV-2, KF-004 dan bukti e-Court → ARG-04 → 10. PH-010 wajib disinggung sesuai arahan sebelumnya; batas AUD-002 tetap berlaku.
+
+### Konsep konsolidasi AUD (belum dilaksanakan)
+
+Basis pemeriksaan: [AUD](Audit-Putusan-Verzet.md) blob `3cf5d8bfc2f9d59c43a5ace79200af4e314ce596`, 30.249 kata (whitespace), 982 baris menurut hasil pembacaan. Struktur: navigasi/register awal 2.456 kata; detail 21 temuan 17.330; peta konsistensi, penyelesaian dan proses 2.919; Lapis 1 7.544. Ini ukuran struktur, bukan ukuran redundansi yang telah terbukti.
+
+- Pilih pendekatan integrasi dengan analisis lintas temuan: tetap satu file AUD dan seluruh ID AUD-001–021. Konsolidasikan pengujian tambahan, penilaian Formil/Materiil/Hukum dan hasil Lapis 1 individual ke temuan terkait. Pertahankan analisis gabungan yang unik pada kelompok A–E beserta hubungan lintas kelompok, sumber, atribusi penilai, perbedaan penilaian, kontra, kekuatan substantif, dampak potensial, batas dan status verifikasi.
+- Gunakan struktur fleksibel per AUD: inti temuan; fakta/bukti dan rujukan PH/AM/PV/KF; analisis dan hasil pengujian dengan HK; kontra/batas; kesimpulan dan dampak. Satu lokasi utama per temuan, tanpa menduplikasi keputusan seleksi PH/AM atau strategi ARG dari indeks/09. Jangan melebur temuan berbeda hanya karena berhubungan.
+- Ringkas navigasi/register dan catatan penyelesaian; pindahkan hasil substantif unik ke lokasi aktif yang tepat. Riwayat proses yang sudah tidak aktif cukup dirujuk ke snapshot Git tetap setelah dipastikan seluruh materi yang masih diperlukan tersedia aktif. Pertahankan anchor lama atau sediakan rujukan pengganti terverifikasi; khusus anchor Lapis 1 yang masih dirujuk, jaga akses ke hasil terkait. Jangan menghapus substansi penelitian, koreksi integritas atau sumber asli.
+- Pertahankan Indeks Pembacaan Parsial selama berguna. Blob AUD aktif di atas berbeda dari blob AUD snapshot `fe753a9f5c335f21d14885270635a2723949aefe` pada indeks saat pemeriksaan. Rentang snapshot sah hanya untuk snapshot-nya; sinkronkan rentang/blob saat konsolidasi dan uji pembacaan parsial terhadap hasil terbaru.
+- Keberhasilan: satu ARG memperoleh konteks material dengan penelusuran sesingkat mungkin tanpa kehilangan analisis, kontra dan batas. Tidak ada target kata tetap; perkiraan pengurangan sebelumnya hanya ilustrasi. Uji dengan jalur PH-010/ARG-04 serta isu lintas AUD seperti ARG-02/03.
+
+**Titik lanjut jika percakapan terputus:** GPT Global melanjutkan tahap 6 dari konsep AUD ini, tanpa mengulang diskusi teknis yang sudah didelegasikan. Susun konsolidasi dan periksa preservasi substansi, rujukan/anchor dan indeks sebelum pelaksanaan; diskusikan keputusan material yang masih diperlukan. Setelah AUD, evaluasi dokumen lain sesuai §3. Pencatatan konsep ini saja diizinkan sekarang; belum merupakan izin pelaksanaan konsolidasi, penghapusan/penggabungan dokumen substantif, perubahan strategi atau penulisan 10. Tahap 6 tetap Diskusi. Jangan menunda pekerjaan banding karena restrukturisasi.
