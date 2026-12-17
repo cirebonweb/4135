@@ -278,6 +278,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-013 — Materiil/Formil — ketiadaan saksi dan kesungguhan mempertahankan rumah tangga
 
+**Kontrol perdamaian/mediasi (17 Desember 2026).** [HK-021 r2](Bank-Hukum.md#hk-021): 08 hlm. 55 mencatat upaya damai dan laporan mediasi sebagian; Pasal 7 PERMA 1/2016 mengatur iktikad baik dalam mediasi, bukan kewajiban saksi pada pembuktian. Uji inferensi ketidaksungguhan pada hlm. 59–60 secara mandiri berdasarkan beban bukti dan unsur cerai; tidak menyatakan hakim menjatuhkan sanksi formal mediasi.
+
 **Tinjauan Work (17 Desember 2026).** HK-003/015 r3: MA 547/938 belum tervalidasi. Gunakan HIR 171–173, 125/129 dan Buku II PA; hindari kaidah mutlak de auditu atau pembatasan Verzet tanpa konteks primer. [Hasil](Hukum/Validasi.md#handoff-work-hk-003-014-015-01).
 
 **Kontrol beban 17 Desember.** [HK-001](Bank-Hukum.md#hk-001), [HK-002 r2](Bank-Hukum.md#hk-002): HIR 163/BW 1865 membedakan pembuktian unsur gugatan dari fakta afirmatif bantahan; 169 tidak mewajibkan dua saksi tiap pihak; inferensi ketidaksungguhan perlu fakta dasar dan persesuaian menurut 173. Tidak meniadakan syarat khusus perceraian.
