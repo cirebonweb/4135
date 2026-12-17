@@ -40,7 +40,7 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 ### A. Kekeliruan penerapan dasar hukum perceraian dalam Putusan Verstek
 
-4\. Bahwa Judex Facti Tingkat Pertama telah keliru mempertahankan dasar pengabulan gugatan cerai dalam Putusan Verstek. Pada halaman 57 Putusan Verzet, pertimbangan atas bukti surat dan dua saksi Terbanding dalam Putusan Verstek dijadikan “bagian tak terpisahkan dari pertimbangan ini”, kemudian pada halaman 60 Putusan Verstek dipertahankan. Padahal Putusan Verstek halaman 10–11 mengabulkan gugatan berdasarkan Pasal 19 huruf (b) PP Nomor 9 Tahun 1975 *jo.* Pasal 116 huruf (b) Kompilasi Hukum Islam (KHI), sedangkan Posita Gugatan angka 8 mendalilkan alasan perceraian berdasarkan huruf (f);
+4\. Bahwa Judex Facti Tingkat Pertama telah keliru mempertahankan dasar pengabulan gugatan cerai dalam Putusan Verstek. Pada halaman 57 Putusan Verzet, pertimbangan atas bukti surat dan dua saksi Terbanding dalam Putusan Verstek dijadikan “bagian tak terpisahkan dari pertimbangan ini”, kemudian pada halaman 60 Putusan Verstek dipertahankan. Padahal Putusan Verstek halaman 10–11 mengabulkan gugatan atas alasan meninggalkan pasangan, sedangkan Posita Gugatan angka 8 mendalilkan perselisihan dan pertengkaran terus-menerus;
 
 5\. Bahwa Judex Facti sendiri dalam Putusan Verstek halaman 10 menetapkan fakta hukum:
 
@@ -50,7 +50,7 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
    Bahkan Terbanding sendiri dalam Posita Gugatan angka 6 menyatakan “Penggugat memutuskan pisah rumah dengan Tergugat, dan Penggugat memutuskan untuk pulang ke rumah Orang Tua Penggugat”;
 
-6\. Bahwa Pasal 19 huruf (b) PP Nomor 9 Tahun 1975 *jo.* Pasal 116 huruf (b) KHI mensyaratkan tindakan meninggalkan pasangan selama dua tahun berturut-turut tanpa izin pihak lain dan tanpa alasan yang sah atau karena hal lain di luar kemampuannya. Pasal 21 ayat (2) dan (3) PP tersebut *jo.* Pasal 133 ayat (2) KHI mengatur bahwa jangka waktu pengajuan gugatan dihitung sejak pihak yang digugat meninggalkan rumah dan pengabulan gugatan mensyaratkan pernyataan atau sikap pihak tersebut yang menunjukkan tidak mau kembali ke rumah kediaman bersama;
+6\. Bahwa Pasal 19 huruf (b) PP Nomor 9 Tahun 1975 *jo.* Pasal 116 huruf (b) Kompilasi Hukum Islam (KHI) mensyaratkan tindakan meninggalkan pasangan selama dua tahun berturut-turut tanpa izin pihak lain dan tanpa alasan yang sah atau karena hal lain di luar kemampuannya. Pasal 21 ayat (2) dan (3) PP tersebut *jo.* Pasal 133 ayat (2) KHI mengatur bahwa jangka waktu pengajuan gugatan dihitung sejak pihak yang digugat meninggalkan rumah dan pengabulan gugatan mensyaratkan pernyataan atau sikap pihak tersebut yang menunjukkan tidak mau kembali ke rumah kediaman bersama;
 
 7\. Bahwa fakta hukum pada dalil 5 justru menetapkan kepulangan Terbanding ke rumah orang tuanya, bukan tindakan Pembanding meninggalkan kediaman bersama. Dalil Terbanding mengenai perilaku Pembanding yang menyebabkan perpisahan tidak membuktikan dengan sendirinya bahwa Pembanding memaksanya pergi atau kemudian meninggalkan kediaman bersama; kedua putusan tidak menetapkan fakta tersebut. Sekalipun seluruh masa pisah yang ditetapkan Judex Facti diterima, awal waktu tindakan meninggalkan rumah oleh Pembanding tetap tidak terbukti. **Tidak datang menemui Terbanding di rumah orang tuanya tidak sama dengan tidak mau kembali ke rumah kediaman bersama;**
 
