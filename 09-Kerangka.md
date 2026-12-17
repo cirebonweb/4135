@@ -12,7 +12,7 @@ Evaluasi seluruh pertimbangan putusan yang merugikan posisi Pembanding, termasuk
 
 ## 3. Posisi dan strategi argumentasi
 
-Belum ditetapkan.
+ARG belum ditetapkan. Terapkan mandat advokasi dalam [AGENTS.md](AGENTS.md#argumentasi): pelajari dan gunakan teknik berorientasi sasaran dari Gugatan/Replik, tingkatkan konstruksi Duplik/Kesimpulan dengan audit dan HK, dan jangan kembali ke pola penyangkalan deskriptif-defensif Verzet. Sasaran utama/alternatif dan ARG tetap mengikuti validasi pengguna. Setiap keberatan harus menghasilkan posisi hukum yang afirmatif, alasan konkret serta akibat hukum yang dimohonkan; risiko material diolah menjadi respons, penguatan, pembatasan klaim atau keputusan seleksi internal, bukan keraguan otomatis dalam naskah.
 
 ## 4. Fakta material
 
@@ -71,7 +71,8 @@ Sebelum meminta validasi kerangka, pastikan:
 - Sasaran hukum utama/alternatif dan batas strategi telah dirumuskan dan diuji.
 - Setiap AUD material mempunyai keputusan penempatan dan alasan seleksi, termasuk risiko jika tidak digunakan; detail tetap di audit.
 - ARG utama, pendukung dan penegasan singkat telah ditentukan; setiap ARG yang akan masuk naskah memiliki inti keberatan, lokasi pertimbangan yang diuji, fakta/bukti, dasar hukum sesuai cakupan HK, hubungan antarbukti dan akibat hukum yang dimohonkan.
-- Potensi bantahan, kelemahan, kontradiksi antar-ARG dan efek kumulatif telah diuji; tidak ada kontradiksi material yang dibiarkan tanpa penanganan.
+- Potensi bantahan, kelemahan, kontradiksi antar-ARG dan efek kumulatif telah diuji; tidak ada kontradiksi material yang dibiarkan tanpa penanganan. Untuk setiap risiko material, tentukan respons, penguatan, pembatasan klaim atau penempatan internal.
+- ARG terpilih meningkatkan argumentasi Duplik/Kesimpulan, berorientasi sasaran seperti teknik Gugatan/Replik, bukan pengulangan bantahan Verzet. Kesimpulan afirmatif, dasar pembuktian dan konsekuensi hukum jelas; tidak ada keraguan tanpa dasar, tuduhan tanpa bukti atau pemindahan beban pembuktian yang keliru.
 - Keterbatasan sumber, KF/HK terbuka dan ARG cadangan telah dievaluasi dampaknya; ketidakpastian nonmaterial atau isu yang tidak digunakan tidak menghalangi penyelesaian.
 - Sistematika, cakupan keberatan dan permohonan konsisten dengan sasaran; pengguna telah memvalidasi kerangka sebelum naskah dibuat.
 
