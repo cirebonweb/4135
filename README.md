@@ -8,7 +8,7 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 **Tahap aktif: telaah dan finalisasi [11-Banding.md](11-Banding.md).** Audit, riset hukum dan strategi [09-Kerangka.md](09-Kerangka.md#inti-hasil) selesai; 09 dan [10-Konsep.md](10-Konsep.md) disetujui pengguna pada 17 Desember 2026 WIB. Naskah 11 telah direkonstruksi sesuai 10 ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); belum disetujui sebagai naskah resmi.
 
-**Fokus GPT Banding:** baca AGENTS, inti 09, 10 dan naskah 11; gunakan 07 sebagai referensi sistematika. Periksa hanya potongan sumber yang relevan melalui indeks. Jangan audit ulang, riset ulang, atau membuat dokumentasi tambahan tanpa kebutuhan material. Pertahankan ARG-01–05, PH-010, akses anak dan petitum primer. Naskah belum resmi. Detail serah terima sementara di [TEMP](TEMP-Transisi-Banding.md) hanya bila diperlukan.
+**Fokus GPT Banding:** baca AGENTS, inti 09, 10 dan naskah 11; gunakan 07 sebagai referensi sistematika. Periksa hanya potongan sumber yang relevan melalui indeks. Jangan audit ulang, riset ulang, atau membuat dokumentasi tambahan tanpa kebutuhan material. Pertahankan ARG-01–05, PH-010, akses anak dan petitum primer. Naskah belum resmi.
 
 Status pendaftaran dan tenggat banding: [KF-009 — status terkini](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
