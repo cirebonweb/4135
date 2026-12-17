@@ -4,16 +4,16 @@ import {writeFileSync, lstatSync} from 'node:fs';
 import path from 'node:path';
 
 function indexCore(files, ref) {
-  const specs=[["AUD","Audit-Putusan-Verzet.md",21],["HK","Bank-Hukum.md",26],["PV","06-Pembuktian.md",37],["KF","Klarifikasi-Fakta.md",11]];
+  const specs=[["AUD","Audit-Putusan-Verzet.md",21],["HK","Bank-Hukum.md",26],["VAL","Hukum/Validasi.md",26],["PV","06-Pembuktian.md",37],["KF","Klarifikasi-Fakta.md",11]];
   const base="https://github.com/cirebonweb/4135/blob/"+ref+"/";
   const assert=(ok,msg)=>{if(!ok)throw Error(msg)};
   const esc=s=>s.replace(/\|/g,"\\|");
   const link=(p,a,b=a)=>`[${a===b?a:a+"–"+b}](${base}${p}#L${a}${a===b?"":"-L"+b})`;
-  let tables=[],rows=[],blobs={};
+  let tables=[],rows=[],auxRows=[],blobs={};
   for(const [kind,path,min] of specs){
     const f=files[path];assert(f&&/^[a-f0-9]{40}$/.test(f.sha),"Identitas sumber: "+path);
     blobs[path]=f.sha;
-    const l=f.content.split(/\r?\n/), pre=kind.toLowerCase();
+    const l=f.content.split(/\r?\n/), pre=kind==="VAL"?"hk":kind.toLowerCase();
     const pattern=new RegExp(`^<a id="(${pre}-\\d+)"></a>$`);
     const a=l.flatMap((s,j)=>{let m=s.match(pattern);return m?[{j,id:m[1],n:Number(m[1].split("-")[1])}]:[]});
     const number=n=>kind==="PV"?String(n):String(n).padStart(3,"0");
@@ -33,9 +33,9 @@ function indexCore(files, ref) {
     for(let z=0;z<a.length;z++){
       const {j,id,n}=a[z];const next=a[z+1]?.j??l.length;
       let h=j+1;while(h<l.length&&!l[h].trim())h++;
-      assert(l[h]?.startsWith("### ")&&new RegExp(`^${kind}-${number(n)}\\b`).test(title(h)),"Judul tidak cocok: "+id);
+      assert(l[h]?.startsWith("### ")&&new RegExp(`^${kind==="VAL"?"HK":kind}-${number(n)}\\b`).test(title(h)),"Judul tidak cocok: "+id);
       let cut=next;
-      for(let k=h+1;k<next;k++)if(/^## /.test(l[k])){cut=k;break}
+      for(let k=h+1;k<next;k++)if(/^## /.test(l[k])||(kind==="VAL"&&(/^(?:### |<a id=")/.test(l[k])))){cut=k;break}
       let start=j,end,detail="";
       if(kind==="PV"){
         start=page(j);const boundary=cut<l.length?page(cut):l.length;
@@ -75,6 +75,7 @@ function indexCore(files, ref) {
     if(kind==="HK"){
       headingRange("Indeks status dan identitas hukum bersama",/^## Indeks kaidah hukum/,/^<a id="hk-001">/);
       headingRange("Kesiapan penggunaan oleh GPT Banding dan progres",/^## Kesiapan penggunaan/,/^## Status dan format/);
+      headingRange("Peta fungsi norma",/^### Peta fungsi norma/,/^## /);
     }
     if(kind==="KF")headingRange("Register klarifikasi (status seluruh KF)",/^## Register klarifikasi/,/^<a id="kf-\d+">/);
     if(kind==="PV"){
@@ -82,9 +83,43 @@ function indexCore(files, ref) {
       assert(groups.length===7,"Kelompok PV tidak lengkap");
       for(const g of groups){const first=a.find(x=>x.j>g);assert(first,"Kelompok PV tanpa lampiran");const start=page(g);let end=trim(page(first.j)-1);if(l[end]==="---")end=trim(end-1);assert(start>=0&&end>=start,"Rentang kelompok PV");aux.push(`| ${esc(title(g))} | ${link(path,start+1,end+1)} |`)}
     }
+    if(kind==="VAL"){
+      headingRange("Register pemeriksaan rujukan asli",/^## Register pemeriksaan rujukan asli/,/^## /);
+      headingRange("Standar validasi",/^## Standar validasi/,/^## /);
+      headingRange("Lingkup pemeriksaan bersama",/^### Lingkup pemeriksaan bersama/,/^<a id="hk-001">/);
+      headingRange("Pemeriksaan tambahan perkawinan",/^### Pemeriksaan tambahan perkawinan/,/^<a id="sumber-khi">/);
+      headingRange("Sumber dan kedudukan KHI",/^### Sumber dan kedudukan KHI/,/^<a id="hk-007">/);
+      headingRange("Perubahan pedoman dalam perjalanan perkara",/^### Perubahan pedoman dalam perjalanan perkara/,/^<a id="hk-015">/);
+      headingRange("Pemeriksaan amar tambahan dan kuasa",/^### Pemeriksaan amar tambahan dan kuasa/,/^<a id="hk-021">/);
+      headingRange("Kontrol akhir Tahap 1",/^## Kontrol akhir Tahap 1/,/^<a id="penguatan-materiil-tahap-2">/);
+      headingRange("Penguatan materiil Tahap 2",/^## Penguatan materiil Tahap 2/,/^<a id="penguatan-formil-tahap-2">/);
+      headingRange("Penguatan formil Tahap 2",/^## Penguatan formil Tahap 2/,/^<a id="kontrol-argumentasi-tanpa-praduga">/);
+      headingRange("Kontrol argumentasi tanpa praduga",/^## Kontrol Argumentasi tanpa praduga/,/^<a id="penyelesaian-operasional-tahap-2">/);
+      headingRange("Penyelesaian operasional Tahap 2",/^## Penyelesaian operasional Tahap 2/,/^## /);
+      headingRange("Pelengkapan terakhir: kekuatan hukum tetap dan konsekuensi amar",/^### Pelengkapan terakhir/,/^### /);
+      headingRange("Putusan yang harus dilacak",/^### Putusan yang harus dilacak/,/^### /);
+      headingRange("Titik lanjut setelah HK-025",/^### Titik lanjut setelah HK-025/,/^## /);
+      headingRange("HANDOFF-WORK-HK-003-014-015-01",/^### HANDOFF-WORK-HK-003-014-015-01/,/^### /);
+      headingRange("HANDOFF-WORK-HK-008-01",/^### HANDOFF-WORK-HK-008-01/,/^## /);
+    }
+    auxRows.push(...aux);
     tables.push(`## ${kind}\n\n`+(kind==="PV"?"Daftar/tujuan menunjukkan fungsi pengajuan; rentang lampiran mencakup seluruh lembar PV (termasuk halaman lanjutan). Judul mengikuti dokumen; perbedaan tanggal/ejaan tidak dikoreksi.\n\n| ID dan judul sumber | Daftar/tujuan (baris) | Halaman PDF | Lampiran (baris) |\n|---|---:|---:|---:|":"| ID dan judul sumber | Rentang baris snapshot |\n|---|---:|")+"\n"+section.sort((x,y)=>x.n-y.n).map(x=>x.row).join("\n")+(aux.length?"\n\nBagian pendukung (baca sesuai kebutuhan):\n\n| Bagian | Rentang baris snapshot |\n|---|---:|\n"+aux.join("\n"):""));
   }
-  return {tables,rows,blobs};
+  // Status/revisi operasional di Bank Hukum; Validasi menunjuk entri/revisi yang sama.
+  const bank=files["Bank-Hukum.md"].content, val=files["Hukum/Validasi.md"].content;
+  const hk=bank.split(/\r?\n/), vl=val.split(/\r?\n/);
+  const ids=hk.flatMap((line,i)=>{const m=line.match(/^<a id="hk-(\d+)"><\/a>$/);return m?[{id:m[1],i}]:[]});
+  const vi=vl.flatMap((line,i)=>{const m=line.match(/^<a id="hk-(\d+)"><\/a>$/);return m?[{id:m[1],i}]:[]});
+  assert(ids.length===vi.length&&ids.every((x,i)=>x.id===vi[i].id),"Cakupan ID HK/VAL berbeda");
+  for(const {id,i} of ids){
+    const m=hk.slice(i,i+8).join("\n").match(/\*\*(Siap pakai|Terbatas|Belum tervalidasi|Dalam evaluasi|Tergantikan\/tidak berlaku) · (r\d+) · /);
+    assert(m,"Status/revisi HK-"+id);
+    const row=hk.find(s=>s.startsWith("| [HK-"+id+"](#hk-"+id+") |"));
+    assert(row&&row.includes("**"+m[1]+"** "+m[2]+" |"),"Indeks status/revisi HK-"+id);
+    const j=vi.find(x=>x.id===id).i;
+    assert(vl.slice(j,j+8).join("\n").includes("[HK-"+id+" "+m[2]+"](../Bank-Hukum.md#hk-"+id+")"),"Rujukan revisi VAL HK-"+id);
+  }
+  return {tables,rows,auxRows,blobs};
 }
 
 function checkIndex(index,files,ref) {
@@ -92,6 +127,7 @@ function checkIndex(index,files,ref) {
  const errors=[];
  const actual=index.split("\n").filter(l=>/^\| (?:\[(?:AUD|HK|PV|KF)-\d+|KF-\d+ —)/.test(l));
  if(actual.length!==model.rows.length||new Set(actual).size!==actual.length||model.rows.some(r=>!actual.includes(r)))errors.push("Baris ID/rentang indeks berbeda dari sumber snapshot; regenerasi diperlukan.");
+ if(model.auxRows.some(r=>!index.split("\n").includes(r)))errors.push("Rentang pendukung tidak cocok dengan snapshot.");
  for(const [p,sha] of Object.entries(model.blobs))if(!index.includes(`| [${p}](${p}) | \`${sha}\` |`))errors.push("Blob snapshot tidak cocok: "+p);
  let count=0;
  for(const m of index.matchAll(/\]\(https:\/\/github\.com\/cirebonweb\/4135\/blob\/([0-9a-f]+)\/([^#]+)#L(\d+)(?:-L(\d+))?\)/g)){
@@ -114,7 +150,7 @@ function checkPutusan(index,source){
 }
 
 const INDEX='Indeks-Pembacaan-Parsial.md';
-const SOURCE=['Audit-Putusan-Verzet.md','Bank-Hukum.md','06-Pembuktian.md','Klarifikasi-Fakta.md'];
+const SOURCE=['Audit-Putusan-Verzet.md','Bank-Hukum.md','Hukum/Validasi.md','06-Pembuktian.md','Klarifikasi-Fakta.md'];
 const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024}).trimEnd();
 const root=git('rev-parse','--show-toplevel');
 process.chdir(root);
