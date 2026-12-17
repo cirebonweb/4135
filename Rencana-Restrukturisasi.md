@@ -1,6 +1,6 @@
 # Rencana Restrukturisasi Dokumentasi — Sementara
 
-**Status: pelaksanaan bertahap, tahap 2 pemetaan rujukan selesai, 17 Desember 2026 WIB.** Dokumen sementara GPT Global untuk mencatat kesepakatan, urutan perubahan dan progres. Bukan bacaan rutin GPT, bukan keputusan strategi banding, dan bukan prasyarat penyusunan Memori Banding. Hapus dari versi aktif setelah transisi selesai dan hasilnya diverifikasi; riwayat tetap di Git.
+**Status: pelaksanaan bertahap, tahap 3 pemetaan seleksi selesai, 17 Desember 2026 WIB.** Dokumen sementara GPT Global untuk mencatat kesepakatan, urutan perubahan dan progres. Bukan bacaan rutin GPT, bukan keputusan strategi banding, dan bukan prasyarat penyusunan Memori Banding. Hapus dari versi aktif setelah transisi selesai dan hasilnya diverifikasi; riwayat tetap di Git.
 
 Basis sebelum restrukturisasi: [commit 4ad6ae3](https://github.com/cirebonweb/4135/tree/4ad6ae3fbee3b4b6ec8fd3a5cb1e9a0ded7fea51). Saat ini evaluasi independen EI-01–09 telah ditangani; lima ARG tetap berupa usulan kerangka yang menunggu validasi pengguna. Sasaran primer tanpa permohonan cadangan khusus tidak berubah. Pendaftaran/tenggat tetap diprioritaskan menurut [KF-009](Klarifikasi-Fakta.md#kf-009).
 
@@ -35,7 +35,7 @@ Status: **Selesai** = hasil telah diterapkan/terverifikasi; **Belum** = belum di
 | 0c | Buat satu catatan transisi sementara untuk hasil diskusi dan progres. | Selesai dengan publikasi dokumen ini |
 | 1 | Pemetaan dan penetapan kode/anchor [PH-001–063 dan AM-01–06](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar); 65 halaman dan seluruh anchor lama dipertahankan. Kode pada baris pembuka agar rentang baris lama tetap berlaku; blob indeks disinkronkan. Uji penghapusan anotasi identik dengan versi sebelumnya. | Selesai dengan commit tahap 1 |
 | 2 | Petakan PH/AM terhadap AUD, HK, ARG serta PV/KF terkait pada [peta pertimbangan](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar); 69 unit, 21 AUD, 25 HK pada tabel dan HK-016 lintas unit, lima ARG terhubung. Kaitan navigasi bukan seleksi. | Selesai dengan commit tahap 2 |
-| 3 | Pindahkan hasil filtering/penempatan aktif dari 09 ke indeks tanpa mengubah bobot secara sepihak; catat arah wajib pengguna PH-010, perbedaan dengan penempatan lama AUD-002 dan tinjauan GPT Banding bila diperlukan. Tambahkan kolom Seleksi; bedakan belum dinilai dan tidak digunakan. | Belum |
+| 3 | Kolom Seleksi pada 69 PH/AM: 19 Wajib, 27 Pendukung, 15 Internal, 8 Tidak digunakan. [Batas seleksi](Indeks-Putusan-Verzet.md#batas-seleksi) mencatat PH-010 sesuai arahan pengguna, kontrol kondisional dan sikap seluruh amar. Usulan strategi tetap menunggu validasi. | Selesai dengan commit tahap 3 |
 | 4 | Tambahkan bold selektif pada frasa material di 08 setelah pemetaan dan seleksi; uji reversibilitas anotasi, sinkronkan blob/rentang dan pertahankan anchor. | Belum |
 | 5 | Konsolidasikan 09: keputusan aktif, ARG, hubungan bukti/hukum, respons kontra material, akibat amar, sistematika dan permohonan; rujuk indeks untuk seleksi. Ringkas evaluasi selesai dengan tautan snapshot historis yang tepat, pertahankan temuan/respons material serta validasi yang masih terbuka. | Belum |
 | 6 | Evaluasi kebutuhan, duplikasi dan penyederhanaan dokumen lainnya sesuai tabel bagian 3. Tidak ada penghapusan otomatis. | Diskusi |

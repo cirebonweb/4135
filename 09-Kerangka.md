@@ -1,6 +1,6 @@
 # Kerangka Memori Banding
 
-**Status: Lapis 2 — evaluasi independen dan respons EI-01–09 selesai; sasaran primer dan tanpa permohonan cadangan ditegaskan pengguna; validasi keseluruhan kerangka masih diperlukan.** Dokumen kerja internal GPT Banding untuk menyeleksi, mengelompokkan, menguji dan menyusun strategi argumentasi berdasarkan seluruh temuan audit. Utamakan kualitas dan bobot argumentasi, bukan jumlah alasan banding. Naskah `10-Banding.md` dibuat setelah kerangka divalidasi pengguna.
+**Status: Lapis 2 — evaluasi independen dan respons EI-01–09 selesai; sasaran primer dan tanpa permohonan cadangan ditegaskan pengguna; validasi keseluruhan kerangka masih diperlukan.** Dokumen kerja internal GPT Banding untuk menyeleksi, mengelompokkan, menguji dan menyusun strategi argumentasi berdasarkan seluruh temuan audit. Utamakan kualitas dan bobot argumentasi, bukan jumlah alasan banding. Naskah `10-Banding.md` dibuat setelah kerangka divalidasi pengguna. **Pemetaan seleksi PH/AM:** [Indeks Putusan Verzet](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar) kini memetakan usulan penempatan ini. [Batas seleksi](Indeks-Putusan-Verzet.md#batas-seleksi) mencatat arahan pengguna PH-010: keberatan ketidaksesuaian tertulis wajib disinggung, sedangkan klaim akses/penerimaan/penerusan resmi AUD-002 tetap kondisional. Catatan ini berlaku atas penempatan lama AUD-002; konsolidasi lengkap tahap 5. Tidak mengubah sasaran atau status validasi.
 
 <a id="inti-hasil"></a>
 
