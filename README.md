@@ -12,6 +12,8 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 **Koreksi pengguna lanjutan (18 Desember 2026 WIB):** III.A diperluas menjadi dalil 31–35; dalil 34 mempertanyakan sumber dan prosedur penerimaan Kesimpulan Terbanding, dalil 35 menegaskan ketidakseimbangan pertimbangan atas Kesimpulan para pihak. Judul, penomoran dan rujukan silang internal diselaraskan menjadi 51 dalil; petitum tetap ([92fae3b](https://github.com/cirebonweb/4135/commit/92fae3b583d03c2e7fc323d32e28975197d383f4)). Koreksi disetujui pengguna, bukan persetujuan akhir naskah.
 
+**Koreksi pengguna lanjutan (18 Desember 2026 WIB):** dalil 13 dipertajam untuk menegaskan kontradiksi internal P-1 dan kesaksian Terbanding, keberatan Kesimpulan angka 13–14 yang tidak dijawab, serta akibat hukum terhadap kronologi Putusan Verstek ([9c8957f](https://github.com/cirebonweb/4135/commit/9c8957f2de9d7e0446fd4e40c86c0de02214a453)). Jumlah 51 dalil dan petitum tetap; koreksi disetujui pengguna, bukan persetujuan akhir naskah.
+
 **Fokus pengguna: [11-Banding.md](11-Banding.md).** Telaah naskah utuh untuk persetujuan akhir; tidak perlu membaca dokumen turunan. Sebelum pengajuan, periksa status pendaftaran/akta, tanggal, tanda tangan dan data identitas yang diperlukan.
 
 **Alur GPT Banding:** AGENTS → 11 terbaru → sumber material melalui indeks → audit ketahanan argumentasi dan integrasi koreksi terverifikasi. Gunakan 09/10 sebagai kontrol strategi; audit lama, bukti dan Bank Hukum sebagai referensi. Pertahankan ARG-01–05, PH-010, akses anak dan petitum primer. Jangan mengulang pekerjaan dasar tanpa kebutuhan material. Naskah belum resmi.
