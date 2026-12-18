@@ -90,3 +90,17 @@ Sintesis tanpa mengulang rincian: kekurangan pembuktian b/f (II), formil terarah
 - 21 AUD terpetakan; 13 PH wajib: PH-010 (III.A), 024 (III.C), 033/036/038 (II.A–B), 047 (II.C), 048–052 (II.D), 053/058 (IV); keenam AM mendapat sikap di I/V. PH pendukung menurut indeks, bukan wajib diulang sebagai dalil. Uraian hlm. 41 dan 35 terwakili meski di luar PH.
 - Periksa kutipan terhadap 08/02, halaman fisik, kode bukti, norma HK dan konsekuensi. Jawab kontra material secara afirmatif; catatan UJI terpisah, tidak menambahkan keraguan hipotetis sebagai dalil. 07 merupakan rujukan gaya, bukan sumber keputusan hukum baru.
 - Penomoran dalil final berkelanjutan dan fleksibel sesuai isi; tidak memaksakan jumlah. Struktur telah disetujui pengguna sebelum rekonstruksi 11. Tidak membuka pekerjaan dokumentasi baru.
+
+## 4. Agenda diskusi internal — seleksi bobot argumentasi
+
+**Agenda diskusi GPT Banding — seleksi bobot argumentasi (18 Desember 2026 WIB; terbuka, belum disetujui untuk implementasi).** Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee`. Tujuan: mengurangi inferensi lemah atau materi yang membuka kontra, bukan efisiensi panjang/jumlah dalil. Catatan kerja internal, bukan materi memori banding. Kandidat diskusi:
+
+| Dalil | Uji bobot / usulan sementara |
+|---|---|
+| 18 | PL/T-26–27: kebersamaan dengan anak tidak membuktikan harmoni suami istri; evaluasi pengeluaran inferensi langsung, pertahankan fungsi nonnafkah dan serangan penolakan kolektif. PL/T-28–32 tetap material untuk kronologi. |
+| 19 | PL/T-33–37: hubungan keluarga bukan bukti utama prospek rukun; evaluasi frasa tidak akan lagi pergi ke kampung dan risiko konteks kontra. Pertahankan fakta kunjungan/komunikasi untuk uji inferensi ketidaksungguhan; jangan menghilangkan konteks material secara menyesatkan. |
+| 23 | Jumlah 72 halaman bukan ukuran kesungguhan mempertahankan perkawinan; evaluasi pengeluaran angka tersebut. Bedakan kesungguhan beracara dari kesungguhan mempertahankan perkawinan. |
+| 27 | Riwayat talak dapat mendukung broken marriage; jangan hapus seluruhnya karena fakta sudah dalam rekaman perkara. Uji fungsi defensif dan batas inferensi. |
+| 29 | Ambang kelalaian nafkah 12 bulan bukan unsur f; uji pengeluaran sebagian versus fungsi antisipasi dasar cerai mandiri. Pertahankan kontrol KDRT dan dasar hukum lain sesuai relevansi. |
+
+Kontrol: pertahankan ARG-01–05, PH-010, dalil inti 4–14, penolakan kolektif bukti 15–20, beban pembuktian 21–24, uji f 25–30, keberatan formil, akses anak dan petitum primer. Uji dampak silang khususnya 18–19 terhadap 23, 26–28; jangan mengubah fakta atau mengklaim harmoni dari bukti terbatas. Diskusikan per kandidat; pengguna akan menentukan implementasi bertahap atau sekaligus berdasarkan hasil akhir. Tidak ada penghapusan atau perubahan 11 berdasarkan catatan ini sebelum persetujuan. Setelah keputusan, integrasikan koreksi dan validasi rujukan silang serta petitum; tandai agenda selesai sesuai hasil.
