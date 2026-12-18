@@ -93,7 +93,7 @@ Sintesis tanpa mengulang rincian: kekurangan pembuktian b/f (II), formil terarah
 
 ## 4. Agenda diskusi internal — seleksi bobot argumentasi
 
-**Agenda diskusi GPT Banding — seleksi bobot argumentasi (18 Desember 2026 WIB; terbuka, belum disetujui untuk implementasi).** Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee`. Tujuan: mengurangi inferensi lemah atau materi yang membuka kontra, bukan efisiensi panjang/jumlah dalil. Catatan kerja internal, bukan materi memori banding. Kandidat diskusi:
+**Agenda diskusi GPT Banding — seleksi bobot argumentasi (18 Desember 2026 WIB; terbuka, belum disetujui untuk implementasi).** Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee`. Tujuan: seleksi bobot argumentasi berdasarkan kontribusi terhadap sasaran primer Banding (pembatalan bagian Putusan Verzet yang merugikan, pembatalan Putusan Verstek dan penolakan gugatan cerai asal), bukan efisiensi panjang/jumlah dalil. Evaluasi diperlukan karena dalil yang benar secara faktual atau hukum belum tentu menguatkan sasaran primer; inferensi lemah, kontra material dan serangan terhadap bagian amar yang menguntungkan dapat mengurangi daya persuasi atau merugikan kepentingan Pembanding. Uji setiap kandidat berdasarkan kontribusi langsung, fungsi defensif, akibat hukum terhadap amar, risiko kontra, kepentingan anak dan dampak jika materi dikeluarkan. Hasil evaluasi: pertahankan, pertajam, persempit, pindahkan fungsi atau keluarkan dengan alasan teruji. Catatan kerja internal, bukan materi memori banding. Kandidat diskusi:
 
 | Dalil | Uji bobot / usulan sementara |
 |---|---|
@@ -102,5 +102,20 @@ Sintesis tanpa mengulang rincian: kekurangan pembuktian b/f (II), formil terarah
 | 23 | Jumlah 72 halaman bukan ukuran kesungguhan mempertahankan perkawinan; evaluasi pengeluaran angka tersebut. Bedakan kesungguhan beracara dari kesungguhan mempertahankan perkawinan. |
 | 27 | Riwayat talak dapat mendukung broken marriage; jangan hapus seluruhnya karena fakta sudah dalam rekaman perkara. Uji fungsi defensif dan batas inferensi. |
 | 29 | Ambang kelalaian nafkah 12 bulan bukan unsur f; uji pengeluaran sebagian versus fungsi antisipasi dasar cerai mandiri. Pertahankan kontrol KDRT dan dasar hukum lain sesuai relevansi. |
+
+### 4.1. Evaluasi khusus hadhanah dan akses anak (ARG-05)
+
+Status: agenda terbuka; prioritas evaluasi strategis karena menyangkut amar dan petitum, bukan sekadar redaksi. Kerangka 09 (ARG-05 dan arah amar 5) telah disetujui 17 Desember 2026; pencatatan ini bukan pembatalan persetujuan tersebut.
+
+Target: uji apakah BAB IV dalil 45–49 mendukung sasaran primer, hanya berfungsi sebagai konsekuensi penolakan cerai, atau berpotensi mengalihkan fokus dan merugikan perlindungan akses anak. Tidak membuka sengketa pengasuhan baru; utamakan kepentingan terbaik anak. Bedakan hak akses menurut hukum materiil dari perintah akses konkret yang dapat dipertahankan dalam amar.
+
+| Dalil | Uji bobot / usulan sementara |
+|---|---|
+| 45 | Pertahankan fungsi hubungan akibat hukum berdasarkan pertimbangan 08 hlm. 60; bukan alasan mandiri bahwa perceraian tidak terbukti. |
+| 46 | Uji fungsi defensif: kesepakatan pengasuhan bukan persetujuan perceraian; jangan menyangkal kesepakatan atau permintaan bersama yang tercatat. |
+| 47 | Prioritas uji: kritik prosedur penguatan kesepakatan dapat berbalik melemahkan dasar perintah akses yang ingin dipertahankan. Uji manfaat, kebutuhan dan risiko kontra; bandingkan mempertahankan, mempersempit sebagai konsekuensi hukum atau mengeluarkan sebagian. Jangan mengasumsikan dasar mandiri akses telah terbukti. |
+| 48–49 | Uji perlindungan akses, keterpisahan klausul dan dasar materiil/prosedural mandiri. Pertahankan kepentingan anak; bedakan penegasan hak dalam pertimbangan dari perintah konkret dalam amar. |
+
+Alternatif untuk diskusi: (A) pertahankan konstruksi sekarang; (B) keluarkan BAB IV dengan uji konsekuensi amar 5 dan akses; (C) fokuskan BAB IV pada akibat hukum penolakan cerai dan perlindungan akses, bukan serangan mandiri atas hadhanah (preferensi awal GPT Banding, belum keputusan). Uji akibat masing-masing apabila gugatan ditolak maupun apabila putusan dipertahankan; jangan menjadikannya permohonan cadangan. Validasi terhadap 09 ARG-05, 01 petitum, 08 hlm. 60–64, KF-008, HK-022/023 dan norma terkait sebelum memilih. Periksa dampak terhadap dalil 51, petitum 3 dan 4.d serta konsistensi keseluruhan. Perubahan strategi atau petitum memerlukan persetujuan eksplisit pengguna; belum dilakukan pengujian hukum ulang khusus dalam agenda ini.
 
 Kontrol: pertahankan ARG-01–05, PH-010, dalil inti 4–14, penolakan kolektif bukti 15–20, beban pembuktian 21–24, uji f 25–30, keberatan formil, akses anak dan petitum primer. Uji dampak silang khususnya 18–19 terhadap 23, 26–28; jangan mengubah fakta atau mengklaim harmoni dari bukti terbatas. Diskusikan per kandidat; pengguna akan menentukan implementasi bertahap atau sekaligus berdasarkan hasil akhir. Tidak ada penghapusan atau perubahan 11 berdasarkan catatan ini sebelum persetujuan. Setelah keputusan, integrasikan koreksi dan validasi rujukan silang serta petitum; tandai agenda selesai sesuai hasil.
