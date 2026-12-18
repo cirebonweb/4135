@@ -14,18 +14,6 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 **Koreksi pengguna lanjutan (18 Desember 2026 WIB):** dalil 13 dipertajam untuk menegaskan kontradiksi internal P-1 dan kesaksian Terbanding, keberatan Kesimpulan angka 13–14 yang tidak dijawab, serta akibat hukum terhadap kronologi Putusan Verstek ([9c8957f](https://github.com/cirebonweb/4135/commit/9c8957f2de9d7e0446fd4e40c86c0de02214a453)). Jumlah 51 dalil dan petitum tetap; koreksi disetujui pengguna, bukan persetujuan akhir naskah.
 
-**Agenda diskusi GPT Banding — seleksi bobot argumentasi (18 Desember 2026 WIB; terbuka, belum disetujui untuk implementasi).** Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee`. Tujuan: mengurangi inferensi lemah atau materi yang membuka kontra, bukan efisiensi panjang/jumlah dalil. Catatan kerja internal, bukan materi memori banding. Kandidat diskusi:
-
-| Dalil | Uji bobot / usulan sementara |
-|---|---|
-| 18 | PL/T-26–27: kebersamaan dengan anak tidak membuktikan harmoni suami istri; evaluasi pengeluaran inferensi langsung, pertahankan fungsi nonnafkah dan serangan penolakan kolektif. PL/T-28–32 tetap material untuk kronologi. |
-| 19 | PL/T-33–37: hubungan keluarga bukan bukti utama prospek rukun; evaluasi frasa tidak akan lagi pergi ke kampung dan risiko konteks kontra. Pertahankan fakta kunjungan/komunikasi untuk uji inferensi ketidaksungguhan; jangan menghilangkan konteks material secara menyesatkan. |
-| 23 | Jumlah 72 halaman bukan ukuran kesungguhan mempertahankan perkawinan; evaluasi pengeluaran angka tersebut. Bedakan kesungguhan beracara dari kesungguhan mempertahankan perkawinan. |
-| 27 | Riwayat talak dapat mendukung broken marriage; jangan hapus seluruhnya karena fakta sudah dalam rekaman perkara. Uji fungsi defensif dan batas inferensi. |
-| 29 | Ambang kelalaian nafkah 12 bulan bukan unsur f; uji pengeluaran sebagian versus fungsi antisipasi dasar cerai mandiri. Pertahankan kontrol KDRT dan dasar hukum lain sesuai relevansi. |
-
-Kontrol: pertahankan ARG-01–05, PH-010, dalil inti 4–14, penolakan kolektif bukti 15–20, beban pembuktian 21–24, uji f 25–30, keberatan formil, akses anak dan petitum primer. Uji dampak silang khususnya 18–19 terhadap 23, 26–28; jangan mengubah fakta atau mengklaim harmoni dari bukti terbatas. Diskusikan per kandidat; pengguna akan menentukan implementasi bertahap atau sekaligus berdasarkan hasil akhir. Tidak ada penghapusan atau perubahan 11 berdasarkan catatan ini sebelum persetujuan. Setelah keputusan, integrasikan koreksi dan validasi rujukan silang serta petitum; tandai agenda selesai sesuai hasil.
-
 **Fokus pengguna: [11-Banding.md](11-Banding.md).** Telaah naskah utuh untuk persetujuan akhir; tidak perlu membaca dokumen turunan. Sebelum pengajuan, periksa status pendaftaran/akta, tanggal, tanda tangan dan data identitas yang diperlukan.
 
 **Alur GPT Banding:** AGENTS → 11 terbaru → sumber material melalui indeks → audit ketahanan argumentasi dan integrasi koreksi terverifikasi. Gunakan 09/10 sebagai kontrol strategi; audit lama, bukti dan Bank Hukum sebagai referensi. Pertahankan ARG-01–05, PH-010, akses anak dan petitum primer. Jangan mengulang pekerjaan dasar tanpa kebutuhan material. Naskah belum resmi.
