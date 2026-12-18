@@ -189,6 +189,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
 
+**Integrasi audit draf 11 · Banding, 18 Desember 2026 WIB.** [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804), dalil 36, 41–42: alamat KTP tidak membuktikan syarat serumah (Duplik I.B11), pengambilan relaas pertama tidak membuktikan kepatutan cara serah, dan pengakuan iktikad baik pada hlm. 54 tidak membenarkan panggilan. Tidak mengasumsikan ketiadaan arsip SIP/BAS; akibat tetap pada dasar Verstek dan amar 4, bukan penolakan cerai otomatis.
+
 **Kontrol AGENTS terbaru (HK-015 r5):** pengetahuan aktual tidak memenuhi sendiri syarat serumah/dokumentasi. Pertimbangan hlm. 53–54 belum cukup menunjukkan kepatuhan angka 6–7,13 SEMA; kekurangan alasan ini dapat ditegaskan tanpa menunggu kesimpulan tentang akibat akhir. Jika arsip lengkap menunjukkan dokumentasi lain, nilai konkret, bukan asumsi ada atau tidak ada.
 
 **Penguatan formil Tahap 2 (HK-013/015 r4):** pisahkan keabsahan relaas pada waktunya dari pemulihan kesempatan membela setelah Verzet. 08 hlm. 54 mengutip angka 3 dan pengetahuan aktual; tetap uji 6–7,13 c–e, tidak otomatis disembuhkan Verzet. Belum ada preseden primer langsung yang menetapkan sanksi otomatis; jangan menisbatkan kaidah demikian. Arsip SIP/BAS belum diperiksa.
@@ -325,6 +327,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-008 — Materiil — sampel nafkah dan pembelian Shopee
 
+**Integrasi audit draf 11 · Banding, 18 Desember 2026 WIB.** Baseline `cd5d2799ef10c5dfda3583a72b3288f95370c3b0`, hasil [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804). Dalil 17 menajamkan keberatan atas ukuran kecukupan yang tidak dijelaskan pada hlm. 58 dan menunjukkan manfaat pribadi Terbanding serta kontribusi keluarga. Tidak menyamakan sampel dengan kecukupan seluruh periode; tidak mengubah beban pembuktian atau strategi ARG-03.
+
 **Kontrol HK-009 r3:** 07 angka 18 tepat merujuk kategori biaya, tetapi sampel dan persangkaan tidak menetapkan nafkah tunai atau kecukupan seluruh periode. 08 hlm. 58 mengakui belanja keluarga; uji alasan dan beban pembuktian tanpa mengubah dalil jarang menjadi tidak pernah.
 
 **Dasar hukum.** [HK-009](Bank-Hukum.md#hk-009) membedakan sampel pengeluaran dari keteraturan dan kecukupan nafkah. Uji kategori biaya menurut KHI 80(4) dan syarat ayat (5)–(7) tanpa mengasumsikan pembebasan atau nusyuz.
@@ -380,6 +384,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-010"></a>
 
 ### AUD-010 — Materiil — kronologi kepindahan ke Batang
+
+**Integrasi audit draf 11 · Banding, 18 Desember 2026 WIB.** [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804), dalil 14 dan 18: pusat bantahan pengakuan pada 14 (Duplik II.J14), pusat bantahan kronologi pada 18. Bukti peristiwa keluarga di Cirebon setelah Oktober 2023 menantang narasi menetap di Batang; tidak menyamakan pertemuan dengan kembali serumah. Pertahankan KF-011 dan penolakan kronologi tanpa memperluasnya menjadi penyangkalan pisah.
 
 **Kontrol HK-007 r3/008 r6:** Keberadaan Februari 2024 tidak otomatis menggugurkan ambang 6 bulan atau dua tahun hingga Juni 2026; tanggal tersebut bukan penetapan awal pisah. Uji kronologi absolut, karakter perpisahan dan siapa meninggalkan siapa, bukan durasi semata.
 
@@ -448,6 +454,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-012"></a>
 
 ### AUD-012 — Materiil — penolakan kolektif 23 bukti berdasarkan nafkah
+
+**Integrasi audit draf 11 · Banding, 18 Desember 2026 WIB.** [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804), dalil 20: penolakan kolektif bukan satu-satunya sasaran; penilaian masing-masing kelompok PL/T-26–37 tidak menjawab fungsi materialnya. Mengantisipasi kontra bahwa rentang PL/T-15–37 hanya salah tulis tanpa mendalilkan hipotesis tersebut dalam naskah.
 
 **Kontrol akhir HK-005 r2:** adopsi pertimbangan lama dan pengesampingan umum (08 hlm. 57,59–60,63) harus memungkinkan penelusuran alasan atas bantahan yang material. HIR 178(2) mengenai seluruh bagian tuntutan, bukan kewajiban menjawab setiap kalimat; UU PA 60A/62 dan UU 48/2009 50/53 melandasi uji kecukupan alasan. Tidak menyatakan semua bukti tidak diperiksa.
 
