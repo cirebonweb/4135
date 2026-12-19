@@ -6,15 +6,17 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 ## Tahap aktif
 
-**Telaah, penyempurnaan dan finalisasi [11-Banding.md](11-Banding.md) oleh pengguna bersama GPT Banding.** Draf 46 dalil belum disetujui sebagai naskah resmi. [09 — strategi](09-Kerangka.md#inti-hasil) dan [10 — konsep/filtering](10-Konsep.md) disetujui 17 Desember 2026 WIB.
+**Finalisasi substansi selesai; persiapan administratif pengajuan menunggu arahan pengguna.** [11-Banding.md](11-Banding.md) (empat BAB, 46 dalil) disetujui sebagai naskah resmi pada 19 Desember 2026 WIB. [09 — strategi](09-Kerangka.md#inti-hasil) dan [10 — konsep/filtering](10-Konsep.md) disetujui 17 Desember 2026 WIB.
 
-Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, mengintegrasikan temuan terverifikasi dan menjaga ARG-01–04, PH-010 serta petitum primer. [Keputusan bobot argumentasi §4–4.1](10-Konsep.md#4-agenda-diskusi-internal--seleksi-bobot-argumentasi) disetujui resmi 19 Desember 2026: Petitum First, seleksi lima dalil, keluarkan BAB IV lama dan petitum 4.d, ARG-05 internal dan AM-05 hanya konsekuensi penolakan cerai. Metode A: dokumentasi keputusan telah dilanjutkan dengan implementasi bertahap atas persetujuan pengguna; tahap 7 selesai; menunggu persetujuan naskah resmi. Perubahan strategi/petitum memerlukan validasi pengguna.
+Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, mengintegrasikan temuan terverifikasi dan menjaga ARG-01–04, PH-010 serta petitum primer. [Keputusan bobot argumentasi §4–4.1](10-Konsep.md#4-agenda-diskusi-internal--seleksi-bobot-argumentasi) disetujui resmi 19 Desember 2026: Petitum First, seleksi lima dalil, keluarkan BAB IV lama dan petitum 4.d, ARG-05 internal dan AM-05 hanya konsekuensi penolakan cerai. Metode A: dokumentasi keputusan telah dilanjutkan dengan implementasi bertahap atas persetujuan pengguna; seluruh tahap 1–7 selesai dan disetujui. Perubahan strategi/petitum memerlukan validasi pengguna.
+
+**Penetapan resmi 19 Desember 2026 WIB:** pengguna menyetujui tahap 7 dan menetapkan substansi [versi tetap 11](https://github.com/cirebonweb/4135/blob/4b926fd41345f6ad1fcc11dcb3629d92b17861ff/11-Banding.md), blob `6198f2cb84d3c88d77316bac800542d3fb81c843`, sebagai naskah resmi. Catatan tambahan: tidak ada. Mandat hanya dokumentasi dan verifikasi; jangan ubah substansi atau lakukan pengajuan. Penetapan ini mengatasi status draf pada komentar historis dalam 11 tanpa mengubah blob. Tidak berarti dokumen telah ditandatangani atau diajukan. Audit rutin selesai; perubahan substansi memerlukan persetujuan baru.
 
 Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Status dan tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
 <a id="audit-draf-banding"></a>
 
-## Agenda audit draf Banding — aktif sejak 18 Desember 2026 WIB
+## Riwayat audit draf Banding — 18–19 Desember 2026 WIB (selesai)
 
 Ikuti tugas pengguna; jika tidak ada tugas khusus, ikuti peran sesuai [AGENTS](AGENTS.md) dan [prompt CONTRIBUTING](CONTRIBUTING.md#prompt-pembuka). Audit versi sama tidak diulang tanpa isu baru; jika berubah, uji delta. Jangan mengulang audit 08, seleksi atau riset hukum yang selesai tanpa alasan material.
 
@@ -22,11 +24,11 @@ Ikuti tugas pengguna; jika tidak ada tugas khusus, ikuti peran sesuai [AGENTS](A
 
 | Peran | Fokus | Status dan rujukan |
 |---|---|---|
-| GPT Banding | Advokasi dan integrasi | 19 Desember 2026 WIB: tahap 7 audit delta selesai, [commit 4b926fd](https://github.com/cirebonweb/4135/commit/4b926fd41345f6ad1fcc11dcb3629d92b17861ff), blob `6198f2cb84d3c88d77316bac800542d3fb81c843`; koreksi akhir dalil 15, 18, 25, 27 (cakupan tanggapan bukti, fungsi pertemuan, norma f dan relevansi upaya damai). Empat BAB, 46 dalil, petitum tahap 6 identik. Tahap 6 disetujui ([40f0bf3](https://github.com/cirebonweb/4135/commit/40f0bf3cb930d3dbc182ae71081e25e83d0f5174)). Menunggu persetujuan naskah resmi; autentikasi BAS/SIP/mediasi asli tidak dilakukan; status pengajuan dan tanda tangan tetap diperiksa terpisah. |
+| GPT Banding | Advokasi dan integrasi | 19 Desember 2026 WIB: tahap 7 audit delta selesai, [commit 4b926fd](https://github.com/cirebonweb/4135/commit/4b926fd41345f6ad1fcc11dcb3629d92b17861ff), blob `6198f2cb84d3c88d77316bac800542d3fb81c843`; koreksi akhir dalil 15, 18, 25, 27 (cakupan tanggapan bukti, fungsi pertemuan, norma f dan relevansi upaya damai). Empat BAB, 46 dalil, petitum tahap 6 identik. Tahap 6 disetujui ([40f0bf3](https://github.com/cirebonweb/4135/commit/40f0bf3cb930d3dbc182ae71081e25e83d0f5174)). Tahap 7 dan substansi naskah resmi disetujui pengguna 19 Desember 2026 WIB; autentikasi BAS/SIP/mediasi asli tidak dilakukan; status pengajuan dan tanda tangan tetap diperiksa terpisah. |
 | GPT Formil | Hukum acara dan akibat amar | 19 Desember, A: F-01–07 [hasil](https://github.com/cirebonweb/4135/commit/3001642a969c518c7ec1ebbf00db988040ae21f5); SIP/BAS belum diperiksa langsung. |
 | GPT Materiil | Unsur cerai, bukti dan akses anak | 19 Desember, A: M-01–07 [hasil](https://github.com/cirebonweb/4135/commit/c8a6e0e69f6d6351fdec274286fe7350484e456b); BAS/mediasi asli belum diperiksa. |
 | GPT Hukum | Ketepatan norma | 19 Desember, A: [hasil dan batas](Hukum/Validasi.md#audit-hukum-11). |
-| GPT Dokumentasi | Fokus dan integritas | 19 Desember, A: konsolidasi dokumentasi tahap 1–6 selesai; [audit awal](https://github.com/cirebonweb/4135/commit/b53ff8757230dbb04df0506dd21b4b38b2a53d17), [riwayat tahap 1–5](https://github.com/cirebonweb/4135/compare/b53ff8757230dbb04df0506dd21b4b38b2a53d17...ca1284309549e9ea31b845fe8b465e4e93fc7446). Indeks dan sumber dipertahankan; 11 identik. Tidak ada agenda pemadatan rutin; fokus finalisasi 11. |
+| GPT Dokumentasi | Fokus dan integritas | 19 Desember, A: konsolidasi dokumentasi tahap 1–6 selesai; [audit awal](https://github.com/cirebonweb/4135/commit/b53ff8757230dbb04df0506dd21b4b38b2a53d17), [riwayat tahap 1–5](https://github.com/cirebonweb/4135/compare/b53ff8757230dbb04df0506dd21b4b38b2a53d17...ca1284309549e9ea31b845fe8b465e4e93fc7446). Indeks dan sumber dipertahankan; 11 identik. Tidak ada agenda pemadatan rutin; substansi 11 telah ditetapkan resmi. |
 
 Catat tanggal WIB, blob, hasil dan rujukan per peran; temuan material pada AUD/HK/KF. Audit bukan persetujuan naskah atau alasan menunda tenggat.
 
@@ -52,7 +54,7 @@ Belum aktif. Setelah dokumen aktual diterima dan diunggah pengguna, catat identi
 | [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | Majelis Hakim |
 | [09-Kerangka.md](09-Kerangka.md) | Strategi internal; disetujui |
 | [10-Konsep.md](10-Konsep.md) | Konsep/filtering dan sistematika; disetujui |
-| [11-Banding.md](11-Banding.md) | Draf; menunggu persetujuan pengguna |
+| [11-Banding.md](11-Banding.md) | Naskah resmi secara substansi; disetujui 19 Desember 2026 WIB |
 
 Machmud adalah Pelawan/Tergugat asal. Samsul Komar, S.H. adalah kuasa Terlawan/Penggugat asal. **Objek utama pemeriksaan: pertimbangan dan amar Putusan Verzet.**
 
