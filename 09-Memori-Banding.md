@@ -24,13 +24,13 @@ Melawan
 
 **BATROTIN binti MUHYIDIN**, selaku Terbanding, semula Terlawan/Penggugat asal;
 
-Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai berikut:
+Dengan ini Pembanding menyampaikan Memori Banding terhadap Putusan Verzet Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 yang mempertahankan Putusan Verstek dalam perkara yang sama tanggal 20 Juli 2026, dengan alasan-alasan sebagai berikut:
 
 ## I. PENDAHULUAN
 
-1\. Bahwa Pembanding menerima amar angka 1 Putusan Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (selanjutnya disebut Putusan Verzet) yang menyatakan perlawanan Pembanding dapat diterima;
+1\. Bahwa Pembanding menerima amar angka 1 Putusan Verzet yang menyatakan perlawanan Pembanding dapat diterima;
 
-2\. Bahwa Pembanding berkeberatan terhadap amar angka 2, 3 dan 4 Putusan Verzet yang menyatakan perlawanan tidak tepat dan tidak beralasan, menyatakan perlawanan Pembanding sebagai perlawanan yang tidak benar dan mempertahankan Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 (selanjutnya disebut Putusan Verstek), serta memohon penyesuaian amar angka 5 dengan akibat hukum penolakan gugatan cerai sebagaimana bagian IV;
+2\. Bahwa Pembanding berkeberatan terhadap amar angka 2, 3 dan 4 Putusan Verzet yang menyatakan perlawanan tidak tepat dan tidak beralasan, menyatakan perlawanan Pembanding sebagai perlawanan yang tidak benar dan mempertahankan Putusan Verstek, serta memohon penyesuaian amar angka 5 dengan akibat hukum penolakan gugatan cerai sebagaimana bagian IV;
 
 3\. Bahwa pemeriksaan perlawanan menurut Pasal 129 ayat (3) HIR merupakan pemeriksaan kembali gugatan asal. Keberatan formil dan materiil yang diajukan Pembanding, termasuk dalam Kesimpulan tanggal 23 November 2026, belum memperoleh pertimbangan yang memadai. Kekeliruan Judex Facti Tingkat Pertama dalam penerapan hukum dan penilaian pembuktian menjadi dasar permohonan pembatalan bagian Putusan Verzet yang merugikan Pembanding, pembatalan Putusan Verstek dan penolakan gugatan cerai asal untuk seluruhnya;
 
