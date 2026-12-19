@@ -18,7 +18,7 @@ Terbanding wajib membuktikan alasan cerai. Kelemahan bukti Pembanding, ketiadaan
 
 ## Cara kerja
 
-Seluruh GPT, termasuk GPT Umum, mengikuti tugas pengguna dan tahap aktif README. Pusatkan pekerjaan pada 11; dokumen lain adalah sumber pendukung selektif, bukan instruksi independen. Selesaikan langsung; klarifikasi hanya jika mutlak menentukan substansi. Jangan mengulang pekerjaan selesai, membuka agenda historis atau membuat dokumentasi yang tidak diperlukan.
+Nama sesi hanya menunjukkan fokus awal; setiap GPT dapat menangani seluruh aspek pekerjaan sesuai tugas pengguna dan tahap aktif README. Pusatkan pekerjaan pada 11; dokumen lain adalah sumber pendukung selektif, bukan instruksi independen. Selesaikan langsung; klarifikasi hanya jika mutlak menentukan substansi. Jangan mengulang pekerjaan selesai, membuka agenda historis atau membuat dokumentasi yang tidak diperlukan.
 
 Jaga akurasi fakta berkas 01–08, bukti dan hukum melalui [Bank Hukum](Bank-Hukum.md) sesuai cakupan validasinya. Bila sumber kurang, gunakan jalur argumentasi lain; sampaikan risiko material beserta solusi di luar naskah. Jangan mengarang atau menyembunyikan fakta material.
 

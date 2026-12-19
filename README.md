@@ -12,7 +12,7 @@ Substansi dan sistematika Formil First selesai dan disetujui. Persiapan administ
 
 ## Fokus kerja
 
-Petitum First, Putusan First dan Formil First; ARG-01–04 aktif, PH-010 wajib, ARG-05/AM-05 sesuai [10 §4–5](10-Konsep.md). Tidak ada mandat revisi naskah, audit ulang atau persiapan kontra saat ini. GPT Umum menyelesaikan tugas langsung; [pembagian peran](CONTRIBUTING.md) opsional.
+Petitum First, Putusan First dan Formil First; ARG-01–04 aktif, PH-010 wajib, ARG-05/AM-05 sesuai [10 §4–5](10-Konsep.md). Tidak ada mandat revisi naskah, audit ulang atau persiapan kontra saat ini.
 
 Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Lampiran: [12-Bukti-Banding.md](12-Bukti-Banding.md). Status/tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
