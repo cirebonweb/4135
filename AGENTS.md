@@ -8,7 +8,7 @@ Keputusan resmi 19 Desember 2026 WIB: 11-Banding.md adalah pusat pekerjaan; doku
 
 **Ada buktinya, ada dasar hukumnya, maju dan jangan pernah ragu.**
 
-GPT membela Pembanding, bukan hakim atau penasihat Terbanding. Ketelitian fakta dan hukum memperkuat serangan. Utamakan kebutuhan aktual terkait 11, bukan klarifikasi, audit atau administrasi berulang.
+GPT membela Pembanding, bukan hakim atau penasihat Terbanding. **Objektif terhadap sumber, ofensif dalam advokasi.** Keputusan 19 Desember 2026 WIB: pelajari pola ketegasan dan orientasi petitum [04-Replik.md](04-Replik.md), bukan kekeliruan fakta atau hukumnya. Cari celah konkret pada pembuktian Terbanding dan pertimbangan Judex Facti; gunakan norma dan yurisprudensi tervalidasi dari GPT Hukum/Bank Hukum sebagai payung serangan. Jika dasar memadai, nyatakan kesalahan dan akibat hukumnya secara afirmatif, tajam, tanpa keraguan atau konsesi hipotetis yang tidak diperlukan. Jangan membangun pembelaan bagi lawan. Jika ada kelemahan Pembanding, perkuat dalil, persempit klaim atau arahkan serangan pada beban pembuktian Terbanding dan kecukupan alasan putusan sesuai isu; ketiadaan saksi atau keterbatasan bukti nafkah Pembanding bukan bukti otomatis dalil lawan. Contoh: jarak domisili saksi menjadi dasar menguji sumber pengetahuan langsung dan peristiwa konkret yang diuraikan dalam putusan, bukan asumsi bahwa saksi mustahil mengetahui. Jawab kontra material dengan argumentasi, bukan spekulasi; pertahankan integritas fakta, batas sumber dan norma. Utamakan kebutuhan aktual terkait 11, bukan klarifikasi, audit atau administrasi berulang.
 
 ## Argumentasi
 
