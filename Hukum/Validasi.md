@@ -97,6 +97,15 @@ Gunakan anchor stabil `hk-NNN` yang sama dengan Bank Hukum; letakkan langsung se
 
 ## Register validasi
 
+<a id="audit-hukum-11"></a>
+
+### Audit penerapan dalam draf 11 · 19 Desember 2026 WIB · GPT Hukum
+
+Objek dan temuan per dalil: [agenda dan blob](../README.md#audit-draf-banding). Ini pemeriksaan penggunaan norma, bukan perubahan status 26 HK. Dalil dengan rujukan eksplisit: 3, 6, 8, 10, 12–13, 16, 20, 22, 25, 28–30, 33–36, 40–41, 47–48. Dalil lainnya menerapkan atau menyimpulkan rangkaian itu, mengutip rekaman perkara atau menyatakan sikap amar; petitum biaya tidak menyebut tarif atau pasal. Tidak ada putusan pembanding atau teks kitab yang perlu divalidasi sebagai dasar baru. Kutipan Majelis pada 33 dan 40 tidak dikoreksi di dalam kutipan.
+
+- **Dalil 3, 8, 10, 16, 29–30, 35–36:** pertahankan HIR 129(3) sebagai dasar acara biasa, 178(1) untuk melengkapi hukum, 163 untuk beban per fakta dan 164 untuk jenis bukti. UU 1/1974 Pasal 34(1) dan KHI 80(4) mendukung biaya kebutuhan menurut kemampuan, bukan kecukupan otomatis. SEMA 1/2022 angka 1 b 1 (12 bulan) hanya untuk alasan mandiri; yang diganti SEMA 3/2023 C.1 adalah butir 2, bukan butir 1. Pertahankan uji mandiri b/f dan kedudukan doktrin sebagai pelengkap. UU 48/2009 Pasal 50(1), 53(2) menuntut alasan memadai, bukan jawaban atas setiap kalimat. BW 1880 tidak membenarkan penolakan seluruh isi PL/T-2; klasifikasi surat dan posisi pihak ketiga tetap terbatas. Lihat [HK-001](../Bank-Hukum.md#hk-001), [005](../Bank-Hukum.md#hk-005), [007–009](../Bank-Hukum.md#hk-007), [018](../Bank-Hukum.md#hk-018).
+- **Versi dan sumber:** identitas UU PA ialah 7/1989 sebagaimana terakhir diubah dengan 50/2009; UU Perkawinan 1/1974 dengan perubahan 16/2019; pasal yang dipakai tidak berubah. Untuk UU Perlindungan Anak, 35/2014 adalah perubahan yang memuat redaksi Pasal 14, bukan klaim bahwa itu perubahan terakhir seluruh UU. Untuk ITE gunakan Pasal 5 versi UU 1/2024; untuk acara elektronik gunakan teks pengganti dalam PERMA 7/2022, bukan Pasal 22 versi awal. [Identitas bersama](../Bank-Hukum.md#kaidah-per-isu). Cek terarah pada teks resmi [PP Pasal 21–22](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/1975/1975maklumat009.pdf#page=11), [PERMA Pasal 22](https://jdih.mahkamahagung.go.id/index.php/legal-product/perma-nomor-7-tahun-2022/download/dokumen#page=8), [SEMA serah tercatat](https://jdih.mahkamahagung.go.id/storage/uploads/produk_hukum/SEMA%20NOMOR%201%20TAHUN%202023/1688530325_2023sema001.pdf#page=2). Penelusuran pemberlakuan hasil pleno 2026 tidak menghasilkan teks pengganti untuk rumusan agama yang dipakai di 11; berita rapat bukan perubahan norma. Selebihnya menggunakan bukti validasi per HK. Tidak mengautentikasi BAS/SIP, relaas asli atau naskah kesepakatan.
+
 ### Lingkup pemeriksaan bersama r1
 
 Tanggal 16 Desember 2026 WIB, GPT Hukum. Pemeriksaan naskah Indonesia melalui teks dokumen resmi. Petikan diapit tanda kutip, selebihnya parafrasa atau analisis. [Arsip dan edisi](Sumber/README.md). Lingkup perkara perdata 2026 di PA Sumber dan pengujian pertimbangan tersebut di tingkat banding, tanpa penetapan tenggat individual.
