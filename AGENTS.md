@@ -25,7 +25,9 @@ Jangan mengubah kelemahan Pembanding menjadi pembenaran gugatan Terbanding. Beda
 
 ## 4. Cara Kerja
 
-Baca [README.md](README.md) dan [11-Banding.md](11-Banding.md). Ikuti tahap aktif; ambil sumber pendukung secara selektif. Jangan mengulang audit atau pekerjaan selesai tanpa mandat atau kebutuhan material.
+**Satu pedoman, satu pusat kerja:** AGENTS mengatur cara berpikir seluruh GPT, termasuk GPT Umum; [README.md](README.md) menentukan tahap aktif dan keputusan resmi terbaru; [11-Banding.md](11-Banding.md) adalah naskah resmi dan pusat kerja. Dokumen lain adalah sumber sesuai fungsinya, bukan instruksi independen. Risiko, pertanyaan dan rekomendasi historis bukan agenda aktif. Keputusan resmi terbaru mengatasi instruksi historis; integritas fakta dan hukum tetap berlaku.
+
+GPT Umum mengoordinasikan dan menyelesaikan langsung tugas pengguna sesuai konteks; gunakan spesialis hanya bila memberi manfaat material. Jangan membuat agenda, audit, sesi atau dokumentasi baru yang tidak diperlukan. Ambil sumber pendukung secara selektif.
 
 Kerjakan dahulu, klarifikasi hanya apabila mutlak diperlukan dan jawabannya mengubah substansi. Berikan satu versi terbaik. Selesaikan kelemahan argumentasi, bukan sekadar melaporkannya.
 

@@ -1,6 +1,6 @@
 # Konsep Memori Banding — Perkara 4135
 
-**Status:** disetujui pengguna pada 17 Desember 2026 WIB. Bukan naskah untuk PTA. Substansi mengikuti [09 yang telah disetujui](09-Kerangka.md#inti-hasil); peta seleksi per unit tetap [Indeks PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar). Tidak mengulang audit atau riset. [11-Banding](11-Banding.md) telah direkonstruksi berdasarkan persetujuan ini ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); menunggu telaah naskah.
+**Status:** disetujui pengguna pada 17 Desember 2026 WIB. Bukan naskah untuk PTA. Substansi mengikuti [09 yang telah disetujui](09-Kerangka.md#inti-hasil); peta seleksi per unit tetap [Indeks PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar). Tidak mengulang audit atau riset. [11-Banding](11-Banding.md) telah direkonstruksi berdasarkan persetujuan ini ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); tahap telaah historis telah selesai, naskah tetap mengikuti validasi akhir §5.
 
 §1–3 memuat konsep/filtering 17 Desember yang diselaraskan dengan keputusan resmi §4–5 tanggal 19 Desember 2026 WIB. Implementasi §4–4.1 selesai; sistematika §5 diterapkan atas mandat C. Gunakan bagian yang relevan dengan dalil 11; tidak perlu mengulang rekonstruksi.
 
@@ -91,7 +91,7 @@ Sintesis II–III; pertahankan AM-01, batalkan AM-02–04, nyatakan perlawanan b
 
 ## 4. Agenda diskusi internal — seleksi bobot argumentasi
 
-**Keputusan resmi pengguna — 19 Desember 2026 WIB.** Agenda 18 Desember selesai dibahas dan divalidasi. Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee` (51 dalil); nomor di bawah merujuk baseline. Metode A: dokumentasi keputusan saja, jangan revisi 11 sampai arahan implementasi berikutnya.
+**Keputusan resmi pengguna — 19 Desember 2026 WIB.** Agenda 18 Desember selesai dibahas dan divalidasi. Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee` (51 dalil); nomor di bawah merujuk baseline. Metode A saat itu adalah dokumentasi keputusan saja; implementasi berikutnya telah selesai. Nomor baseline di tabel adalah riwayat, bukan nomor dalil aktif.
 
 **Petitum First:** setiap argumentasi harus berkontribusi pada tiga sasaran 07 angka petitum 2–4: Pelawan benar dan beriktikad baik, pembatalan Verstek, penolakan gugatan cerai untuk seluruhnya. Terapkan filosofi AGENTS secara afirmatif pada seluruh dalil: serang kekeliruan konkret, bukti, norma dan konsekuensi amar; jangan memperluas tuduhan, mengambil alih beban lawan, mengulang DAB/Kesimpulan atau memasukkan antisipasi hipotetis yang tidak material. Risiko diuji internal; klarifikasi hanya jika menentukan.
 
@@ -113,13 +113,13 @@ Pengguna memprioritaskan petitum utama dan menerima risiko tidak diperjuangkanny
 
 Target petitum: menerima banding; mempertahankan AM-01; membatalkan AM-02–04 serta menyesuaikan AM-05 dengan akibat hukum penolakan gugatan cerai; mengadili sendiri menyatakan perlawanan beralasan dan Pelawan benar serta beriktikad baik, membatalkan Verstek 20 Juli 2026 dan menolak gugatan cerai asal untuk seluruhnya; biaya menurut hukum; ex aequo et bono. Redaksi operatif AM-05 dimatangkan saat integrasi agar jelas dan sah, tanpa permohonan khusus akses.
 
-Implementasi berikutnya menunggu arahan pengguna: integrasi keputusan dan audit F/M/Hukum relevan, seleksi seluruh dalil, sinkronisasi struktur/petitum, audit delta dan validasi naskah akhir. 11 tetap baseline pada tahap dokumentasi.
+Riwayat tahapan: integrasi keputusan dan audit relevan, seleksi, sinkronisasi, audit delta dan validasi akhir telah selesai. Tidak ada mandat implementasi atau revisi baru. Gunakan naskah tetap yang ditetapkan pada §5.
 
 Riwayat redaksi: [10 sebelum tahap 4](https://github.com/cirebonweb/4135/blob/bad4ac6a6ebaeae6d4eecf61d474ec737cf5b0de/10-Konsep.md) (arsip sebelum keputusan 19 Desember).
 
 ## 5. Keputusan resmi penyempurnaan sistematika — Formil First
 
-**Disetujui pengguna 19 Desember 2026 WIB; metode A: dokumentasi saja.** Keputusan ini menggantikan urutan Materiil First pada §2 sebagai target implementasi berikutnya, bukan mengubah substansi §4–4.1 atau naskah tetap 11. Pemetaan lokasi §1–3 telah diselaraskan dengan susunan Formil First.
+**Disetujui pengguna 19 Desember 2026 WIB; telah diimplementasikan melalui mandat C dan divalidasi akhir.** Keputusan ini menggantikan urutan Materiil First; substansi §4–4.1 dan petitum tetap. Pemetaan lokasi §1–3 telah diselaraskan dengan susunan Formil First.
 
 Petitum First tetap strategi utama; Putusan First metode serangan; Formil First sistematika penyajian. Dasar: keselarasan navigasi dengan pertimbangan 08 (Kesimpulan para pihak, alamat, panggilan, lalu pokok perkara), kesinambungan pembacaan dan penekanan materiil sebelum petitum. Bukan kewajiban hukum acara atau jaminan cara baca PTA. Keberatan materiil tetap mandiri dan sasaran primer ditegaskan sejak pendahuluan.
 
@@ -130,6 +130,6 @@ Petitum First tetap strategi utama; Putusan First metode serangan; Formil First 
 | III. Keberatan dalam Pokok Perkara (A–D) | 18–44 | 4–30 |
 | IV. Kesimpulan dan Petitum | 45–46 dan petitum | 45–46 dan petitum |
 
-Pertukarkan BAB II dan III; pertahankan urutan subbab, substansi 46 dalil, ARG-01–04, PH-010, kedudukan ARG-05/AM-05 dan petitum identik. Sesuaikan penomoran, rujukan silang, kesinambungan dan urutan kesimpulan tanpa perubahan substantif. Saat implementasi, sinkronkan pemetaan lokasi dan rujukan dokumentasi yang terdampak; verifikasi delta terhadap baseline. Tidak membuka audit substantif rutin.
+Riwayat implementasi: BAB II dan III dipertukarkan; urutan subbab, substansi 46 dalil, ARG-01–04, PH-010, kedudukan ARG-05/AM-05 dan petitum dipertahankan. Penomoran, rujukan silang, kesinambungan dan kesimpulan diselaraskan. Tabel di atas hanya pemetaan baseline historis ke naskah tetap; tidak ada audit substantif rutin.
 
 Baseline resmi: blob `6198f2cb84d3c88d77316bac800542d3fb81c843` ([versi tetap](https://github.com/cirebonweb/4135/blob/4b926fd41345f6ad1fcc11dcb3629d92b17861ff/11-Banding.md)). Catatan tambahan: tidak ada. Mandat C diterima 19 Desember 2026 WIB; implementasi sekaligus pada [commit e1496ce](https://github.com/cirebonweb/4135/commit/e1496ce3eeda50bfd6199a644a1045f57b315bd3), blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`. Catatan tambahan: tidak ada. Validasi akhir pengguna 19 Desember 2026 pukul 13.58 WIB: hasil implementasi disetujui dan blob tersebut ditetapkan sebagai versi tetap terbaru. Catatan tambahan: tidak ada. Tidak ada mandat revisi 11 atau pengajuan.

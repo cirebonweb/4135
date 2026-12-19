@@ -2,7 +2,7 @@
 
 **Status:** register kerja — belum merupakan hasil audit hukum. Keterangan pengguna harus dipisahkan dari dalil, alat bukti, fakta yang dinilai hakim, dan interpretasi AI. Keterangan tambahan tidak otomatis menjadi fakta persidangan yang terbukti. Jangan mengisi jawaban dari asumsi.
 
-**Akses:** gunakan [indeks parsial KF](Indeks-Pembacaan-Parsial.md#kf). Status terbaru pada awal entri yang berkembang mengendalikan tindakan; riwayat bukan instruksi aktif. Bukti PV di 06, sumber di luar PV di [File Bukti](File-Bukti.md), kejadian di [Info Sidang](Info-Sidang.md), penilaian di AUD.
+**Akses:** gunakan [indeks parsial KF](Indeks-Pembacaan-Parsial.md#kf). Status terbaru pada awal entri mengendalikan pemakaian fakta, bukan mandat membuka pekerjaan. Pertanyaan lama, jawaban selesai, dan verifikasi terbuka adalah referensi, bukan agenda aktif; jangan meminta ulang klarifikasi. Gunakan KF-009 untuk administrasi dan KF-010 hanya ketika berkas relevan tersedia atau diperlukan secara material; ikuti AGENTS dan README. Bukti PV di 06, sumber di luar PV di [File Bukti](File-Bukti.md), kejadian di [Info Sidang](Info-Sidang.md), penilaian di AUD.
 
 ## Register klarifikasi
 

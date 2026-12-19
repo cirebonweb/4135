@@ -6,13 +6,13 @@ Catatan internal 19 Desember 2026 WIB. Bukan bagian naskah resmi [11-Banding.md]
 
 | ID internal | Dokumen | Fungsi / dalil 11 | Status |
 |---|---|---|---|
-| BB-01 | Screenshot e-Court agenda Kesimpulan, 19 Desember 2026 pukul 11.45 | III.A, 31–35; [AUD-002](Audit-Putusan-Verzet.md#aud-002), [IS-07](Info-Sidang.md#is-07) | Diperlihatkan dalam percakapan; siapkan file asli sebagai lampiran utama |
+| BB-01 | Screenshot e-Court agenda Kesimpulan, 19 Desember 2026 pukul 11.45 | II.A, 4–8; [AUD-002](Audit-Putusan-Verzet.md#aud-002), [IS-07](Info-Sidang.md#is-07) | Diperlihatkan dalam percakapan; siapkan file asli sebagai lampiran utama |
 | BB-02 | Foto layar e-Court dengan watermark 19 Desember 2026 pukul 11.34 dan 11.43 | Penguat konteks BB-01 | Diperlihatkan; pilih foto terbaca, simpan keduanya |
-| BB-03 | SKD Dawuan 30 Juli 2026 dan berkas pendaftaran Verzet yang tersedia | III.B–C, 36–43; [File-Bukti](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | SKD awal terdokumentasi dalam repository; siapkan salinan sumber |
+| BB-03 | SKD Dawuan 30 Juli 2026 dan berkas pendaftaran Verzet yang tersedia | II.B–C, 9–16; [File-Bukti](File-Bukti.md#skd-dawuan-verzet-2026-07-30), [AUD-003](Audit-Putusan-Verzet.md#aud-003) | SKD awal terdokumentasi dalam repository; siapkan salinan sumber |
 | BB-04 | Screenshot WhatsApp pengaduan alamat 4 Agustus 2026 | Penguat kronologi BB-03 | Diperlihatkan; simpan percakapan asli |
 | BB-05 | Screenshot menu Gugatan 20 November dan 19 Desember 2026 | Cadangan pembanding perubahan tampilan administrasi e-Court | Keduanya diperlihatkan; simpan asli |
 | BB-06 | PDF riwayat e-Court atau video akses halaman | Penguat BB-01 bila tersedia | Opsional; bukan prasyarat |
-| BB-07 | Dua screenshot WhatsApp kontak E-Court, percakapan 23 November 2026 | Penguat iktikad baik dan kronologi BB-01/05; III.A dalil 31–35 | Diperlihatkan 19 Desember; simpan percakapan dan berkas asli |
+| BB-07 | Dua screenshot WhatsApp kontak E-Court, percakapan 23 November 2026 | Penguat iktikad baik dan kronologi BB-01/05; II.A dalil 4–8 | Diperlihatkan 19 Desember; simpan percakapan dan berkas asli |
 
 ## Catatan faktual
 
