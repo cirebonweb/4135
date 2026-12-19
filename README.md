@@ -26,7 +26,7 @@ Ikuti tugas pengguna; jika tidak ada tugas khusus, ikuti peran sesuai [AGENTS](A
 | GPT Formil | Hukum acara dan akibat amar | 19 Desember, A: F-01–07 [hasil](https://github.com/cirebonweb/4135/commit/3001642a969c518c7ec1ebbf00db988040ae21f5); SIP/BAS belum diperiksa langsung. |
 | GPT Materiil | Unsur cerai, bukti dan akses anak | 19 Desember, A: M-01–07 [hasil](https://github.com/cirebonweb/4135/commit/c8a6e0e69f6d6351fdec274286fe7350484e456b); BAS/mediasi asli belum diperiksa. |
 | GPT Hukum | Ketepatan norma | 19 Desember, A: [hasil dan batas](Hukum/Validasi.md#audit-hukum-11). |
-| GPT Dokumentasi | Fokus dan integritas | 19 Desember, A: [audit awal](https://github.com/cirebonweb/4135/commit/b53ff8757230dbb04df0506dd21b4b38b2a53d17); tahap 1 pemadatan README, tanpa perubahan 11 atau dokumen lain. Tahap berikutnya menunggu arahan pengguna. |
+| GPT Dokumentasi | Fokus dan integritas | 19 Desember, A: konsolidasi dokumentasi tahap 1–6 selesai; [audit awal](https://github.com/cirebonweb/4135/commit/b53ff8757230dbb04df0506dd21b4b38b2a53d17), [riwayat tahap 1–5](https://github.com/cirebonweb/4135/compare/b53ff8757230dbb04df0506dd21b4b38b2a53d17...ca1284309549e9ea31b845fe8b465e4e93fc7446). Indeks dan sumber dipertahankan; 11 identik. Tidak ada agenda pemadatan rutin; fokus finalisasi 11. |
 
 Catat tanggal WIB, blob, hasil dan rujukan per peran; temuan material pada AUD/HK/KF. Audit bukan persetujuan naskah atau alasan menunda tenggat.
 
