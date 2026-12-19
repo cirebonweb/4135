@@ -116,3 +116,20 @@ Target petitum: menerima banding; mempertahankan AM-01; membatalkan AM-02–04 s
 Implementasi berikutnya menunggu arahan pengguna: integrasi keputusan dan audit F/M/Hukum relevan, seleksi seluruh dalil, sinkronisasi struktur/petitum, audit delta dan validasi naskah akhir. 11 tetap baseline pada tahap dokumentasi.
 
 Riwayat redaksi: [10 sebelum tahap 4](https://github.com/cirebonweb/4135/blob/bad4ac6a6ebaeae6d4eecf61d474ec737cf5b0de/10-Konsep.md) (arsip sebelum keputusan 19 Desember).
+
+## 5. Keputusan resmi penyempurnaan sistematika — Formil First
+
+**Disetujui pengguna 19 Desember 2026 WIB; metode A: dokumentasi saja.** Keputusan ini menggantikan urutan Materiil First pada §2 sebagai target implementasi berikutnya, bukan mengubah substansi §4–4.1 atau naskah tetap 11. Pemetaan lokasi §1–3 masih merujuk susunan baseline sampai implementasi diizinkan.
+
+Petitum First tetap strategi utama; Putusan First metode serangan; Formil First sistematika penyajian. Dasar: keselarasan navigasi dengan pertimbangan 08 (Kesimpulan para pihak, alamat, panggilan, lalu pokok perkara), kesinambungan pembacaan dan penekanan materiil sebelum petitum. Bukan kewajiban hukum acara atau jaminan cara baca PTA. Keberatan materiil tetap mandiri dan sasaran primer ditegaskan sejak pendahuluan.
+
+| BAB target | Dalil target | Asal baseline |
+|---|---|---|
+| I. Pendahuluan | 1–3 | 1–3 |
+| II. Keberatan Formil (A–C) | 4–17 | 31–44 |
+| III. Keberatan dalam Pokok Perkara (A–D) | 18–44 | 4–30 |
+| IV. Kesimpulan dan Petitum | 45–46 dan petitum | 45–46 dan petitum |
+
+Pertukarkan BAB II dan III; pertahankan urutan subbab, substansi 46 dalil, ARG-01–04, PH-010, kedudukan ARG-05/AM-05 dan petitum identik. Sesuaikan penomoran, rujukan silang, kesinambungan dan urutan kesimpulan tanpa perubahan substantif. Saat implementasi, sinkronkan pemetaan lokasi dan rujukan dokumentasi yang terdampak; verifikasi delta terhadap baseline. Tidak membuka audit substantif rutin.
+
+Baseline resmi: blob `6198f2cb84d3c88d77316bac800542d3fb81c843` ([versi tetap](https://github.com/cirebonweb/4135/blob/4b926fd41345f6ad1fcc11dcb3629d92b17861ff/11-Banding.md)). Catatan tambahan: tidak ada. Implementasi 11 menunggu mandat eksplisit berikutnya.
