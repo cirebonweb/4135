@@ -34,6 +34,8 @@ Gunakan [AGENTS](AGENTS.md#argumentasi) untuk konstruksi afirmatif. Perkawinan, 
 
 ## 2. Konstruksi argumentasi
 
+Kontrol strategi aktif; rujuk ARG sesuai isu 11, bukan membaca ulang seluruh konstruksi. Riwayat evaluasi di §4.
+
 <a id="arg-01"></a>
 
 ### ARG-01 — Lama pisah bukan perbuatan meninggalkan rumah yang disyaratkan huruf b
@@ -155,17 +157,7 @@ Penutup yang dipilih pengguna: “Apabila Yang Mulia Majelis Hakim berpendapat l
 
 ## 4. Hasil evaluasi dan kesiapan
 
-Evaluasi independen 17 Desember 2026 atas [snapshot 1a81a97](https://github.com/cirebonweb/4135/blob/1a81a97b9419cf9ae894427c3b15a97eaa50cfdf/09-Kerangka.md), dengan respons pemilik strategi selesai. [Rekaman lengkap evaluator, register respons dan keputusan sebelum konsolidasi](https://github.com/cirebonweb/4135/blob/7bcfb186ab553d9084610920baa21996bc6bcbe2/09-Kerangka.md#evaluasi-independen) dipertahankan di Git; [respons EI-02–06](https://github.com/cirebonweb/4135/commit/77750c8bd6b3242da5e2324da1c7a4e7674707ae). Hasil operasional, bukan validasi pengguna:
-
-| EI | Respons dan hasil yang tetap berlaku |
-|---|---|
-| EI-01 | Diterima: lima ARG tetap; status usulan, cakupan 21 AUD/6 amar. |
-| EI-02/03 | Diterima: ARG-02 menguji bukti positif, unsur f dan persangkaan kumulatif, membedakan beban awal dan dalil afirmatif; simpulan materiil, bukan hanya cacat alasan. |
-| EI-04/05 | Diterima: ARG-01 kontrol kausal b dan nafkah mandiri; ARG-02/03 kontrol P-1, kronologi, sumber saksi dan komunikasi; bukan pembukaan kompetensi. |
-| EI-06 | Diterima: ARG-03 dua pembacaan rentang PL/T-15–37 dan persesuaian lintas fungsi; bukan koreksi nomor atau klaim otomatis batal. |
-| EI-07 | Diterima dengan seleksi: ARG-04 uji serah dan remediasi; tidak memilih penggantian Verstek dengan cerai kontradiktor atau petitum deklaratif. |
-| EI-08 | Diterima: ARG-05 dan permohonan primer menentukan akibat operatif dengan perlindungan akses yang sah, risiko AM-05 untuk validasi; skenario lain hanya kontrol internal. |
-| EI-09 | Diterima: seluruh AUD dan AM tercakup, ARG-02/03 terintegrasi; tidak membuka riset biaya atau mengulang audit. |
+Evaluasi independen 17 Desember 2026 atas [snapshot 1a81a97](https://github.com/cirebonweb/4135/blob/1a81a97b9419cf9ae894427c3b15a97eaa50cfdf/09-Kerangka.md), dengan respons pemilik strategi selesai. [Rekaman lengkap evaluator, register respons dan keputusan sebelum konsolidasi](https://github.com/cirebonweb/4135/blob/7bcfb186ab553d9084610920baa21996bc6bcbe2/09-Kerangka.md#evaluasi-independen) dipertahankan di Git; [respons EI-02–06](https://github.com/cirebonweb/4135/commit/77750c8bd6b3242da5e2324da1c7a4e7674707ae). Register respons EI-01–09 merupakan riwayat evaluasi, bukan validasi pengguna atau agenda baru. [Register lengkap sebelum tahap 4](https://github.com/cirebonweb/4135/blob/bad4ac6a6ebaeae6d4eecf61d474ec737cf5b0de/09-Kerangka.md#evaluasi-independen). Hasil operatif tetap berlaku dalam ARG-01–05, seleksi dua lapis dan permohonan primer: EI-01/09 (cakupan 21 AUD/6 amar), EI-02/03 (uji f dan beban), EI-04/05 (kausal b, nafkah mandiri, P-1, kronologi dan saksi), EI-06 (dua pembacaan PL/T-15–37), EI-07 (serah/remediasi tanpa petitum alternatif), EI-08 (akses dan akibat AM-05).
 
 Uji silang tetap: b gagal tetapi f terbukti → hasil cerai dapat bertahan; b/f gagal tanpa dasar mandiri lain → tolak gugatan; PV berbobot rendah → b dan beban awal f tetap diuji; relaas sah → materiil mandiri; relaas cacat + f terbukti → tidak otomatis menolak cerai; kesepakatan sah → belum otomatis dasar prosedural/eksekusi. Usulan pemeriksaan tambahan lama telah ditolak pengguna, tidak berlaku sebagai permohonan. PH-010 mengikuti arahan pengguna setelah evaluasi; formulasi mengikuti batas pada ARG-04 dan indeks. Konsolidasi ini bukan evaluasi independen kedua. Periksa ulang hanya perubahan material.
 
@@ -175,6 +167,6 @@ Uji silang tetap: b gagal tetapi f terbukti → hasil cerai dapat bertahan; b/f 
 
 ### Standar kesiapan kerangka
 
-Persetujuan awal atas versi 3d1e728 mencakup ARG-01–04 dan arah amar 1–4 serta 6. Pada 17 Desember 2026 WIB pengguna memberikan validasi akhir atas keseluruhan versi [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md), termasuk konstruksi ARG-05, arah amar 5 dan konsekuensinya bagi akses anak. Tahap validasi kerangka selesai. [10-Konsep](10-Konsep.md) telah disetujui 17 Desember 2026 WIB sebagai konsep/filtering; [11-Banding](11-Banding.md) adalah naskah mandiri yang telah direkonstruksi berdasarkan 10 dan masih berstatus draf. Tahap aktif mengikuti [README](README.md#tahap-aktif). [Riwayat rumusan transisi sebelumnya](https://github.com/cirebonweb/4135/blob/87913f73b3bb822b56a3885917aafac7093d4653/09-Kerangka.md#standar-kesiapan-kerangka).
+Validasi kerangka selesai 17 Desember 2026 WIB: persetujuan awal 3d1e728 (ARG-01–04, amar 1–4 dan 6), lalu keseluruhan [ff51116](https://github.com/cirebonweb/4135/blob/ff5111695c8c6a72b5f11786dac05e86ffff1df3/09-Kerangka.md) termasuk ARG-05, amar 5 dan konsekuensi akses. [10-Konsep](10-Konsep.md) disetujui pada tanggal yang sama; [11-Banding](11-Banding.md) telah direkonstruksi, masih draf. Ikuti [README](README.md#tahap-aktif). [Riwayat rumusan transisi sebelumnya](https://github.com/cirebonweb/4135/blob/87913f73b3bb822b56a3885917aafac7093d4653/09-Kerangka.md#standar-kesiapan-kerangka).
 
 Standar naskah 11 tetap: tajam, afirmatif, persuasif, lengkap secukupnya, dengan kutipan dan identitas rujukan terperiksa. Gunakan pedoman AGENTS, periksa kutipan aktual, hubungan bukti/hukum dan konsistensi petitum. Jangan sertakan matriks/log internal, skor atau cadangan. Jika ada perkembangan material, periksa bagian terdampak dan validasi ulang perubahan strategi material.
