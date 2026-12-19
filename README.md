@@ -6,9 +6,9 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 ## Tahap aktif
 
-**Telaah, penyempurnaan dan finalisasi [11-Banding.md](11-Banding.md) oleh pengguna bersama GPT Banding.** Draf 51 dalil belum disetujui sebagai naskah resmi. [09 — strategi](09-Kerangka.md#inti-hasil) dan [10 — konsep/filtering](10-Konsep.md) disetujui 17 Desember 2026 WIB.
+**Telaah, penyempurnaan dan finalisasi [11-Banding.md](11-Banding.md) oleh pengguna bersama GPT Banding.** Draf 46 dalil belum disetujui sebagai naskah resmi. [09 — strategi](09-Kerangka.md#inti-hasil) dan [10 — konsep/filtering](10-Konsep.md) disetujui 17 Desember 2026 WIB.
 
-Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, mengintegrasikan temuan terverifikasi dan menjaga ARG-01–04, PH-010 serta petitum primer. [Keputusan bobot argumentasi §4–4.1](10-Konsep.md#4-agenda-diskusi-internal--seleksi-bobot-argumentasi) disetujui resmi 19 Desember 2026: Petitum First, seleksi lima dalil, keluarkan BAB IV lama dan petitum 4.d, ARG-05 internal dan AM-05 hanya konsekuensi penolakan cerai. Metode A: dokumentasi keputusan; revisi 11 menunggu arahan pengguna. Perubahan strategi/petitum memerlukan validasi pengguna.
+Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, mengintegrasikan temuan terverifikasi dan menjaga ARG-01–04, PH-010 serta petitum primer. [Keputusan bobot argumentasi §4–4.1](10-Konsep.md#4-agenda-diskusi-internal--seleksi-bobot-argumentasi) disetujui resmi 19 Desember 2026: Petitum First, seleksi lima dalil, keluarkan BAB IV lama dan petitum 4.d, ARG-05 internal dan AM-05 hanya konsekuensi penolakan cerai. Metode A: dokumentasi keputusan telah dilanjutkan dengan implementasi bertahap atas persetujuan pengguna; tahap 4 selesai. Perubahan strategi/petitum memerlukan validasi pengguna.
 
 Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Status dan tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
@@ -22,7 +22,7 @@ Ikuti tugas pengguna; jika tidak ada tugas khusus, ikuti peran sesuai [AGENTS](A
 
 | Peran | Fokus | Status dan rujukan |
 |---|---|---|
-| GPT Banding | Advokasi dan integrasi | 19 Desember 2026 WIB: tahap 3 formil selesai, [commit ae4080d](https://github.com/cirebonweb/4135/commit/ae4080da67ca74fc4e65ce7d35fce70fa5cf3b8d), blob `ede027296f784506d1e532d17decac234d855964`; F-01–07 dan PH-010 terintegrasi, 51 dalil; tahap 2 disetujui ([0caa5b4](https://github.com/cirebonweb/4135/commit/0caa5b4e7c9793185e9b13517991af3abe19887c)). Menunggu evaluasi tahap 3; §4.1 dan finalisasi belum dikerjakan. Audit 18 Desember: [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804). |
+| GPT Banding | Advokasi dan integrasi | 19 Desember 2026 WIB: tahap 4 §4.1 selesai, [commit 7ffc939](https://github.com/cirebonweb/4135/commit/7ffc939e73e69a71093a8fc3fc1ede86901eecf7), blob `8d807aac1451ea28b2b5025f1368f9dc14e47fa3`; empat BAB, 46 dalil, ARG-05 internal, AM-05 disesuaikan, petitum 4.d dihapus. Tahap 3 disetujui ([ae4080d](https://github.com/cirebonweb/4135/commit/ae4080da67ca74fc4e65ce7d35fce70fa5cf3b8d)). Menunggu evaluasi tahap 4; seleksi Petitum First dan finalisasi belum dikerjakan. |
 | GPT Formil | Hukum acara dan akibat amar | 19 Desember, A: F-01–07 [hasil](https://github.com/cirebonweb/4135/commit/3001642a969c518c7ec1ebbf00db988040ae21f5); SIP/BAS belum diperiksa langsung. |
 | GPT Materiil | Unsur cerai, bukti dan akses anak | 19 Desember, A: M-01–07 [hasil](https://github.com/cirebonweb/4135/commit/c8a6e0e69f6d6351fdec274286fe7350484e456b); BAS/mediasi asli belum diperiksa. |
 | GPT Hukum | Ketepatan norma | 19 Desember, A: [hasil dan batas](Hukum/Validasi.md#audit-hukum-11). |
