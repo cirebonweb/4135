@@ -12,7 +12,7 @@ Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, 
 
 **Penetapan resmi 19 Desember 2026 WIB:** pengguna menyetujui tahap 7 dan menetapkan substansi [versi tetap 11](https://github.com/cirebonweb/4135/blob/4b926fd41345f6ad1fcc11dcb3629d92b17861ff/11-Banding.md), blob `6198f2cb84d3c88d77316bac800542d3fb81c843`, sebagai naskah resmi. Catatan tambahan: tidak ada. Mandat hanya dokumentasi dan verifikasi; jangan ubah substansi atau lakukan pengajuan. Penetapan ini mengatasi status draf pada komentar historis dalam 11 tanpa mengubah blob. Tidak berarti dokumen telah ditandatangani atau diajukan. Audit rutin selesai; perubahan substansi memerlukan persetujuan baru.
 
-Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Status dan tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
+Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Persiapan lampiran: [12-Bukti-Banding.md](12-Bukti-Banding.md). Status dan tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
 <a id="audit-draf-banding"></a>
 
