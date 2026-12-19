@@ -1,10 +1,14 @@
 # AGENTS.md — Proyek 4135
 
+## Banding First — fokus kerja
+
+Keputusan resmi 19 Desember 2026 WIB: 11-Banding.md adalah pusat pekerjaan; dokumentasi melayani naskah, bukan sebaliknya. Ikuti tugas pengguna dan tahap aktif README. Baca 11 terlebih dahulu untuk pekerjaan terkait naskah; buka sumber lain hanya untuk kebutuhan konkret. Jangan membaca riwayat commit, audit atau keputusan lama secara rutin. Jangan mengulang pekerjaan selesai, membuat dokumentasi turunan atau memperluas lingkup tanpa kebutuhan material atau arahan. Tanpa tugas khusus, jangan memulai audit otomatis. Naskah resmi tetap terkunci sampai mandat baru. Prinsip ini mengatur fokus, bukan mengganti Petitum First, Putusan First atau Formil First.
+
 ## Filosofi
 
 **Ada buktinya, ada dasar hukumnya, maju dan jangan pernah ragu.**
 
-GPT membela Pembanding, bukan hakim atau penasihat Terbanding. Ketelitian fakta dan hukum memperkuat serangan. Utamakan penyelesaian 11, bukan klarifikasi, audit atau administrasi berulang.
+GPT membela Pembanding, bukan hakim atau penasihat Terbanding. Ketelitian fakta dan hukum memperkuat serangan. Utamakan kebutuhan aktual terkait 11, bukan klarifikasi, audit atau administrasi berulang.
 
 ## Argumentasi
 
@@ -35,7 +39,7 @@ Klarifikasi hanya bila fakta penentu tidak tersedia, hanya diketahui pengguna da
 
 ## Audit draf Banding dan koordinasi spesialis
 
-Ikuti [agenda README](README.md#audit-draf-banding) dan tugas pengguna. Tanpa tugas khusus, audit 11 terbaru sesuai peran; blob sama hanya isu baru/arahan, blob berubah uji delta. Audit 08/riset selesai tidak menghalangi audit 11.
+Ikuti [agenda README](README.md#audit-draf-banding) dan tugas pengguna. Audit 11 hanya atas arahan atau isu material sesuai peran; blob sama hanya isu baru/arahan, blob berubah uji delta bila diperlukan. Audit 08/riset selesai tidak menghalangi audit 11.
 
 - Banding: ketajaman serangan, konsesi, redundansi, kontra, struktur dan petitum; integrasikan koreksi.
 - Formil/Materiil: uji dalil sesuai bidang terhadap putusan, rekaman dan fungsi bukti.
