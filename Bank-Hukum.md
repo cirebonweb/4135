@@ -505,12 +505,7 @@ Status: **Siap pakai** (sumber, redaksi, keberlakuan, yurisdiksi, kaidah dan rel
 
 Setiap entri memakai ID HK tetap, anchor stabil `hk-NNN`, dan revisi. Gunakan satu entri per kaidah/isu yang koheren; beberapa pasal dapat saling melengkapi. Jangan menggandakan entri jika kaidah yang sama sudah tersedia.
 
-Format ringkas entri (template, bukan hasil riset):
-- HK-NNN — judul; status/revisi dan tanggal validasi WIB.
-- Dasar hukum: identitas dan pasal/ayat/huruf atau nomor putusan, halaman relevan bila perlu; rujukan resmi yang dapat ditelusuri (utamakan detail; tautan naskah/PDF opsional, dapat menjadi alternatif jika detail belum tersedia). Cantumkan riwayat perubahan dan versi pasal yang relevan.
-- Kaidah siap pakai: unsur, kondisi dan konsekuensi hukum; kutipan singkat bila diperlukan, bedakan dari interpretasi.
-- Cakupan: periode keberlakuan, yurisdiksi, tahap perkara, pengecualian dan batas material; rujuk HK pelengkap/kontra.
-- Rujukan [catatan validasi](Hukum/Validasi.md), AUD terkait dan keterbatasan jika ada.
+Format entri (bukan hasil riset): ID/judul, status/revisi/tanggal WIB; identitas norma, pasal/putusan, sumber resmi dan riwayat versi; kaidah, unsur, kondisi, konsekuensi dan batas periode/yurisdiksi/tahap/pengecualian; HK pelengkap/kontra, AUD dan [catatan validasi](Hukum/Validasi.md). Bedakan kutipan dan interpretasi. [Template lengkap](https://github.com/cirebonweb/4135/blob/0d10188a896889b0ac4ec2f4e51700cf425bd313/Bank-Hukum.md#status-dan-format-entri).
 
 ## Penanganan temuan dan koreksi
 
