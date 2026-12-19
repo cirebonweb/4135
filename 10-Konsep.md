@@ -4,7 +4,7 @@ Konsep dan keputusan 17–19 Desember 2026 telah diimplementasikan. Naskah tetap
 
 ## 1. Filtering temuan
 
-D = langsung; G = penguat; S = sebagian; I = internal; X = tidak digunakan mandiri. Rujukan lokasi mengikuti 11 versi tetap.
+D = langsung; G = penguat; S = sebagian; I = internal; X = tidak digunakan mandiri. Rujukan lokasi mengikuti 11 yang disetujui 19 Desember.
 
 | AUD | Status | Lokasi | Materi yang dipilih/alasan |
 |---|---|---|---|
@@ -60,7 +60,7 @@ ARG-04: PH-010, penilaian alamat dan kepatutan panggilan. Dasar dan sumber pada 
 
 ### IV. KESIMPULAN DAN PETITUM
 
-Ikuti naskah tetap; [arah permohonan primer](09-Kerangka.md#permohonan-primer-tunggal).
+Ikuti naskah aktif 11; [arah permohonan primer](09-Kerangka.md#permohonan-primer-tunggal).
 
 ## 3. Kontrol sebelum penulisan
 
@@ -68,7 +68,7 @@ Seleksi 21 AUD dan PH/AM telah selesai; lihat [Indeks Putusan Verzet](Indeks-Put
 
 ## 4. Agenda diskusi internal — seleksi bobot argumentasi
 
-**Keputusan resmi 19 Desember 2026 — selesai diimplementasikan.** Petitum First berlaku seluruh dalil. Keputusan lima materi berikut ditunjukkan dengan nomor dalil versi tetap (nomor baseline di arsip).
+**Keputusan resmi 19 Desember 2026 — selesai diimplementasikan.** Petitum First berlaku seluruh dalil. Keputusan lima materi berikut ditunjukkan dengan nomor dalil versi 19 Desember (nomor baseline di arsip).
 
 | Dalil | Keputusan |
 |---|---|
@@ -84,4 +84,4 @@ Seleksi 21 AUD dan PH/AM telah selesai; lihat [Indeks Putusan Verzet](Indeks-Put
 
 ## 5. Keputusan resmi penyempurnaan sistematika — Formil First
 
-Keputusan 19 Desember 2026: Petitum First strategi utama, Putusan First metode serangan, Formil First urutan penyajian. BAB I 1–3, II 4–17, III 18–44, IV 45–46 dan petitum. ARG-01–04, PH-010, konsekuensi AM-05 dan petitum tetap. Mandat C diimplementasikan pada [e1496ce](https://github.com/cirebonweb/4135/commit/e1496ce3eeda50bfd6199a644a1045f57b315bd3), blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`; disetujui sebagai naskah tetap 19 Desember 2026 pukul 13.58 WIB. Bukan mandat pengajuan.
+Keputusan 19 Desember 2026: Petitum First strategi utama, Putusan First metode serangan, Formil First urutan penyajian. BAB I 1–3, II 4–17, III 18–44, IV 45–46 dan petitum. ARG-01–04, PH-010, konsekuensi AM-05 dan petitum tetap. Mandat C diimplementasikan pada [e1496ce](https://github.com/cirebonweb/4135/commit/e1496ce3eeda50bfd6199a644a1045f57b315bd3), blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`; disetujui sebagai naskah Banding pada 19 Desember 2026 pukul 13.58 WIB. Bukan mandat pengajuan.

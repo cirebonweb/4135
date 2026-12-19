@@ -8,11 +8,11 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr.
 
 Substansi dan sistematika Formil First selesai dan disetujui. Persiapan administratif pengajuan menunggu arahan pengguna.
 
-**Naskah resmi:** [11-Banding.md versi tetap](https://github.com/cirebonweb/4135/blob/e1496ce3eeda50bfd6199a644a1045f57b315bd3/11-Banding.md), blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`, empat BAB, 46 dalil; disetujui 19 Desember 2026 pukul 13.58 WIB. Penetapan mengatasi komentar historis berstatus draf; bukan bukti penandatanganan atau pengajuan. Jangan mengubah naskah tanpa mandat baru.
+**Versi yang disetujui:** [11-Banding.md — 19 Desember 2026](https://github.com/cirebonweb/4135/blob/e1496ce3eeda50bfd6199a644a1045f57b315bd3/11-Banding.md), blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`, empat BAB, 46 dalil; disetujui 19 Desember 2026 pukul 13.58 WIB. Riwayat persetujuan, bukan bukti penandatanganan atau pengajuan. Naskah aktif: [11-Banding.md](11-Banding.md), dapat disempurnakan sesuai kebutuhan sebelum pengajuan.
 
 ## Fokus kerja
 
-Petitum First, Putusan First dan Formil First; ARG-01–04 aktif, PH-010 wajib, ARG-05/AM-05 sesuai [10 §4–5](10-Konsep.md). Tidak ada mandat revisi naskah, audit ulang atau persiapan kontra saat ini.
+Petitum First, Putusan First dan Formil First; ARG-01–04 aktif, PH-010 wajib, ARG-05/AM-05 sesuai [10 §4–5](10-Konsep.md). Tidak ada agenda audit ulang atau persiapan kontra saat ini.
 
 Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Lampiran: [12-Bukti-Banding.md](12-Bukti-Banding.md). Status/tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 

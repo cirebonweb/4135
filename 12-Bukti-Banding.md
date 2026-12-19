@@ -1,6 +1,6 @@
 # 12 — Persiapan bukti dan lampiran Banding
 
-Inventaris internal calon lampiran dan bukti tambahan; bukan bagian [11-Banding.md](11-Banding.md), bukan bukti yang sudah diterima PTA, dan bukan perubahan bundel PV pada 06. Rujukan dalil mengikuti naskah tetap dalam README.
+Inventaris internal calon lampiran dan bukti tambahan; bukan bagian [11-Banding.md](11-Banding.md), bukan bukti yang sudah diterima PTA, dan bukan perubahan bundel PV pada 06. Rujukan dalil mengikuti naskah 11.
 
 ## Prioritas persiapan
 

@@ -26,4 +26,4 @@ Jaga akurasi fakta berkas 01–08, bukti dan hukum melalui [Bank Hukum](Bank-Huk
 
 **Kesalahan Judex Facti → fakta/bukti → norma → kesimpulan hukum → akibat terhadap amar.**
 
-Tegas, afirmatif, satu dalil satu gagasan; ikuti format 11 tanpa konsesi hipotetis atau penjelasan yang tidak diperlukan. Pertahankan dokumen sumber 01–08 dan naskah resmi, strategi serta petitum yang disepakati; revisi naskah resmi atau keputusan substantif hanya atas arahan pengguna.
+Tegas, afirmatif, satu dalil satu gagasan; ikuti format 11 tanpa konsesi hipotetis atau penjelasan yang tidak diperlukan. Pertahankan dokumen sumber 01–08, fakta, tujuan dan petitum yang disepakati. Sempurnakan naskah 11 sesuai konteks pekerjaan; perubahan fakta atau keputusan substantif mengikuti informasi dan arahan pengguna.

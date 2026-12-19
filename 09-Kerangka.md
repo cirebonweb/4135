@@ -1,6 +1,6 @@
 # Kerangka Memori Banding
 
-Strategi disetujui 17 Desember dan disempurnakan 19 Desember 2026 melalui [10 §4–5](10-Konsep.md). [11-Banding.md](11-Banding.md) adalah naskah tetap; status di [README](README.md). [Arsip konstruksi dan evaluasi lengkap](https://github.com/cirebonweb/4135/blob/90c3617aafefd8ac66c2a11237e1711e6420f5c2/09-Kerangka.md).
+Strategi disetujui 17 Desember dan disempurnakan 19 Desember 2026 melalui [10 §4–5](10-Konsep.md). [11-Banding.md](11-Banding.md) adalah naskah aktif; status di [README](README.md). [Arsip konstruksi dan evaluasi lengkap](https://github.com/cirebonweb/4135/blob/90c3617aafefd8ac66c2a11237e1711e6420f5c2/09-Kerangka.md).
 
 <a id="inti-hasil"></a>
 
@@ -62,7 +62,7 @@ Kontrol hukum dan evaluasi akses tersedia [dalam arsip](https://github.com/cireb
 
 ## 3. Sistematika dan permohonan
 
-Ikuti 10 §2 dan §5 serta naskah tetap 11: I Pendahuluan, II Formil, III Pokok Perkara, IV Kesimpulan dan Petitum. Jangan gunakan urutan Materiil First historis untuk mengubah naskah.
+Ikuti 10 §2 dan §5 serta naskah 11: I Pendahuluan, II Formil, III Pokok Perkara, IV Kesimpulan dan Petitum. Jangan gunakan urutan Materiil First historis untuk mengubah naskah.
 
 <a id="permohonan-primer-tunggal"></a>
 <a id="permohonan-primer-tunggal-keputusan-arah-pengguna-belum-redaksi-petitum-final"></a>
@@ -75,10 +75,10 @@ Objek banding Putusan Verzet 14 Desember 2026; pembatalan Verstek 20 Juli 2026 m
 
 ## 4. Hasil evaluasi dan kesiapan
 
-Evaluasi independen EI-01–09 dan kontrol risiko telah diselesaikan; [riwayat lengkap](https://github.com/cirebonweb/4135/blob/90c3617aafefd8ac66c2a11237e1711e6420f5c2/09-Kerangka.md#evaluasi-independen) bukan instruksi untuk mengulang audit. Gunakan hanya respons yang diperlukan untuk memperkuat argumentasi atau menjaga integritas sumber. BAS, log SIP dan naskah mediasi asli yang belum tersedia bukan prasyarat untuk menggunakan naskah tetap. Administrasi mengikuti README dan KF-009.
+Evaluasi independen EI-01–09 dan kontrol risiko telah diselesaikan; [riwayat lengkap](https://github.com/cirebonweb/4135/blob/90c3617aafefd8ac66c2a11237e1711e6420f5c2/09-Kerangka.md#evaluasi-independen) bukan instruksi untuk mengulang audit. Gunakan hanya respons yang diperlukan untuk memperkuat argumentasi atau menjaga integritas sumber. BAS, log SIP dan naskah mediasi asli yang belum tersedia bukan prasyarat untuk menggunakan naskah 11. Administrasi mengikuti README dan KF-009.
 
 <a id="standar-kesiapan-kerangka"></a>
 
 ### Standar kesiapan kerangka
 
-Kerangka, konsep dan naskah resmi telah disetujui. Gunakan versi tetap 11; revisi substantif hanya atas mandat baru. Pertahankan integritas kutipan, fakta, bukti dan hukum. Tidak ada agenda audit ulang rutin.
+Kerangka, konsep dan versi 11 tanggal 19 Desember telah disetujui. Gunakan naskah aktif 11; pertahankan integritas kutipan, fakta, bukti dan hukum.
