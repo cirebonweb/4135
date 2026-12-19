@@ -8,7 +8,7 @@ Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr untuk penyusunan Memori Banding
 
 **Telaah, penyempurnaan dan finalisasi [11-Banding.md](11-Banding.md) oleh pengguna bersama GPT Banding.** Draf 51 dalil belum disetujui sebagai naskah resmi. [09 — strategi](09-Kerangka.md#inti-hasil) dan [10 — konsep/filtering](10-Konsep.md) disetujui 17 Desember 2026 WIB.
 
-Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, mengintegrasikan temuan terverifikasi dan menjaga ARG-01–05, PH-010, akses anak serta petitum primer. [Agenda bobot argumentasi](10-Konsep.md#4-agenda-diskusi-internal--seleksi-bobot-argumentasi) masih terbuka, belum disetujui untuk implementasi. Perubahan strategi/petitum memerlukan validasi pengguna.
+Pengguna cukup menelaah 11. GPT menelusuri sumber sesuai dalil yang dikerjakan, mengintegrasikan temuan terverifikasi dan menjaga ARG-01–04, PH-010 serta petitum primer. [Keputusan bobot argumentasi §4–4.1](10-Konsep.md#4-agenda-diskusi-internal--seleksi-bobot-argumentasi) disetujui resmi 19 Desember 2026: Petitum First, seleksi lima dalil, keluarkan BAB IV lama dan petitum 4.d, ARG-05 internal dan AM-05 hanya konsekuensi penolakan cerai. Metode A: dokumentasi keputusan; revisi 11 menunggu arahan pengguna. Perubahan strategi/petitum memerlukan validasi pengguna.
 
 Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Status dan tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
@@ -36,7 +36,7 @@ Catat tanggal WIB, blob, hasil dan rujukan per peran; temuan material pada AUD/H
 
 ## Persiapan Kontra Memori Banding
 
-Belum aktif. Setelah dokumen aktual diterima dan diunggah pengguna, catat identitas/sumber/status, pertahankan rekaman asli dan identifikasi versi 11 yang benar-benar diajukan. Petakan bantahan terhadap dalil versi tersebut melalui indeks di bawah; bedakan bantahan lama/baru, bukti baru dan dampak pada sasaran primer serta akses anak. Dokumentasi menyiapkan navigasi, spesialis menilai materi, Banding mengintegrasikan sesuai arahan pengguna. Jangan mengasumsikan isi/penerimaan atau otomatis menyusun jawaban. [Prosedur rinci](https://github.com/cirebonweb/4135/blob/b53ff8757230dbb04df0506dd21b4b38b2a53d17/README.md#persiapan-kontra-memori-banding).
+Belum aktif. Setelah dokumen aktual diterima dan diunggah pengguna, catat identitas/sumber/status, pertahankan rekaman asli dan identifikasi versi 11 yang benar-benar diajukan. Petakan bantahan terhadap dalil versi tersebut melalui indeks di bawah; bedakan bantahan lama/baru, bukti baru dan dampak pada sasaran primer serta konsekuensi AM-05 (kontrol internal). Dokumentasi menyiapkan navigasi, spesialis menilai materi, Banding mengintegrasikan sesuai arahan pengguna. Jangan mengasumsikan isi/penerimaan atau otomatis menyusun jawaban. [Prosedur rinci](https://github.com/cirebonweb/4135/blob/b53ff8757230dbb04df0506dd21b4b38b2a53d17/README.md#persiapan-kontra-memori-banding).
 
 ## Dokumen perkara
 
