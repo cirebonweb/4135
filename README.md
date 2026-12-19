@@ -22,7 +22,7 @@ Ikuti tugas pengguna; jika tidak ada tugas khusus, ikuti peran sesuai [AGENTS](A
 
 | Peran | Fokus | Status dan rujukan |
 |---|---|---|
-| GPT Banding | Advokasi dan integrasi | 19 Desember 2026 WIB: tahap 2 materiil selesai, [commit 0caa5b4](https://github.com/cirebonweb/4135/commit/0caa5b4e7c9793185e9b13517991af3abe19887c), blob `567fb10111bf3fb12b26610e69af94f0c6b5c8ac`; keputusan §4 dan M-01–06 diintegrasikan, 51 dalil; menunggu evaluasi pengguna. Formil, §4.1 dan finalisasi belum dikerjakan. Audit 18 Desember: [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804). |
+| GPT Banding | Advokasi dan integrasi | 19 Desember 2026 WIB: tahap 3 formil selesai, [commit ae4080d](https://github.com/cirebonweb/4135/commit/ae4080da67ca74fc4e65ce7d35fce70fa5cf3b8d), blob `ede027296f784506d1e532d17decac234d855964`; F-01–07 dan PH-010 terintegrasi, 51 dalil; tahap 2 disetujui ([0caa5b4](https://github.com/cirebonweb/4135/commit/0caa5b4e7c9793185e9b13517991af3abe19887c)). Menunggu evaluasi tahap 3; §4.1 dan finalisasi belum dikerjakan. Audit 18 Desember: [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804). |
 | GPT Formil | Hukum acara dan akibat amar | 19 Desember, A: F-01–07 [hasil](https://github.com/cirebonweb/4135/commit/3001642a969c518c7ec1ebbf00db988040ae21f5); SIP/BAS belum diperiksa langsung. |
 | GPT Materiil | Unsur cerai, bukti dan akses anak | 19 Desember, A: M-01–07 [hasil](https://github.com/cirebonweb/4135/commit/c8a6e0e69f6d6351fdec274286fe7350484e456b); BAS/mediasi asli belum diperiksa. |
 | GPT Hukum | Ketepatan norma | 19 Desember, A: [hasil dan batas](Hukum/Validasi.md#audit-hukum-11). |
