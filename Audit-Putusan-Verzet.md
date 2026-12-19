@@ -50,6 +50,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-001 — Formil — penafsiran surat domisili
 
+**Audit draf 11 — GPT Formil, 19 Desember 2026 WIB** (blob `04d6796e1a69c97468f161578ab37ada602d6aee`). F-03 (dalil 36): pertajam konsistensi metode penilaian P-1 (02 hlm. 9) dan PL/T-2 (08 hlm. 48), tanpa menyamakan klasifikasi formal kedua surat. Usulan untuk integrasi GPT Banding; bukan persetujuan naskah.
+
 **Kontrol pembuktian 17 Desember.** [HK-018 r3](Bank-Hukum.md#hk-018) menegaskan 1880 tidak memuat larangan umum menilai surat pihak lain. Bandingkan alasan penerapan 1875 terhadap P-1 dengan 1880 terhadap PV-2, termasuk subjek, bentuk, pengakuan dan tanggal; jangan menganggap kedua surat identik secara formal atau menyimpulkan PV-2 otomatis autentik. Uji isi bersama bukti lokasi lain.
 
 **Kewenangan penerbit dan penandatangan.** [HK-018 r2](Bank-Hukum.md#hk-018) · Terbatas. Pasal 23–26 Perbup Cirebon 201/2023 tidak mencantumkan kepala dusun sebagai penandatangan surat keterangan atas nama kuwu. Pada [PV-2](06-Pembuktian.md#pv-2) dasar kewenangan itu perlu ditelusuri. Pada [P-1](02-Putusan-Verstek.md#halaman-5) identitas penerbit dalam putusan belum menggantikan pemeriksaan penandatangan. Jangan mengandaikan keduanya setara secara formal. Keterbatasan ini tidak menghapus kebutuhan menilai isi dan bukti alamat lainnya.
@@ -73,6 +75,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-002"></a>
 
 ### AUD-002 — Formil — sumber bantahan atas PV-2
+
+**Audit draf 11 — GPT Formil, 19 Desember 2026 WIB** (blob `04d6796e1a69c97468f161578ab37ada602d6aee`). F-01/02 (dalil 34–35): konkretkan kewajiban penerimaan/penerusan dokumen dan hak mengetahui bahan yang digunakan; jangan menyimpulkan pelanggaran SIP/BAS yang belum diperiksa. Fokuskan pengesampingan pada alasan penolakan PL/T-2 hlm. 48, bukan seluruh Kesimpulan Terbanding. Usulan untuk integrasi GPT Banding; bukan persetujuan naskah.
 
 **Pemeriksaan ulang 17 Desember 2026:** Pelawan login kembali dan melaporkan tampilan tidak berubah. [E-Filing.pdf](File-Bukti.md#ecourt-kesimpulan-2026-11-23) hlm. 3 telah diperiksa dan konsisten dengan screenshot 15 Desember: satu unggahan Pelawan, catatan kendala Terlawan, tanpa entri Kesimpulan Terlawan. Metadata pencetakan tercatat 10.44.13 WIB, bukan waktu resmi SIP. Pertahankan kedua salinan dan gunakan untuk pencocokan berkas/jejak penerimaan pada inzage sesuai HK-017. Tidak perlu mengulang klarifikasi atau membuat AUD baru. Jika tampilan berubah, simpan versi baru beserta tanggal/jam tanpa menimpa salinan sebelumnya; perubahan tidak otomatis berarti manipulasi. Pemeriksaan berkala tidak menggantikan verifikasi resmi atau pemenuhan tenggat banding.
 
@@ -155,6 +159,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 
 ### AUD-004 — Formil — inkonsistensi penilaian PLN dan lokasi pelanggan
 
+**Audit draf 11 — GPT Formil, 19 Desember 2026 WIB** (blob `04d6796e1a69c97468f161578ab37ada602d6aee`). F-04 (dalil 38): tambahkan periode pemakaian PL/T-4 26 Maret–25 April 2026 dan pelunasan 2 Mei 2026 sebagai bukti riwayat layanan sebelum gugatan; bukan bukti keberadaan fisik setiap tanggal. Usulan untuk integrasi GPT Banding; bukan persetujuan naskah.
+
 **Sinkronisasi HK-016 r3:** kontrak 2024 dan faktur April–Juli 2026 merupakan penguatan material identitas/alamat, faktur Agustus–September kontinuitas; PLN tambahan menyambung meter selama relaas. Ajukan bila terpilih melalui Pasal 11(3), salinan untuk lawan dan bukti pencatatan; jika diperlukan mohon pemeriksaan tambahan spesifik tentang alamat instalasi/riwayat layanan. Jangan mengandalkan penerimaan tambahan sebagai satu-satunya dasar AUD; bukan bukti keberadaan harian. Dokumen belum diajukan.
 
 **Kandidat penguatan banding (17 Desember 2026; pemeriksaan isi digital selesai, belum diajukan/diterima).** [Kontrak IndiHome 26 November 2024](File-Bukti.md#indihome-kontrak-2024-11-26) menyebut nama Pelawan serta alamat pelanggan/instalasi Dawuan, lampiran KTP Setu Kulon. [Enam faktur April–September 2026](File-Bukti.md#indihome-faktur-2026) menunjukkan nomor layanan, identitas, alamat dan paket konsisten dengan kontrak serta transaksi PV-15/16/19 (nol awal). [PLN Juni–Agustus](File-Bukti.md#pln-rekening-2026-06-08) menyambung tanggal dan stand PV-4 hingga 26 Juli, mencakup masa relaas. KF-005 memuat konfirmasi asal file, lokasi yang sama dan pembayar PLN. Tidak ada kekosongan antarpencatatan meter; tidak membuktikan penggunaan harian/keberadaan fisik. Putusan tidak menyebut ketiadaan rekening tambahan sebagai alasan penolakan, sehingga jangan menggeser fokus dari inkonsistensi penilaian PV lama. Pertahankan argumentasi PV lama mandiri; nilai tambah dan risiko dokumen tambahan pada seleksi 09, jalur formal HK-016/017 r2. Autentikasi independen belum dilakukan; tidak menetapkan ARG.
@@ -188,6 +194,8 @@ Pencatatan 16 Desember 2026, berdasarkan versi aktif `08-Putusan-Verzet.md` (blo
 <a id="aud-005"></a>
 
 ### AUD-005 — Formil — penerima relaas dan prosedur penolakan foto KTP
+
+**Audit draf 11 — GPT Formil, 19 Desember 2026 WIB** (blob `04d6796e1a69c97468f161578ab37ada602d6aee`). F-05/06/07 (dalil 41–44): tegaskan dokumentasi identitas/jalur aparat sebagai syarat mandiri dari serumah; pertimbangkan PP 9/1975 Pasal 26(3) bersama PERMA/SEMA khusus. Pertahankan dalil 43–44 dan pemisahan akibat formil dari dasar materiil penolakan gugatan. Usulan untuk integrasi GPT Banding; bukan persetujuan naskah.
 
 **Integrasi audit draf 11 · Banding, 18 Desember 2026 WIB.** [2fff584](https://github.com/cirebonweb/4135/commit/2fff5848c8f5c71b0b1aa5be90c20cd68418e804), dalil 36, 41–42: alamat KTP tidak membuktikan syarat serumah (Duplik I.B11), pengambilan relaas pertama tidak membuktikan kepatutan cara serah, dan pengakuan iktikad baik pada hlm. 54 tidak membenarkan panggilan. Tidak mengasumsikan ketiadaan arsip SIP/BAS; akibat tetap pada dasar Verstek dan amar 4, bukan penolakan cerai otomatis.
 
