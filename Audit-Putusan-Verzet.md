@@ -992,7 +992,7 @@ Setiap AUD-NNN memuat isu, dokumen dan halaman sumber, fakta yang diklaim masing
 
 ## Kandidat isu (bukan temuan)
 
-Domisili faktual; keabsahan relaas; pemeriksaan saksi; penilaian bukti; nafkah; mediasi; hadhanah. Daftar ini tidak menetapkan prioritas atau kekuatan hukum.
+Daftar kandidat awal telah selesai dipetakan pada AUD-001–021; bukan agenda aktif. [Daftar historis](https://github.com/cirebonweb/4135/blob/0d10188a896889b0ac4ec2f4e51700cf425bd313/Audit-Putusan-Verzet.md#kandidat-isu-bukan-temuan).
 
 ## Penyelesaian operasional audit Formil — 17 Desember 2026 WIB
 
@@ -1044,7 +1044,7 @@ Domisili faktual; keabsahan relaas; pemeriksaan saksi; penilaian bukti; nafkah; 
 
 ## Catatan proses
 
-**Arahan penyajian Memori Banding (16 Desember 2026):** Pembukaan DAB [hal. 6](06-Pembuktian.md#halaman-6) sejak awal secara eksplisit menghubungkan alamat rekening PLN Kedawung, lokasi Dawuan pada PV-5 dan pembayaran ID PLN yang sama pada PV-15/16. Hubungan tersebut bukan dalil baru pascaputusan. Pada tahap 09-Kerangka, gunakan peta hubungan bukti dalam penyusunan argumentasi per isu: inti keberatan lebih dahulu, kutip pertimbangan yang diuji beserta halaman, tunjukkan pertentangan atau kekurangan penilaian, jelaskan persesuaian lintas bukti dan dasar hukum terverifikasi, kemudian akibat hukum serta permohonan yang relevan. Utamakan narasi yang ringkas dan mandiri dengan rujukan halaman/kode PL/T (PV), bukan pengulangan seluruh DAB atau ketergantungan pada pembaca untuk merangkai bukti. Pertimbangkan ringkasan pokok keberatan pada awal naskah dan tabel hanya bila memperjelas substansi. Terapkan pula pada nafkah, kronologi kepindahan, relaas dan iktikad baik. Ini catatan teknik penyajian bagi kerangka, bukan ARG terpilih, penetapan hasil audit, atau tugas baru. Hindari tuduhan mengenai motif atau ketelitian hakim yang tidak dapat ditetapkan dari pertimbangan tertulis; fokus pada isi putusan.
+Arahan penyajian 16 Desember 2026: hubungan PLN Kedawung, Dawuan (PV-5) dan pembayaran ID sama (PV-15/16) sudah tercantum dalam pembukaan DAB [hal. 6](06-Pembuktian.md#halaman-6), bukan dalil baru. Gunakan persesuaian lintas bukti, norma terverifikasi dan akibat amar; hindari tuduhan motif hakim. Standar penulisan aktif mengikuti AGENTS dan 09/10. [Arahan lengkap historis](https://github.com/cirebonweb/4135/blob/0d10188a896889b0ac4ec2f4e51700cf425bd313/Audit-Putusan-Verzet.md#catatan-proses).
 
 Riwayat koordinasi dan format kerja sebelum konsolidasi tersedia pada [snapshot](https://github.com/cirebonweb/4135/blob/cb3bf5730e8ce3f6f25f1b1bda68b4dbfb7981d5/Audit-Putusan-Verzet.md).
 
