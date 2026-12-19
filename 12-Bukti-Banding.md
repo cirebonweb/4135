@@ -1,6 +1,6 @@
 # 12 — Persiapan bukti dan lampiran Banding
 
-Catatan internal 19 Desember 2026 WIB. Bukan bagian naskah resmi [11-Banding.md](11-Banding.md), bukan daftar alat bukti yang telah diterima PTA, dan bukan perubahan [06-Pembuktian.md](06-Pembuktian.md). Substansi 11 telah disetujui; versi tetap Formil First disetujui 19 Desember 2026 pukul 13.58 WIB (blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`), menggantikan baseline `6198f2cb84d3c88d77316bac800542d3fb81c843` tanpa perubahan substansi atau petitum; jangan buka kembali tanpa persetujuan.
+Inventaris internal calon lampiran dan bukti tambahan; bukan bagian [11-Banding.md](11-Banding.md), bukan bukti yang sudah diterima PTA, dan bukan perubahan bundel PV pada 06. Rujukan dalil mengikuti naskah tetap dalam README.
 
 ## Prioritas persiapan
 

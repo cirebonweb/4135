@@ -1,6 +1,6 @@
 # Kerangka Memori Banding
 
-**Status operasional:** strategi pengguna 17 Desember 2026, disempurnakan dengan keputusan 19 Desember pada [10 §4–5](10-Konsep.md). Naskah resmi [11-Banding.md](11-Banding.md) telah disetujui 19 Desember 2026 pukul 13.58 WIB (blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`). Ikuti [AGENTS](AGENTS.md) dan tahap aktif [README](README.md). Kerangka adalah sumber strategi, bukan agenda evaluasi atau mandat revisi. [Kerangka lengkap sebelum pemadatan](https://github.com/cirebonweb/4135/blob/90c3617aafefd8ac66c2a11237e1711e6420f5c2/09-Kerangka.md) mempertahankan semua konstruksi, evaluasi, kontra, batas dan riwayat; buka hanya bagian yang diperlukan untuk menjawab isu konkret.
+Strategi disetujui 17 Desember dan disempurnakan 19 Desember 2026 melalui [10 §4–5](10-Konsep.md). [11-Banding.md](11-Banding.md) adalah naskah tetap; status di [README](README.md). [Arsip konstruksi dan evaluasi lengkap](https://github.com/cirebonweb/4135/blob/90c3617aafefd8ac66c2a11237e1711e6420f5c2/09-Kerangka.md).
 
 <a id="inti-hasil"></a>
 
@@ -14,7 +14,7 @@ ARG-01 dan ARG-02 menguji dasar perceraian b dan f; ARG-03 memperkuat serangan m
 
 ## 1. Sumber dan seleksi dua lapis
 
-Gunakan hasil seleksi [10-Konsep](10-Konsep.md), [peta PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar), AUD dan HK sesuai isu 11. Penelitian dan seleksi dua lapis telah selesai. Jangan membuka ulang semua AUD atau mengubah setiap kelemahan menjadi pertanyaan bagi Pembanding. Pilih serangan yang memberi akibat terhadap amar; uji fakta dan hukum secara akurat.
+Gunakan hasil seleksi [10-Konsep](10-Konsep.md), [peta PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar), AUD dan HK sesuai isu 11. Penelitian dan seleksi dua lapis selesai; gunakan bagian yang menunjang dalil dan akibat amar.
 
 ## 2. Konstruksi argumentasi
 

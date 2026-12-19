@@ -2,7 +2,7 @@
 
 Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr.
 
-**Banding First:** [11-Banding.md](11-Banding.md) adalah pusat pekerjaan. [AGENTS.md](AGENTS.md) adalah satu pedoman berpikir dan bekerja seluruh GPT (termasuk GPT Umum); README menentukan tahap aktif dan keputusan resmi terbaru. Pengguna cukup membaca 11; GPT mengambil sumber pendukung secara selektif. 09/10 menjelaskan strategi dan sistematika; 01–08, bukti, HK, AUD, KF, VAL dan indeks menyediakan sumber sesuai fungsi, bukan instruksi independen. Pertanyaan, risiko, rekomendasi serta instruksi historis tidak membuka agenda aktif. Keputusan resmi terbaru mengatasi instruksi historis.
+**Banding First.** Pengguna cukup menggunakan [11-Banding.md](11-Banding.md). Seluruh dokumen lain melayani naskah itu. [AGENTS.md](AGENTS.md) adalah pedoman GPT; README menetapkan tahap dan keputusan resmi. Ambil sumber sesuai kebutuhan.
 
 ## Tahap aktif
 
@@ -12,7 +12,7 @@ Substansi dan sistematika Formil First selesai dan disetujui. Persiapan administ
 
 ## Fokus kerja
 
-Keputusan Banding First disetujui untuk langsung diterapkan pada 19 Desember 2026 WIB: optimalkan fokus GPT, bukan ukuran repository. Petitum First, Putusan First, Formil First, ARG-01–04, PH-010 dan petitum primer tetap berlaku; ARG-05/AM-05 mengikuti [10 §4–5](10-Konsep.md). Dokumentasi dan riwayat dipertahankan, bukan bacaan rutin. Gunakan [CONTRIBUTING.md](CONTRIBUTING.md) hanya jika perlu pembagian peran; GPT Umum dapat menyelesaikan tugas langsung tanpa audit atau delegasi rutin. Jangan membuat audit, ringkasan, dokumentasi turunan atau revisi tanpa kebutuhan material atau arahan pengguna.
+Petitum First, Putusan First dan Formil First; ARG-01–04 aktif, PH-010 wajib, ARG-05/AM-05 sesuai [10 §4–5](10-Konsep.md). Tidak ada mandat revisi naskah, audit ulang atau persiapan kontra saat ini. GPT Umum menyelesaikan tugas langsung; [pembagian peran](CONTRIBUTING.md) opsional.
 
 Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Lampiran: [12-Bukti-Banding.md](12-Bukti-Banding.md). Status/tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
 
@@ -20,7 +20,7 @@ Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas.
 
 ## Riwayat audit draf Banding
 
-Selesai. [Riwayat lengkap sebelum Banding First](https://github.com/cirebonweb/4135/blob/03c01ef8005aae55b5751491e0aa02048ddf0963/README.md#audit-draf-banding). Buka hanya jika material; audit ulang hanya untuk isu baru atau delta yang relevan.
+Selesai. [Riwayat audit](https://github.com/cirebonweb/4135/blob/03c01ef8005aae55b5751491e0aa02048ddf0963/README.md#audit-draf-banding).
 
 <a id="persiapan-kontra-memori-banding"></a>
 
@@ -64,4 +64,3 @@ Machmud adalah Pelawan/Tergugat asal. Samsul Komar, S.H. adalah kuasa Terlawan/P
 - [Indeks Pembacaan Parsial](Indeks-Pembacaan-Parsial.md): rentang teknis sumber; cocokkan blob sebelum memakai rentang HEAD.
 - [Indeks Duplikasi](Indeks-Duplikasi.md): arsip transkripsi dan pemetaan kutipan; hanya bila material.
 
-Gunakan sumber secara selektif; jangan membaca semua dokumen untuk satu isu.

@@ -10,10 +10,7 @@ Indeks navigasi teknis untuk GPT Banding dan spesialis lain; bukan register temu
 
 ## Cara menggunakan
 
-1. Pilih ID dan rentang yang diperlukan. Untuk pembacaan parsial GitHub, gunakan path sumber, `ref` commit snapshot, `start_line` dan `end_line`; baca juga status/batas yang berlaku dan konteks terkait. Tautan baris mengarah ke snapshot tetap; tautan ID mengarah ke anchor versi aktif.
-2. Jika hendak memakai versi aktif (`main`/HEAD), cocokkan blob sumber dengan tabel di bawah (hasil pembacaan parsial juga mengembalikan blob). **Jika berbeda, jangan gunakan rentang snapshot pada versi aktif.** Telusuri anchor/ID pada versi terbaru, hitung ulang rentang, atau baca sumber lebih luas apabila diperlukan. Snapshot historis tetap dapat dibaca, tetapi tidak boleh dianggap sebagai hasil terbaru. Periksa perubahan material sebelum memakai hasil snapshot dalam ARG.
-3. Untuk PV, baca baris daftar/tujuan dan halaman lampiran sesuai kebutuhan, serta pengantar kelompok bila material. Ringkasan pemeriksaan digital bukan autentikasi fisik atau pengganti bukti asli. Untuk KF, baca register dan isi entri; KF-001–003 hanya mempunyai baris register pada snapshot ini, bukan entri rinci. Untuk HK, gunakan status/cakupan/batas dari Bank Hukum, termasuk identitas hukum bersama dan peta kombinasi bila material. VAL berisi bukti validasi per HK dan bagian bersama, bukan status operasional atau bacaan rutin; ikuti tautan kontrol tambahan pada entri VAL. IS mencatat kejadian menurut sumber, bukan BAS; File Bukti menyimpan identitas dan hasil pemeriksaan sumber di luar PV, bukan status pengajuan resmi. Untuk KF-007/KF-009 tersedia rentang subbagian; ikuti status aktif dan batas sumber. Indeks bukan izin mengabaikan batas.
-4. Jangan baca seluruh tujuh sumber hanya untuk menemukan satu ID; perluas rentang ketika konteks atau koreksi di luar entri berpengaruh. Gunakan halaman dokumen/PDF, ID dan versi sumber sebagai rujukan substantif; rentang baris hanya alat navigasi.
+Pilih ID sesuai isu. Rentang baris berlaku pada commit snapshot; gunakan `ref`, `start_line`, `end_line`. Pada HEAD, pakai rentang hanya jika blob sama; jika berbeda, gunakan anchor atau pencarian ID pada versi terbaru. Batas fakta dan hukum mengikuti sumber.
 
 ## Identitas sumber
 
@@ -290,20 +287,8 @@ Bagian pendukung (baca sesuai kebutuhan):
 
 ## Pemeliharaan
 
-Indeks ini merupakan turunan teknis, bukan sumber tunggal isi perkara. Regenerasi bagian terdampak dari HEAD terbaru setelah perubahan dokumen sumber yang menggeser baris atau mengubah blob; periksa keunikan ID, batas entri dan halaman PV, termasuk entri yang baru ditambah. Jika hanya sebagian sumber berubah, jangan mencampur rentang dan blob dari versi berbeda; buat snapshot konsisten baru atau tandai bagian terdampak tidak berlaku untuk versi aktif. Jangan mengubah sumber hanya agar cocok dengan indeks. Pemeliharaan indeks tidak menghalangi pengembangan ARG; gunakan anchor dan versi terbaru sebagai jalur cadangan.
+Snapshot tetap dapat digunakan meski HEAD berubah. Regenerasi opsional bila navigasi memerlukannya; tidak menghalangi pekerjaan Banding.
 
 ### Pemeriksaan dan regenerasi
 
-Gunakan Node.js 20+ dan Git pada salinan repository (histori lengkap, termasuk commit snapshot). Setelah sumber di-commit dan salinan lokal tersinkron:
-
-```sh
-node scripts/validate-docs.mjs --check
-node scripts/validate-docs.mjs --regenerate
-git diff -- Indeks-Pembacaan-Parsial.md
-```
-
-`--check` memeriksa snapshot, ID/rentang, blob, indeks halaman dan unit PH/AM 08, navigasi balik ARG, pemetaan PV/PL/T, referensi deduplikasi, anchor eksplisit dan rujukan Markdown lokal (heuristik). Indeks snapshot yang tertinggal serta rujukan lokal yang perlu ditinjau dilaporkan sebagai peringatan; kesalahan struktural menghasilkan exit code 1. Gunakan `--strict` untuk menjadikan peringatan sebagai kegagalan bila diperlukan. Tidak memeriksa URL eksternal, autentisitas atau substansi hukum.
-
-`--regenerate` hanya menulis indeks pembacaan parsial dari sumber HEAD yang telah di-commit; menolak perubahan lokal pada sumber/indeks, tidak mengubah rekaman perkara, tidak commit/push otomatis. Tinjau diff lalu commit manual. Bila tidak ada perubahan yang diperlukan, indeks tidak ditulis ulang. Indeks Putusan Verzet dan Indeks Duplikasi tetap dikelola terpisah; validator memeriksa tetapi tidak meregenerasinya. Untuk perubahan peta PH/AM, hitung ulang blok navigasi balik ARG (termasuk posisi baris indeks sendiri). Validator memeriksa kesesuaian blok turunan.
-
-[GitHub Actions](https://github.com/cirebonweb/4135/actions/workflows/docs-integrity.yml) menjalankan pemeriksaan read-only saat push Markdown/validator/workflow ke main atau pemicu manual. Tidak memakai kredensial tulis, tidak mengunggah artefak dokumen dan tidak memperbaiki substansi. Jika indeks tertinggal, gunakan anchor versi terbaru sambil menunggu regenerasi; jangan memakai rentang snapshot pada blob berbeda.
+[Validator](https://github.com/cirebonweb/4135/blob/af44b7811a422c81f3c400d8d596cbe7935b1aa9/scripts/validate-docs.mjs) dan [GitHub Actions](https://github.com/cirebonweb/4135/actions/workflows/docs-integrity.yml) memeriksa struktur, bukan substansi hukum. Untuk regenerasi indeks lokal pada sumber HEAD yang telah di-commit: `node scripts/validate-docs.mjs --regenerate`; tinjau hasilnya. [Petunjuk teknis lama](https://github.com/cirebonweb/4135/blob/af44b7811a422c81f3c400d8d596cbe7935b1aa9/Indeks-Pembacaan-Parsial.md#pemeliharaan) tersedia bila diperlukan.
