@@ -4,7 +4,7 @@
 
 **Status sumber:** kecuali diberi label lain, keterangan kejadian di bawah berasal dari catatan lama Pelawan. Belum diverifikasi secara independen terhadap BAS, riwayat SIP/e-Court, rekaman, atau dokumen asli. Catatan mentah `Info_Sidang_cerita.md` dan `Info_Sidang_rev.md` (sumber file proyek) digunakan untuk memulihkan detail kejadian yang relevan. Keterangan tambahan 15–16 Desember 2026 berasal dari pengguna dalam percakapan proyek. Catatan berlabel tangkapan layar e-Court bersumber dari dua gambar yang diberikan pengguna dalam percakapan proyek, bukan dari akses langsung ke sistem atau BAS. Gambar asli tidak disalin ke repository; transkripsi pokoknya tersedia di File-Bukti.md dan dirujuk pada IS-07 dan IS-08. Rujukan putusan menunjukkan bagian yang perlu diperbandingkan, bukan pembenaran otomatis atas keterangan mana pun. [Arsip catatan sebelum perapihan](https://github.com/cirebonweb/4135/blob/9a28acb41dcdf0bb3248457cad870bc36f2a54bf/Info-Sidang.md).
 
-**Akses:** [indeks parsial IS](Indeks-Pembacaan-Parsial.md#is). Gunakan catatan ini untuk kejadian dan atribusi, bukan penetapan fakta. Status administratif banding mutakhir hanya pada [KF-009](Klarifikasi-Fakta.md#kf-009); hasil analisis pada AUD.
+Gunakan catatan ini untuk kejadian dan atribusi, bukan penetapan fakta. Status administratif banding mutakhir hanya pada [KF-009](Klarifikasi-Fakta.md#kf-009); hasil analisis pada AUD.
 
 ## Navigasi berdasarkan kejadian
 

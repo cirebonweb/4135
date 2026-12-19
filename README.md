@@ -1,66 +1,15 @@
-# 4135
+# Perkara 4135/Pdt.G/2026/PA.Sbr
 
-Dokumentasi perkara Nomor 4135/Pdt.G/2026/PA.Sbr.
+**Naskah aktif: [09-Memori-Banding.md](09-Memori-Banding.md).** Pedoman GPT: [AGENTS.md](AGENTS.md).
 
-**Banding First.** Pengguna cukup menggunakan [11-Banding.md](11-Banding.md). Seluruh dokumen lain melayani naskah itu. [AGENTS.md](AGENTS.md) adalah pedoman GPT; README menetapkan tahap dan keputusan resmi. Ambil sumber sesuai kebutuhan.
+## Banding
 
-## Tahap aktif
+Memori Banding belum diajukan menurut informasi yang tersedia. Machmud adalah Pembanding/Pelawan/Tergugat asal; Batrotin adalah Terbanding/Terlawan/Penggugat asal, diwakili Samsul Komar, S.H. Objek banding ialah Putusan Verzet 14 Desember 2026.
 
-Substansi dan sistematika Formil First selesai dan disetujui. Persiapan administratif pengajuan menunggu arahan pengguna.
+Pertahankan amar penerimaan perlawanan; batalkan penolakan perlawanan, penetapan Pelawan tidak benar dan penguatan Verstek. Nyatakan Pelawan benar dan beriktikad baik, batalkan Verstek serta tolak seluruh gugatan cerai asal. Amar pengasuhan hanya mengikuti akibat penolakan perceraian, tanpa sengketa pengasuhan atau permohonan akses tersendiri. Petitum primer tunggal dan ex aequo et bono. Serangan formil mencakup pertentangan pencatatan Kesimpulan (Putusan Verzet hlm. 41 dan 48), alamat dan panggilan; serangan materiil mencakup kedua dasar cerai, kualitas kesaksian, fungsi bukti dan penilaian iktikad baik.
 
-**Versi yang disetujui:** [11-Banding.md — 19 Desember 2026](https://github.com/cirebonweb/4135/blob/e1496ce3eeda50bfd6199a644a1045f57b315bd3/11-Banding.md), blob `4dded230ac88c0b396bc1ace1b456a9f20c336b1`, empat BAB, 46 dalil; disetujui 19 Desember 2026 pukul 13.58 WIB. Riwayat persetujuan, bukan bukti penandatanganan atau pengajuan. Naskah aktif: [11-Banding.md](11-Banding.md), dapat disempurnakan sesuai kebutuhan sebelum pengajuan.
+Status pendaftaran terakhir 17 Desember: belum terdaftar. Tenggat yang terlihat di e-Court: 28 Desember 2026; preferensi 23 Desember jika siap, tanggal aktual belum ditetapkan. Lihat [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini) dan [HK-017](Bank-Hukum.md#hk-017). Periksa registrasi, identitas, tanggal, tanda tangan dan [calon lampiran](File-Bukti.md#lampiran-banding) sebelum pengajuan. Setelah diajukan, simpan naskah yang benar-benar diajukan; jika ada tanggapan Terbanding, simpan sebagai 10-Kontra-Banding.md.
 
-## Fokus kerja
+## Sumber
 
-Petitum First, Putusan First dan Formil First; ARG-01–04 aktif, PH-010 wajib, ARG-05/AM-05 sesuai [10 §4–5](10-Konsep.md). Tidak ada agenda audit ulang atau persiapan kontra saat ini.
-
-Sebelum pengajuan periksa pendaftaran/akta, tanggal, tanda tangan dan identitas. Lampiran: [12-Bukti-Banding.md](12-Bukti-Banding.md). Status/tenggat: [KF-009](Klarifikasi-Fakta.md#kf-009-status-terkini).
-
-<a id="audit-draf-banding"></a>
-
-## Riwayat audit draf Banding
-
-Selesai. [Riwayat audit](https://github.com/cirebonweb/4135/blob/03c01ef8005aae55b5751491e0aa02048ddf0963/README.md#audit-draf-banding).
-
-<a id="persiapan-kontra-memori-banding"></a>
-
-## Persiapan Kontra Memori Banding
-
-Belum aktif. Tunggu dokumen aktual dan arahan pengguna; gunakan versi 11 yang benar-benar diajukan. [Prosedur dan riwayat](https://github.com/cirebonweb/4135/blob/03c01ef8005aae55b5751491e0aa02048ddf0963/README.md#persiapan-kontra-memori-banding).
-
-## Dokumen perkara
-
-| Dokumen | Sumber |
-|---|---|
-| [01-Gugatan.md](01-Gugatan.md) | Terlawan |
-| [02-Putusan-Verstek.md](02-Putusan-Verstek.md) | Majelis Hakim |
-| [03-Verzet.md](03-Verzet.md) | Pelawan |
-| [04-Replik.md](04-Replik.md) | Terlawan |
-| [05-Duplik.md](05-Duplik.md) | Pelawan |
-| [06-Pembuktian.md](06-Pembuktian.md) | Pelawan |
-| [07-Kesimpulan.md](07-Kesimpulan.md) | Pelawan |
-| [08-Putusan-Verzet.md](08-Putusan-Verzet.md) | Majelis Hakim |
-| [09-Kerangka.md](09-Kerangka.md) | Strategi internal; disetujui |
-| [10-Konsep.md](10-Konsep.md) | Konsep/filtering dan sistematika; disetujui |
-| [11-Banding.md](11-Banding.md) | Naskah resmi secara substansi; disetujui 19 Desember 2026 WIB |
-
-Machmud adalah Pelawan/Tergugat asal. Samsul Komar, S.H. adalah kuasa Terlawan/Penggugat asal. **Objek utama pemeriksaan: pertimbangan dan amar Putusan Verzet.**
-
-## Sumber pendukung
-
-| Dokumen | Fungsi |
-|---|---|
-| [Audit-Putusan-Verzet.md](Audit-Putusan-Verzet.md) | Temuan audit dan koreksi |
-| [Bank-Hukum.md](Bank-Hukum.md) | Kaidah hukum, status dan batas |
-| [Hukum/Validasi.md](Hukum/Validasi.md) | Bukti validasi dan riwayat penelitian |
-| [Klarifikasi-Fakta.md](Klarifikasi-Fakta.md) | Klarifikasi pengguna |
-| [Info-Sidang.md](Info-Sidang.md) | Catatan persidangan, bukan BAS |
-| [File-Bukti.md](File-Bukti.md) | Bukti pendukung |
-| [Lampiran bukti](https://drive.google.com/drive/u/3/folders/1FmE1GQFNbqGAfGWLO2YO53SH7CaDKeWa) | Sumber digital |
-
-## Navigasi cepat
-
-- [Indeks Putusan Verzet — navigasi ARG](Indeks-Putusan-Verzet.md#navigasi-berdasarkan-arg): pertimbangan, amar dan pemetaan bukti.
-- [Indeks Pembacaan Parsial](Indeks-Pembacaan-Parsial.md): rentang teknis sumber; cocokkan blob sebelum memakai rentang HEAD.
-- [Indeks Duplikasi](Indeks-Duplikasi.md): arsip transkripsi dan pemetaan kutipan; hanya bila material.
-
+Dokumen 01–08 adalah berkas perkara. Pendukung digunakan sesuai kebutuhan: [bukti](File-Bukti.md), [fakta pengguna](Klarifikasi-Fakta.md), [catatan sidang](Info-Sidang.md), [Bank Hukum](Bank-Hukum.md), [validasi hukum](Hukum/Validasi.md), [temuan audit](Audit-Putusan-Verzet.md) dan [indeks putusan](Indeks-Putusan-Verzet.md). [Lampiran digital](https://drive.google.com/drive/u/3/folders/1FmE1GQFNbqGAfGWLO2YO53SH7CaDKeWa).

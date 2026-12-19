@@ -6,7 +6,7 @@
 
 ## Cara menggunakan
 
-Mulai dari ARG/isu/AUD → HK terkait melalui [indeks parsial](Indeks-Pembacaan-Parsial.md#hk); jika sudah tersedia dalam konteks, tidak perlu membuka ulang. Baca identitas hukum bersama bila diperlukan dan [peta kombinasi norma](#peta-fungsi-norma) untuk penggunaan lintas HK. Validasi per HK tersedia pada indeks yang sama (bagian VAL), bukan bacaan rutin. Gunakan kaidah tervalidasi langsung sesuai cakupannya; uji penerapan pada fakta, bukan ulangi validasi hukum. Status Terbatas: gunakan bagian yang terverifikasi, teliti sisanya hanya jika material. Cari/ajukan dasar tambahan atau koreksi jika diperlukan; evaluasi ulang hanya karena konflik, perubahan hukum, kebutuhan kutipan atau perbedaan konteks material. [Pedoman](AGENTS.md#integritas) · [Validasi dan progres GPT Hukum](Hukum/Validasi.md) · [Sumber](Hukum/Sumber/README.md). Dua tautan terakhir bukan bacaan rutin.
+Gunakan HK yang relevan dengan dalil. Baca identitas hukum bersama bila diperlukan dan [peta kombinasi norma](#peta-fungsi-norma) untuk penggunaan lintas HK. Validasi per HK tersedia di Hukum/Validasi.md. Gunakan kaidah tervalidasi langsung sesuai cakupannya; uji penerapan pada fakta, bukan ulangi validasi hukum. Status Terbatas: gunakan bagian yang terverifikasi, teliti sisanya hanya jika material. Cari/ajukan dasar tambahan atau koreksi jika diperlukan; evaluasi ulang hanya karena konflik, perubahan hukum, kebutuhan kutipan atau perbedaan konteks material. [Pedoman](AGENTS.md#integritas) · [Validasi dan progres GPT Hukum](Hukum/Validasi.md) · [Sumber](Hukum/Sumber/README.md). Dua tautan terakhir bukan bacaan rutin.
 
 ## Profil dan cakupan penelitian
 
