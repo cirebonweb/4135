@@ -30,7 +30,7 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 1\. Bahwa Pembanding menerima amar angka 1 Putusan Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 (selanjutnya disebut Putusan Verzet) yang menyatakan perlawanan Pembanding dapat diterima;
 
-2\. Bahwa Pembanding berkeberatan terhadap amar angka 2, 3 dan 4 Putusan Verzet yang menyatakan perlawanan tidak tepat dan tidak beralasan, menyatakan perlawanan tidak benar dan mempertahankan Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 (selanjutnya disebut Putusan Verstek), serta memohon koreksi amar angka 5 sebatas akibat yang bergantung pada perceraian dengan perlindungan akses anak sebagaimana bagian IV;
+2\. Bahwa Pembanding berkeberatan terhadap amar angka 2, 3 dan 4 Putusan Verzet yang menyatakan perlawanan tidak tepat dan tidak beralasan, menyatakan perlawanan tidak benar dan mempertahankan Putusan Verstek Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026 (selanjutnya disebut Putusan Verstek), serta memohon penyesuaian amar angka 5 dengan akibat hukum penolakan gugatan cerai sebagaimana bagian IV;
 
 3\. Bahwa pemeriksaan perlawanan menurut Pasal 129 ayat (3) HIR merupakan pemeriksaan kembali gugatan asal. Keberatan materiil dan formil yang diajukan Pembanding, termasuk dalam Kesimpulan tanggal 23 November 2026, belum memperoleh pertimbangan yang memadai. Kekeliruan Judex Facti Tingkat Pertama dalam penerapan hukum dan penilaian pembuktian menjadi dasar permohonan pembatalan bagian Putusan Verzet yang merugikan Pembanding, pembatalan Putusan Verstek dan penolakan gugatan cerai asal;
 
@@ -120,7 +120,7 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 26\. Bahwa Judex Facti mempertahankan penetapan keempat sebab perselisihan dalam Putusan Verstek halaman 9–10 tanpa menjawab kelemahan kesaksian pada dalil 11–13 maupun bantahan material Pembanding. Tuduhan kata-kata kasar tidak dirinci bentuk, waktu dan konteksnya (Duplik bagian G angka 10); tuduhan pengabaian keluarga karena permainan gim dibantah pada bagian H angka 12; tuduhan ucapan talak berulang selama Agustus 2019 sampai dengan Oktober 2023 dibantah pada bagian I angka 13. Tuduhan nafkah harus diuji terhadap kontribusi yang diakui hakim pada dalil 16–17. Duplik bagian L angka 19 menegaskan perselisihan bersifat sporadis terkait perkara-perkara tahun 2026. **Judex Facti tidak mempunyai dasar pembuktian yang cukup untuk menetapkan kontinuitas perselisihan sejak Agustus 2019 hanya dengan mengambil alih kesaksian tersebut;**
 
-27\. Bahwa Judex Facti pada halaman 10 Putusan Verstek menyatakan “para saksi sudah pernah berusaha menasehati Penggugat”, padahal ringkasan kesaksian halaman 6–7 hanya mencatat Nuryanti pernah menasihati Penggugat, sedangkan Tabahul Akla menyatakan tidak sanggup merukunkan. Nasihat kepada Terbanding tidak membuktikan telah berlangsung musyawarah kedua pihak sebagaimana dipersoalkan dalam Duplik bagian K angka 16–18. Judex Facti juga mengabaikan bukti upaya menjaga hubungan kekeluargaan pada dalil 19. **Belum berhasilnya perdamaian keluarga maupun upaya damai Majelis Hakim tidak membuktikan perselisihan dan pertengkaran terus-menerus yang didalilkan Terbanding.** Kesepakatan sebagian mengenai pengasuhan dalam mediasi bukan persetujuan perceraian;
+27\. Bahwa Judex Facti pada halaman 10 Putusan Verstek menyatakan “para saksi sudah pernah berusaha menasehati Penggugat”, padahal ringkasan kesaksian halaman 6–7 hanya mencatat Nuryanti pernah menasihati Penggugat, sedangkan Tabahul Akla menyatakan tidak sanggup merukunkan. Nasihat kepada Terbanding tidak membuktikan telah berlangsung musyawarah kedua pihak sebagaimana dipersoalkan dalam Duplik bagian K angka 16–18. Judex Facti juga mengabaikan bukti upaya menjaga hubungan kekeluargaan pada dalil 19. **Belum berhasilnya perdamaian keluarga maupun upaya damai Majelis Hakim tidak membuktikan perselisihan dan pertengkaran terus-menerus yang didalilkan Terbanding.** Pembanding tidak mempersoalkan kesepakatan pengasuhan dan akses anak dalam mediasi tanggal 7 September 2026 sebagaimana dicatat pada halaman 60–61 Putusan Verzet. **Kesepakatan pengasuhan bukan persetujuan perceraian;**
 
 28\. Bahwa penilaian pecahnya rumah tangga (*broken marriage*) tidak mensyaratkan penetapan pihak yang bersalah, tetapi tetap harus bertumpu pada alasan perceraian yang terbukti menurut hukum. Pasal 173 HIR mensyaratkan persangkaan hakim didasarkan pada fakta yang penting, tertentu dan saling bersesuaian. Dalam perkara ini, sumber pengetahuan saksi atas keempat sebab perselisihan tidak dijelaskan dalam putusan, kronologi kesaksian tidak diuji terhadap P-1 dan bukti tandingan, sedangkan fakta kontribusi keluarga serta komunikasi yang diakui Judex Facti dikesampingkan dengan ukuran yang keliru. **Penilaian kumulatif atas pisah rumah dan belum berhasilnya perdamaian tidak memperbaiki kekurangan pembuktian tersebut. Kehendak bercerai bukan pengganti pembuktian alasan perceraian.** Kesimpulan pecahnya rumah tangga tidak cukup membuktikan terpenuhinya alasan perceraian huruf (f);
 
@@ -194,27 +194,11 @@ Dengan ini Pembanding menyampaikan Memori Banding dengan alasan-alasan sebagai b
 
 44\. Bahwa kesempatan membela diri dalam pemeriksaan perlawanan tidak mengesahkan secara surut penyerahan panggilan sebelum Putusan Verstek. Oleh karena itu, **pertimbangan mengenai sah dan patutnya panggilan pada halaman 53–54 Putusan Verzet harus dikesampingkan karena tidak didukung alasan yang memadai mengenai pemenuhan syarat penyerahan panggilan.** Kekeliruan tersebut menyangkut dasar pemeriksaan verstek pada halaman 7 dan amar angka 1 halaman 11 Putusan Verstek, sehingga memperkuat keberatan terhadap amar angka 4 Putusan Verzet. Adapun penolakan gugatan cerai asal didasarkan pada ketidakcukupan pembuktian pokok perkara sebagaimana bagian II;
 
-<a id="iv-hadhanah-dan-akses-anak"></a>
+## IV. KESIMPULAN DAN PETITUM
 
-## IV. HADHANAH DAN AKSES ANAK
+45\. Bahwa berdasarkan bagian II, **ketidakcukupan pembuktian alasan perceraian berdasarkan huruf (b) maupun huruf (f) mengharuskan pembatalan Putusan Verstek dan penolakan gugatan cerai asal;**
 
-45\. Bahwa Judex Facti Tingkat Pertama sendiri mengaitkan pelaksanaan kesepakatan mediasi dengan dipertahankannya Putusan Verstek, sebagaimana dinyatakan pada halaman 60 Putusan Verzet:
-
-   > oleh karena putusan verstek tersebut telah dipertahankan, maka sebagai konsekuensinya hasil kesepakatan bersama antara Pelawan/Tergugat asal dan Terlawan/Penggugat asal dalam proses mediasi harus dilaksanakan oleh kedua belah pihak secara sukarela dan penuh tanggungjawab;
-
-46\. Bahwa Pembanding tidak mempersoalkan kesepakatan pengasuhan dua anak oleh Terbanding, akses Pembanding untuk bertemu dengan keduanya serta permintaan bersama untuk penguatan kesepakatan sebagaimana dicatat dalam hasil mediasi tanggal 7 September 2026 pada halaman 60–61 Putusan Verzet. **Kesepakatan pengasuhan bukan persetujuan atas perceraian;**
-
-47\. Bahwa petitum Gugatan tidak memuat tuntutan hadhanah. Judex Facti pada halaman 62 Putusan Verzet mengakui hasil mediasi “tidak dituangkan dalam gugatan Terlawan/Penggugat asal sebagai perbaikan gugatan sebagaimana dimaksud pasal 25 ayat (2) PERMA Nomor 1 Tahun 2016”, tetapi menerima pencantumannya berdasarkan Pasal 1338 ayat (1) KUHPerdata dan permintaan bersama. Daya mengikat perjanjian yang sah tidak mengesampingkan persyaratan hukum acara penguatan kesepakatan menurut Pasal 25, 27 dan 30 PERMA Nomor 1 Tahun 2016. Apabila kesepakatan sebagian tunduk pada Pasal 31 ayat (2)–(4) mengenai perceraian yang dikumulasikan dengan tuntutan lain, pelaksanaannya bergantung pada pengabulan gugatan cerai yang berkekuatan hukum tetap dan kesepakatan tersebut tidak berlaku apabila gugatan cerai ditolak. Kewenangan penetapan hadhanah tanpa kesepakatan menurut SEMA Nomor 1 Tahun 2025 Kamar Agama huruf C angka 1 tidak dengan sendirinya menggantikan persyaratan penguatan kesepakatan tersebut;
-
-48\. Bahwa Pasal 14 ayat (2) huruf (a) UU Perlindungan Anak sebagaimana diubah dengan UU Nomor 35 Tahun 2014 menjamin hak anak untuk bertemu dan berhubungan pribadi secara tetap dengan kedua orang tuanya dalam hal terjadi pemisahan. **Penolakan gugatan cerai tidak menghilangkan hak anak maupun tanggung jawab kedua orang tuanya.** Permintaan bersama pada dalil 46 dan prinsip perlindungan akses menurut SEMA Nomor 1 Tahun 2017 Kamar Agama angka 4 mendukung dipertahankannya perintah akses dalam amar angka 5 halaman 63–64 Putusan Verzet, yaitu bertemu dengan kedua anak dan mengajak keduanya berjalan-jalan sepanjang tidak mengganggu pendidikan dan anak tidak dipaksa;
-
-49\. Bahwa dengan dibatalkannya Putusan Verstek dan ditolaknya gugatan cerai asal, **amar angka 5 harus dikoreksi sebatas bagian yang bergantung pada perceraian, dengan mempertahankan perintah akses sebagaimana dalil 48 sejauh dapat dipisahkan dan mempunyai dasar hukum materiil serta prosedural yang mandiri.** Apabila perintah tersebut tidak dapat dipertahankan secara mandiri, hak anak dan tanggung jawab kedua orang tua tetap harus ditegaskan dalam pertimbangan penolakan gugatan cerai. Pembanding tidak memohon perubahan pengasuh ataupun membuka sengketa pengasuhan baru;
-
-## V. KESIMPULAN DAN PETITUM
-
-50\. Bahwa berdasarkan bagian II, **ketidakcukupan pembuktian alasan perceraian berdasarkan huruf (b) maupun huruf (f) mengharuskan pembatalan Putusan Verstek dan penolakan gugatan cerai asal;**
-
-51\. Bahwa kekeliruan pertimbangan mengenai Kesimpulan para pihak, tempat tinggal dan kepatutan panggilan sebagaimana bagian III memperkuat alasan pembatalan Putusan Verstek. Dengan tetap mempertahankan penerimaan perlawanan, amar angka 2, 3 dan 4 Putusan Verzet harus dibatalkan, sedangkan amar angka 5 harus dikoreksi sebatas akibat yang bergantung pada perceraian dengan perlindungan akses anak sebagaimana bagian IV;
+46\. Bahwa kekeliruan pertimbangan mengenai Kesimpulan para pihak, tempat tinggal dan kepatutan panggilan sebagaimana bagian III memperkuat alasan pembatalan Putusan Verstek. Dengan tetap mempertahankan penerimaan perlawanan, amar angka 2, 3 dan 4 Putusan Verzet harus dibatalkan, sedangkan amar angka 5 harus disesuaikan dengan akibat hukum penolakan gugatan cerai. Judex Facti sendiri pada halaman 60 Putusan Verzet mengaitkan pelaksanaan kesepakatan mediasi dengan dipertahankannya Putusan Verstek. Oleh karena dasar tersebut harus dibatalkan, penetapan dalam amar angka 5 harus disesuaikan dengan tetap menghormati kesepakatan pengasuhan yang sah, hak anak dan tanggung jawab kedua orang tua, tanpa membuka sengketa pengasuhan baru;
 
 Berdasarkan dalil-dalil tersebut, Pembanding memohon kepada Yang Mulia Majelis Hakim Pengadilan Tinggi Agama Bandung yang memeriksa dan mengadili perkara ini agar berkenan menjatuhkan putusan dengan amar sebagai berikut:
 
@@ -222,17 +206,15 @@ Berdasarkan dalil-dalil tersebut, Pembanding memohon kepada Yang Mulia Majelis H
 
 2\. Mempertahankan amar angka 1 Putusan Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 14 Desember 2026 yang menyatakan perlawanan dapat diterima;
 
-3\. Membatalkan amar angka 2, 3 dan 4 Putusan Verzet serta mengoreksi amar angka 5 putusan tersebut sebatas akibat yang bergantung pada perceraian;
+3\. Membatalkan amar angka 2, 3 dan 4 Putusan Verzet serta menyesuaikan amar angka 5 putusan tersebut dengan akibat hukum penolakan gugatan cerai, dengan meniadakan penetapan sepanjang didasarkan pada dikabulkannya gugatan cerai, tanpa mengurangi hak anak dan tanggung jawab kedua orang tua;
 
 4\. Dengan mengadili sendiri:
 
-   a. Menyatakan perlawanan Pembanding beralasan dan menyatakan Pembanding sebagai Pelawan yang benar;
+   a. Menyatakan perlawanan Pembanding beralasan dan menyatakan Pembanding sebagai Pelawan yang benar dan beriktikad baik;
 
    b. Membatalkan Putusan Verstek Pengadilan Agama Sumber Nomor 4135/Pdt.G/2026/PA.Sbr tanggal 20 Juli 2026;
 
-   c. **Menolak gugatan cerai Terbanding selaku Penggugat asal;**
-
-   d. Mempertahankan kewajiban Terbanding memberikan akses kepada Pembanding untuk bertemu dengan kedua anak yang disebut dalam amar angka 5 Putusan Verzet dan mengajak keduanya berjalan-jalan, sepanjang tidak mengganggu kegiatan pendidikan anak dan anak tidak dipaksa, sejauh kewajiban tersebut dapat dipisahkan dari penetapan yang bergantung pada perceraian dan mempunyai dasar hukum mandiri untuk tetap dicantumkan dalam perkara ini;
+   c. **Menolak gugatan cerai Terbanding selaku Penggugat asal untuk seluruhnya;**
 
 5\. Membebankan biaya perkara pada kedua tingkat peradilan menurut hukum;
 
