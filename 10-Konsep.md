@@ -2,6 +2,8 @@
 
 **Status:** disetujui pengguna pada 17 Desember 2026 WIB. Bukan naskah untuk PTA. Substansi mengikuti [09 yang telah disetujui](09-Kerangka.md#inti-hasil); peta seleksi per unit tetap [Indeks PH/AM](Indeks-Putusan-Verzet.md#peta-pertimbangan-hukum-dan-amar). Tidak mengulang audit atau riset. [11-Banding](11-Banding.md) telah direkonstruksi berdasarkan persetujuan ini ([commit b0d4faa](https://github.com/cirebonweb/4135/commit/b0d4faaca8e0b1760b036b75ada0c7c1fe6caa0f)); menunggu telaah naskah.
 
+§1–3 adalah konsep/filtering yang disetujui; §4 adalah agenda internal terbuka, bukan perubahan keputusan. Gunakan bagian yang relevan dengan dalil 11; tidak perlu mengulang rekonstruksi.
+
 ## 1. Filtering temuan
 
 D = digunakan langsung; G = digabungkan sebagai penguat; S = digunakan sebagian; I = internal; X = tidak digunakan sebagai alasan mandiri. Status di bawah memetakan **materi** dari AUD ke lokasi naskah, bukan mengganti keputusan seleksi PH/AM. Nilai menurut bukti, HK, materialitas terhadap amar, kontra dan manfaat menuju petitum. Semua AUD tetap di Audit. Kode bagian mengacu pada §2.
@@ -89,11 +91,11 @@ Sintesis tanpa mengulang rincian: kekurangan pembuktian b/f (II), formil terarah
 
 - 21 AUD terpetakan; 13 PH wajib: PH-010 (III.A), 024 (III.C), 033/036/038 (II.A–B), 047 (II.C), 048–052 (II.D), 053/058 (IV); keenam AM mendapat sikap di I/V. PH pendukung menurut indeks, bukan wajib diulang sebagai dalil. Uraian hlm. 41 dan 35 terwakili meski di luar PH.
 - Periksa kutipan terhadap 08/02, halaman fisik, kode bukti, norma HK dan konsekuensi. Jawab kontra material secara afirmatif; catatan UJI terpisah, tidak menambahkan keraguan hipotetis sebagai dalil. 07 merupakan rujukan gaya, bukan sumber keputusan hukum baru.
-- Penomoran dalil final berkelanjutan dan fleksibel sesuai isi; tidak memaksakan jumlah. Struktur telah disetujui pengguna sebelum rekonstruksi 11. Tidak membuka pekerjaan dokumentasi baru.
+- Penomoran final berkelanjutan, fleksibel; struktur telah disetujui sebelum rekonstruksi 11. Tidak membuka dokumentasi baru.
 
 ## 4. Agenda diskusi internal — seleksi bobot argumentasi
 
-**Agenda diskusi GPT Banding — seleksi bobot argumentasi (18 Desember 2026 WIB; terbuka, belum disetujui untuk implementasi).** Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee`. Tujuan: seleksi bobot argumentasi berdasarkan kontribusi terhadap sasaran primer Banding (pembatalan bagian Putusan Verzet yang merugikan, pembatalan Putusan Verstek dan penolakan gugatan cerai asal), bukan efisiensi panjang/jumlah dalil. Evaluasi diperlukan karena dalil yang benar secara faktual atau hukum belum tentu menguatkan sasaran primer; inferensi lemah, kontra material dan serangan terhadap bagian amar yang menguntungkan dapat mengurangi daya persuasi atau merugikan kepentingan Pembanding. Uji setiap kandidat berdasarkan kontribusi langsung, fungsi defensif, akibat hukum terhadap amar, risiko kontra, kepentingan anak dan dampak jika materi dikeluarkan. Hasil evaluasi: pertahankan, pertajam, persempit, pindahkan fungsi atau keluarkan dengan alasan teruji. Catatan kerja internal, bukan materi memori banding. Kandidat diskusi:
+**Agenda diskusi GPT Banding — seleksi bobot argumentasi (18 Desember 2026 WIB; terbuka, belum disetujui untuk implementasi).** Baseline 11 blob `04d6796e1a69c97468f161578ab37ada602d6aee`. Tujuan: uji kontribusi terhadap sasaran primer 09, bukan panjang/jumlah dalil. Kebenaran faktual/hukum saja belum menjamin manfaat advokasi; uji inferensi, kontra, fungsi defensif, akibat amar, bagian yang menguntungkan, kepentingan anak dan dampak pengeluaran materi. Hasil: pertahankan, pertajam, persempit, pindahkan fungsi atau keluarkan dengan alasan teruji. Catatan internal, bukan naskah. Kandidat diskusi:
 
 | Dalil | Uji bobot / usulan sementara |
 |---|---|
@@ -119,3 +121,5 @@ Target: uji apakah BAB IV dalil 45–49 mendukung sasaran primer, hanya berfungs
 Alternatif untuk diskusi: (A) pertahankan konstruksi sekarang; (B) keluarkan BAB IV dengan uji konsekuensi amar 5 dan akses; (C) fokuskan BAB IV pada akibat hukum penolakan cerai dan perlindungan akses, bukan serangan mandiri atas hadhanah (preferensi awal GPT Banding, belum keputusan). Uji akibat masing-masing apabila gugatan ditolak maupun apabila putusan dipertahankan; jangan menjadikannya permohonan cadangan. Validasi terhadap 09 ARG-05, 01 petitum, 08 hlm. 60–64, KF-008, HK-022/023 dan norma terkait sebelum memilih. Periksa dampak terhadap dalil 51, petitum 3 dan 4.d serta konsistensi keseluruhan. Perubahan strategi atau petitum memerlukan persetujuan eksplisit pengguna; belum dilakukan pengujian hukum ulang khusus dalam agenda ini.
 
 Kontrol: pertahankan ARG-01–05, PH-010, dalil inti 4–14, penolakan kolektif bukti 15–20, beban pembuktian 21–24, uji f 25–30, keberatan formil, akses anak dan petitum primer. Uji dampak silang khususnya 18–19 terhadap 23, 26–28; jangan mengubah fakta atau mengklaim harmoni dari bukti terbatas. Diskusikan per kandidat; pengguna akan menentukan implementasi bertahap atau sekaligus berdasarkan hasil akhir. Tidak ada penghapusan atau perubahan 11 berdasarkan catatan ini sebelum persetujuan. Setelah keputusan, integrasikan koreksi dan validasi rujukan silang serta petitum; tandai agenda selesai sesuai hasil.
+
+Riwayat redaksi: [10 sebelum tahap 4](https://github.com/cirebonweb/4135/blob/bad4ac6a6ebaeae6d4eecf61d474ec737cf5b0de/10-Konsep.md) (arsip; agenda §4 tetap terbuka).
